@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+type: software
+title: "Khitan Small Script Computational Decipherment & Epigraphic Research Lab"
+authors:
+  - family-names: Fracek
+    given-names: Kuba
+repository-code: "https://github.com/KubaFracek/khitan-small-script-decipherment-lab"
+url: "https://github.com/KubaFracek/ancient-scripts-decipherment-lab"
+abstract: >-
+  Reproducible, blind-validated computational & epigraphic study of the Khitan Small Script (Liao/Jin): Two-Condition separation, unsupervised vowel harmony, Vowel-Overlapping Law, blind /ö,ü/ vs /o,u/ discovery, and bilingual Liao anchors (exp00–exp07).
+keywords:
+  - computational-linguistics
+  - decipherment
+  - epigraphy
+  - historical-linguistics
+  - khitan-small-script
+  - para-mongolic
+  - vowel-harmony
+  - reproducible-research
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"
