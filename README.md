@@ -2,6 +2,14 @@
 
 # Khitan Small Script
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
+[![Reproducible Seed](https://img.shields.io/badge/seed-20261213-brightgreen.svg)](data/processed/splits.json)
+[![Experiments](https://img.shields.io/badge/experiments-exp00--exp07-orange.svg)](experiments/)
+[![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[![CI](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml)
+[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
+[![Codex setup](https://img.shields.io/badge/Codex-setup-087F73.svg)](#work-with-codex)
+
 **Can vowel patterns predict how a sign behaves in an unseen epitaph?**
 
 The experiments compare word blocks in Khitan epitaphs with published readings and Chinese parallels. Three epitaphs are reserved for testing. A consistent vowel pattern can narrow the possible readings of a sign, but several sounds may fit the same pattern.
@@ -130,7 +138,17 @@ khitan-small-script-decipherment-lab/
     └── exp07_vowel_overlapping_bilingual/          # Vowel-Overlapping Law, blind /ö,ü/ split, Langjun & U+18CD1 + PNG
 ```
 
+## Work with Codex
+
+[Open Codex](https://chatgpt.com/codex/) · [Cloud setup](https://learn.chatgpt.com/docs/cloud) · [Agent instructions](AGENTS.md)
+
+Connect GitHub in Codex and grant access to `KubaFracek/khitan-small-script-decipherment-lab`, or open a local clone in the Codex app. Try this read-only task in a new chat.
+
+```text
+Open KubaFracek/khitan-small-script-decipherment-lab and read AGENTS.md.
+Read the exp00 corpus audit notes and metrics. Explain how the epitaph split works using data/processed/splits.json. Cite file paths and flag any discrepancies. Make no changes.
+```
+
 ---
 
-[![CI](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml)
-[Python 3.10+](requirements.txt) · [Code license](LICENSE) · [Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
+[Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
