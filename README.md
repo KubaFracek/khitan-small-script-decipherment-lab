@@ -4,6 +4,8 @@
 [![Reproducible Seed](https://img.shields.io/badge/seed-20261213-brightgreen.svg)](data/processed/splits.json)
 [![Experiments](https://img.shields.io/badge/experiments-exp00--exp07-orange.svg)](experiments/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[![CI](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml)
+[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
 
 A fully reproducible, blind-validated computational, linguistic, and epigraphic investigation of the **Khitan Small Script (KSS, Liao & Jin dynasties, 10th–12th c. CE)** — built with strict anti-hallucination methodology: frozen epitaph-level blind holdout validation (**3 completely unseen inscriptions**), Leave-One-Out calibration against **Daniel Kane (2009)**, shuffled-label permutation nulls, size-matched unrelated-language negative controls (**Basque** & harmonic **Finnish**), and independent external validation against **Masami Ōtake (2017)** and bilingual Chinese–Khitan epigraphy.
 
