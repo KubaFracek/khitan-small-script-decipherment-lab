@@ -8,7 +8,7 @@
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 [![CI](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml)
 [![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
-[![Codex setup](https://img.shields.io/badge/Codex-setup-087F73.svg)](#work-with-codex)
+[![Agent setup](https://img.shields.io/badge/Agent-setup-087F73.svg)](#work-with-an-agent)
 
 **Can vowel patterns predict how a sign behaves in an unseen epitaph?**
 
@@ -138,14 +138,14 @@ khitan-small-script-decipherment-lab/
     └── exp07_vowel_overlapping_bilingual/          # Vowel-Overlapping Law, blind /ö,ü/ split, Langjun & U+18CD1 + PNG
 ```
 
-## Work with Codex
+## Work with an agent
 
-[Open Codex](https://chatgpt.com/codex/) · [Cloud setup](https://learn.chatgpt.com/docs/cloud) · [Agent instructions](AGENTS.md)
-
-Connect GitHub in Codex and grant access to `KubaFracek/khitan-small-script-decipherment-lab`, or open a local clone in the Codex app. Try this read-only task in a new chat.
+1. Give your agent read access to [this GitHub repository](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) or open a local clone in its workspace.
+2. Ask it to read [AGENTS.md](AGENTS.md). If your tool cannot open files, attach the instructions and the files needed for the task.
+3. Try this read-only prompt.
 
 ```text
-Open KubaFracek/khitan-small-script-decipherment-lab and read AGENTS.md.
+For KubaFracek/khitan-small-script-decipherment-lab, read AGENTS.md and limit this task to review only.
 Read the exp00 corpus audit notes and metrics. Explain how the epitaph split works using data/processed/splits.json. Cite file paths and flag any discrepancies. Make no changes.
 ```
 
