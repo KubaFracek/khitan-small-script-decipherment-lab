@@ -1,0 +1,2681 @@
+{
+ "min_freq": 3,
+ "unknown_predictions": {
+  "𘮜": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘱥",
+      "x"
+     ],
+     [
+      "𘯲",
+      "car"
+     ],
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘱥",
+      "x"
+     ],
+     [
+      "𘯲",
+      "car"
+     ],
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘱥",
+      "x"
+     ],
+     [
+      "𘯲",
+      "car"
+     ],
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘯲",
+      "car"
+     ],
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ],
+     [
+      "𘬡",
+      "ẻr"
+     ]
+    ]
+   }
+  },
+  "𘳑": {
+   "initV": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘰄",
+      "ae"
+     ],
+     [
+      "𘬠",
+      "iủ"
+     ],
+     [
+      "𘳍",
+      "iá"
+     ],
+     [
+      "𘱑",
+      "êm"
+     ],
+     [
+      "𘭪",
+      "ra"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘰄",
+      "ae"
+     ],
+     [
+      "𘬠",
+      "iủ"
+     ],
+     [
+      "𘳍",
+      "iá"
+     ],
+     [
+      "𘱑",
+      "êm"
+     ],
+     [
+      "𘭪",
+      "ra"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘰄",
+      "ae"
+     ],
+     [
+      "𘬠",
+      "iủ"
+     ],
+     [
+      "𘳍",
+      "iá"
+     ],
+     [
+      "𘱑",
+      "êm"
+     ],
+     [
+      "𘭪",
+      "ra"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘬠",
+      "iủ"
+     ],
+     [
+      "𘳍",
+      "iá"
+     ],
+     [
+      "𘱑",
+      "êm"
+     ],
+     [
+      "𘭪",
+      "ra"
+     ],
+     [
+      "𘬐",
+      "an"
+     ]
+    ]
+   }
+  },
+  "𘯂": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘯽",
+      "mú"
+     ],
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘯽",
+      "mú"
+     ],
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯽",
+      "mú"
+     ],
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯽",
+      "mú"
+     ],
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ]
+    ]
+   }
+  },
+  "𘮬": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯲",
+      "car"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯲",
+      "car"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯲",
+      "car"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯲",
+      "car"
+     ]
+    ]
+   }
+  },
+  "𘰠": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘰢",
+      "rẻŋ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘳍",
+      "iá"
+     ],
+     [
+      "𘲴",
+      "ji"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘰢",
+      "rẻŋ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘳍",
+      "iá"
+     ],
+     [
+      "𘲴",
+      "ji"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘰢",
+      "rẻŋ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘳍",
+      "iá"
+     ],
+     [
+      "𘲴",
+      "ji"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘰢",
+      "rẻŋ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘳍",
+      "iá"
+     ],
+     [
+      "𘱇",
+      "ui"
+     ],
+     [
+      "𘯨",
+      "úd"
+     ]
+    ]
+   }
+  },
+  "𘭇": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘱯",
+      "ge"
+     ],
+     [
+      "𘭽",
+      "ge"
+     ],
+     [
+      "𘱕",
+      "ün"
+     ],
+     [
+      "𘭋",
+      "mỉ"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘱯",
+      "ge"
+     ],
+     [
+      "𘭽",
+      "ge"
+     ],
+     [
+      "𘱕",
+      "ün"
+     ],
+     [
+      "𘭋",
+      "mỉ"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘱯",
+      "ge"
+     ],
+     [
+      "𘭽",
+      "ge"
+     ],
+     [
+      "𘱕",
+      "ün"
+     ],
+     [
+      "𘭋",
+      "mỉ"
+     ]
+    ]
+   },
+   "back": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘱯",
+      "ge"
+     ],
+     [
+      "𘭽",
+      "ge"
+     ],
+     [
+      "𘱕",
+      "ün"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ]
+    ]
+   }
+  },
+  "𘬼": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘮶",
+      "hó"
+     ],
+     [
+      "𘭌",
+      "uni"
+     ],
+     [
+      "𘲘",
+      "xa"
+     ],
+     [
+      "𘱊",
+      "ŋ"
+     ],
+     [
+      "𘯹",
+      "zỏ"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘮶",
+      "hó"
+     ],
+     [
+      "𘭌",
+      "uni"
+     ],
+     [
+      "𘲘",
+      "xa"
+     ],
+     [
+      "𘱊",
+      "ŋ"
+     ],
+     [
+      "𘯹",
+      "zỏ"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘮶",
+      "hó"
+     ],
+     [
+      "𘭌",
+      "uni"
+     ],
+     [
+      "𘲘",
+      "xa"
+     ],
+     [
+      "𘱊",
+      "ŋ"
+     ],
+     [
+      "𘯹",
+      "zỏ"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘮶",
+      "hó"
+     ],
+     [
+      "𘭌",
+      "uni"
+     ],
+     [
+      "𘲘",
+      "xa"
+     ],
+     [
+      "𘯹",
+      "zỏ"
+     ],
+     [
+      "𘬠",
+      "iủ"
+     ]
+    ]
+   }
+  },
+  "𘳁": {
+   "initV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘰢",
+      "rẻŋ"
+     ],
+     [
+      "𘰝",
+      "ta"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘰢",
+      "rẻŋ"
+     ],
+     [
+      "𘰝",
+      "ta"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘱿",
+      "qid"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘰢",
+      "rẻŋ"
+     ],
+     [
+      "𘰝",
+      "ta"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘰢",
+      "rẻŋ"
+     ],
+     [
+      "𘰝",
+      "ta"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ]
+    ]
+   }
+  },
+  "𘮴": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘮛",
+      "k"
+     ],
+     [
+      "𘰁",
+      "ủ"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘮛",
+      "k"
+     ],
+     [
+      "𘰁",
+      "ủ"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘮛",
+      "k"
+     ],
+     [
+      "𘰁",
+      "ủ"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘰁",
+      "ủ"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ],
+     [
+      "𘳈",
+      "doro"
+     ]
+    ]
+   }
+  },
+  "𘱝": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ]
+    ]
+   }
+  },
+  "𘱩": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘰁",
+      "ủ"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘬆",
+      "tś"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ],
+     [
+      "𘲘",
+      "xa"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘰁",
+      "ủ"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘬆",
+      "tś"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ],
+     [
+      "𘲘",
+      "xa"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘰁",
+      "ủ"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘬆",
+      "tś"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ],
+     [
+      "𘲘",
+      "xa"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘰁",
+      "ủ"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ],
+     [
+      "𘲘",
+      "xa"
+     ],
+     [
+      "𘳈",
+      "doro"
+     ]
+    ]
+   }
+  },
+  "𘱒": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘭔",
+      "tủ"
+     ],
+     [
+      "𘱕",
+      "ün"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘱿",
+      "qid"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘭔",
+      "tủ"
+     ],
+     [
+      "𘱕",
+      "ün"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘱿",
+      "qid"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘭔",
+      "tủ"
+     ],
+     [
+      "𘱕",
+      "ün"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘱿",
+      "qid"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘭔",
+      "tủ"
+     ],
+     [
+      "𘱕",
+      "ün"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘮶",
+      "hó"
+     ],
+     [
+      "𘳈",
+      "doro"
+     ]
+    ]
+   }
+  },
+  "𘮟": {
+   "initV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯝",
+      "bải"
+     ],
+     [
+      "𘲤",
+      "na"
+     ],
+     [
+      "𘰨",
+      "bả"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ],
+     [
+      "𘬮",
+      "di"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯝",
+      "bải"
+     ],
+     [
+      "𘲤",
+      "na"
+     ],
+     [
+      "𘰨",
+      "bả"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ],
+     [
+      "𘬮",
+      "di"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯝",
+      "bải"
+     ],
+     [
+      "𘲤",
+      "na"
+     ],
+     [
+      "𘰨",
+      "bả"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ],
+     [
+      "𘬮",
+      "di"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯝",
+      "bải"
+     ],
+     [
+      "𘲤",
+      "na"
+     ],
+     [
+      "𘰨",
+      "bả"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ],
+     [
+      "𘲱",
+      "ja"
+     ]
+    ]
+   }
+  },
+  "𘱽": {
+   "initV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯲",
+      "car"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘲤",
+      "na"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘯲",
+      "car"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘲤",
+      "na"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯲",
+      "car"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘬢",
+      "xỉ"
+     ],
+     [
+      "𘲤",
+      "na"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘯲",
+      "car"
+     ],
+     [
+      "𘲻",
+      "giỏ"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘲤",
+      "na"
+     ],
+     [
+      "𘭅",
+      "qa"
+     ]
+    ]
+   }
+  },
+  "𘲹": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘰽",
+      "or"
+     ],
+     [
+      "𘮏",
+      "tź"
+     ],
+     [
+      "𘯎",
+      "ón"
+     ],
+     [
+      "𘯹",
+      "zỏ"
+     ],
+     [
+      "𘮛",
+      "k"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘰽",
+      "or"
+     ],
+     [
+      "𘮏",
+      "tź"
+     ],
+     [
+      "𘯎",
+      "ón"
+     ],
+     [
+      "𘯹",
+      "zỏ"
+     ],
+     [
+      "𘮛",
+      "k"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘰽",
+      "or"
+     ],
+     [
+      "𘮏",
+      "tź"
+     ],
+     [
+      "𘯎",
+      "ón"
+     ],
+     [
+      "𘯹",
+      "zỏ"
+     ],
+     [
+      "𘮛",
+      "k"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘰽",
+      "or"
+     ],
+     [
+      "𘯎",
+      "ón"
+     ],
+     [
+      "𘯹",
+      "zỏ"
+     ],
+     [
+      "𘭞",
+      "ho"
+     ],
+     [
+      "𘲰",
+      "ju"
+     ]
+    ]
+   }
+  },
+  "𘰛": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ]
+    ]
+   }
+  },
+  "𘯄": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘯗",
+      "gu"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘬡",
+      "ẻr"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘯗",
+      "gu"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘬡",
+      "ẻr"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘯗",
+      "gu"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘬡",
+      "ẻr"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘯗",
+      "gu"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘬿",
+      "nẻn"
+     ],
+     [
+      "𘬡",
+      "ẻr"
+     ],
+     [
+      "𘬾",
+      "hor"
+     ]
+    ]
+   }
+  },
+  "𘭡": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 1.0,
+    "neighbors": [
+     [
+      "𘲭",
+      "giủ"
+     ],
+     [
+      "𘱔",
+      "oŋ"
+     ],
+     [
+      "𘲈",
+      "tai"
+     ],
+     [
+      "𘭝",
+      "hoŋ"
+     ],
+     [
+      "𘯽",
+      "mú"
+     ]
+    ]
+   }
+  },
+  "𘱰": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘯩",
+      "sh"
+     ],
+     [
+      "𘭸",
+      "oi"
+     ],
+     [
+      "𘲴",
+      "ji"
+     ],
+     [
+      "𘭩",
+      "ss"
+     ],
+     [
+      "𘮰",
+      "iŋ"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘯩",
+      "sh"
+     ],
+     [
+      "𘭸",
+      "oi"
+     ],
+     [
+      "𘲴",
+      "ji"
+     ],
+     [
+      "𘭩",
+      "ss"
+     ],
+     [
+      "𘮰",
+      "iŋ"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘯩",
+      "sh"
+     ],
+     [
+      "𘭸",
+      "oi"
+     ],
+     [
+      "𘲴",
+      "ji"
+     ],
+     [
+      "𘭩",
+      "ss"
+     ],
+     [
+      "𘮰",
+      "iŋ"
+     ]
+    ]
+   },
+   "back": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘭸",
+      "oi"
+     ],
+     [
+      "𘭵",
+      "gẻ"
+     ],
+     [
+      "𘱦",
+      "er"
+     ],
+     [
+      "𘱓",
+      "ie"
+     ],
+     [
+      "𘯗",
+      "gu"
+     ]
+    ]
+   }
+  },
+  "𘲏": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘲓",
+      "ió"
+     ],
+     [
+      "𘯩",
+      "sh"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘬗",
+      "od"
+     ],
+     [
+      "𘲽",
+      "c"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘲓",
+      "ió"
+     ],
+     [
+      "𘯩",
+      "sh"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘬗",
+      "od"
+     ],
+     [
+      "𘲽",
+      "c"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘲓",
+      "ió"
+     ],
+     [
+      "𘯩",
+      "sh"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘬗",
+      "od"
+     ],
+     [
+      "𘲽",
+      "c"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘲓",
+      "ió"
+     ],
+     [
+      "𘱂",
+      "hur"
+     ],
+     [
+      "𘬗",
+      "od"
+     ],
+     [
+      "𘭎",
+      "kẻ"
+     ],
+     [
+      "𘭙",
+      "oŋ"
+     ]
+    ]
+   }
+  },
+  "𘮷": {
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘬜",
+      "ei"
+     ],
+     [
+      "𘰣",
+      "ri"
+     ],
+     [
+      "𘰱",
+      "cẻn"
+     ],
+     [
+      "𘯗",
+      "gu"
+     ],
+     [
+      "𘭖",
+      "us"
+     ]
+    ]
+   },
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘬜",
+      "ei"
+     ],
+     [
+      "𘰣",
+      "ri"
+     ],
+     [
+      "𘰱",
+      "cẻn"
+     ],
+     [
+      "𘯗",
+      "gu"
+     ],
+     [
+      "𘭖",
+      "us"
+     ]
+    ]
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8,
+    "neighbors": [
+     [
+      "𘬜",
+      "ei"
+     ],
+     [
+      "𘰣",
+      "ri"
+     ],
+     [
+      "𘰱",
+      "cẻn"
+     ],
+     [
+      "𘯗",
+      "gu"
+     ],
+     [
+      "𘭖",
+      "us"
+     ]
+    ]
+   },
+   "back": {
+    "pred": true,
+    "vote_share": 0.6,
+    "neighbors": [
+     [
+      "𘬜",
+      "ei"
+     ],
+     [
+      "𘰱",
+      "cẻn"
+     ],
+     [
+      "𘯗",
+      "gu"
+     ],
+     [
+      "𘭖",
+      "us"
+     ],
+     [
+      "𘲀",
+      "ul"
+     ]
+    ]
+   }
+  }
+ },
+ "disputed": {
+  "066": {
+   "glyph": "𘭔",
+   "kane": "tủ",
+   "peng2023": "e",
+   "freq": 13,
+   "model": {
+    "initV": {
+     "pred": false,
+     "vote_share": 0.6,
+     "neighbors": [
+      [
+       "𘱗",
+       "neu"
+      ],
+      [
+       "𘮛",
+       "k"
+      ],
+      [
+       "𘮶",
+       "hó"
+      ],
+      [
+       "𘱕",
+       "ün"
+      ],
+      [
+       "𘭖",
+       "us"
+      ]
+     ]
+    },
+    "finalV": {
+     "pred": false,
+     "vote_share": 0.6,
+     "neighbors": [
+      [
+       "𘱗",
+       "neu"
+      ],
+      [
+       "𘮛",
+       "k"
+      ],
+      [
+       "𘮶",
+       "hó"
+      ],
+      [
+       "𘱕",
+       "ün"
+      ],
+      [
+       "𘭖",
+       "us"
+      ]
+     ]
+    },
+    "pureV": {
+     "pred": false,
+     "vote_share": 1.0,
+     "neighbors": [
+      [
+       "𘱗",
+       "neu"
+      ],
+      [
+       "𘮛",
+       "k"
+      ],
+      [
+       "𘮶",
+       "hó"
+      ],
+      [
+       "𘱕",
+       "ün"
+      ],
+      [
+       "𘭖",
+       "us"
+      ]
+     ]
+    },
+    "back": {
+     "pred": true,
+     "vote_share": 1.0,
+     "neighbors": [
+      [
+       "𘮶",
+       "hó"
+      ],
+      [
+       "𘱕",
+       "ün"
+      ],
+      [
+       "𘭖",
+       "us"
+      ],
+      [
+       "𘯌",
+       "yỏ"
+      ],
+      [
+       "𘱂",
+       "hur"
+      ]
+     ]
+    }
+   }
+  },
+  "160": {
+   "glyph": "𘲻",
+   "kane": "giỏ",
+   "peng2023": "pæt/pa",
+   "freq": 6,
+   "model": {
+    "initV": {
+     "pred": false,
+     "vote_share": 1.0,
+     "neighbors": [
+      [
+       "𘯲",
+       "car"
+      ],
+      [
+       "𘲤",
+       "na"
+      ],
+      [
+       "𘭅",
+       "qa"
+      ],
+      [
+       "𘲱",
+       "ja"
+      ],
+      [
+       "𘬿",
+       "nẻn"
+      ]
+     ]
+    },
+    "finalV": {
+     "pred": true,
+     "vote_share": 0.6,
+     "neighbors": [
+      [
+       "𘯲",
+       "car"
+      ],
+      [
+       "𘲤",
+       "na"
+      ],
+      [
+       "𘭅",
+       "qa"
+      ],
+      [
+       "𘲱",
+       "ja"
+      ],
+      [
+       "𘬿",
+       "nẻn"
+      ]
+     ]
+    },
+    "pureV": {
+     "pred": false,
+     "vote_share": 1.0,
+     "neighbors": [
+      [
+       "𘯲",
+       "car"
+      ],
+      [
+       "𘲤",
+       "na"
+      ],
+      [
+       "𘭅",
+       "qa"
+      ],
+      [
+       "𘲱",
+       "ja"
+      ],
+      [
+       "𘬿",
+       "nẻn"
+      ]
+     ]
+    },
+    "back": {
+     "pred": true,
+     "vote_share": 0.8,
+     "neighbors": [
+      [
+       "𘯲",
+       "car"
+      ],
+      [
+       "𘲤",
+       "na"
+      ],
+      [
+       "𘭅",
+       "qa"
+      ],
+      [
+       "𘲱",
+       "ja"
+      ],
+      [
+       "𘬿",
+       "nẻn"
+      ]
+     ]
+    }
+   }
+  },
+  "282": {
+   "glyph": "𘮚",
+   "kane": "fẻi",
+   "peng2023": "ku",
+   "freq": 6,
+   "model": {
+    "initV": {
+     "pred": false,
+     "vote_share": 1.0,
+     "neighbors": [
+      [
+       "𘯾",
+       "śï"
+      ],
+      [
+       "𘭁",
+       "lỉ"
+      ],
+      [
+       "𘮠",
+       "bun"
+      ],
+      [
+       "𘱊",
+       "ŋ"
+      ],
+      [
+       "𘳔",
+       "bú"
+      ]
+     ]
+    },
+    "finalV": {
+     "pred": true,
+     "vote_share": 0.6,
+     "neighbors": [
+      [
+       "𘯾",
+       "śï"
+      ],
+      [
+       "𘭁",
+       "lỉ"
+      ],
+      [
+       "𘮠",
+       "bun"
+      ],
+      [
+       "𘱊",
+       "ŋ"
+      ],
+      [
+       "𘳔",
+       "bú"
+      ]
+     ]
+    },
+    "pureV": {
+     "pred": false,
+     "vote_share": 1.0,
+     "neighbors": [
+      [
+       "𘯾",
+       "śï"
+      ],
+      [
+       "𘭁",
+       "lỉ"
+      ],
+      [
+       "𘮠",
+       "bun"
+      ],
+      [
+       "𘱊",
+       "ŋ"
+      ],
+      [
+       "𘳔",
+       "bú"
+      ]
+     ]
+    },
+    "back": {
+     "pred": true,
+     "vote_share": 0.6,
+     "neighbors": [
+      [
+       "𘮠",
+       "bun"
+      ],
+      [
+       "𘳔",
+       "bú"
+      ],
+      [
+       "𘱓",
+       "ie"
+      ],
+      [
+       "𘱫",
+       "uŋ"
+      ],
+      [
+       "𘭵",
+       "gẻ"
+      ]
+     ]
+    }
+   }
+  },
+  "320": {
+   "glyph": "𘯌",
+   "kane": "yỏ",
+   "peng2023": "bul",
+   "freq": 19,
+   "model": {
+    "initV": {
+     "pred": false,
+     "vote_share": 0.8,
+     "neighbors": [
+      [
+       "𘱏",
+       "xỉ"
+      ],
+      [
+       "𘮶",
+       "hó"
+      ],
+      [
+       "𘯍",
+       "yô"
+      ],
+      [
+       "𘬡",
+       "ẻr"
+      ],
+      [
+       "𘱿",
+       "qid"
+      ]
+     ]
+    },
+    "finalV": {
+     "pred": true,
+     "vote_share": 0.6,
+     "neighbors": [
+      [
+       "𘱏",
+       "xỉ"
+      ],
+      [
+       "𘮶",
+       "hó"
+      ],
+      [
+       "𘯍",
+       "yô"
+      ],
+      [
+       "𘬡",
+       "ẻr"
+      ],
+      [
+       "𘱿",
+       "qid"
+      ]
+     ]
+    },
+    "pureV": {
+     "pred": false,
+     "vote_share": 1.0,
+     "neighbors": [
+      [
+       "𘱏",
+       "xỉ"
+      ],
+      [
+       "𘮶",
+       "hó"
+      ],
+      [
+       "𘯍",
+       "yô"
+      ],
+      [
+       "𘬡",
+       "ẻr"
+      ],
+      [
+       "𘱿",
+       "qid"
+      ]
+     ]
+    },
+    "back": {
+     "pred": true,
+     "vote_share": 0.6,
+     "neighbors": [
+      [
+       "𘮶",
+       "hó"
+      ],
+      [
+       "𘯍",
+       "yô"
+      ],
+      [
+       "𘬡",
+       "ẻr"
+      ],
+      [
+       "𘱮",
+       "e"
+      ],
+      [
+       "𘭔",
+       "tủ"
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

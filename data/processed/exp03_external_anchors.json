@@ -1,0 +1,1709 @@
+{
+  "langjun_unread_occurrences": [
+    {
+      "block_idx": 29,
+      "kss": "𘱝",
+      "reading": "?(18C5D)",
+      "left_block": "x.n",
+      "right_block": "ho.l.hu.er",
+      "unread_chars": [
+        "𘱝"
+      ]
+    },
+    {
+      "block_idx": 36,
+      "kss": "𘰛",
+      "reading": "?(18C1B)",
+      "left_block": "s.de.u.j.d",
+      "right_block": "s.qo.zo.l.ha.al.un",
+      "unread_chars": [
+        "𘰛"
+      ]
+    },
+    {
+      "block_idx": 53,
+      "kss": "𘱨𘮽𘲝𘲽",
+      "reading": "?(18C68).b.[TWO].c",
+      "left_block": "deu.ur",
+      "right_block": "x.i.[NINE].u.ui",
+      "unread_chars": [
+        "𘱨"
+      ]
+    }
+  ],
+  "verified_1block_chinese_hits": [
+    {
+      "kss": "𘱚𘮒𘲦",
+      "freq": 7,
+      "kss_reading": "g.ur.en",
+      "kss_norm": "kuren",
+      "zh": "夫人",
+      "gloss": "lady",
+      "em_syls": "fu.ren",
+      "sim": 0.8
+    },
+    {
+      "kss": "𘬮𘬚",
+      "freq": 6,
+      "kss_reading": "di.in",
+      "kss_norm": "tiin",
+      "zh": "惕隱",
+      "gloss": "tiyin_imperial_clan_chief",
+      "em_syls": "ti.yin",
+      "sim": 0.8
+    },
+    {
+      "kss": "𘲽𘰥𘱸",
+      "freq": 4,
+      "kss_reading": "c.ur.en",
+      "kss_norm": "curen",
+      "zh": "夫人",
+      "gloss": "lady",
+      "em_syls": "fu.ren",
+      "sim": 0.8
+    },
+    {
+      "kss": "𘱚𘱛𘱑",
+      "freq": 3,
+      "kss_reading": "g.ia.em",
+      "kss_norm": "kiaem",
+      "zh": "檢校",
+      "gloss": "acting_inspector",
+      "em_syls": "jian.jiao",
+      "sim": 0.8
+    },
+    {
+      "kss": "𘮡𘮡",
+      "freq": 2,
+      "kss_reading": "iu.iu",
+      "kss_norm": "iuiu",
+      "zh": "于越",
+      "gloss": "yuyue_highest_khitan_rank",
+      "em_syls": "yu.yue",
+      "sim": 0.8
+    },
+    {
+      "kss": "𘲉𘰆",
+      "freq": 3,
+      "kss_reading": "ca.ang",
+      "kss_norm": "caan",
+      "zh": "大安",
+      "gloss": "era_Daan_1085_1094",
+      "em_syls": "da.an",
+      "sim": 0.75
+    },
+    {
+      "kss": "𘲾𘭛",
+      "freq": 2,
+      "kss_reading": "ki.en",
+      "kss_norm": "kien",
+      "zh": "檢校",
+      "gloss": "acting_inspector",
+      "em_syls": "jian.jiao",
+      "sim": 0.75
+    },
+    {
+      "kss": "𘭅𘬐",
+      "freq": 2,
+      "kss_reading": "qa.an",
+      "kss_norm": "kaan",
+      "zh": "大安",
+      "gloss": "era_Daan_1085_1094",
+      "em_syls": "da.an",
+      "sim": 0.75
+    },
+    {
+      "kss": "𘬥𘯺𘬐",
+      "freq": 2,
+      "kss_reading": "s.a.an",
+      "kss_norm": "saan",
+      "zh": "大安",
+      "gloss": "era_Daan_1085_1094",
+      "em_syls": "da.an",
+      "sim": 0.75
+    }
+  ],
+  "verified_2block_chinese_hits": [
+    {
+      "kss": "𘱄𘬛 𘬥𘭕",
+      "freq": 3,
+      "kss_reading": "l.iu s.eu",
+      "zh": "留守",
+      "gloss": "regent_governor",
+      "sim": 0.8333
+    },
+    {
+      "kss": "𘲈 𘱇",
+      "freq": 4,
+      "kss_reading": "tai ui",
+      "zh": "太師",
+      "gloss": "grand_preceptor",
+      "sim": 0.8
+    },
+    {
+      "kss": "𘲈 𘯩",
+      "freq": 3,
+      "kss_reading": "tai sh",
+      "zh": "太師",
+      "gloss": "grand_preceptor",
+      "sim": 0.8
+    },
+    {
+      "kss": "𘱁𘱓 𘰦",
+      "freq": 2,
+      "kss_reading": "z.ie du",
+      "zh": "司徒",
+      "gloss": "minister_education",
+      "sim": 0.8
+    },
+    {
+      "kss": "𘲽𘰆 𘯩",
+      "freq": 2,
+      "kss_reading": "c.ang sh",
+      "zh": "尚書",
+      "gloss": "director_secretariat",
+      "sim": 0.8
+    }
+  ],
+  "unread_anchor_profiles": [
+    {
+      "char": "𘰛",
+      "cp": "18C1B",
+      "kane_no": "227",
+      "exp_freq": 16,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.8028,
+      "n_distinct_blocks": 3,
+      "frac_near_calendar": 0.062,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘰛",
+          "?(18C1B)",
+          12
+        ],
+        [
+          "𘰛𘱚",
+          "?(18C1B).g",
+          3
+        ],
+        [
+          "𘮉𘰛",
+          "deu.?(18C1B)",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "al.u.ji",
+          2
+        ],
+        [
+          "ia",
+          1
+        ],
+        [
+          "p.o.ju.ha.ai",
+          1
+        ],
+        [
+          "nen.a",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "k.em",
+          3
+        ],
+        [
+          "ja.ha.al.ha.a",
+          1
+        ],
+        [
+          "so.ju",
+          1
+        ],
+        [
+          "ja.eng.ii",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘮴",
+      "cp": "18BB4",
+      "kane_no": "306",
+      "exp_freq": 11,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.7063,
+      "n_distinct_blocks": 3,
+      "frac_near_calendar": 0.091,
+      "frac_near_title": 0.091,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘮴𘬜",
+          "?(18BB4).ei",
+          7
+        ],
+        [
+          "𘮴𘰷𘭢",
+          "?(18BB4).s.ii",
+          3
+        ],
+        [
+          "𘮴𘭢",
+          "?(18BB4).ii",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "eu.ul.ge.ei",
+          2
+        ],
+        [
+          "o.ji.en",
+          1
+        ],
+        [
+          "iu.li",
+          1
+        ],
+        [
+          "s.mi.l.ge.ei",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "qa.ha.en",
+          1
+        ],
+        [
+          "yo.un",
+          1
+        ],
+        [
+          "t.eng.ho",
+          1
+        ],
+        [
+          "t.em.[NINE].er",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘯂",
+      "cp": "18BC2",
+      "kane_no": "316",
+      "exp_freq": 9,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.68,
+      "n_distinct_blocks": 4,
+      "frac_near_calendar": 0.222,
+      "frac_near_title": 0.111,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘯂",
+          "?(18BC2)",
+          6
+        ],
+        [
+          "𘱘𘯂𘳕",
+          "nai.?(18BC2).un",
+          1
+        ],
+        [
+          "𘯂𘱸",
+          "?(18BC2).en",
+          1
+        ],
+        [
+          "𘯂𘰍",
+          "?(18BC2).de",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "ng.iu",
+          1
+        ],
+        [
+          "al.i",
+          1
+        ],
+        [
+          "m.in.de.i",
+          1
+        ],
+        [
+          "p.er",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "b.qo.i",
+          1
+        ],
+        [
+          "sio",
+          1
+        ],
+        [
+          "doro.l.ha.ai",
+          1
+        ],
+        [
+          "n.i.gu",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": [
+        {
+          "block": "𘯂𘱸",
+          "block_freq": 1,
+          "known_frame": "[?]en",
+          "implied_syllable": "fur",
+          "zh": "夫人",
+          "gloss": "lady"
+        }
+      ]
+    },
+    {
+      "char": "𘱒",
+      "cp": "18C52",
+      "kane_no": "326",
+      "exp_freq": 8,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.6354,
+      "n_distinct_blocks": 5,
+      "frac_near_calendar": 0.125,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘱒𘱄𘭂𘲐",
+          "?(18C52).l.ha.ai",
+          4
+        ],
+        [
+          "𘱒𘱄𘭂𘭗𘱸",
+          "?(18C52).l.ha.ri.en",
+          1
+        ],
+        [
+          "𘱒𘱤𘮷𘱯𘱸",
+          "?(18C52).i.?(18BB7).ge.en",
+          1
+        ],
+        [
+          "𘱒𘭺",
+          "?(18C52).e",
+          1
+        ],
+        [
+          "𘱒𘱄𘭂𘮢𘰍",
+          "?(18C52).l.ha.an.de",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "ren.l.ge.en",
+          1
+        ],
+        [
+          "s.as.ud",
+          1
+        ],
+        [
+          "[REGION].a.al.er",
+          1
+        ],
+        [
+          "ji",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "ji.en",
+          1
+        ],
+        [
+          "g.u.uh",
+          1
+        ],
+        [
+          "?(18B61)",
+          1
+        ],
+        [
+          "deu",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘲧",
+      "cp": "18CA7",
+      "kane_no": "141",
+      "exp_freq": 8,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.6857,
+      "n_distinct_blocks": 5,
+      "frac_near_calendar": 0.375,
+      "frac_near_title": 0.125,
+      "calendar_js_anchor": [
+        "seven"
+      ],
+      "top_blocks": [
+        [
+          "𘲧",
+          "?(18CA7)",
+          4
+        ],
+        [
+          "𘲧𘰭",
+          "?(18CA7).n",
+          1
+        ],
+        [
+          "𘲧𘱸",
+          "?(18CA7).en",
+          1
+        ],
+        [
+          "𘲧𘱦",
+          "?(18CA7).er",
+          1
+        ],
+        [
+          "𘲧𘰍",
+          "?(18CA7).de",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "i.ri",
+          1
+        ],
+        [
+          "ge.er",
+          1
+        ],
+        [
+          "[ONE♂]",
+          1
+        ],
+        [
+          "ku",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "ai",
+          2
+        ],
+        [
+          "c.ur.en.en",
+          1
+        ],
+        [
+          "[RECORD].er.d",
+          1
+        ],
+        [
+          "bai",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": [
+        {
+          "block": "𘲧𘱸",
+          "block_freq": 1,
+          "known_frame": "[?]en",
+          "implied_syllable": "fur",
+          "zh": "夫人",
+          "gloss": "lady"
+        }
+      ]
+    },
+    {
+      "char": "𘮬",
+      "cp": "18BAC",
+      "kane_no": "299",
+      "exp_freq": 7,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.6343,
+      "n_distinct_blocks": 3,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘮬",
+          "?(18BAC)",
+          5
+        ],
+        [
+          "𘲽𘮬",
+          "c.?(18BAC)",
+          1
+        ],
+        [
+          "𘮬𘯺𘯴𘰕𘱦",
+          "?(18BAC).a.am.n.er",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "ku.u.un",
+          2
+        ],
+        [
+          "[HEAVEN]",
+          2
+        ],
+        [
+          "i.?(18B0F)",
+          1
+        ],
+        [
+          "en",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "us.g.de",
+          1
+        ],
+        [
+          "xi.u.ji",
+          1
+        ],
+        [
+          "t.iu.ren",
+          1
+        ],
+        [
+          "x.i",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘱝",
+      "cp": "18C5D",
+      "kane_no": "336",
+      "exp_freq": 7,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.9481,
+      "n_distinct_blocks": 1,
+      "frac_near_calendar": 0.286,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘱝",
+          "?(18C5D)",
+          7
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "?(18CC1).u",
+          1
+        ],
+        [
+          "jau.ul.ha.al",
+          1
+        ],
+        [
+          "ii.de",
+          1
+        ],
+        [
+          "?(18CB7)",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "al.u.ji",
+          1
+        ],
+        [
+          "?(18C20).i",
+          1
+        ],
+        [
+          "u.hu.ud",
+          1
+        ],
+        [
+          "t.bu.ei.i",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘳁",
+      "cp": "18CC1",
+      "kane_no": "212",
+      "exp_freq": 7,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.7099,
+      "n_distinct_blocks": 2,
+      "frac_near_calendar": 0.429,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘳁𘱤",
+          "?(18CC1).i",
+          5
+        ],
+        [
+          "𘳁𘲚",
+          "?(18CC1).u",
+          2
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "jau.ul.ha.ai",
+          2
+        ],
+        [
+          "t.z",
+          1
+        ],
+        [
+          "yo.cen.i",
+          1
+        ],
+        [
+          "o.oi",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "ke.[NINE]",
+          1
+        ],
+        [
+          "ku.ka",
+          1
+        ],
+        [
+          "?(18C5D)",
+          1
+        ],
+        [
+          "[TEN THOUSAND]",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘳑",
+      "cp": "18CD1",
+      "kane_no": "277",
+      "exp_freq": 7,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.0893,
+      "n_distinct_blocks": 2,
+      "frac_near_calendar": 0.143,
+      "frac_near_title": 0.286,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘱛𘳑",
+          "ia.?(18CD1)",
+          4
+        ],
+        [
+          "𘱛𘳑𘰕",
+          "ia.?(18CD1).n",
+          3
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "p.mu.fei",
+          2
+        ],
+        [
+          "i.ri",
+          1
+        ],
+        [
+          "b.qo",
+          1
+        ],
+        [
+          "[RECORD].ge.c",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "em.ra.i",
+          2
+        ],
+        [
+          "c.ur.en.en",
+          1
+        ],
+        [
+          "tir.b.un",
+          1
+        ],
+        [
+          "tai",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘭡",
+      "cp": "18B61",
+      "kane_no": "079",
+      "exp_freq": 6,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.9459,
+      "n_distinct_blocks": 1,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘭡",
+          "?(18B61)",
+          6
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "au.ul.ha.al.un",
+          1
+        ],
+        [
+          "n.o.ur",
+          1
+        ],
+        [
+          "a.an",
+          1
+        ],
+        [
+          "?(18C52).l.ha.ai",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "s.iang",
+          1
+        ],
+        [
+          "s.mi.cen.er",
+          1
+        ],
+        [
+          "a.iu",
+          1
+        ],
+        [
+          "gio.ai",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘭇",
+      "cp": "18B47",
+      "kane_no": "055",
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.2779,
+      "n_distinct_blocks": 5,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.2,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘭕𘭞𘭇𘱄𘲲𘮡",
+          "eu.ho.?(18B47).l.hu.iu",
+          1
+        ],
+        [
+          "𘭇𘱤",
+          "?(18B47).i",
+          1
+        ],
+        [
+          "𘭇𘱸",
+          "?(18B47).en",
+          1
+        ],
+        [
+          "𘭇𘮈",
+          "?(18B47).en",
+          1
+        ],
+        [
+          "𘭇𘱄𘭂𘯺𘲑",
+          "?(18B47).l.ha.a.ar",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "uni.qu.ud",
+          1
+        ],
+        [
+          "mo.er",
+          1
+        ],
+        [
+          "x.zu.ge.en",
+          1
+        ],
+        [
+          "s.ung.ji",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "x.zu.ge.er",
+          1
+        ],
+        [
+          "[RECORD].e",
+          1
+        ],
+        [
+          "eu.ul.ge.ei",
+          1
+        ],
+        [
+          "[HEAVEN]",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": [
+        {
+          "block": "𘭇𘱸",
+          "block_freq": 1,
+          "known_frame": "[?]en",
+          "implied_syllable": "fur",
+          "zh": "夫人",
+          "gloss": "lady"
+        },
+        {
+          "block": "𘭇𘮈",
+          "block_freq": 1,
+          "known_frame": "[?]en",
+          "implied_syllable": "fur",
+          "zh": "夫人",
+          "gloss": "lady"
+        }
+      ]
+    },
+    {
+      "char": "𘭐",
+      "cp": "18B50",
+      "kane_no": "063",
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.2394,
+      "n_distinct_blocks": 5,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘮧𘭐",
+          "p.?(18B50)",
+          1
+        ],
+        [
+          "𘭐",
+          "?(18B50)",
+          1
+        ],
+        [
+          "𘭐𘮷𘭂𘮢",
+          "?(18B50).?(18BB7).ha.an",
+          1
+        ],
+        [
+          "𘭐𘲽𘯠𘲑",
+          "?(18B50).c.?(18BE0).ar",
+          1
+        ],
+        [
+          "𘭐𘰱",
+          "?(18B50).cen",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "a.am.n.er",
+          1
+        ],
+        [
+          "hor.u.un",
+          1
+        ],
+        [
+          "qa.bu.cen",
+          1
+        ],
+        [
+          "na.eng.b.n",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "?(18C1B)",
+          1
+        ],
+        [
+          "n.qu.il",
+          1
+        ],
+        [
+          "eu.uni",
+          1
+        ],
+        [
+          "ui",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘮷",
+      "cp": "18BB7",
+      "kane_no": "310",
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1048,
+      "n_distinct_blocks": 5,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘱥𘬱𘮷𘱚𘲦",
+          "x.zai.?(18BB7).g.en",
+          1
+        ],
+        [
+          "𘰺𘰂𘮷𘭂𘮢",
+          "t.bu.?(18BB7).ha.an",
+          1
+        ],
+        [
+          "𘱥𘬱𘮷𘱯𘭢",
+          "x.zai.?(18BB7).ge.ii",
+          1
+        ],
+        [
+          "𘭐𘮷𘭂𘮢",
+          "?(18B50).?(18BB7).ha.an",
+          1
+        ],
+        [
+          "𘱒𘱤𘮷𘱯𘱸",
+          "?(18C52).i.?(18BB7).ge.en",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "n.ai.ri.ha.al.hu",
+          1
+        ],
+        [
+          "ui.de",
+          1
+        ],
+        [
+          "x.zu.ge.ei",
+          1
+        ],
+        [
+          "qa.bu.cen",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "ei.qo.o.ju",
+          1
+        ],
+        [
+          "ja.ha.ai.il.ha.ri.en",
+          1
+        ],
+        [
+          "a.am.n",
+          1
+        ],
+        [
+          "eu.uni",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘮺",
+      "cp": "18BBA",
+      "kane_no": null,
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.0386,
+      "n_distinct_blocks": 5,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘰒𘮺",
+          "au.?(18BBA)",
+          1
+        ],
+        [
+          "𘬔𘮺",
+          "?(18B14).?(18BBA)",
+          1
+        ],
+        [
+          "𘯞𘮺𘰍",
+          "da.?(18BBA).de",
+          1
+        ],
+        [
+          "𘮽𘮺𘮡",
+          "b.?(18BBA).iu",
+          1
+        ],
+        [
+          "𘰫𘮺",
+          "u.?(18BBA)",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "u.ul",
+          1
+        ],
+        [
+          "x.ui.ri.oi.ei",
+          1
+        ],
+        [
+          "t.qu",
+          1
+        ],
+        [
+          "m.in",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "au.bai.ar.i",
+          1
+        ],
+        [
+          "au.bai",
+          1
+        ],
+        [
+          "bun.un",
+          1
+        ],
+        [
+          "b.mu",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘰠",
+      "cp": "18C20",
+      "kane_no": "232",
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.4088,
+      "n_distinct_blocks": 3,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘰠𘱤",
+          "?(18C20).i",
+          3
+        ],
+        [
+          "𘭁𘲚𘰠𘲦𘲑",
+          "li.u.?(18C20).en.ar",
+          1
+        ],
+        [
+          "𘭁𘲚𘰠𘮘𘰍",
+          "li.u.?(18C20).ang.de",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "p.a.ss.en",
+          1
+        ],
+        [
+          "li.u.?(18C20).en.ar",
+          1
+        ],
+        [
+          "x.ui.c.hu.ri",
+          1
+        ],
+        [
+          "hur.u",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "a.ai",
+          2
+        ],
+        [
+          "li.u.?(18C20).ang.de",
+          1
+        ],
+        [
+          "p.iu.ra.er",
+          1
+        ],
+        [
+          "ku.ka",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘮜",
+      "cp": "18B9C",
+      "kane_no": "284",
+      "exp_freq": 4,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.7638,
+      "n_distinct_blocks": 1,
+      "frac_near_calendar": 0.75,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘮜𘭱",
+          "?(18B9C).zu",
+          4
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "reng.i",
+          1
+        ],
+        [
+          "pu.[NINE].n",
+          1
+        ],
+        [
+          "ha.ai.u.er",
+          1
+        ],
+        [
+          "au.n",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "[DAY].i",
+          2
+        ],
+        [
+          "p.io.en",
+          1
+        ],
+        [
+          "x.ur.cen.u.ud",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": [
+        {
+          "block": "𘮜𘭱",
+          "block_freq": 4,
+          "known_frame": "[?]su",
+          "implied_syllable": "san",
+          "zh": "尚書",
+          "gloss": "director_secretariat"
+        },
+        {
+          "block": "𘮜𘭱",
+          "block_freq": 4,
+          "known_frame": "[?]su",
+          "implied_syllable": "jon",
+          "zh": "中書",
+          "gloss": "chancellery"
+        }
+      ]
+    },
+    {
+      "char": "𘲏",
+      "cp": "18C8F",
+      "kane_no": "121",
+      "exp_freq": 4,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1051,
+      "n_distinct_blocks": 3,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘮧𘲏",
+          "p.?(18C8F)",
+          2
+        ],
+        [
+          "𘬘𘰽𘲏𘱦",
+          "so.or.?(18C8F).er",
+          1
+        ],
+        [
+          "𘲏𘲦𘭗𘭢",
+          "?(18C8F).en.ri.ii",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "[COMPOSE].a.ar",
+          1
+        ],
+        [
+          "ei.qu.oi",
+          1
+        ],
+        [
+          "c.ka.d.ii",
+          1
+        ],
+        [
+          "ü",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "s.ia.ae",
+          1
+        ],
+        [
+          "p.o.ju.ha.ai",
+          1
+        ],
+        [
+          "da.ha.ar.i",
+          1
+        ],
+        [
+          "ia.ra",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘲹",
+      "cp": "18CB9",
+      "kane_no": "158",
+      "exp_freq": 4,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1304,
+      "n_distinct_blocks": 3,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.25,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘮧𘯶𘲹𘭢",
+          "p.o.?(18CB9).ii",
+          2
+        ],
+        [
+          "𘲹𘲐",
+          "?(18CB9).ai",
+          1
+        ],
+        [
+          "𘰓𘲹",
+          "mu.?(18CB9)",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "ss.de",
+          1
+        ],
+        [
+          "al.i",
+          1
+        ],
+        [
+          "t.ud",
+          1
+        ],
+        [
+          "m.ren",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "s.b",
+          1
+        ],
+        [
+          "u.ji",
+          1
+        ],
+        [
+          "t.ie.en.d",
+          1
+        ],
+        [
+          "[GREAT]",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘭒",
+      "cp": "18B52",
+      "kane_no": null,
+      "exp_freq": 3,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.28,
+      "n_distinct_blocks": 2,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘭒",
+          "?(18B52)",
+          2
+        ],
+        [
+          "𘮽𘭒",
+          "b.?(18B52)",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "b.ren.iu",
+          1
+        ],
+        [
+          "eu.ur",
+          1
+        ],
+        [
+          "oi",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "t.ud",
+          1
+        ],
+        [
+          "s.u.ud",
+          1
+        ],
+        [
+          "eu.ur",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘮟",
+      "cp": "18B9F",
+      "kane_no": "287",
+      "exp_freq": 3,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.5698,
+      "n_distinct_blocks": 2,
+      "frac_near_calendar": 0.667,
+      "frac_near_title": 0.667,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘮟𘭦",
+          "?(18B9F).[TENT]",
+          2
+        ],
+        [
+          "𘮟𘲑𘭂𘮅𘲫",
+          "?(18B9F).ar.ha.al.un",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "n.o.ur",
+          1
+        ],
+        [
+          "p.o.or",
+          1
+        ],
+        [
+          "c.ie.ra.u.ji.de",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "qi",
+          1
+        ],
+        [
+          "p.od.i",
+          1
+        ],
+        [
+          "c.ur.en",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘯄",
+      "cp": "18BC4",
+      "kane_no": "318",
+      "exp_freq": 3,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1564,
+      "n_distinct_blocks": 3,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘱄𘱤𘯄",
+          "l.i.?(18BC4)",
+          1
+        ],
+        [
+          "𘯄𘬜",
+          "?(18BC4).ei",
+          1
+        ],
+        [
+          "𘯄𘱦",
+          "?(18BC4).er",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "l.iu.n",
+          1
+        ],
+        [
+          "mo.er",
+          1
+        ],
+        [
+          "d.eu.li",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "tai",
+          1
+        ],
+        [
+          "l.iang.u",
+          1
+        ],
+        [
+          "yo.cen",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘯇",
+      "cp": "18BC7",
+      "kane_no": null,
+      "exp_freq": 3,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1374,
+      "n_distinct_blocks": 2,
+      "frac_near_calendar": 0.333,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘬥𘳍𘮇𘯇",
+          "s.ia.ad.?(18BC7)",
+          2
+        ],
+        [
+          "𘯇𘲚",
+          "?(18BC7).u",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "a.ai.er",
+          2
+        ],
+        [
+          "ün.en",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "x.eu.en",
+          1
+        ],
+        [
+          "[FIVE].l.er",
+          1
+        ],
+        [
+          "n.iu.ur",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    },
+    {
+      "char": "𘱰",
+      "cp": "18C70",
+      "kane_no": "350",
+      "exp_freq": 3,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.0406,
+      "n_distinct_blocks": 2,
+      "frac_near_calendar": 0.333,
+      "frac_near_title": 0.0,
+      "calendar_js_anchor": [],
+      "top_blocks": [
+        [
+          "𘬝𘱰",
+          "mo.?(18C70)",
+          2
+        ],
+        [
+          "𘬝𘱰𘲦",
+          "mo.?(18C70).en",
+          1
+        ]
+      ],
+      "top_left_blocks": [
+        [
+          "ku.u.un",
+          1
+        ],
+        [
+          "[TWO]",
+          1
+        ],
+        [
+          "c.eu",
+          1
+        ]
+      ],
+      "top_right_blocks": [
+        [
+          "c.ge.ii",
+          1
+        ],
+        [
+          "s.a.an",
+          1
+        ],
+        [
+          "ho",
+          1
+        ]
+      ],
+      "chinese_slot_candidates": []
+    }
+  ],
+  "calendar_unread_hits": [
+    {
+      "char": "𘳆",
+      "cp": "18CC6",
+      "kane_no": "216",
+      "anchor_block": "𘳆𘲲",
+      "anchor_gloss": "{?.hu} = rat",
+      "exp_freq": 0
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "babelstone_kane2009.html": {
+    "url": "https://www.babelstone.co.uk/Khitan/Kane2009List.html",
+    "ok": true,
+    "bytes": 71299
+  },
+  "babelstone_index.html": {
+    "url": "https://www.babelstone.co.uk/Khitan/",
+    "ok": true,
+    "bytes": 9106
+  },
+  "babelstone_langjun.html": {
+    "url": "https://www.babelstone.co.uk/Khitan/Langjun.html",
+    "ok": false,
+    "bytes": 196
+  },
+  "babelstone_mirror.html": {
+    "url": "https://www.babelstone.co.uk/Khitan/Mirror.html",
+    "ok": false,
+    "bytes": 196
+  },
+  "secret_history_mongols.html": {
+    "url": "https://mongoliancorpus.org/text/SH",
+    "ok": true,
+    "bytes": 450
+  },
+  "mongoliancorpus_index.html": {
+    "ok": true,
+    "bytes": 60387
+  },
+  "ilcaa_mongolic_bv_index.html": {
+    "ok": true,
+    "bytes": 15864
+  },
+  "khalkha_udhr.txt": {
+    "ok": false,
+    "bytes": 196
+  },
+  "baxter_sagart_mc_oc.tsv": {
+    "ok": true,
+    "bytes": 410266
+  },
+  "basque_ctrl_udhr.txt": {
+    "ok": false,
+    "bytes": 196
+  }
+}

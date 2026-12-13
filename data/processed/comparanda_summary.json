@@ -1,0 +1,85 @@
+{
+  "secret_history_mongols": {
+    "n_sentences": 212,
+    "n_tokens": 5401,
+    "n_types": 2054,
+    "top_15_words": [
+      [
+        "tür",
+        58
+      ],
+      [
+        "bülee",
+        51
+      ],
+      [
+        "tur",
+        51
+      ],
+      [
+        "ügülerün",
+        49
+      ],
+      [
+        "yin",
+        48
+      ],
+      [
+        "köün",
+        43
+      ],
+      [
+        "inu",
+        42
+      ],
+      [
+        "un",
+        37
+      ],
+      [
+        "irgen",
+        34
+      ],
+      [
+        "tere",
+        34
+      ],
+      [
+        "iyen",
+        32
+      ],
+      [
+        "temüjin",
+        32
+      ],
+      [
+        "aqa",
+        31
+      ],
+      [
+        "keen",
+        29
+      ],
+      [
+        "köüt",
+        29
+      ]
+    ]
+  },
+  "ilcaa_mongolic_dagur_2026": {
+    "n_entries": 921,
+    "n_written_mongolian_types": 794,
+    "n_dagur_types": 723,
+    "n_khamnigan_types": 734
+  },
+  "baxter_sagart_middle_chinese": {
+    "n_unique_characters": 4056,
+    "n_total_readings": 4959
+  },
+  "negative_controls": {
+    "basque_ud_types": 9915,
+    "basque_ud_tokens": 31643,
+    "finnish_ud_types": 10920,
+    "finnish_ud_tokens": 28337
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "experiment": "exp01_logo_phono_separation",
+  "seed": 20261213,
+  "train_split": "explore_train_only",
+  "struct_features": [
+    "p_standalone",
+    "p_initial_all",
+    "p_medial_multi",
+    "p_final_all",
+    "mean_rel_pos",
+    "mean_block_len",
+    "H_L",
+    "H_R",
+    "H_diff",
+    "ttr_blocks",
+    "log_left_stems",
+    "log_right_tails"
+  ]
+}

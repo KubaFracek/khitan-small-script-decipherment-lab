@@ -1,0 +1,6 @@
+{
+  "experiment": "exp02_vowel_harmony_morphology",
+  "seed": 20261213,
+  "train_split": "explore_train_only",
+  "alpha_ctx": 0.35
+}

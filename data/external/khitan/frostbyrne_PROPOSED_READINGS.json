@@ -1,0 +1,285 @@
+{
+ "created": "2026-12-07",
+ "proposals": [
+  {
+   "alternant_codepoint": "U+18B5E",
+   "calibrated_accuracy": {
+    "exact": 0.111,
+    "n_calibration": 27,
+    "nucleus": 0.667,
+    "onset": 0.444
+   },
+   "class_consistent": true,
+   "codepoint": "U+18BC2",
+   "corpus_freq": 10,
+   "evidence_word_pairs": [
+    [
+     "𘯂",
+     "𘭞"
+    ],
+    [
+     "𘯂𘱸",
+     "𘭞𘱸"
+    ],
+    [
+     "𘯂𘰍",
+     "𘭞𘰍"
+    ]
+   ],
+   "grapheme": "𘯂",
+   "other_alternants": [
+    [
+     "𘲧",
+     "7",
+     3
+    ],
+    [
+     "𘲝",
+     "TWO",
+     3
+    ],
+    [
+     "𘲳",
+     "ji",
+     2
+    ],
+    [
+     "𘱕",
+     "ün",
+     2
+    ]
+   ],
+   "proposed_nucleus": "o",
+   "proposed_onset": "h",
+   "proposed_value": "ho",
+   "via_alternant": "𘭞",
+   "word_pairs": 3
+  },
+  {
+   "alternant_codepoint": "U+18C37",
+   "calibrated_accuracy": {
+    "exact": 0.097,
+    "n_calibration": 31,
+    "nucleus": 0.645,
+    "onset": 0.387
+   },
+   "class_consistent": true,
+   "codepoint": "U+18BB4",
+   "corpus_freq": 12,
+   "evidence_word_pairs": [
+    [
+     "𘮴𘬜",
+     "𘰷𘬜"
+    ],
+    [
+     "𘮴𘭢",
+     "𘰷𘭢"
+    ]
+   ],
+   "grapheme": "𘮴",
+   "other_alternants": [
+    [
+     "𘯄",
+     "",
+     1
+    ],
+    [
+     "𘮛",
+     "k",
+     1
+    ],
+    [
+     "𘰺",
+     "t",
+     1
+    ],
+    [
+     "𘱚",
+     "g",
+     1
+    ]
+   ],
+   "proposed_nucleus": "",
+   "proposed_onset": "s",
+   "proposed_value": "s",
+   "via_alternant": "𘰷",
+   "word_pairs": 2
+  },
+  {
+   "alternant_codepoint": "U+18CBD",
+   "calibrated_accuracy": {
+    "exact": 0.125,
+    "n_calibration": 32,
+    "nucleus": 0.656,
+    "onset": 0.406
+   },
+   "class_consistent": true,
+   "codepoint": "U+18BFF",
+   "corpus_freq": 2,
+   "evidence_word_pairs": [
+    [
+     "𘯿𘮇",
+     "𘲽𘮇"
+    ]
+   ],
+   "grapheme": "𘯿",
+   "other_alternants": [],
+   "proposed_nucleus": "",
+   "proposed_onset": "c",
+   "proposed_value": "c",
+   "via_alternant": "𘲽",
+   "word_pairs": 1
+  },
+  {
+   "alternant_codepoint": "U+18B3E",
+   "calibrated_accuracy": {
+    "exact": 0.125,
+    "n_calibration": 32,
+    "nucleus": 0.656,
+    "onset": 0.406
+   },
+   "class_consistent": true,
+   "codepoint": "U+18C14",
+   "corpus_freq": 1,
+   "evidence_word_pairs": [
+    [
+     "𘰔𘬜𘱸",
+     "𘬾𘬜𘱸"
+    ]
+   ],
+   "grapheme": "𘰔",
+   "other_alternants": [],
+   "proposed_nucleus": "o",
+   "proposed_onset": "h",
+   "proposed_value": "hor",
+   "via_alternant": "𘬾",
+   "word_pairs": 1
+  },
+  {
+   "alternant_codepoint": "U+18BFA",
+   "calibrated_accuracy": {
+    "exact": 0.098,
+    "n_calibration": 92,
+    "nucleus": 0.424,
+    "onset": 0.391
+   },
+   "class_consistent": false,
+   "codepoint": "U+18B9F",
+   "corpus_freq": 6,
+   "evidence_word_pairs": [
+    [
+     "𘮟𘭦",
+     "𘯺𘭦"
+    ],
+    [
+     "𘮟𘮅",
+     "𘯺𘮅"
+    ]
+   ],
+   "grapheme": "𘮟",
+   "other_alternants": [
+    [
+     "𘭩",
+     "ss",
+     1
+    ],
+    [
+     "𘬪",
+     "NINE",
+     1
+    ],
+    [
+     "𘰨",
+     "bả",
+     1
+    ],
+    [
+     "𘮅",
+     "al",
+     1
+    ]
+   ],
+   "proposed_nucleus": "a",
+   "proposed_onset": "",
+   "proposed_value": "a",
+   "via_alternant": "𘯺",
+   "word_pairs": 2
+  },
+  {
+   "alternant_codepoint": "U+18B6A",
+   "calibrated_accuracy": {
+    "exact": 0.104,
+    "n_calibration": 96,
+    "nucleus": 0.427,
+    "onset": 0.406
+   },
+   "class_consistent": false,
+   "codepoint": "U+18CD1",
+   "corpus_freq": 10,
+   "evidence_word_pairs": [
+    [
+     "𘱛𘳑",
+     "𘱛𘭪"
+    ]
+   ],
+   "grapheme": "𘳑",
+   "other_alternants": [],
+   "proposed_nucleus": "a",
+   "proposed_onset": "r",
+   "proposed_value": "ra",
+   "via_alternant": "𘭪",
+   "word_pairs": 1
+  },
+  {
+   "alternant_codepoint": "U+18CB2",
+   "calibrated_accuracy": {
+    "exact": 0.104,
+    "n_calibration": 96,
+    "nucleus": 0.427,
+    "onset": 0.406
+   },
+   "class_consistent": false,
+   "codepoint": "U+18B5F",
+   "corpus_freq": 2,
+   "evidence_word_pairs": [
+    [
+     "𘰷𘭞𘭟",
+     "𘰷𘭞𘲲"
+    ]
+   ],
+   "grapheme": "𘭟",
+   "other_alternants": [],
+   "proposed_nucleus": "u",
+   "proposed_onset": "h",
+   "proposed_value": "hu",
+   "via_alternant": "𘲲",
+   "word_pairs": 1
+  },
+  {
+   "alternant_codepoint": "U+18B1C",
+   "calibrated_accuracy": {
+    "exact": 0.104,
+    "n_calibration": 96,
+    "nucleus": 0.427,
+    "onset": 0.406
+   },
+   "class_consistent": false,
+   "codepoint": "U+18B3D",
+   "corpus_freq": 1,
+   "evidence_word_pairs": [
+    [
+     "𘬽𘮅𘭂𘮅",
+     "𘬜𘮅𘭂𘮅"
+    ]
+   ],
+   "grapheme": "𘬽",
+   "other_alternants": [],
+   "proposed_nucleus": "ei",
+   "proposed_onset": "",
+   "proposed_value": "ei",
+   "via_alternant": "𘬜",
+   "word_pairs": 1
+  }
+ ],
+ "rule": "class-filtered grapheme-alternation rule; see docs"
+}

@@ -1,0 +1,826 @@
+{
+  "test_f1_structural_generalization": {
+    "n_blind_known_freq3": 150,
+    "blind_roc_auc": 0.8578,
+    "blind_f1_t05": 0.56,
+    "unread_recurring_in_blind": 14,
+    "unread_structural_class_consistent": 8,
+    "unread_consistency_rate": 0.5714,
+    "details": [
+      {
+        "char": "𘳑",
+        "cp": "18CD1",
+        "exp_freq": 7,
+        "blind_freq": 3,
+        "exp_class": "LIKELY_PHONOGRAM",
+        "blind_p_logo": 0.0406,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 0.0,
+        "consistent": true
+      },
+      {
+        "char": "𘭇",
+        "cp": "18B47",
+        "exp_freq": 5,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_PHONOGRAM",
+        "blind_p_logo": 0.1075,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 0.0,
+        "consistent": true
+      },
+      {
+        "char": "𘭐",
+        "cp": "18B50",
+        "exp_freq": 5,
+        "blind_freq": 7,
+        "exp_class": "LIKELY_PHONOGRAM",
+        "blind_p_logo": 0.1564,
+        "blind_p_standalone": 0.286,
+        "blind_p_initial": 0.429,
+        "consistent": true
+      },
+      {
+        "char": "𘰠",
+        "cp": "18C20",
+        "exp_freq": 5,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_PHONOGRAM",
+        "blind_p_logo": 0.4371,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "consistent": true
+      },
+      {
+        "char": "𘲹",
+        "cp": "18CB9",
+        "exp_freq": 4,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_PHONOGRAM",
+        "blind_p_logo": 0.7816,
+        "blind_p_standalone": 1.0,
+        "blind_p_initial": 1.0,
+        "consistent": false
+      },
+      {
+        "char": "𘮴",
+        "cp": "18BB4",
+        "exp_freq": 11,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.4371,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "consistent": false
+      },
+      {
+        "char": "𘯂",
+        "cp": "18BC2",
+        "exp_freq": 9,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.7816,
+        "blind_p_standalone": 1.0,
+        "blind_p_initial": 1.0,
+        "consistent": true
+      },
+      {
+        "char": "𘱒",
+        "cp": "18C52",
+        "exp_freq": 8,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.5327,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "consistent": false
+      },
+      {
+        "char": "𘲧",
+        "cp": "18CA7",
+        "exp_freq": 8,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.7816,
+        "blind_p_standalone": 1.0,
+        "blind_p_initial": 1.0,
+        "consistent": true
+      },
+      {
+        "char": "𘮬",
+        "cp": "18BAC",
+        "exp_freq": 7,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.0166,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 0.0,
+        "consistent": false
+      },
+      {
+        "char": "𘱝",
+        "cp": "18C5D",
+        "exp_freq": 7,
+        "blind_freq": 2,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.9026,
+        "blind_p_standalone": 1.0,
+        "blind_p_initial": 1.0,
+        "consistent": true
+      },
+      {
+        "char": "𘳁",
+        "cp": "18CC1",
+        "exp_freq": 7,
+        "blind_freq": 1,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.5327,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "consistent": false
+      },
+      {
+        "char": "𘮜",
+        "cp": "18B9C",
+        "exp_freq": 4,
+        "blind_freq": 2,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.6678,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "consistent": true
+      },
+      {
+        "char": "𘮟",
+        "cp": "18B9F",
+        "exp_freq": 3,
+        "blind_freq": 3,
+        "exp_class": "LIKELY_LOGOGRAM",
+        "blind_p_logo": 0.5382,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "consistent": false
+      }
+    ]
+  },
+  "test_f2_f3_f4_blind_phonogram_validation": {
+    "blind_known_within_block_h3_rate": 0.4962,
+    "n_blind_vh_tested": 4,
+    "blind_vh_3way_hits": 2,
+    "blind_vh_2way_hits": 4,
+    "blind_shape_tested": 5,
+    "blind_shape_vinit_hits": 4,
+    "verdict_counts": {
+      "VALIDATED_BLIND_READING_AND_FEATURES": 1,
+      "INCONCLUSIVE_LOW_BLIND_COUNT": 2,
+      "VALIDATED_BLIND_FEATURES_ONLY": 2,
+      "UNATTESTED_IN_BLIND_TEST": 7
+    },
+    "verdicts": [
+      {
+        "char": "𘳑",
+        "cp": "18CD1",
+        "exp_tier": "TIER_B_FEATURE_CONSTRAINED",
+        "exp_freq": 7,
+        "blind_freq": 3,
+        "exp_vh": "back_a",
+        "exp_vh_conf": 0.7874,
+        "blind_vh_counts": {
+          "back_a": 3,
+          "front_e": 1
+        },
+        "blind_dom_vh": "back_a",
+        "vh3_match": true,
+        "vh2_match": true,
+        "exp_shape": "CV",
+        "exp_p_vinit": 0.6542,
+        "blind_p_initial": 0.0,
+        "shape_match": true,
+        "exp_top1": "ra",
+        "n_blind_frames": 2,
+        "n_blind_novel_frames": 1,
+        "blind_mong_sg": 1.157,
+        "blind_basq_sg": 0.3863,
+        "blind_finn_sg": 0.3211,
+        "blind_novel_mong_sg": 1.157,
+        "blind_witnesses": [
+          {
+            "block": "𘱛𘳑",
+            "freq": 2,
+            "novel": false,
+            "form": "ia[ra]",
+            "score": 1.769,
+            "gloss": "EXACT WrMong: yar_a (ulcer)"
+          },
+          {
+            "block": "𘱛𘳑𘱦",
+            "freq": 1,
+            "novel": true,
+            "form": "ia[ra]er",
+            "score": 1.769,
+            "gloss": "EXACT WrMong: yar_a (ulcer)"
+          }
+        ],
+        "blind_verdict": "VALIDATED_BLIND_READING_AND_FEATURES"
+      },
+      {
+        "char": "𘭇",
+        "cp": "18B47",
+        "exp_tier": "TIER_A_EXACT_CROSS_READING",
+        "exp_freq": 5,
+        "blind_freq": 1,
+        "exp_vh": "front_e",
+        "exp_vh_conf": 0.4698,
+        "blind_vh_counts": {
+          "front_e": 2
+        },
+        "blind_dom_vh": "front_e",
+        "vh3_match": true,
+        "vh2_match": true,
+        "exp_shape": "CV",
+        "exp_p_vinit": 0.33,
+        "blind_p_initial": 0.0,
+        "shape_match": false,
+        "exp_top1": "ho",
+        "n_blind_frames": 1,
+        "n_blind_novel_frames": 1,
+        "blind_mong_sg": 0.5933,
+        "blind_basq_sg": 0.7736,
+        "blind_finn_sg": 0.561,
+        "blind_novel_mong_sg": 0.5933,
+        "blind_witnesses": [
+          {
+            "block": "𘬥𘭇𘬜𘱸",
+            "freq": 1,
+            "novel": true,
+            "form": "s[ho]eien",
+            "score": 0.858,
+            "gloss": "1-SUB Dagur: soli (invite (Vt))"
+          }
+        ],
+        "blind_verdict": "INCONCLUSIVE_LOW_BLIND_COUNT"
+      },
+      {
+        "char": "𘭐",
+        "cp": "18B50",
+        "exp_tier": "TIER_B_FEATURE_CONSTRAINED",
+        "exp_freq": 5,
+        "blind_freq": 7,
+        "exp_vh": "back_a",
+        "exp_vh_conf": 0.5001,
+        "blind_vh_counts": {
+          "back_ou": 4,
+          "front_e": 1,
+          "back_a": 1
+        },
+        "blind_dom_vh": "back_ou",
+        "vh3_match": false,
+        "vh2_match": true,
+        "exp_shape": "V",
+        "exp_p_vinit": 0.5866,
+        "blind_p_initial": 0.429,
+        "shape_match": true,
+        "exp_top1": "bai",
+        "n_blind_frames": 5,
+        "n_blind_novel_frames": 5,
+        "blind_mong_sg": 0.0147,
+        "blind_basq_sg": 0.0213,
+        "blind_finn_sg": 0.1335,
+        "blind_novel_mong_sg": 0.0147,
+        "blind_witnesses": [
+          {
+            "block": "𘭐𘰕",
+            "freq": 1,
+            "novel": true,
+            "form": "[bai]n",
+            "score": 1.873,
+            "gloss": "1-ED MidMong(SH): baan (SH freq=3)"
+          },
+          {
+            "block": "𘰭𘭐",
+            "freq": 1,
+            "novel": true,
+            "form": "n[bai]",
+            "score": 1.049,
+            "gloss": "1-ED WrMong: bayi- (exist (Vi);  be)"
+          },
+          {
+            "block": "𘰜𘭐𘬜𘮡",
+            "freq": 1,
+            "novel": true,
+            "form": "lo[bai]eiiu",
+            "score": 0.0,
+            "gloss": ""
+          },
+          {
+            "block": "𘰜𘭐",
+            "freq": 1,
+            "novel": true,
+            "form": "lo[bai]",
+            "score": 0.0,
+            "gloss": ""
+          },
+          {
+            "block": "𘲽𘱹𘮄𘭐",
+            "freq": 1,
+            "novel": true,
+            "form": "ciauqu[bai]",
+            "score": 0.0,
+            "gloss": ""
+          }
+        ],
+        "blind_verdict": "VALIDATED_BLIND_FEATURES_ONLY"
+      },
+      {
+        "char": "𘮷",
+        "cp": "18BB7",
+        "exp_tier": "TIER_B_FEATURE_CONSTRAINED",
+        "exp_freq": 5,
+        "blind_freq": 0,
+        "exp_vh": "back_a",
+        "exp_shape": "VC",
+        "exp_top1": "as",
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      },
+      {
+        "char": "𘮺",
+        "cp": "18BBA",
+        "exp_tier": "TIER_C_INSUFFICIENT_EVIDENCE",
+        "exp_freq": 5,
+        "blind_freq": 0,
+        "exp_vh": "back_a",
+        "exp_shape": "VC",
+        "exp_top1": "da",
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      },
+      {
+        "char": "𘰠",
+        "cp": "18C20",
+        "exp_tier": "TIER_C_INSUFFICIENT_EVIDENCE",
+        "exp_freq": 5,
+        "blind_freq": 1,
+        "exp_vh": "back_a",
+        "exp_vh_conf": 0.4581,
+        "blind_vh_counts": {
+          "back_ou": 1
+        },
+        "blind_dom_vh": "back_ou",
+        "vh3_match": false,
+        "vh2_match": true,
+        "exp_shape": "CV",
+        "exp_p_vinit": 0.2009,
+        "blind_p_initial": 1.0,
+        "shape_match": true,
+        "exp_top1": "qid",
+        "n_blind_frames": 1,
+        "n_blind_novel_frames": 1,
+        "blind_mong_sg": 0.5103,
+        "blind_basq_sg": 0.3847,
+        "blind_finn_sg": 1.3407,
+        "blind_novel_mong_sg": 0.5103,
+        "blind_witnesses": [
+          {
+            "block": "𘰠𘲫",
+            "freq": 1,
+            "novel": true,
+            "form": "[qid]un",
+            "score": 1.055,
+            "gloss": "1-ED Mongolic/SH match"
+          }
+        ],
+        "blind_verdict": "VALIDATED_BLIND_FEATURES_ONLY"
+      },
+      {
+        "char": "𘲏",
+        "cp": "18C8F",
+        "exp_tier": "TIER_A_EXACT_CROSS_READING",
+        "exp_freq": 4,
+        "blind_freq": 0,
+        "exp_vh": "back_ou",
+        "exp_shape": "VC",
+        "exp_top1": "ud",
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      },
+      {
+        "char": "𘲹",
+        "cp": "18CB9",
+        "exp_tier": "TIER_A_EXACT_CROSS_READING",
+        "exp_freq": 4,
+        "blind_freq": 1,
+        "exp_vh": "back_ou",
+        "exp_vh_conf": 0.7791,
+        "blind_vh_counts": {},
+        "blind_dom_vh": null,
+        "vh3_match": null,
+        "vh2_match": null,
+        "exp_shape": "CV",
+        "exp_p_vinit": 0.3501,
+        "blind_p_initial": 1.0,
+        "shape_match": true,
+        "exp_top1": "go",
+        "n_blind_frames": 0,
+        "n_blind_novel_frames": 0,
+        "blind_mong_sg": null,
+        "blind_basq_sg": null,
+        "blind_finn_sg": null,
+        "blind_novel_mong_sg": null,
+        "blind_witnesses": [],
+        "blind_verdict": "INCONCLUSIVE_LOW_BLIND_COUNT"
+      },
+      {
+        "char": "𘭒",
+        "cp": "18B52",
+        "exp_tier": "TIER_C_INSUFFICIENT_EVIDENCE",
+        "exp_freq": 3,
+        "blind_freq": 0,
+        "exp_vh": "back_ou",
+        "exp_shape": "VC",
+        "exp_top1": "ud",
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      },
+      {
+        "char": "𘯄",
+        "cp": "18BC4",
+        "exp_tier": "TIER_A_EXACT_CROSS_READING",
+        "exp_freq": 3,
+        "blind_freq": 0,
+        "exp_vh": "front_e",
+        "exp_shape": "CV",
+        "exp_top1": "de",
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      },
+      {
+        "char": "𘯇",
+        "cp": "18BC7",
+        "exp_tier": "TIER_B_FEATURE_CONSTRAINED",
+        "exp_freq": 3,
+        "blind_freq": 0,
+        "exp_vh": "back_a",
+        "exp_shape": "VC",
+        "exp_top1": "ung",
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      },
+      {
+        "char": "𘱰",
+        "cp": "18C70",
+        "exp_tier": "TIER_B_FEATURE_CONSTRAINED",
+        "exp_freq": 3,
+        "blind_freq": 0,
+        "exp_vh": "back_ou",
+        "exp_shape": "VC",
+        "exp_top1": "t",
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      }
+    ]
+  },
+  "test_f4b_blind_logogram_validation": {
+    "verdict_counts": {
+      "UNATTESTED_IN_BLIND_TEST": 2,
+      "VALIDATED_BLIND_LOGOGRAM": 8,
+      "REJECTED_LOGOGRAM_CLASS": 1
+    },
+    "verdicts": [
+      {
+        "char": "𘰛",
+        "cp": "18C1B",
+        "exp_freq": 16,
+        "blind_freq": 0,
+        "exp_anchor": null,
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      },
+      {
+        "char": "𘮴",
+        "cp": "18BB4",
+        "exp_freq": 11,
+        "blind_freq": 1,
+        "exp_p_logo": 0.7063,
+        "blind_p_logo": 0.4371,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "exp_stem_vh": "front_e",
+        "blind_stem_vh": "front_e",
+        "stem_vh_match": true,
+        "exp_anchor": null,
+        "blind_blocks": [
+          [
+            "𘮴𘬜",
+            1
+          ]
+        ],
+        "blind_verdict": "VALIDATED_BLIND_LOGOGRAM"
+      },
+      {
+        "char": "𘯂",
+        "cp": "18BC2",
+        "exp_freq": 9,
+        "blind_freq": 1,
+        "exp_p_logo": 0.68,
+        "blind_p_logo": 0.7816,
+        "blind_p_standalone": 1.0,
+        "blind_p_initial": 1.0,
+        "exp_stem_vh": "back_a",
+        "blind_stem_vh": null,
+        "stem_vh_match": null,
+        "exp_anchor": null,
+        "blind_blocks": [
+          [
+            "𘯂",
+            1
+          ]
+        ],
+        "blind_verdict": "VALIDATED_BLIND_LOGOGRAM"
+      },
+      {
+        "char": "𘱒",
+        "cp": "18C52",
+        "exp_freq": 8,
+        "blind_freq": 1,
+        "exp_p_logo": 0.6354,
+        "blind_p_logo": 0.5327,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "exp_stem_vh": "front_e",
+        "blind_stem_vh": "back_a",
+        "stem_vh_match": false,
+        "exp_anchor": null,
+        "blind_blocks": [
+          [
+            "𘱒𘱄𘭂𘯺𘮢",
+            1
+          ]
+        ],
+        "blind_verdict": "VALIDATED_BLIND_LOGOGRAM"
+      },
+      {
+        "char": "𘲧",
+        "cp": "18CA7",
+        "exp_freq": 8,
+        "blind_freq": 1,
+        "exp_p_logo": 0.6857,
+        "blind_p_logo": 0.7816,
+        "blind_p_standalone": 1.0,
+        "blind_p_initial": 1.0,
+        "exp_stem_vh": "front_e",
+        "blind_stem_vh": null,
+        "stem_vh_match": null,
+        "exp_anchor": "CALENDAR_ANCHOR: seven",
+        "blind_blocks": [
+          [
+            "𘲧",
+            1
+          ]
+        ],
+        "blind_verdict": "VALIDATED_BLIND_LOGOGRAM"
+      },
+      {
+        "char": "𘮬",
+        "cp": "18BAC",
+        "exp_freq": 7,
+        "blind_freq": 1,
+        "exp_p_logo": 0.6343,
+        "blind_p_logo": 0.0166,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 0.0,
+        "exp_stem_vh": "back_a",
+        "blind_stem_vh": null,
+        "stem_vh_match": null,
+        "exp_anchor": null,
+        "blind_blocks": [
+          [
+            "𘲽𘮬",
+            1
+          ]
+        ],
+        "blind_verdict": "REJECTED_LOGOGRAM_CLASS"
+      },
+      {
+        "char": "𘱝",
+        "cp": "18C5D",
+        "exp_freq": 7,
+        "blind_freq": 2,
+        "exp_p_logo": 0.9481,
+        "blind_p_logo": 0.9026,
+        "blind_p_standalone": 1.0,
+        "blind_p_initial": 1.0,
+        "exp_stem_vh": "back_ou",
+        "blind_stem_vh": null,
+        "stem_vh_match": null,
+        "exp_anchor": null,
+        "blind_blocks": [
+          [
+            "𘱝",
+            2
+          ]
+        ],
+        "blind_verdict": "VALIDATED_BLIND_LOGOGRAM"
+      },
+      {
+        "char": "𘳁",
+        "cp": "18CC1",
+        "exp_freq": 7,
+        "blind_freq": 1,
+        "exp_p_logo": 0.7099,
+        "blind_p_logo": 0.5327,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "exp_stem_vh": "back_ou",
+        "blind_stem_vh": "back_a",
+        "stem_vh_match": false,
+        "exp_anchor": null,
+        "blind_blocks": [
+          [
+            "𘳁𘭂𘮅𘲲𘱘",
+            1
+          ]
+        ],
+        "blind_verdict": "VALIDATED_BLIND_LOGOGRAM"
+      },
+      {
+        "char": "𘭡",
+        "cp": "18B61",
+        "exp_freq": 6,
+        "blind_freq": 0,
+        "exp_anchor": null,
+        "blind_verdict": "UNATTESTED_IN_BLIND_TEST"
+      },
+      {
+        "char": "𘮜",
+        "cp": "18B9C",
+        "exp_freq": 4,
+        "blind_freq": 2,
+        "exp_p_logo": 0.7638,
+        "blind_p_logo": 0.6678,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "exp_stem_vh": "back_ou",
+        "blind_stem_vh": "back_ou",
+        "stem_vh_match": true,
+        "exp_anchor": null,
+        "blind_blocks": [
+          [
+            "𘮜𘭱",
+            2
+          ]
+        ],
+        "blind_verdict": "VALIDATED_BLIND_LOGOGRAM"
+      },
+      {
+        "char": "𘮟",
+        "cp": "18B9F",
+        "exp_freq": 3,
+        "blind_freq": 3,
+        "exp_p_logo": 0.5698,
+        "blind_p_logo": 0.5382,
+        "blind_p_standalone": 0.0,
+        "blind_p_initial": 1.0,
+        "exp_stem_vh": "back_a",
+        "blind_stem_vh": "front_e",
+        "stem_vh_match": false,
+        "exp_anchor": null,
+        "blind_blocks": [
+          [
+            "𘮟𘰍",
+            2
+          ],
+          [
+            "𘮟𘮅",
+            1
+          ]
+        ],
+        "blind_verdict": "VALIDATED_BLIND_LOGOGRAM"
+      }
+    ]
+  },
+  "test_f5_information_frontier": [
+    {
+      "freq_bin": "1-2",
+      "n_known_h3": 17,
+      "known_vh3_loo_acc": 0.2353,
+      "known_vh2_loo_acc": 0.5294,
+      "known_harmonic_coverage": 0.5882,
+      "mean_log2_cooc_degree": 1.205,
+      "n_unread_types_in_bin": 38,
+      "n_unread_tokens_in_bin": 55
+    },
+    {
+      "freq_bin": "3-4",
+      "n_known_h3": 17,
+      "known_vh3_loo_acc": 0.6471,
+      "known_vh2_loo_acc": 0.6471,
+      "known_harmonic_coverage": 0.8824,
+      "mean_log2_cooc_degree": 1.993,
+      "n_unread_types_in_bin": 10,
+      "n_unread_tokens_in_bin": 32
+    },
+    {
+      "freq_bin": "5-9",
+      "n_known_h3": 19,
+      "known_vh3_loo_acc": 0.4737,
+      "known_vh2_loo_acc": 0.7368,
+      "known_harmonic_coverage": 0.9474,
+      "mean_log2_cooc_degree": 2.776,
+      "n_unread_types_in_bin": 14,
+      "n_unread_tokens_in_bin": 93
+    },
+    {
+      "freq_bin": "10-24",
+      "n_known_h3": 52,
+      "known_vh3_loo_acc": 0.5769,
+      "known_vh2_loo_acc": 0.7115,
+      "known_harmonic_coverage": 0.9808,
+      "mean_log2_cooc_degree": 3.594,
+      "n_unread_types_in_bin": 5,
+      "n_unread_tokens_in_bin": 60
+    },
+    {
+      "freq_bin": "25-49",
+      "n_known_h3": 33,
+      "known_vh3_loo_acc": 0.6061,
+      "known_vh2_loo_acc": 0.7273,
+      "known_harmonic_coverage": 0.9697,
+      "mean_log2_cooc_degree": 4.38,
+      "n_unread_types_in_bin": 0,
+      "n_unread_tokens_in_bin": 0
+    },
+    {
+      "freq_bin": "50+",
+      "n_known_h3": 37,
+      "known_vh3_loo_acc": 0.5676,
+      "known_vh2_loo_acc": 0.7027,
+      "known_harmonic_coverage": 1.0,
+      "mean_log2_cooc_degree": 5.781,
+      "n_unread_types_in_bin": 0,
+      "n_unread_tokens_in_bin": 0
+    }
+  ],
+  "selected_blind_xuanyi_readings": {
+    "opening_lines": [
+      {
+        "line_no": 1,
+        "kss": "𘰷𘭨𘯐 𘱤𘱤 𘱗𘱮 𘬝𘰭 𘱚𘲦𘲫 𘲽𘰄 𘭘𘳕",
+        "reading": "s.y.üan  i.i  neu.e  mo.n  g.en.un  c.ae  w.un"
+      },
+      {
+        "line_no": 2,
+        "kss": "𘰷𘭨𘯐 𘱤𘱤 𘱗𘱮 𘬝𘰭 𘱚𘲦𘲫 𘲽𘰄 𘭘𘳕",
+        "reading": "s.y.üan  i.i  neu.e  mo.n  g.en.un  c.ae  w.un"
+      },
+      {
+        "line_no": 3,
+        "kss": "𘲽𘱚𘲦 𘲚𘰥 𘱊𘮡 𘭨𘭛 𘰺𘱫 𘱁𘬚 𘱊𘬚 𘰷𘮰 𘬞𘱶 𘱄𘯟 𘯞𘲐 𘰩 𘱚𘱑 𘱚𘱹",
+        "reading": "c.g.en  u.ur  ng.iu  y.en  t.ung  z.in  ng.in  s.ing  cau.ung  l.uh  da.ai  pu  g.em  g.iau"
+      },
+      {
+        "line_no": 4,
+        "kss": "𘮛𘱀 𘬘𘰽 𘮵𘯺𘲑",
+        "reading": "k.em  so.or  [COMPOSE].a.ar"
+      }
+    ],
+    "lines_with_validated_unread": [
+      {
+        "line_no": 3,
+        "matched": [
+          "U+18B9C"
+        ],
+        "reading": "c.g.en  u.ur  ng.iu  y.en  t.ung  z.in  ng.in  s.ing  cau.ung  l.uh  da.ai  pu  g.em  g.iau  g.ui  z.i"
+      },
+      {
+        "line_no": 6,
+        "matched": [
+          "U+18B50",
+          "U+18CD1"
+        ],
+        "reading": "s.y.üan  i.i  neu.e  mo  eu.ka.un  hu.ho.en  n.ad.bu.d.i  l.iu.ren.en  mo.eu.ji  [ABOVE].d  s.hu.nai  ta.i  [HEAVEN]  t.ui.u.ur  [MOUNTAIN/TOMB].de  s.ur"
+      },
+      {
+        "line_no": 7,
+        "matched": [
+          "U+18B50"
+        ],
+        "reading": "na.eng.ha.a.an  doro  k.ii.u.ji  u.ur.u.en  s.l.b  yo.un.de  au.ui.en  oi.ri.o.ul.hu  doro  p.od.ei.en  <back_a:V>  n.ar.ha.al.hu  [ONE].s.g  s.ar.a.ar  tu.e  ?(18B73).ul.hu"
+      },
+      {
+        "line_no": 11,
+        "matched": [
+          "U+18B50"
+        ],
+        "reading": "t.iu.ren  [REGION].ei.e  [HEAVEN]  neu.e  x.eu.ul.un  <back_a:V>.n  [DAY]  [MONTH]  qa  qatun.en  n.ai.c.en  mo.er  g.ur  n.ad.bu  sio.o.ji  ai.un"
+      },
+      {
+        "line_no": 12,
+        "matched": [
+          "U+18BC2",
+          "U+18CD1"
+        ],
+        "reading": "ke.er  t.em.mu.l.ha.a.an  l.iang.an  go.er  u.ur  k.ii.u.ji  m.o  qid.un  [TWO]  x.l.s  ii.u.er  [ONE]  t.oi  s.m.i.en  mo.d  p.on"
+      },
+      {
+        "line_no": 14,
+        "matched": [
+          "U+18C20"
+        ],
+        "reading": "mu.u.ji  heu  s.yu  t.n.a.eng  p.en.qo  au.ui.en  ke.[NINE]  [REGION].a.nai.i  t.iu.ren  eu.ur.ge.ei  u.ur.n  xo.o.n.t  mo.er  dau.ui.en  c.?(18BAC)  s.al.s"
+      }
+    ]
+  }
+}

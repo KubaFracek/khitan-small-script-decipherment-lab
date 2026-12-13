@@ -1,0 +1,5 @@
+{
+  "experiment": "exp05_unread_candidates_and_bilingual_audit",
+  "seed": 20261213,
+  "train_split": "explore_train_only"
+}

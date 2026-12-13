@@ -1,0 +1,234 @@
+{
+  "corpus_totals": {
+    "n_documents": 8,
+    "n_lines": 145,
+    "n_blocks": 4148,
+    "n_grapheme_tokens": 10399,
+    "n_unique_graphemes_observed": 335,
+    "n_unicode_lexicon_entries": 470,
+    "mean_graphemes_per_block": 2.507,
+    "block_length_distribution": {
+      "1": 819,
+      "2": 1519,
+      "3": 1032,
+      "4": 505,
+      "5": 221,
+      "6": 44,
+      "7": 7,
+      "8": 1
+    }
+  },
+  "audit_vs_frostbyrne": {
+    "Epitaph_for_Yelü_Dilie": {
+      "ws_lines": 41,
+      "ws_blocks": 1659,
+      "ws_graphemes": 4175,
+      "fb_blocks": 1573,
+      "fb_graphemes": 4008,
+      "exact_block_match": false,
+      "diff_blocks": 86,
+      "diff_graphemes": 167
+    },
+    "Epitaph_for_Xiao_Hudujin": {
+      "ws_lines": 39,
+      "ws_blocks": 1532,
+      "ws_graphemes": 3760,
+      "fb_blocks": 1441,
+      "fb_graphemes": 3565,
+      "exact_block_match": false,
+      "diff_blocks": 91,
+      "diff_graphemes": 195
+    },
+    "Epitaph_for_Empress_Xuanyi": {
+      "ws_lines": 31,
+      "ws_blocks": 628,
+      "ws_graphemes": 1699,
+      "fb_blocks": 594,
+      "fb_graphemes": 1606,
+      "exact_block_match": false,
+      "diff_blocks": 34,
+      "diff_graphemes": 93
+    },
+    "Epitaph_for_Grand_Preceptor_Shilu": {
+      "ws_lines": 14,
+      "ws_blocks": 144,
+      "ws_graphemes": 345,
+      "fb_blocks": 121,
+      "fb_graphemes": 306,
+      "exact_block_match": false,
+      "diff_blocks": 23,
+      "diff_graphemes": 39
+    },
+    "大金皇弟都統經略郎君行記": {
+      "ws_lines": 6,
+      "ws_blocks": 92,
+      "ws_graphemes": 225,
+      "fb_blocks": 85,
+      "fb_graphemes": 210,
+      "exact_block_match": false,
+      "diff_blocks": 7,
+      "diff_graphemes": 15
+    },
+    "Kaesong_mirror_inscription": {
+      "ws_lines": 7,
+      "ws_blocks": 28,
+      "ws_graphemes": 77,
+      "fb_blocks": 20,
+      "fb_graphemes": 56,
+      "exact_block_match": false,
+      "diff_blocks": 8,
+      "diff_graphemes": 21
+    },
+    "Khitan_inscription_A_on_the_White_Pagoda": {
+      "ws_lines": 4,
+      "ws_blocks": 31,
+      "ws_graphemes": 63,
+      "fb_blocks": 26,
+      "fb_graphemes": 54,
+      "exact_block_match": false,
+      "diff_blocks": 5,
+      "diff_graphemes": 9
+    },
+    "Khitan_inscription_B_on_the_White_Pagoda": {
+      "ws_lines": 3,
+      "ws_blocks": 34,
+      "ws_graphemes": 55,
+      "fb_blocks": 23,
+      "fb_graphemes": 41,
+      "exact_block_match": false,
+      "diff_blocks": 11,
+      "diff_graphemes": 14
+    }
+  },
+  "kane2009_coverage_in_corpus": {
+    "types_by_category": {
+      "undeciphered": 67,
+      "phonogram": 224,
+      "dual_logo_phono": 1,
+      "logogram": 42,
+      "composite_ligature": 1
+    },
+    "tokens_by_category": {
+      "undeciphered": 240,
+      "phonogram": 9600,
+      "dual_logo_phono": 16,
+      "logogram": 540,
+      "composite_ligature": 3
+    },
+    "known_token_coverage": 0.9769,
+    "unread_token_fraction": 0.0231,
+    "known_phonetic_syllable_types": {
+      "C": 25,
+      "V": 40,
+      "CV": 94,
+      "CVC": 15,
+      "VC": 47,
+      "POLY": 4
+    },
+    "known_phonetic_harmony_3way": {
+      "null": 25,
+      "back_a": 48,
+      "back_ou": 96,
+      "neutral_i": 25,
+      "front_e": 31
+    }
+  },
+  "frozen_splits": {
+    "explore_blocks": 3342,
+    "explore_graphemes": 8300,
+    "blind_blocks": 806,
+    "blind_graphemes": 2099,
+    "blind_fraction_graphemes": 0.2018,
+    "n_known_phonetic_exp_freq3": 194,
+    "n_known_phonetic_exp_freq5": 173,
+    "n_known_categorized_exp_freq3": 227,
+    "n_unread_exp_freq3": 23,
+    "n_unread_exp_freq5": 15,
+    "n_unread_exp_freq3_also_in_blind": 14
+  },
+  "comparanda": {
+    "secret_history_mongols": {
+      "n_sentences": 212,
+      "n_tokens": 5401,
+      "n_types": 2054,
+      "top_15_words": [
+        [
+          "tür",
+          58
+        ],
+        [
+          "bülee",
+          51
+        ],
+        [
+          "tur",
+          51
+        ],
+        [
+          "ügülerün",
+          49
+        ],
+        [
+          "yin",
+          48
+        ],
+        [
+          "köün",
+          43
+        ],
+        [
+          "inu",
+          42
+        ],
+        [
+          "un",
+          37
+        ],
+        [
+          "irgen",
+          34
+        ],
+        [
+          "tere",
+          34
+        ],
+        [
+          "iyen",
+          32
+        ],
+        [
+          "temüjin",
+          32
+        ],
+        [
+          "aqa",
+          31
+        ],
+        [
+          "keen",
+          29
+        ],
+        [
+          "köüt",
+          29
+        ]
+      ]
+    },
+    "ilcaa_mongolic_dagur_2026": {
+      "n_entries": 921,
+      "n_written_mongolian_types": 794,
+      "n_dagur_types": 723,
+      "n_khamnigan_types": 734
+    },
+    "baxter_sagart_middle_chinese": {
+      "n_unique_characters": 4056,
+      "n_total_readings": 4959
+    },
+    "negative_controls": {
+      "basque_ud_types": 9915,
+      "basque_ud_tokens": 31643,
+      "finnish_ud_types": 10920,
+      "finnish_ud_tokens": 28337
+    }
+  }
+}

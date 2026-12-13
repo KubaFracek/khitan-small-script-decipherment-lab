@@ -1,0 +1,203 @@
+{
+  "lexicon_sizes_size_matched": {
+    "mongolic_dagur": 3575,
+    "basque_ctrl": 3549,
+    "finnish_harmonic_ctrl": 3424
+  },
+  "ablation_loo_freq5": {
+    "harmony_shape_only": {
+      "n_eval": 172,
+      "exact_top1": 0.0174,
+      "exact_top3": 0.0581,
+      "exact_top5": 0.1221,
+      "mrr_top10": 0.062,
+      "harmony_3way_top1": 0.6667,
+      "primary_vowel_top1": 0.3642,
+      "syllable_shape_top1": 0.4186,
+      "onset_class_top1": 0.0825,
+      "coda_class_top1": 0.12,
+      "true_reading_mean_seqgain": 0.0858,
+      "n_with_ge3_frames": 156
+    },
+    "alt_ctx_only": {
+      "n_eval": 172,
+      "exact_top1": 0.0698,
+      "exact_top3": 0.1221,
+      "exact_top5": 0.1395,
+      "mrr_top10": 0.1019,
+      "harmony_3way_top1": 0.5704,
+      "primary_vowel_top1": 0.4238,
+      "syllable_shape_top1": 0.3547,
+      "onset_class_top1": 0.2165,
+      "coda_class_top1": 0.2,
+      "true_reading_mean_seqgain": 0.0858,
+      "n_with_ge3_frames": 156
+    },
+    "mongolic_cognate_only": {
+      "n_eval": 172,
+      "exact_top1": 0.0233,
+      "exact_top3": 0.0581,
+      "exact_top5": 0.0756,
+      "mrr_top10": 0.0477,
+      "harmony_3way_top1": 0.3407,
+      "primary_vowel_top1": 0.2384,
+      "syllable_shape_top1": 0.2674,
+      "onset_class_top1": 0.134,
+      "coda_class_top1": 0.02,
+      "true_reading_mean_seqgain": 0.0858,
+      "n_with_ge3_frames": 156
+    },
+    "basque_ctrl_cognate_only": {
+      "n_eval": 172,
+      "exact_top1": 0.0291,
+      "exact_top3": 0.0407,
+      "exact_top5": 0.0581,
+      "mrr_top10": 0.0463,
+      "harmony_3way_top1": 0.2593,
+      "primary_vowel_top1": 0.1854,
+      "syllable_shape_top1": 0.25,
+      "onset_class_top1": 0.268,
+      "coda_class_top1": 0.14,
+      "true_reading_mean_seqgain": 0.0351,
+      "n_with_ge3_frames": 156
+    },
+    "finnish_ctrl_cognate_only": {
+      "n_eval": 172,
+      "exact_top1": 0.0,
+      "exact_top3": 0.0233,
+      "exact_top5": 0.0523,
+      "mrr_top10": 0.0225,
+      "harmony_3way_top1": 0.2741,
+      "primary_vowel_top1": 0.2252,
+      "syllable_shape_top1": 0.2442,
+      "onset_class_top1": 0.0928,
+      "coda_class_top1": 0.06,
+      "true_reading_mean_seqgain": 0.0251,
+      "n_with_ge3_frames": 156
+    },
+    "full_hybrid_mongolic": {
+      "n_eval": 172,
+      "exact_top1": 0.0814,
+      "exact_top3": 0.1512,
+      "exact_top5": 0.2035,
+      "mrr_top10": 0.1298,
+      "harmony_3way_top1": 0.6296,
+      "primary_vowel_top1": 0.4768,
+      "syllable_shape_top1": 0.4709,
+      "onset_class_top1": 0.2371,
+      "coda_class_top1": 0.24,
+      "true_reading_mean_seqgain": 0.0858,
+      "n_with_ge3_frames": 156
+    },
+    "full_hybrid_basque_ctrl": {
+      "n_eval": 172,
+      "exact_top1": 0.0872,
+      "exact_top3": 0.157,
+      "exact_top5": 0.1977,
+      "mrr_top10": 0.1345,
+      "harmony_3way_top1": 0.6148,
+      "primary_vowel_top1": 0.4636,
+      "syllable_shape_top1": 0.4884,
+      "onset_class_top1": 0.299,
+      "coda_class_top1": 0.22,
+      "true_reading_mean_seqgain": 0.0351,
+      "n_with_ge3_frames": 156
+    },
+    "full_hybrid_finnish_ctrl": {
+      "n_eval": 172,
+      "exact_top1": 0.0814,
+      "exact_top3": 0.1337,
+      "exact_top5": 0.1628,
+      "mrr_top10": 0.1217,
+      "harmony_3way_top1": 0.6222,
+      "primary_vowel_top1": 0.4503,
+      "syllable_shape_top1": 0.4826,
+      "onset_class_top1": 0.2268,
+      "coda_class_top1": 0.22,
+      "true_reading_mean_seqgain": 0.0251,
+      "n_with_ge3_frames": 156
+    }
+  },
+  "full_hybrid_loo_freq10": {
+    "n_eval": 140,
+    "exact_top1": 0.0786,
+    "exact_top3": 0.1643,
+    "exact_top5": 0.2214,
+    "mrr_top10": 0.1338,
+    "harmony_3way_top1": 0.6875,
+    "primary_vowel_top1": 0.541,
+    "syllable_shape_top1": 0.4571,
+    "onset_class_top1": 0.2222,
+    "coda_class_top1": 0.2391,
+    "true_reading_mean_seqgain": 0.082,
+    "n_with_ge3_frames": 134
+  },
+  "paired_cross_language_seqgain": {
+    "n_phonograms_ge3_frames": 156,
+    "mongolic_dagur_mean_seqgain": 0.0858,
+    "basque_ctrl_mean_seqgain": 0.0351,
+    "finnish_ctrl_mean_seqgain": 0.0251,
+    "p_mongolic_gt_basque": 0.0285,
+    "p_mongolic_gt_finnish": 0.0065,
+    "thresh_95pct_ctrl": 0.5357,
+    "n_pass_mongolic": 16,
+    "n_pass_basque": 8,
+    "n_pass_finnish": 4
+  },
+  "permutation_null_calibration": {
+    "exact_top1": {
+      "observed": 0.0814,
+      "null_mean": 0.0052,
+      "null_std": 0.0055,
+      "perm_p": 0.0323
+    },
+    "exact_top3": {
+      "observed": 0.1512,
+      "null_mean": 0.0153,
+      "null_std": 0.0082,
+      "perm_p": 0.0323
+    },
+    "mrr_top10": {
+      "observed": 0.1298,
+      "null_mean": 0.0151,
+      "null_std": 0.0058,
+      "perm_p": 0.0323
+    },
+    "harmony_3way_top1": {
+      "observed": 0.6296,
+      "null_mean": 0.396,
+      "null_std": 0.0529,
+      "perm_p": 0.0323
+    },
+    "primary_vowel_top1": {
+      "observed": 0.4768,
+      "null_mean": 0.2077,
+      "null_std": 0.0399,
+      "perm_p": 0.0323
+    },
+    "syllable_shape_top1": {
+      "observed": 0.4709,
+      "null_mean": 0.3308,
+      "null_std": 0.0298,
+      "perm_p": 0.0323
+    },
+    "onset_class_top1": {
+      "observed": 0.2371,
+      "null_mean": 0.1943,
+      "null_std": 0.0473,
+      "perm_p": 0.2581
+    },
+    "coda_class_top1": {
+      "observed": 0.24,
+      "null_mean": 0.044,
+      "null_std": 0.0325,
+      "perm_p": 0.0323
+    },
+    "true_reading_mean_seqgain": {
+      "observed": 0.0858,
+      "null_mean": -0.2405,
+      "null_std": 0.0245,
+      "perm_p": 0.0323
+    }
+  }
+}

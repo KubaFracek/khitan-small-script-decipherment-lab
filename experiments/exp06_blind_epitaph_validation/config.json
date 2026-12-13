@@ -1,0 +1,11 @@
+{
+  "experiment": "exp06_blind_epitaph_validation",
+  "seed": 20261213,
+  "blind_test_docs": [
+    "Epitaph_for_Empress_Xuanyi",
+    "Epitaph_for_Grand_Preceptor_Shilu",
+    "Khitan_inscription_B_on_the_White_Pagoda"
+  ],
+  "n_blind_blocks": 806,
+  "n_blind_graphemes": 2099
+}

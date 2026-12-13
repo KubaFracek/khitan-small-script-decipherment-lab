@@ -1,0 +1,291 @@
+{
+  "animals": [
+    {
+      "kss": "𘳆𘲲",
+      "blocks": [
+        "𘳆",
+        "𘲲"
+      ],
+      "gloss": "{?.hu} = rat"
+    },
+    {
+      "kss": "𘭌",
+      "blocks": [
+        "𘭌"
+      ],
+      "gloss": "{uni} = ox"
+    },
+    {
+      "kss": "𘭅𘭂𘯢",
+      "blocks": [
+        "𘭅",
+        "𘭂",
+        "𘯢"
+      ],
+      "gloss": "{qa.ha.as} = tiger"
+    },
+    {
+      "kss": "𘬦𘰎𘯺",
+      "blocks": [
+        "𘬦",
+        "𘰎",
+        "𘯺"
+      ],
+      "gloss": "{tau.lí.a} = rabbit"
+    },
+    {
+      "kss": "𘰐",
+      "blocks": [
+        "𘰐"
+      ],
+      "gloss": "{lu} = dragon"
+    },
+    {
+      "kss": "𘰗𘭞𘯶",
+      "blocks": [
+        "𘰗",
+        "𘭞",
+        "𘯶"
+      ],
+      "gloss": "{mu.ho.o} = snake"
+    },
+    {
+      "kss": "𘲜𘰣",
+      "blocks": [
+        "𘲜",
+        "𘰣"
+      ],
+      "gloss": "{mo.ri} = horse"
+    },
+    {
+      "kss": "𘱑𘯺",
+      "blocks": [
+        "𘱑",
+        "𘯺"
+      ],
+      "gloss": "{iam.a} = goat"
+    },
+    {
+      "kss": "𘮧𘯶𘯶",
+      "blocks": [
+        "𘮧",
+        "𘯶",
+        "𘯶"
+      ],
+      "gloss": "{p.o.o} = monkey"
+    },
+    {
+      "kss": "𘰺𘯛𘯺",
+      "blocks": [
+        "𘰺",
+        "𘯛",
+        "𘯺"
+      ],
+      "gloss": "{te.qo.a} = rooster"
+    },
+    {
+      "kss": "𘰕𘯛",
+      "blocks": [
+        "𘰕",
+        "𘯛"
+      ],
+      "gloss": "{ńi.qo} = dog"
+    },
+    {
+      "kss": "𘱆",
+      "blocks": [
+        "𘱆"
+      ],
+      "gloss": "{ui} = pig"
+    }
+  ],
+  "colours_raw": [
+    {
+      "kss": "𘰷𘱹𘮄",
+      "blocks": [
+        "𘰷",
+        "𘱹",
+        "𘮄"
+      ],
+      "gloss": "{s.iau.qú} = green"
+    },
+    {
+      "kss": "𘰷𘱹𘰹",
+      "blocks": [
+        "𘰷",
+        "𘱹",
+        "𘰹"
+      ],
+      "gloss": "{s.iau.qu} = green"
+    },
+    {
+      "kss": "𘱄𘱹𘮄",
+      "blocks": [
+        "𘱄",
+        "𘱹",
+        "𘮄"
+      ],
+      "gloss": "{l.iau.qú} = red"
+    },
+    {
+      "kss": "𘱄𘱹𘰹",
+      "blocks": [
+        "𘱄",
+        "𘱹",
+        "𘰹"
+      ],
+      "gloss": "{l.iau.qu} = red"
+    },
+    {
+      "kss": "𘮝",
+      "blocks": [
+        "𘮝"
+      ],
+      "gloss": "gold"
+    },
+    {
+      "kss": "𘮞",
+      "blocks": [
+        "𘮞"
+      ],
+      "gloss": "gold♂"
+    },
+    {
+      "kss": "𘬈",
+      "blocks": [
+        "𘬈"
+      ],
+      "gloss": "white"
+    },
+    {
+      "kss": "𘬉",
+      "blocks": [
+        "𘬉"
+      ],
+      "gloss": "white♂"
+    },
+    {
+      "kss": "𘯍𘲚",
+      "blocks": [
+        "𘯍",
+        "𘲚"
+      ],
+      "gloss": "{yô.ú} = black"
+    },
+    {
+      "kss": "𘯍𘮡",
+      "blocks": [
+        "𘯍",
+        "𘮡"
+      ],
+      "gloss": "{yô.iú} = black"
+    }
+  ],
+  "months_raw": [
+    {
+      "kss": "𘭧",
+      "blocks": [
+        "𘭧"
+      ],
+      "gloss": "month"
+    },
+    {
+      "kss": "𘱘",
+      "blocks": [
+        "𘱘"
+      ],
+      "gloss": "{nai} = head"
+    },
+    {
+      "kss": "𘲝",
+      "blocks": [
+        "𘲝"
+      ],
+      "gloss": "two"
+    },
+    {
+      "kss": "𘯙",
+      "blocks": [
+        "𘯙"
+      ],
+      "gloss": "three"
+    },
+    {
+      "kss": "𘲂",
+      "blocks": [
+        "𘲂"
+      ],
+      "gloss": "four"
+    },
+    {
+      "kss": "𘬦",
+      "blocks": [
+        "𘬦"
+      ],
+      "gloss": "five"
+    },
+    {
+      "kss": "𘭬",
+      "blocks": [
+        "𘭬"
+      ],
+      "gloss": "six"
+    },
+    {
+      "kss": "𘲧",
+      "blocks": [
+        "𘲧"
+      ],
+      "gloss": "seven"
+    },
+    {
+      "kss": "𘬌",
+      "blocks": [
+        "𘬌"
+      ],
+      "gloss": "eight"
+    },
+    {
+      "kss": "𘬪",
+      "blocks": [
+        "𘬪"
+      ],
+      "gloss": "nine"
+    },
+    {
+      "kss": "𘰯",
+      "blocks": [
+        "𘰯"
+      ],
+      "gloss": "ten"
+    },
+    {
+      "kss": "𘰯",
+      "blocks": [
+        "𘰯"
+      ],
+      "gloss": "ten"
+    },
+    {
+      "kss": "𘬣",
+      "blocks": [
+        "𘬣"
+      ],
+      "gloss": "one"
+    },
+    {
+      "kss": "𘰯",
+      "blocks": [
+        "𘰯"
+      ],
+      "gloss": "ten"
+    },
+    {
+      "kss": "𘲝",
+      "blocks": [
+        "𘲝"
+      ],
+      "gloss": "two"
+    }
+  ]
+}

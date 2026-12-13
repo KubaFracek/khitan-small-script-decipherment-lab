@@ -1,0 +1,57 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" type="text/css" href="../BabelStone.css" />
+<script type="text/javascript" src="calendar.js"></script>
+<title>Today's Date in Khitan Small Script</title>
+</head>
+<body onload="LoadKhitanSmallData()">
+<h1 title="Today's date according to the Chinese lunisolar calendar, written in Khitan Small Script">Today's Date in Khitan Small Script</h1>
+<br/>
+
+<table border="0" width="100%">
+<tr>
+<td class="centre" id="english_date" colspan="7"></td>
+</tr>
+<tr>
+<td class="centretop"> </td>
+<td class="centretop" id="khitan_hour"></td>
+<td class="centretop" id="khitan_day"></td>
+<td class="centretop" id="khitan_month"></td>
+<td class="centretop" id="khitan_year"></td>
+<td class="centretop" id="khitan_date"></td>
+<td class="centretop"> </td>
+</tr>
+<tr>
+<td class="centre" id="chinese_date" colspan="7"></td>
+</tr>
+<tr>
+<td class="centre" colspan="7">
+<form name="dateform" action="">
+<select id="yeardrop" title="Select year"><option/></select>
+<select id="monthdrop" title="Select month"><option/></select>
+<select id="daydrop" title="Select day"><option/></select>
+<select id="hourdrop" title="Select hour"><option/></select>
+<input id="setdate" type="button" value="Set Date" title="Set the date and time to display" onclick="LoadKhitanSmallDataForDate( 0 )" />
+</form>
+</td>
+</tr>
+<tr>
+<td class="centre" colspan="7">
+<form name="dateform" action="">
+<input id="setprevday" type="button" value="Previous Day" title="Set the date to the previous day" onclick="LoadKhitanSmallDataForDate( -1 )" />
+<input id="setnow" type="button" value="Now" title="Set the date and time to now" onclick="LoadKhitanSmallData()" />
+<input id="setnextday" type="button" value="Next Day" title="Set the date to the next day" onclick="LoadKhitanSmallDataForDate( 1 )" />
+</form>
+</td>
+</tr>
+</table>
+<br/>
+<hr class="toe" />
+<p class="centre"><a href="OldMandarin.html">Today's Date in Old Mandarin</a> | <a href="MiddleMongolian.html">Today's Date in Middle Mongolian</a> | <a href="Manchu.html">Today's Date in Manchu</a> | <a href="Jurchen.html">Today's Date in Jurchen</a> | <a href="KhitanLarge.html">Today's Date in Khitan Large Script</a> | <a href="Tangut.html">Today's Date in Tangut</a> | <a href="../Blog/2013/03/todays-date-in.html" title="BabelStone : Today's Date in Old Mandarin, Middle Mongolian, Manchu, Jurchen, Khitan, Khitan and Tangut">About ...</a></p>
+<p class="centre"><a href="../index.html">BabelStone Home Page</a></p>
+</body>
+</html>

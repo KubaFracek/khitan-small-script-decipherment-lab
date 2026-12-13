@@ -1,0 +1,970 @@
+{
+  "task_c1_empirical_harmony": {
+    "total_within_block_non_neutral_pairs": 3199,
+    "obs_2way_harmony_rate": 0.7162,
+    "null_2way_harmony_rate": 0.7057,
+    "z_2way": 0.17,
+    "p_2way": 0.4356,
+    "obs_3way_harmony_rate": 0.5314,
+    "null_3way_harmony_rate": 0.4121,
+    "z_3way": 2.61,
+    "p_3way": 0.01,
+    "chi2_3x3": 1053.92,
+    "chi2_3x3_p": 7.357508801974228e-227,
+    "pmi_4x4": {
+      "back_a": {
+        "back_a": 0.967,
+        "back_ou": -0.563,
+        "front_e": -0.777,
+        "neutral_i": -0.562
+      },
+      "back_ou": {
+        "back_a": -0.563,
+        "back_ou": 0.384,
+        "front_e": -0.127,
+        "neutral_i": -0.228
+      },
+      "front_e": {
+        "back_a": -0.777,
+        "back_ou": -0.127,
+        "front_e": 0.589,
+        "neutral_i": 0.401
+      },
+      "neutral_i": {
+        "back_a": -0.562,
+        "back_ou": -0.228,
+        "front_e": 0.401,
+        "neutral_i": 0.723
+      }
+    }
+  },
+  "task_c2_unsupervised_spectral": {
+    "n_graph_nodes": 155,
+    "n_labeled_h3_nodes": 111,
+    "spectral_aucs": {
+      "front_vs_back": {
+        "best_eigenvector": 2,
+        "unsupervised_roc_auc": 0.8223,
+        "null_mean_auc": 0.553,
+        "perm_p": 0.001
+      },
+      "back_a_vs_rest": {
+        "best_eigenvector": 3,
+        "unsupervised_roc_auc": 0.7502,
+        "null_mean_auc": 0.5459,
+        "perm_p": 0.001
+      },
+      "back_ou_vs_rest": {
+        "best_eigenvector": 2,
+        "unsupervised_roc_auc": 0.6848,
+        "null_mean_auc": 0.5443,
+        "perm_p": 0.002
+      }
+    }
+  },
+  "task_c3_loo_harmony_predictor": {
+    "freq_ge_3": {
+      "n_phonograms": 150,
+      "acc_3way": 0.64,
+      "macro_f1_3way": 0.6043,
+      "acc_2way_front_back": 0.7733,
+      "auc_front_vs_back": 0.7482,
+      "auc_back_a_vs_rest": 0.7627,
+      "auc_back_ou_vs_rest": 0.7159,
+      "high_conf_ge050_n": 102,
+      "high_conf_ge050_acc3": 0.6765,
+      "null_acc_3way": 0.4188,
+      "null_macro_f1_3way": 0.3203,
+      "null_auc_front": 0.4777,
+      "perm_p_acc3": 0.0033,
+      "perm_p_mf1": 0.0033,
+      "perm_p_auc_front": 0.0033
+    },
+    "freq_ge_5": {
+      "n_phonograms": 136,
+      "acc_3way": 0.6618,
+      "macro_f1_3way": 0.6283,
+      "acc_2way_front_back": 0.7941,
+      "auc_front_vs_back": 0.7645,
+      "auc_back_a_vs_rest": 0.769,
+      "auc_back_ou_vs_rest": 0.7329,
+      "high_conf_ge050_n": 93,
+      "high_conf_ge050_acc3": 0.6989,
+      "null_acc_3way": 0.4252,
+      "null_macro_f1_3way": 0.3211,
+      "null_auc_front": 0.4872,
+      "perm_p_acc3": 0.0033,
+      "perm_p_mf1": 0.0033,
+      "perm_p_auc_front": 0.0033
+    },
+    "freq_ge_10": {
+      "n_phonograms": 113,
+      "acc_3way": 0.6991,
+      "macro_f1_3way": 0.6656,
+      "acc_2way_front_back": 0.8053,
+      "auc_front_vs_back": 0.83,
+      "auc_back_a_vs_rest": 0.8116,
+      "auc_back_ou_vs_rest": 0.7831,
+      "high_conf_ge050_n": 77,
+      "high_conf_ge050_acc3": 0.7532,
+      "null_acc_3way": 0.4294,
+      "null_macro_f1_3way": 0.3178,
+      "null_auc_front": 0.4832,
+      "perm_p_acc3": 0.0033,
+      "perm_p_mf1": 0.0033,
+      "perm_p_auc_front": 0.0033
+    }
+  },
+  "task_c3b_loo_shape_predictor": {
+    "n_phonograms_freq5": 169,
+    "acc_5way_shape": 0.4793,
+    "macro_f1_5way_shape": 0.3604,
+    "null_acc_5way": 0.3217,
+    "perm_p_acc5": 0.0033,
+    "auc_vowel_initial_V_VC": 0.7856,
+    "acc_vowel_initial_V_VC": 0.6982,
+    "null_auc_vinit": 0.4778,
+    "perm_p_vinit": 0.0033
+  },
+  "task_c4_suffix_paradigms": {
+    "n_analyzed": 25,
+    "n_with_own_harmony": 20,
+    "stem_matches_own_harmony_rate": 0.6,
+    "paradigms": [
+      {
+        "char": "𘱦",
+        "cp": "18C66",
+        "reading": "er",
+        "true_harmony": "front_e",
+        "freq": 195,
+        "n_harmonic_stems": 194,
+        "p_stem_back_a": 0.253,
+        "p_stem_back_ou": 0.495,
+        "p_stem_front_e": 0.253,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": false
+      },
+      {
+        "char": "𘲦",
+        "cp": "18CA6",
+        "reading": "en",
+        "true_harmony": "front_e",
+        "freq": 203,
+        "n_harmonic_stems": 148,
+        "p_stem_back_a": 0.297,
+        "p_stem_back_ou": 0.473,
+        "p_stem_front_e": 0.23,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": false
+      },
+      {
+        "char": "𘰍",
+        "cp": "18C0D",
+        "reading": "de",
+        "true_harmony": "front_e",
+        "freq": 100,
+        "n_harmonic_stems": 77,
+        "p_stem_back_a": 0.234,
+        "p_stem_back_ou": 0.571,
+        "p_stem_front_e": 0.195,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": false
+      },
+      {
+        "char": "𘱸",
+        "cp": "18C78",
+        "reading": "en",
+        "true_harmony": "front_e",
+        "freq": 93,
+        "n_harmonic_stems": 87,
+        "p_stem_back_a": 0.172,
+        "p_stem_back_ou": 0.425,
+        "p_stem_front_e": 0.402,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": false
+      },
+      {
+        "char": "𘱤",
+        "cp": "18C64",
+        "reading": "i",
+        "true_harmony": "neutral_i",
+        "freq": 236,
+        "n_harmonic_stems": 185,
+        "p_stem_back_a": 0.27,
+        "p_stem_back_ou": 0.476,
+        "p_stem_front_e": 0.254,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": null
+      },
+      {
+        "char": "𘳕",
+        "cp": "18CD5",
+        "reading": "un",
+        "true_harmony": "back_ou",
+        "freq": 62,
+        "n_harmonic_stems": 89,
+        "p_stem_back_a": 0.157,
+        "p_stem_back_ou": 0.663,
+        "p_stem_front_e": 0.18,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": true
+      },
+      {
+        "char": "𘭢",
+        "cp": "18B62",
+        "reading": "ii",
+        "true_harmony": "neutral_i",
+        "freq": 62,
+        "n_harmonic_stems": 61,
+        "p_stem_back_a": 0.131,
+        "p_stem_back_ou": 0.475,
+        "p_stem_front_e": 0.393,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": null
+      },
+      {
+        "char": "𘲫",
+        "cp": "18CAB",
+        "reading": "un",
+        "true_harmony": "back_ou",
+        "freq": 115,
+        "n_harmonic_stems": 118,
+        "p_stem_back_a": 0.339,
+        "p_stem_back_ou": 0.517,
+        "p_stem_front_e": 0.144,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": true
+      },
+      {
+        "char": "𘯨",
+        "cp": "18BE8",
+        "reading": "ud",
+        "true_harmony": "back_ou",
+        "freq": 20,
+        "n_harmonic_stems": 21,
+        "p_stem_back_a": 0.143,
+        "p_stem_back_ou": 0.667,
+        "p_stem_front_e": 0.19,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": true
+      },
+      {
+        "char": "𘰕",
+        "cp": "18C15",
+        "reading": "n",
+        "true_harmony": null,
+        "freq": 133,
+        "n_harmonic_stems": 92,
+        "p_stem_back_a": 0.196,
+        "p_stem_back_ou": 0.576,
+        "p_stem_front_e": 0.228,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": null
+      },
+      {
+        "char": "𘮒",
+        "cp": "18B92",
+        "reading": "ur",
+        "true_harmony": "back_ou",
+        "freq": 105,
+        "n_harmonic_stems": 68,
+        "p_stem_back_a": 0.162,
+        "p_stem_back_ou": 0.544,
+        "p_stem_front_e": 0.294,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": true
+      },
+      {
+        "char": "𘲑",
+        "cp": "18C91",
+        "reading": "ar",
+        "true_harmony": "back_a",
+        "freq": 85,
+        "n_harmonic_stems": 86,
+        "p_stem_back_a": 0.64,
+        "p_stem_back_ou": 0.326,
+        "p_stem_front_e": 0.035,
+        "dominant_stem_harmony": "back_a",
+        "matches_own_harmony": true
+      },
+      {
+        "char": "𘬐",
+        "cp": "18B10",
+        "reading": "an",
+        "true_harmony": "back_a",
+        "freq": 48,
+        "n_harmonic_stems": 50,
+        "p_stem_back_a": 0.64,
+        "p_stem_back_ou": 0.26,
+        "p_stem_front_e": 0.1,
+        "dominant_stem_harmony": "back_a",
+        "matches_own_harmony": true
+      },
+      {
+        "char": "𘮡",
+        "cp": "18BA1",
+        "reading": "iu",
+        "true_harmony": "back_ou",
+        "freq": 44,
+        "n_harmonic_stems": 25,
+        "p_stem_back_a": 0.32,
+        "p_stem_back_ou": 0.56,
+        "p_stem_front_e": 0.12,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": true
+      },
+      {
+        "char": "𘭺",
+        "cp": "18B7A",
+        "reading": "e",
+        "true_harmony": "front_e",
+        "freq": 27,
+        "n_harmonic_stems": 9,
+        "p_stem_back_a": 0.111,
+        "p_stem_back_ou": 0.444,
+        "p_stem_front_e": 0.444,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": false
+      },
+      {
+        "char": "𘮈",
+        "cp": "18B88",
+        "reading": "en",
+        "true_harmony": "front_e",
+        "freq": 10,
+        "n_harmonic_stems": 12,
+        "p_stem_back_a": 0.167,
+        "p_stem_back_ou": 0.5,
+        "p_stem_front_e": 0.333,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": false
+      },
+      {
+        "char": "𘮠",
+        "cp": "18BA0",
+        "reading": "bun",
+        "true_harmony": "back_ou",
+        "freq": 15,
+        "n_harmonic_stems": 17,
+        "p_stem_back_a": 0.118,
+        "p_stem_back_ou": 0.882,
+        "p_stem_front_e": 0.0,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": true
+      },
+      {
+        "char": "𘱫",
+        "cp": "18C6B",
+        "reading": "ung",
+        "true_harmony": "back_ou",
+        "freq": 47,
+        "n_harmonic_stems": 21,
+        "p_stem_back_a": 0.0,
+        "p_stem_back_ou": 0.952,
+        "p_stem_front_e": 0.048,
+        "dominant_stem_harmony": "back_ou",
+        "matches_own_harmony": true
+      }
+    ]
+  },
+  "unread_harmony_shape_predictions": [
+    {
+      "char": "𘰛",
+      "cp": "18C1B",
+      "kane_no": "227",
+      "exp_freq": 16,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.8028,
+      "n_harmonic_cooc_tokens": 1,
+      "pred_harmony_3way": "front_e",
+      "pred_harmony_2way": "front",
+      "harmony_posteriors": {
+        "back_a": 0.0902,
+        "back_ou": 0.2238,
+        "front_e": 0.686
+      },
+      "harmony_conf": 0.686,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.3637,
+      "shape_posteriors": {
+        "CV": 0.6363,
+        "VC": 0.1933,
+        "V": 0.1704,
+        "C": 0.0,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘮴",
+      "cp": "18BB4",
+      "kane_no": "306",
+      "exp_freq": 11,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.7063,
+      "n_harmonic_cooc_tokens": 7,
+      "pred_harmony_3way": "front_e",
+      "pred_harmony_2way": "front",
+      "harmony_posteriors": {
+        "back_a": 0.0449,
+        "back_ou": 0.1844,
+        "front_e": 0.7708
+      },
+      "harmony_conf": 0.7708,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.0,
+      "shape_posteriors": {
+        "CV": 0.6728,
+        "VC": 0.0,
+        "V": 0.0,
+        "C": 0.075,
+        "CVC": 0.2522
+      }
+    },
+    {
+      "char": "𘯂",
+      "cp": "18BC2",
+      "kane_no": "316",
+      "exp_freq": 9,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.68,
+      "n_harmonic_cooc_tokens": 4,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.3769,
+        "back_ou": 0.2767,
+        "front_e": 0.3464
+      },
+      "harmony_conf": 0.3769,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.0,
+      "shape_posteriors": {
+        "CV": 0.8221,
+        "VC": 0.0,
+        "V": 0.0,
+        "C": 0.1779,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘱒",
+      "cp": "18C52",
+      "kane_no": "326",
+      "exp_freq": 8,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.6354,
+      "n_harmonic_cooc_tokens": 16,
+      "pred_harmony_3way": "front_e",
+      "pred_harmony_2way": "front",
+      "harmony_posteriors": {
+        "back_a": 0.4056,
+        "back_ou": 0.1568,
+        "front_e": 0.4376
+      },
+      "harmony_conf": 0.4376,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.2013,
+      "shape_posteriors": {
+        "CV": 0.6234,
+        "VC": 0.1118,
+        "V": 0.0895,
+        "C": 0.0826,
+        "CVC": 0.0927
+      }
+    },
+    {
+      "char": "𘲧",
+      "cp": "18CA7",
+      "kane_no": "141",
+      "exp_freq": 8,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.6857,
+      "n_harmonic_cooc_tokens": 3,
+      "pred_harmony_3way": "front_e",
+      "pred_harmony_2way": "front",
+      "harmony_posteriors": {
+        "back_a": 0.1093,
+        "back_ou": 0.172,
+        "front_e": 0.7187
+      },
+      "harmony_conf": 0.7187,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.0777,
+      "shape_posteriors": {
+        "CV": 0.849,
+        "VC": 0.0,
+        "V": 0.0777,
+        "C": 0.0733,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘮬",
+      "cp": "18BAC",
+      "kane_no": "299",
+      "exp_freq": 7,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.6343,
+      "n_harmonic_cooc_tokens": 3,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.5437,
+        "back_ou": 0.2242,
+        "front_e": 0.232
+      },
+      "harmony_conf": 0.5437,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.1821,
+      "shape_posteriors": {
+        "CV": 0.5013,
+        "VC": 0.0858,
+        "V": 0.0963,
+        "C": 0.1453,
+        "CVC": 0.1714
+      }
+    },
+    {
+      "char": "𘱝",
+      "cp": "18C5D",
+      "kane_no": "336",
+      "exp_freq": 7,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.9481,
+      "n_harmonic_cooc_tokens": 0,
+      "pred_harmony_3way": "back_ou",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.3069,
+        "back_ou": 0.4404,
+        "front_e": 0.2528
+      },
+      "harmony_conf": 0.4404,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.0,
+      "shape_posteriors": {
+        "CV": 0.6334,
+        "VC": 0.0,
+        "V": 0.0,
+        "C": 0.0403,
+        "CVC": 0.3262
+      }
+    },
+    {
+      "char": "𘳁",
+      "cp": "18CC1",
+      "kane_no": "212",
+      "exp_freq": 7,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.7099,
+      "n_harmonic_cooc_tokens": 2,
+      "pred_harmony_3way": "back_ou",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.1071,
+        "back_ou": 0.7743,
+        "front_e": 0.1186
+      },
+      "harmony_conf": 0.7743,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.0,
+      "shape_posteriors": {
+        "CV": 0.5951,
+        "VC": 0.0,
+        "V": 0.0,
+        "C": 0.1337,
+        "CVC": 0.2713
+      }
+    },
+    {
+      "char": "𘳑",
+      "cp": "18CD1",
+      "kane_no": "277",
+      "exp_freq": 7,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.0893,
+      "n_harmonic_cooc_tokens": 7,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.7874,
+        "back_ou": 0.0855,
+        "front_e": 0.1272
+      },
+      "harmony_conf": 0.7874,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.6542,
+      "shape_posteriors": {
+        "CV": 0.3458,
+        "VC": 0.3177,
+        "V": 0.3365,
+        "C": 0.0,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘭡",
+      "cp": "18B61",
+      "kane_no": "079",
+      "exp_freq": 6,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.9459,
+      "n_harmonic_cooc_tokens": 0,
+      "pred_harmony_3way": "back_ou",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.3069,
+        "back_ou": 0.4404,
+        "front_e": 0.2528
+      },
+      "harmony_conf": 0.4404,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.0,
+      "shape_posteriors": {
+        "CV": 0.6334,
+        "VC": 0.0,
+        "V": 0.0,
+        "C": 0.0403,
+        "CVC": 0.3262
+      }
+    },
+    {
+      "char": "𘭇",
+      "cp": "18B47",
+      "kane_no": "055",
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.2779,
+      "n_harmonic_cooc_tokens": 9,
+      "pred_harmony_3way": "front_e",
+      "pred_harmony_2way": "front",
+      "harmony_posteriors": {
+        "back_a": 0.2278,
+        "back_ou": 0.3024,
+        "front_e": 0.4698
+      },
+      "harmony_conf": 0.4698,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.33,
+      "shape_posteriors": {
+        "CV": 0.3685,
+        "VC": 0.1644,
+        "V": 0.1655,
+        "C": 0.3016,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘭐",
+      "cp": "18B50",
+      "kane_no": "063",
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.2394,
+      "n_harmonic_cooc_tokens": 4,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.5001,
+        "back_ou": 0.2183,
+        "front_e": 0.2816
+      },
+      "harmony_conf": 0.5001,
+      "pred_syllable_shape": "V",
+      "p_vowel_initial_V_VC": 0.5866,
+      "shape_posteriors": {
+        "CV": 0.2604,
+        "VC": 0.2234,
+        "V": 0.3631,
+        "C": 0.1531,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘮷",
+      "cp": "18BB7",
+      "kane_no": "310",
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1048,
+      "n_harmonic_cooc_tokens": 11,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.5757,
+        "back_ou": 0.1887,
+        "front_e": 0.2356
+      },
+      "harmony_conf": 0.5757,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.5292,
+      "shape_posteriors": {
+        "CV": 0.1908,
+        "VC": 0.3667,
+        "V": 0.1625,
+        "C": 0.2004,
+        "CVC": 0.0795
+      }
+    },
+    {
+      "char": "𘮺",
+      "cp": "18BBA",
+      "kane_no": null,
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.0386,
+      "n_harmonic_cooc_tokens": 5,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.4727,
+        "back_ou": 0.354,
+        "front_e": 0.1734
+      },
+      "harmony_conf": 0.4727,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.7345,
+      "shape_posteriors": {
+        "CV": 0.2655,
+        "VC": 0.4678,
+        "V": 0.2667,
+        "C": 0.0,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘰠",
+      "cp": "18C20",
+      "kane_no": "232",
+      "exp_freq": 5,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.4088,
+      "n_harmonic_cooc_tokens": 6,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.4581,
+        "back_ou": 0.1937,
+        "front_e": 0.3482
+      },
+      "harmony_conf": 0.4581,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.2009,
+      "shape_posteriors": {
+        "CV": 0.464,
+        "VC": 0.0722,
+        "V": 0.1287,
+        "C": 0.1665,
+        "CVC": 0.1685
+      }
+    },
+    {
+      "char": "𘮜",
+      "cp": "18B9C",
+      "kane_no": "284",
+      "exp_freq": 4,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.7638,
+      "n_harmonic_cooc_tokens": 4,
+      "pred_harmony_3way": "back_ou",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.1117,
+        "back_ou": 0.8176,
+        "front_e": 0.0707
+      },
+      "harmony_conf": 0.8176,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.0843,
+      "shape_posteriors": {
+        "CV": 0.9157,
+        "VC": 0.0,
+        "V": 0.0843,
+        "C": 0.0,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘲏",
+      "cp": "18C8F",
+      "kane_no": "121",
+      "exp_freq": 4,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1051,
+      "n_harmonic_cooc_tokens": 4,
+      "pred_harmony_3way": "back_ou",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.0558,
+        "back_ou": 0.5872,
+        "front_e": 0.357
+      },
+      "harmony_conf": 0.5872,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.9077,
+      "shape_posteriors": {
+        "CV": 0.0923,
+        "VC": 0.6303,
+        "V": 0.2774,
+        "C": 0.0,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘲹",
+      "cp": "18CB9",
+      "kane_no": "158",
+      "exp_freq": 4,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1304,
+      "n_harmonic_cooc_tokens": 4,
+      "pred_harmony_3way": "back_ou",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.2209,
+        "back_ou": 0.7791,
+        "front_e": 0.0
+      },
+      "harmony_conf": 0.7791,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.3501,
+      "shape_posteriors": {
+        "CV": 0.5669,
+        "VC": 0.2702,
+        "V": 0.0799,
+        "C": 0.083,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘭒",
+      "cp": "18B52",
+      "kane_no": null,
+      "exp_freq": 3,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.28,
+      "n_harmonic_cooc_tokens": 0,
+      "pred_harmony_3way": "back_ou",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.3292,
+        "back_ou": 0.4182,
+        "front_e": 0.2526
+      },
+      "harmony_conf": 0.4182,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.7429,
+      "shape_posteriors": {
+        "CV": 0.2571,
+        "VC": 0.4748,
+        "V": 0.2681,
+        "C": 0.0,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘮟",
+      "cp": "18B9F",
+      "kane_no": "287",
+      "exp_freq": 3,
+      "struct_class": "LIKELY_LOGOGRAM",
+      "p_logogram": 0.5698,
+      "n_harmonic_cooc_tokens": 4,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.6443,
+        "back_ou": 0.286,
+        "front_e": 0.0696
+      },
+      "harmony_conf": 0.6443,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.0,
+      "shape_posteriors": {
+        "CV": 0.8264,
+        "VC": 0.0,
+        "V": 0.0,
+        "C": 0.1736,
+        "CVC": 0.0
+      }
+    },
+    {
+      "char": "𘯄",
+      "cp": "18BC4",
+      "kane_no": "318",
+      "exp_freq": 3,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1564,
+      "n_harmonic_cooc_tokens": 2,
+      "pred_harmony_3way": "front_e",
+      "pred_harmony_2way": "front",
+      "harmony_posteriors": {
+        "back_a": 0.057,
+        "back_ou": 0.2118,
+        "front_e": 0.7312
+      },
+      "harmony_conf": 0.7312,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.1728,
+      "shape_posteriors": {
+        "CV": 0.4894,
+        "VC": 0.0,
+        "V": 0.1728,
+        "C": 0.1678,
+        "CVC": 0.17
+      }
+    },
+    {
+      "char": "𘯇",
+      "cp": "18BC7",
+      "kane_no": null,
+      "exp_freq": 3,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.1374,
+      "n_harmonic_cooc_tokens": 5,
+      "pred_harmony_3way": "back_a",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.6729,
+        "back_ou": 0.2914,
+        "front_e": 0.0357
+      },
+      "harmony_conf": 0.6729,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.3374,
+      "shape_posteriors": {
+        "CV": 0.2866,
+        "VC": 0.3374,
+        "V": 0.0,
+        "C": 0.1553,
+        "CVC": 0.2207
+      }
+    },
+    {
+      "char": "𘱰",
+      "cp": "18C70",
+      "kane_no": "350",
+      "exp_freq": 3,
+      "struct_class": "LIKELY_PHONOGRAM",
+      "p_logogram": 0.0406,
+      "n_harmonic_cooc_tokens": 4,
+      "pred_harmony_3way": "back_ou",
+      "pred_harmony_2way": "back",
+      "harmony_posteriors": {
+        "back_a": 0.1014,
+        "back_ou": 0.5819,
+        "front_e": 0.3167
+      },
+      "harmony_conf": 0.5819,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.6314,
+      "shape_posteriors": {
+        "CV": 0.1719,
+        "VC": 0.5571,
+        "V": 0.0743,
+        "C": 0.1967,
+        "CVC": 0.0
+      }
+    }
+  ]
+}

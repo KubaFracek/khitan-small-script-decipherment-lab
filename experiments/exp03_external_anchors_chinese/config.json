@@ -1,0 +1,8 @@
+{
+  "experiment": "exp03_external_anchors_chinese",
+  "seed": 20261213,
+  "train_split": "explore_train_only",
+  "n_liao_anchors": 44,
+  "thresh_1blk": 0.75,
+  "thresh_2blk": 0.78
+}

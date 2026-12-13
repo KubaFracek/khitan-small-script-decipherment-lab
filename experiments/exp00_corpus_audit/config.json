@@ -1,0 +1,16 @@
+{
+  "experiment": "exp00_corpus_audit",
+  "seed": 20261213,
+  "explore_docs": [
+    "Epitaph_for_Yelü_Dilie",
+    "Epitaph_for_Xiao_Hudujin",
+    "大金皇弟都統經略郎君行記",
+    "Kaesong_mirror_inscription",
+    "Khitan_inscription_A_on_the_White_Pagoda"
+  ],
+  "blind_test_docs": [
+    "Epitaph_for_Empress_Xuanyi",
+    "Epitaph_for_Grand_Preceptor_Shilu",
+    "Khitan_inscription_B_on_the_White_Pagoda"
+  ]
+}

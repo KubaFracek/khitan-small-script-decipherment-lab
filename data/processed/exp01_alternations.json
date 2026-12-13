@@ -1,0 +1,8526 @@
+{
+  "all_pairs": [
+    {
+      "g1": "𘱦",
+      "g2": "𘱸",
+      "n_frames": 13,
+      "n_strong_frames": 9,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭃𘱚",
+          "suffix": "",
+          "w1": "𘭃𘱚𘱦",
+          "w2": "𘭃𘱚𘱸",
+          "f1": 3,
+          "f2": 7,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘱦",
+          "w2": "𘲩𘱸",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲧",
+          "suffix": "",
+          "w1": "𘲧𘱦",
+          "w2": "𘲧𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲽𘰥",
+          "suffix": "",
+          "w1": "𘲽𘰥𘱦",
+          "w2": "𘲽𘰥𘱸",
+          "f1": 8,
+          "f2": 4,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰺𘱯",
+          "suffix": "",
+          "w1": "𘰺𘱯𘱦",
+          "w2": "𘰺𘱯𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰧",
+          "suffix": "",
+          "w1": "𘰧𘱦",
+          "w2": "𘰧𘱸",
+          "f1": 2,
+          "f2": 7,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭽",
+      "g2": "𘱯",
+      "n_frames": 11,
+      "n_strong_frames": 11,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱥𘰷",
+          "suffix": "𘱪",
+          "w1": "𘱥𘰷𘭽𘱪",
+          "w2": "𘱥𘰷𘱯𘱪",
+          "f1": 2,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘰺𘱀𘱄",
+          "suffix": "𘬜",
+          "w1": "𘰺𘱀𘱄𘭽𘬜",
+          "w2": "𘰺𘱀𘱄𘱯𘬜",
+          "f1": 1,
+          "f2": 9,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘱥𘭱",
+          "suffix": "𘬜",
+          "w1": "𘱥𘭱𘭽𘬜",
+          "w2": "𘱥𘭱𘱯𘬜",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘲆𘲀",
+          "suffix": "𘮈",
+          "w1": "𘲆𘲀𘭽𘮈",
+          "w2": "𘲆𘲀𘱯𘮈",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘱥𘭱",
+          "suffix": "𘱸",
+          "w1": "𘱥𘭱𘭽𘱸",
+          "w2": "𘱥𘭱𘱯𘱸",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘱥𘰷",
+          "suffix": "𘱄",
+          "w1": "𘱥𘰷𘭽𘱄",
+          "w2": "𘱥𘰷𘱯𘱄",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘲦",
+      "n_frames": 11,
+      "n_strong_frames": 7,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲝",
+          "suffix": "",
+          "w1": "𘲝𘰍",
+          "w2": "𘲝𘲦",
+          "f1": 1,
+          "f2": 8,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰭𘭪",
+          "suffix": "",
+          "w1": "𘰭𘭪𘰍",
+          "w2": "𘰭𘭪𘲦",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬥𘯺𘭗",
+          "suffix": "",
+          "w1": "𘬥𘯺𘭗𘰍",
+          "w2": "𘬥𘯺𘭗𘲦",
+          "f1": 4,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘭖𘱚",
+          "suffix": "",
+          "w1": "𘭖𘱚𘰍",
+          "w2": "𘭖𘱚𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰭𘲵",
+          "suffix": "",
+          "w1": "𘰭𘲵𘰍",
+          "w2": "𘰭𘲵𘲦",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱆",
+          "suffix": "",
+          "w1": "𘱆𘰍",
+          "w2": "𘱆𘲦",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲐",
+      "g2": "𘲑",
+      "n_frames": 9,
+      "n_strong_frames": 8,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬕𘲀𘭂",
+          "suffix": "",
+          "w1": "𘬕𘲀𘭂𘲐",
+          "w2": "𘬕𘲀𘭂𘲑",
+          "f1": 5,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘮧𘯺",
+          "suffix": "",
+          "w1": "𘮧𘯺𘲐",
+          "w2": "𘮧𘯺𘲑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰭𘲐𘰣𘭂",
+          "suffix": "",
+          "w1": "𘰭𘲐𘰣𘭂𘲐",
+          "w2": "𘰭𘲐𘰣𘭂𘲑",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘮧𘯶𘲰𘭂",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘭂𘲐",
+          "w2": "𘮧𘯶𘲰𘭂𘲑",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘱵𘱄𘭂",
+          "suffix": "",
+          "w1": "𘱵𘱄𘭂𘲐",
+          "w2": "𘱵𘱄𘭂𘲑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘰷𘯺",
+          "suffix": "",
+          "w1": "𘰷𘯺𘲐",
+          "w2": "𘰷𘯺𘲑",
+          "f1": 1,
+          "f2": 4,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱤",
+      "g2": "𘲫",
+      "n_frames": 8,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘱤",
+          "w2": "𘲩𘲫",
+          "f1": 6,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮧𘯶𘲰",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘱤",
+          "w2": "𘮧𘯶𘲰𘲫",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘬿",
+          "suffix": "",
+          "w1": "𘬿𘱤",
+          "w2": "𘬿𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮧𘯶𘮱𘱄",
+          "suffix": "",
+          "w1": "𘮧𘯶𘮱𘱄𘱤",
+          "w2": "𘮧𘯶𘮱𘱄𘲫",
+          "f1": 2,
+          "f2": 4,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘱤",
+          "w2": "𘮅𘲫",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮧𘬗",
+          "suffix": "",
+          "w1": "𘮧𘬗𘱤",
+          "w2": "𘮧𘬗𘲫",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱤",
+      "g2": "𘱦",
+      "n_frames": 8,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘱤",
+          "w2": "𘲩𘱦",
+          "f1": 6,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭗",
+          "suffix": "",
+          "w1": "𘭗𘱤",
+          "w2": "𘭗𘱦",
+          "f1": 14,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱆",
+          "suffix": "",
+          "w1": "𘱆𘱤",
+          "w2": "𘱆𘱦",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰧",
+          "suffix": "",
+          "w1": "𘰧𘱤",
+          "w2": "𘰧𘱦",
+          "f1": 4,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰺𘬛",
+          "suffix": "",
+          "w1": "𘰺𘬛𘱤",
+          "w2": "𘰺𘬛𘱦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰢",
+          "suffix": "",
+          "w1": "𘰢𘱤",
+          "w2": "𘰢𘱦",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬜",
+      "g2": "𘱦",
+      "n_frames": 7,
+      "n_strong_frames": 5,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲢",
+          "suffix": "",
+          "w1": "𘲢𘬜",
+          "w2": "𘲢𘱦",
+          "f1": 1,
+          "f2": 5,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭃𘱚",
+          "suffix": "",
+          "w1": "𘭃𘱚𘬜",
+          "w2": "𘭃𘱚𘱦",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰺𘱀𘱄𘱯",
+          "suffix": "",
+          "w1": "𘰺𘱀𘱄𘱯𘬜",
+          "w2": "𘰺𘱀𘱄𘱯𘱦",
+          "f1": 9,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘬥𘭋𘱄𘱯",
+          "suffix": "",
+          "w1": "𘬥𘭋𘱄𘱯𘬜",
+          "w2": "𘬥𘭋𘱄𘱯𘱦",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘰺𘱯",
+          "suffix": "",
+          "w1": "𘰺𘱯𘬜",
+          "w2": "𘰺𘱯𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱥𘭱𘱯",
+          "suffix": "",
+          "w1": "𘱥𘭱𘱯𘬜",
+          "w2": "𘱥𘭱𘱯𘱦",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘰷",
+      "g2": "𘲽",
+      "n_frames": 7,
+      "n_strong_frames": 4,
+      "frac_final": 0.14285714285714285,
+      "frac_init": 0.7142857142857143,
+      "examples": [
+        {
+          "prefix": "𘱚𘮒",
+          "suffix": "",
+          "w1": "𘱚𘮒𘰷",
+          "w2": "𘱚𘮒𘲽",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘰷𘮰",
+          "w2": "𘲽𘮰",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱹",
+          "w1": "𘰷𘱹",
+          "w2": "𘲽𘱹",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰗𘱤",
+          "w1": "𘰷𘰗𘱤",
+          "w2": "𘲽𘰗𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱥",
+          "suffix": "𘲦",
+          "w1": "𘱥𘰷𘲦",
+          "w2": "𘱥𘲽𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭢",
+          "w1": "𘰷𘭢",
+          "w2": "𘲽𘭢",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘱦",
+      "n_frames": 7,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲧",
+          "suffix": "",
+          "w1": "𘲧𘰍",
+          "w2": "𘲧𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱤𘰣",
+          "suffix": "",
+          "w1": "𘱤𘰣𘰍",
+          "w2": "𘱤𘰣𘱦",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘳈",
+          "suffix": "",
+          "w1": "𘳈𘰍",
+          "w2": "𘳈𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱆",
+          "suffix": "",
+          "w1": "𘱆𘰍",
+          "w2": "𘱆𘱦",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲜𘬚",
+          "suffix": "",
+          "w1": "𘲜𘬚𘰍",
+          "w2": "𘲜𘬚𘱦",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰺𘱑𘬪",
+          "suffix": "",
+          "w1": "𘰺𘱑𘬪𘰍",
+          "w2": "𘰺𘱑𘬪𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘰷",
+      "n_frames": 7,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘮧𘮰",
+          "w2": "𘰷𘮰",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱶",
+          "w1": "𘮧𘱶",
+          "w2": "𘰷𘱶",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱹",
+          "w1": "𘮧𘱹",
+          "w2": "𘰷𘱹",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱫",
+          "w1": "𘮧𘱫",
+          "w2": "𘰷𘱫",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲐",
+          "w1": "𘮧𘯺𘲐",
+          "w2": "𘰷𘯺𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬚",
+          "w1": "𘮧𘬚",
+          "w2": "𘰷𘬚",
+          "f1": 4,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬜",
+      "g2": "𘱸",
+      "n_frames": 6,
+      "n_strong_frames": 5,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮛",
+          "suffix": "",
+          "w1": "𘮛𘬜",
+          "w2": "𘮛𘱸",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭃𘱚",
+          "suffix": "",
+          "w1": "𘭃𘱚𘬜",
+          "w2": "𘭃𘱚𘱸",
+          "f1": 1,
+          "f2": 7,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰺𘱯",
+          "suffix": "",
+          "w1": "𘰺𘱯𘬜",
+          "w2": "𘰺𘱯𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱥𘭱𘱯",
+          "suffix": "",
+          "w1": "𘱥𘭱𘱯𘬜",
+          "w2": "𘱥𘭱𘱯𘱸",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘭱𘱯",
+          "suffix": "",
+          "w1": "𘭱𘱯𘬜",
+          "w2": "𘭱𘱯𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱥𘭱𘭽",
+          "suffix": "",
+          "w1": "𘱥𘭱𘭽𘬜",
+          "w2": "𘱥𘭱𘭽𘱸",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘱦",
+      "g2": "𘲦",
+      "n_frames": 6,
+      "n_strong_frames": 4,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭅𘭂",
+          "suffix": "",
+          "w1": "𘭅𘭂𘱦",
+          "w2": "𘭅𘭂𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬝𘰴",
+          "suffix": "",
+          "w1": "𘬝𘰴𘱦",
+          "w2": "𘬝𘰴𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱆",
+          "suffix": "",
+          "w1": "𘱆𘱦",
+          "w2": "𘱆𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰢",
+          "suffix": "",
+          "w1": "𘰢𘱦",
+          "w2": "𘰢𘲦",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭔𘱯",
+          "suffix": "",
+          "w1": "𘭔𘱯𘱦",
+          "w2": "𘭔𘱯𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲐𘰷",
+          "suffix": "",
+          "w1": "𘲐𘰷𘱦",
+          "w2": "𘲐𘰷𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰕",
+      "g2": "𘲫",
+      "n_frames": 6,
+      "n_strong_frames": 4,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘰕",
+          "w2": "𘲩𘲫",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯶𘲰",
+          "suffix": "",
+          "w1": "𘯶𘲰𘰕",
+          "w2": "𘯶𘲰𘲫",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬿",
+          "suffix": "",
+          "w1": "𘬿𘰕",
+          "w2": "𘬿𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮧𘯶𘮱𘱄",
+          "suffix": "",
+          "w1": "𘮧𘯶𘮱𘱄𘰕",
+          "w2": "𘮧𘯶𘮱𘱄𘲫",
+          "f1": 1,
+          "f2": 4,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘲽𘱤𘬪𘰴𘮽",
+          "suffix": "",
+          "w1": "𘲽𘱤𘬪𘰴𘮽𘰕",
+          "w2": "𘲽𘱤𘬪𘰴𘮽𘲫",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 5
+        },
+        {
+          "prefix": "𘱚𘱆",
+          "suffix": "",
+          "w1": "𘱚𘱆𘰕",
+          "w2": "𘱚𘱆𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘰺",
+      "n_frames": 6,
+      "n_strong_frames": 3,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱛",
+          "w1": "𘬥𘱛",
+          "w2": "𘰺𘱛",
+          "f1": 6,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰹",
+          "w1": "𘬥𘰹",
+          "w2": "𘰺𘰹",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰂",
+          "w1": "𘬥𘰂",
+          "w2": "𘰺𘰂",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲀𘱤",
+          "w1": "𘬥𘲀𘱤",
+          "w2": "𘰺𘲀𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯜𘯺",
+          "w1": "𘬥𘯜𘯺",
+          "w2": "𘰺𘯜𘯺",
+          "f1": 2,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘳍𘮡",
+          "w1": "𘬥𘳍𘮡",
+          "w2": "𘰺𘳍𘮡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱤",
+      "g2": "𘱸",
+      "n_frames": 6,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘱤",
+          "w2": "𘲩𘱸",
+          "f1": 6,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲲𘰓𘭞",
+          "suffix": "",
+          "w1": "𘲲𘰓𘭞𘱤",
+          "w2": "𘲲𘰓𘭞𘱸",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘰧",
+          "suffix": "",
+          "w1": "𘰧𘱤",
+          "w2": "𘰧𘱸",
+          "f1": 4,
+          "f2": 7,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮽𘲢",
+          "suffix": "",
+          "w1": "𘮽𘲢𘱤",
+          "w2": "𘮽𘲢𘱸",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰺𘰂𘬜",
+          "suffix": "",
+          "w1": "𘰺𘰂𘬜𘱤",
+          "w2": "𘰺𘰂𘬜𘱸",
+          "f1": 4,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘭇",
+          "suffix": "",
+          "w1": "𘭇𘱤",
+          "w2": "𘭇𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰕",
+      "g2": "𘱤",
+      "n_frames": 6,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘰕",
+          "w2": "𘲩𘱤",
+          "f1": 2,
+          "f2": 6,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬿",
+          "suffix": "",
+          "w1": "𘬿𘰕",
+          "w2": "𘬿𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭗",
+          "suffix": "",
+          "w1": "𘭗𘰕",
+          "w2": "𘭗𘱤",
+          "f1": 1,
+          "f2": 14,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮧𘯶𘮱𘱄",
+          "suffix": "",
+          "w1": "𘮧𘯶𘮱𘱄𘰕",
+          "w2": "𘮧𘯶𘮱𘱄𘱤",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘰺𘬛",
+          "suffix": "",
+          "w1": "𘰺𘬛𘰕",
+          "w2": "𘰺𘬛𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘯾",
+          "suffix": "",
+          "w1": "𘯾𘰕",
+          "w2": "𘯾𘱤",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘱤",
+      "n_frames": 6,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮒",
+          "suffix": "",
+          "w1": "𘮒𘰍",
+          "w2": "𘮒𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱆",
+          "suffix": "",
+          "w1": "𘱆𘰍",
+          "w2": "𘱆𘱤",
+          "f1": 4,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲺",
+          "suffix": "",
+          "w1": "𘲺𘰍",
+          "w2": "𘲺𘱤",
+          "f1": 5,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘰍",
+          "w2": "𘮅𘱤",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲜𘬚",
+          "suffix": "",
+          "w1": "𘲜𘬚𘰍",
+          "w2": "𘲜𘬚𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲩𘲚𘲳",
+          "suffix": "",
+          "w1": "𘲩𘲚𘲳𘰍",
+          "w2": "𘲩𘲚𘲳𘱤",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘲽",
+      "n_frames": 6,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘬥𘮰",
+          "w2": "𘲽𘮰",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰆",
+          "w1": "𘬥𘰆",
+          "w2": "𘲽𘰆",
+          "f1": 2,
+          "f2": 6,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘳍",
+          "w1": "𘬥𘳍",
+          "w2": "𘲽𘳍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭕",
+          "w1": "𘬥𘭕",
+          "w2": "𘲽𘭕",
+          "f1": 5,
+          "f2": 7,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱊",
+          "w1": "𘬥𘱊",
+          "w2": "𘲽𘱊",
+          "f1": 3,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭕𘯨",
+          "w1": "𘬥𘭕𘯨",
+          "w2": "𘲽𘭕𘯨",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘱚",
+      "n_frames": 6,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘮧𘮰",
+          "w2": "𘱚𘮰",
+          "f1": 2,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱹",
+          "w1": "𘮧𘱹",
+          "w2": "𘱚𘱹",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱫",
+          "w1": "𘮧𘱫",
+          "w2": "𘱚𘱫",
+          "f1": 1,
+          "f2": 10,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬚",
+          "w1": "𘮧𘬚",
+          "w2": "𘱚𘬚",
+          "f1": 4,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭙",
+          "w1": "𘮧𘭙",
+          "w2": "𘱚𘭙",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮒𘰷",
+          "w1": "𘮧𘮒𘰷",
+          "w2": "𘱚𘮒𘰷",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱚",
+      "g2": "𘲽",
+      "n_frames": 6,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 0.8333333333333334,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘱚𘮰",
+          "w2": "𘲽𘮰",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱹",
+          "w1": "𘱚𘱹",
+          "w2": "𘲽𘱹",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭕",
+          "w1": "𘱚𘭕",
+          "w2": "𘲽𘭕",
+          "f1": 1,
+          "f2": 7,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲜",
+          "w1": "𘱚𘲜",
+          "w2": "𘲽𘲜",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲽",
+          "suffix": "𘲦",
+          "w1": "𘲽𘱚𘲦",
+          "w2": "𘲽𘲽𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱊",
+          "w1": "𘱚𘱊",
+          "w2": "𘲽𘱊",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰭",
+      "g2": "𘱦",
+      "n_frames": 6,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮊",
+          "suffix": "",
+          "w1": "𘮊𘰭",
+          "w2": "𘮊𘱦",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯆",
+          "suffix": "",
+          "w1": "𘯆𘰭",
+          "w2": "𘯆𘱦",
+          "f1": 5,
+          "f2": 7,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲧",
+          "suffix": "",
+          "w1": "𘲧𘰭",
+          "w2": "𘲧𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲆",
+          "suffix": "",
+          "w1": "𘲆𘰭",
+          "w2": "𘲆𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲫",
+          "suffix": "",
+          "w1": "𘲫𘰭",
+          "w2": "𘲫𘱦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬝",
+          "suffix": "",
+          "w1": "𘬝𘰭",
+          "w2": "𘬝𘱦",
+          "f1": 2,
+          "f2": 15,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲦",
+      "g2": "𘲳",
+      "n_frames": 5,
+      "n_strong_frames": 4,
+      "frac_final": 0.8,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬞",
+          "suffix": "",
+          "w1": "𘬞𘲦",
+          "w2": "𘬞𘲳",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱥𘭕",
+          "suffix": "",
+          "w1": "𘱥𘭕𘲦",
+          "w2": "𘱥𘭕𘲳",
+          "f1": 1,
+          "f2": 4,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲆",
+          "suffix": "𘰍",
+          "w1": "𘲆𘲦𘰍",
+          "w2": "𘲆𘲳𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘮅𘲚",
+          "suffix": "",
+          "w1": "𘮅𘲚𘲦",
+          "w2": "𘮅𘲚𘲳",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘭕𘲀𘱚",
+          "suffix": "",
+          "w1": "𘭕𘲀𘱚𘲦",
+          "w2": "𘭕𘲀𘱚𘲳",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘯨",
+      "g2": "𘳕",
+      "n_frames": 5,
+      "n_strong_frames": 4,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬓𘰫",
+          "suffix": "",
+          "w1": "𘬓𘰫𘯨",
+          "w2": "𘬓𘰫𘳕",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘮉",
+          "suffix": "",
+          "w1": "𘮉𘯨",
+          "w2": "𘮉𘳕",
+          "f1": 1,
+          "f2": 5,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰷𘯢",
+          "suffix": "",
+          "w1": "𘰷𘯢𘯨",
+          "w2": "𘰷𘯢𘳕",
+          "f1": 3,
+          "f2": 5,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲽𘭕",
+          "suffix": "",
+          "w1": "𘲽𘭕𘯨",
+          "w2": "𘲽𘭕𘳕",
+          "f1": 1,
+          "f2": 4,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘯥𘲆",
+          "suffix": "",
+          "w1": "𘯥𘲆𘯨",
+          "w2": "𘯥𘲆𘳕",
+          "f1": 1,
+          "f2": 14,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮈",
+      "g2": "𘱸",
+      "n_frames": 5,
+      "n_strong_frames": 4,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰭𘲐𘰣",
+          "suffix": "",
+          "w1": "𘰭𘲐𘰣𘮈",
+          "w2": "𘰭𘲐𘰣𘱸",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘲆𘲀𘱯",
+          "suffix": "",
+          "w1": "𘲆𘲀𘱯𘮈",
+          "w2": "𘲆𘲀𘱯𘱸",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘰺𘱄𘭽",
+          "suffix": "",
+          "w1": "𘰺𘱄𘭽𘮈",
+          "w2": "𘰺𘱄𘭽𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘭇",
+          "suffix": "",
+          "w1": "𘭇𘮈",
+          "w2": "𘭇𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱥𘭱𘭽",
+          "suffix": "",
+          "w1": "𘱥𘭱𘭽𘮈",
+          "w2": "𘱥𘭱𘭽𘱸",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘮅",
+      "g2": "𘲐",
+      "n_frames": 5,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬕𘲀𘭂",
+          "suffix": "",
+          "w1": "𘬕𘲀𘭂𘮅",
+          "w2": "𘬕𘲀𘭂𘲐",
+          "f1": 1,
+          "f2": 5,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘮧𘯺",
+          "suffix": "",
+          "w1": "𘮧𘯺𘮅",
+          "w2": "𘮧𘯺𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘮧𘯶𘲰𘭂",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘭂𘮅",
+          "w2": "𘮧𘯶𘲰𘭂𘲐",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘭂",
+          "suffix": "",
+          "w1": "𘭂𘮅",
+          "w2": "𘭂𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲱",
+          "suffix": "",
+          "w1": "𘲱𘮅",
+          "w2": "𘲱𘲐",
+          "f1": 2,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬐",
+      "g2": "𘮡",
+      "n_frames": 5,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲅𘯺",
+          "suffix": "",
+          "w1": "𘲅𘯺𘬐",
+          "w2": "𘲅𘯺𘮡",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲲",
+          "suffix": "",
+          "w1": "𘲲𘬐",
+          "w2": "𘲲𘮡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰺𘰹𘯺",
+          "suffix": "",
+          "w1": "𘰺𘰹𘯺𘬐",
+          "w2": "𘰺𘰹𘯺𘮡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘯻",
+          "suffix": "",
+          "w1": "𘯻𘬐",
+          "w2": "𘯻𘮡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮽𘲢",
+          "suffix": "",
+          "w1": "𘮽𘲢𘬐",
+          "w2": "𘮽𘲢𘮡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱥",
+      "g2": "𘲽",
+      "n_frames": 5,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘱥𘮰",
+          "w2": "𘲽𘮰",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲽",
+          "w1": "𘱥𘲽",
+          "w2": "𘲽𘲽",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭕",
+          "w1": "𘱥𘭕",
+          "w2": "𘲽𘭕",
+          "f1": 1,
+          "f2": 7,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲽𘲦",
+          "w1": "𘱥𘲽𘲦",
+          "w2": "𘲽𘲽𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭕𘲦",
+          "w1": "𘱥𘭕𘲦",
+          "w2": "𘲽𘭕𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘲫",
+      "g2": "𘲲",
+      "n_frames": 5,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘲫",
+          "w2": "𘲩𘲲",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯶𘲰",
+          "suffix": "",
+          "w1": "𘯶𘲰𘲫",
+          "w2": "𘯶𘲰𘲲",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘮘",
+          "suffix": "",
+          "w1": "𘮘𘲫",
+          "w2": "𘮘𘲲",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘲫",
+          "w2": "𘮅𘲲",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮧𘬗𘱄",
+          "suffix": "",
+          "w1": "𘮧𘬗𘱄𘲫",
+          "w2": "𘮧𘬗𘱄𘲲",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘱚",
+      "n_frames": 5,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘬥𘮰",
+          "w2": "𘱚𘮰",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱛",
+          "w1": "𘬥𘱛",
+          "w2": "𘱚𘱛",
+          "f1": 6,
+          "f2": 4,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭕",
+          "w1": "𘬥𘭕",
+          "w2": "𘱚𘭕",
+          "f1": 5,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱊",
+          "w1": "𘬥𘱊",
+          "w2": "𘱚𘱊",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲆𘯨",
+          "w1": "𘬥𘲆𘯨",
+          "w2": "𘱚𘲆𘯨",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰷",
+      "g2": "𘱚",
+      "n_frames": 5,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘰷𘮰",
+          "w2": "𘱚𘮰",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱓𘱑",
+          "w1": "𘰷𘱓𘱑",
+          "w2": "𘱚𘱓𘱑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱹",
+          "w1": "𘰷𘱹",
+          "w2": "𘱚𘱹",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱫",
+          "w1": "𘰷𘱫",
+          "w2": "𘱚𘱫",
+          "f1": 2,
+          "f2": 10,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬚",
+          "w1": "𘰷𘬚",
+          "w2": "𘱚𘬚",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘮢",
+      "g2": "𘲑",
+      "n_frames": 4,
+      "n_strong_frames": 4,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮵𘯺",
+          "suffix": "",
+          "w1": "𘮵𘯺𘮢",
+          "w2": "𘮵𘯺𘲑",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘮧𘯶𘲰𘭂",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘭂𘮢",
+          "w2": "𘮧𘯶𘲰𘭂𘲑",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘰺𘰂𘯺",
+          "suffix": "",
+          "w1": "𘰺𘰂𘯺𘮢",
+          "w2": "𘰺𘰂𘯺𘲑",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘮅𘯺",
+          "suffix": "",
+          "w1": "𘮅𘯺𘮢",
+          "w2": "𘮅𘯺𘲑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮡",
+      "g2": "𘱤",
+      "n_frames": 4,
+      "n_strong_frames": 4,
+      "frac_final": 0.5,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮽𘯛",
+          "suffix": "",
+          "w1": "𘮽𘯛𘮡",
+          "w2": "𘮽𘯛𘱤",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬥",
+          "suffix": "𘰍",
+          "w1": "𘬥𘮡𘰍",
+          "w2": "𘬥𘱤𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘮽𘲢",
+          "suffix": "",
+          "w1": "𘮽𘲢𘮡",
+          "w2": "𘮽𘲢𘱤",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱥",
+          "suffix": "𘰱",
+          "w1": "𘱥𘮡𘰱",
+          "w2": "𘱥𘱤𘰱",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮅",
+      "g2": "𘲑",
+      "n_frames": 4,
+      "n_strong_frames": 3,
+      "frac_final": 0.75,
+      "frac_init": 0.25,
+      "examples": [
+        {
+          "prefix": "𘬕𘲀𘭂",
+          "suffix": "",
+          "w1": "𘬕𘲀𘭂𘮅",
+          "w2": "𘬕𘲀𘭂𘲑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘮧𘯺",
+          "suffix": "",
+          "w1": "𘮧𘯺𘮅",
+          "w2": "𘮧𘯺𘲑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲲",
+          "w1": "𘮅𘲲",
+          "w2": "𘲑𘲲",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮧𘯶𘲰𘭂",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘭂𘮅",
+          "w2": "𘮧𘯶𘲰𘭂𘲑",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        }
+      ]
+    },
+    {
+      "g1": "𘱦",
+      "g2": "𘲫",
+      "n_frames": 4,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭃𘱚",
+          "suffix": "",
+          "w1": "𘭃𘱚𘱦",
+          "w2": "𘭃𘱚𘲫",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘱦",
+          "w2": "𘲩𘲫",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲤𘭂𘮢",
+          "suffix": "",
+          "w1": "𘲤𘭂𘮢𘱦",
+          "w2": "𘲤𘭂𘮢𘲫",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘮽𘰕",
+          "suffix": "",
+          "w1": "𘮽𘰕𘱦",
+          "w2": "𘮽𘰕𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰴",
+      "g2": "𘲦",
+      "n_frames": 4,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬥𘯺𘭗",
+          "suffix": "",
+          "w1": "𘬥𘯺𘭗𘰴",
+          "w2": "𘬥𘯺𘭗𘲦",
+          "f1": 4,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘮘",
+          "suffix": "",
+          "w1": "𘮘𘰴",
+          "w2": "𘮘𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰗𘲚𘲳",
+          "suffix": "",
+          "w1": "𘰗𘲚𘲳𘰴",
+          "w2": "𘰗𘲚𘲳𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘭃𘭽",
+          "suffix": "",
+          "w1": "𘭃𘭽𘰴",
+          "w2": "𘭃𘭽𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘲳",
+      "g2": "𘳕",
+      "n_frames": 4,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲚",
+          "suffix": "",
+          "w1": "𘲚𘲳",
+          "w2": "𘲚𘳕",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰷𘱶",
+          "suffix": "",
+          "w1": "𘰷𘱶𘲳",
+          "w2": "𘰷𘱶𘳕",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘯥𘲆",
+          "suffix": "",
+          "w1": "𘯥𘲆𘲳",
+          "w2": "𘯥𘲆𘳕",
+          "f1": 1,
+          "f2": 14,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬜𘱓𘭪𘲚",
+          "suffix": "",
+          "w1": "𘬜𘱓𘭪𘲚𘲳",
+          "w2": "𘬜𘱓𘭪𘲚𘳕",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        }
+      ]
+    },
+    {
+      "g1": "𘯜",
+      "g2": "𘰹",
+      "n_frames": 4,
+      "n_strong_frames": 3,
+      "frac_final": 0.5,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘯹",
+          "suffix": "",
+          "w1": "𘯹𘯜",
+          "w2": "𘯹𘰹",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰺",
+          "suffix": "𘯺",
+          "w1": "𘰺𘯜𘯺",
+          "w2": "𘰺𘰹𘯺",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬜",
+          "suffix": "𘭸",
+          "w1": "𘬜𘯜𘭸",
+          "w2": "𘬜𘰹𘭸",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱄𘰂",
+          "suffix": "",
+          "w1": "𘱄𘰂𘯜",
+          "w2": "𘱄𘰂𘰹",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱚",
+      "g2": "𘱥",
+      "n_frames": 4,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘱚𘮰",
+          "w2": "𘱥𘮰",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭕",
+          "w1": "𘱚𘭕",
+          "w2": "𘱥𘭕",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮰𘲦",
+          "w1": "𘱚𘮰𘲦",
+          "w2": "𘱥𘮰𘲦",
+          "f1": 6,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬛𘱫",
+          "w1": "𘱚𘬛𘱫",
+          "w2": "𘱥𘬛𘱫",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰺",
+      "g2": "𘱄",
+      "n_frames": 4,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰫",
+          "w1": "𘰺𘰫",
+          "w2": "𘱄𘰫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱯𘱦",
+          "w1": "𘰺𘱯𘱦",
+          "w2": "𘱄𘱯𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬛𘰕",
+          "w1": "𘰺𘬛𘰕",
+          "w2": "𘱄𘬛𘰕",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰂",
+          "w1": "𘰺𘰂",
+          "w2": "𘱄𘰂",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰺",
+      "g2": "𘲽",
+      "n_frames": 4,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰥𘱦",
+          "w1": "𘰺𘰥𘱦",
+          "w2": "𘲽𘰥𘱦",
+          "f1": 1,
+          "f2": 8,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮄",
+          "w1": "𘰺𘮄",
+          "w2": "𘲽𘮄",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱓𘭛",
+          "w1": "𘰺𘱓𘭛",
+          "w2": "𘲽𘱓𘭛",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯜",
+          "w1": "𘰺𘯜",
+          "w2": "𘲽𘯜",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱆",
+      "g2": "𘱦",
+      "n_frames": 4,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲆",
+          "suffix": "",
+          "w1": "𘲆𘱆",
+          "w2": "𘲆𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰧",
+          "suffix": "",
+          "w1": "𘰧𘱆",
+          "w2": "𘰧𘱦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬜𘲼",
+          "suffix": "",
+          "w1": "𘬜𘲼𘱆",
+          "w2": "𘬜𘲼𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰺𘲀𘲚",
+          "suffix": "",
+          "w1": "𘰺𘲀𘲚𘱆",
+          "w2": "𘰺𘲀𘲚𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘭺",
+      "g2": "𘰭",
+      "n_frames": 4,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱕",
+          "suffix": "",
+          "w1": "𘱕𘭺",
+          "w2": "𘱕𘰭",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲫",
+          "suffix": "",
+          "w1": "𘲫𘭺",
+          "w2": "𘲫𘰭",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬥𘲜",
+          "suffix": "",
+          "w1": "𘬥𘲜𘭺",
+          "w2": "𘬥𘲜𘰭",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱗",
+          "suffix": "",
+          "w1": "𘱗𘭺",
+          "w2": "𘱗𘰭",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘮽",
+      "g2": "𘯺",
+      "n_frames": 4,
+      "n_strong_frames": 1,
+      "frac_final": 0.25,
+      "frac_init": 0.75,
+      "examples": [
+        {
+          "prefix": "𘬾",
+          "suffix": "",
+          "w1": "𘬾𘮽",
+          "w2": "𘬾𘯺",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯡",
+          "w1": "𘮽𘯡",
+          "w2": "𘯺𘯡",
+          "f1": 5,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮢",
+          "w1": "𘮽𘮢",
+          "w2": "𘯺𘮢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮅𘲲",
+          "w1": "𘮽𘮅𘲲",
+          "w2": "𘯺𘮅𘲲",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱤",
+      "g2": "𘲚",
+      "n_frames": 4,
+      "n_strong_frames": 1,
+      "frac_final": 0.75,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮒",
+          "suffix": "",
+          "w1": "𘮒𘱤",
+          "w2": "𘮒𘲚",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰝",
+          "suffix": "",
+          "w1": "𘰝𘱤",
+          "w2": "𘰝𘲚",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰷",
+          "suffix": "𘰍",
+          "w1": "𘰷𘱤𘰍",
+          "w2": "𘰷𘲚𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘳁",
+          "suffix": "",
+          "w1": "𘳁𘱤",
+          "w2": "𘳁𘲚",
+          "f1": 5,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘱸",
+      "n_frames": 4,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲝",
+          "suffix": "",
+          "w1": "𘲝𘰍",
+          "w2": "𘲝𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭞",
+          "suffix": "",
+          "w1": "𘭞𘰍",
+          "w2": "𘭞𘱸",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲧",
+          "suffix": "",
+          "w1": "𘲧𘰍",
+          "w2": "𘲧𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯂",
+          "suffix": "",
+          "w1": "𘯂𘰍",
+          "w2": "𘯂𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰴",
+      "g2": "𘱦",
+      "n_frames": 3,
+      "n_strong_frames": 3,
+      "frac_final": 0.3333333333333333,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬝",
+          "suffix": "𘱦",
+          "w1": "𘬝𘰴𘱦",
+          "w2": "𘬝𘱦𘱦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘯆",
+          "suffix": "𘲦",
+          "w1": "𘯆𘰴𘲦",
+          "w2": "𘯆𘱦𘲦",
+          "f1": 1,
+          "f2": 4,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰞𘬐",
+          "suffix": "",
+          "w1": "𘰞𘬐𘰴",
+          "w2": "𘰞𘬐𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰣",
+      "g2": "𘲽",
+      "n_frames": 3,
+      "n_strong_frames": 3,
+      "frac_final": 0.0,
+      "frac_init": 0.3333333333333333,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱚𘲦",
+          "w1": "𘰣𘱚𘲦",
+          "w2": "𘲽𘱚𘲦",
+          "f1": 8,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰭𘲐",
+          "suffix": "𘱦",
+          "w1": "𘰭𘲐𘰣𘱦",
+          "w2": "𘰭𘲐𘲽𘱦",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘰭𘲐",
+          "suffix": "𘱸",
+          "w1": "𘰭𘲐𘰣𘱸",
+          "w2": "𘰭𘲐𘲽𘱸",
+          "f1": 2,
+          "f2": 4,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘰮",
+      "g2": "𘰼",
+      "n_frames": 3,
+      "n_strong_frames": 3,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕",
+          "suffix": "𘮒",
+          "w1": "𘰕𘰮𘮒",
+          "w2": "𘰕𘰼𘮒",
+          "f1": 1,
+          "f2": 5,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲜",
+          "suffix": "𘮄",
+          "w1": "𘲜𘰮𘮄",
+          "w2": "𘲜𘰼𘮄",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰕",
+          "suffix": "𘭞",
+          "w1": "𘰕𘰮𘭞",
+          "w2": "𘰕𘰼𘭞",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭞",
+      "g2": "𘮒",
+      "n_frames": 3,
+      "n_strong_frames": 3,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕𘰼",
+          "suffix": "",
+          "w1": "𘰕𘰼𘭞",
+          "w2": "𘰕𘰼𘮒",
+          "f1": 2,
+          "f2": 5,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰕𘲆",
+          "suffix": "",
+          "w1": "𘰕𘲆𘭞",
+          "w2": "𘰕𘲆𘮒",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰕𘰮",
+          "suffix": "",
+          "w1": "𘰕𘰮𘭞",
+          "w2": "𘰕𘰮𘮒",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭱",
+      "g2": "𘰺",
+      "n_frames": 3,
+      "n_strong_frames": 3,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱯𘱸",
+          "w1": "𘭱𘱯𘱸",
+          "w2": "𘰺𘱯𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱯𘱄𘱯𘬜",
+          "w1": "𘭱𘱯𘱄𘱯𘬜",
+          "w2": "𘰺𘱯𘱄𘱯𘬜",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 4
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱯𘬜",
+          "w1": "𘭱𘱯𘬜",
+          "w2": "𘰺𘱯𘬜",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘯨",
+      "g2": "𘲳",
+      "n_frames": 3,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮊",
+          "suffix": "",
+          "w1": "𘮊𘯨",
+          "w2": "𘮊𘲳",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭌𘰹",
+          "suffix": "",
+          "w1": "𘭌𘰹𘯨",
+          "w2": "𘭌𘰹𘲳",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘯥𘲆",
+          "suffix": "",
+          "w1": "𘯥𘲆𘯨",
+          "w2": "𘯥𘲆𘲳",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰕",
+      "g2": "𘰭",
+      "n_frames": 3,
+      "n_strong_frames": 2,
+      "frac_final": 0.3333333333333333,
+      "frac_init": 0.6666666666666666,
+      "examples": [
+        {
+          "prefix": "𘱕",
+          "suffix": "",
+          "w1": "𘱕𘰕",
+          "w2": "𘱕𘰭",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮇𘯣",
+          "w1": "𘰕𘮇𘯣",
+          "w2": "𘰭𘮇𘯣",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰼𘭞",
+          "w1": "𘰕𘰼𘭞",
+          "w2": "𘰭𘰼𘭞",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱤",
+      "g2": "𘲜",
+      "n_frames": 3,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.6666666666666666,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰣",
+          "w1": "𘱤𘰣",
+          "w2": "𘲜𘰣",
+          "f1": 10,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰣𘰍𘱤",
+          "w1": "𘱤𘰣𘰍𘱤",
+          "w2": "𘲜𘰣𘰍𘱤",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘰭",
+          "suffix": "𘯘",
+          "w1": "𘰭𘱤𘯘",
+          "w2": "𘰭𘲜𘯘",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘲳",
+      "g2": "𘲴",
+      "n_frames": 3,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲚",
+          "suffix": "",
+          "w1": "𘲚𘲳",
+          "w2": "𘲚𘲴",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰷𘱶",
+          "suffix": "",
+          "w1": "𘰷𘱶𘲳",
+          "w2": "𘰷𘱶𘲴",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰺𘮒𘳔𘲚",
+          "suffix": "",
+          "w1": "𘰺𘮒𘳔𘲚𘲳",
+          "w2": "𘰺𘮒𘳔𘲚𘲴",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        }
+      ]
+    },
+    {
+      "g1": "𘭕",
+      "g2": "𘲽",
+      "n_frames": 3,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.3333333333333333,
+      "examples": [
+        {
+          "prefix": "𘲽",
+          "suffix": "𘲦",
+          "w1": "𘲽𘭕𘲦",
+          "w2": "𘲽𘲽𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱥",
+          "suffix": "𘲦",
+          "w1": "𘱥𘭕𘲦",
+          "w2": "𘱥𘲽𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭢",
+          "w1": "𘭕𘭢",
+          "w2": "𘲽𘭢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰴",
+      "g2": "𘲫",
+      "n_frames": 3,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮘",
+          "suffix": "",
+          "w1": "𘮘𘰴",
+          "w2": "𘮘𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰷𘭪",
+          "suffix": "",
+          "w1": "𘰷𘭪𘰴",
+          "w2": "𘰷𘭪𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱚𘲦",
+          "suffix": "",
+          "w1": "𘱚𘲦𘰴",
+          "w2": "𘱚𘲦𘲫",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘰷",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘬥𘮰",
+          "w2": "𘰷𘮰",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰂",
+          "w1": "𘬥𘰂",
+          "w2": "𘰷𘰂",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱤𘰍",
+          "w1": "𘬥𘱤𘰍",
+          "w2": "𘰷𘱤𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘰭",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘮧𘮰",
+          "w2": "𘰭𘮰",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲵𘰍",
+          "w1": "𘮧𘲵𘰍",
+          "w2": "𘰭𘲵𘰍",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭪",
+          "w1": "𘮧𘭪",
+          "w2": "𘰭𘭪",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘲽",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘮧𘮰",
+          "w2": "𘲽𘮰",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱹",
+          "w1": "𘮧𘱹",
+          "w2": "𘲽𘱹",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭪𘮯",
+          "w1": "𘮧𘭪𘮯",
+          "w2": "𘲽𘭪𘮯",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬜",
+      "g2": "𘰷",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱓",
+          "w1": "𘬜𘱓",
+          "w2": "𘰷𘱓",
+          "f1": 3,
+          "f2": 4,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮾",
+          "w1": "𘬜𘮾",
+          "w2": "𘰷𘮾",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲚𘰍",
+          "w1": "𘬜𘲚𘰍",
+          "w2": "𘰷𘲚𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮒",
+      "g2": "𘲳",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬞",
+          "suffix": "",
+          "w1": "𘬞𘮒",
+          "w2": "𘬞𘲳",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲆",
+          "suffix": "",
+          "w1": "𘲆𘮒",
+          "w2": "𘲆𘲳",
+          "f1": 6,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰷𘱶",
+          "suffix": "",
+          "w1": "𘰷𘱶𘮒",
+          "w2": "𘰷𘱶𘲳",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬜",
+      "g2": "𘬥",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰆",
+          "w1": "𘬜𘰆",
+          "w2": "𘬥𘰆",
+          "f1": 6,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘳍𘰄",
+          "w1": "𘬜𘳍𘰄",
+          "w2": "𘬥𘳍𘰄",
+          "f1": 1,
+          "f2": 5,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰹",
+          "w1": "𘬜𘰹",
+          "w2": "𘬥𘰹",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱚",
+      "g2": "𘲜",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘬚",
+          "w1": "𘱚𘬚",
+          "w2": "𘲜𘬚",
+          "f1": 2,
+          "f2": 8,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰣",
+          "w1": "𘱚𘰣",
+          "w2": "𘲜𘰣",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱆𘲫",
+          "w1": "𘱚𘱆𘲫",
+          "w2": "𘲜𘱆𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰷",
+      "g2": "𘰺",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰫",
+          "w1": "𘰷𘰫",
+          "w2": "𘰺𘰫",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰂",
+          "w1": "𘰷𘰂",
+          "w2": "𘰺𘰂",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱓𘭛",
+          "w1": "𘰷𘱓𘭛",
+          "w2": "𘰺𘱓𘭛",
+          "f1": 2,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰷",
+      "g2": "𘱄",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰫",
+          "w1": "𘰷𘰫",
+          "w2": "𘱄𘰫",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱹𘮄",
+          "w1": "𘰷𘱹𘮄",
+          "w2": "𘱄𘱹𘮄",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰂",
+          "w1": "𘰷𘰂",
+          "w2": "𘱄𘰂",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭞",
+      "g2": "𘭢",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲽𘱯",
+          "suffix": "",
+          "w1": "𘲽𘱯𘭞",
+          "w2": "𘲽𘱯𘭢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘯶",
+          "suffix": "",
+          "w1": "𘯶𘭞",
+          "w2": "𘯶𘭢",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭔",
+          "suffix": "",
+          "w1": "𘭔𘭞",
+          "w2": "𘭔𘭢",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰕",
+      "g2": "𘱦",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘰕",
+          "w2": "𘲩𘱦",
+          "f1": 2,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭗",
+          "suffix": "",
+          "w1": "𘭗𘰕",
+          "w2": "𘭗𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰺𘬛",
+          "suffix": "",
+          "w1": "𘰺𘬛𘰕",
+          "w2": "𘰺𘬛𘱦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘯺",
+      "g2": "𘰍",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭞",
+          "suffix": "",
+          "w1": "𘭞𘯺",
+          "w2": "𘭞𘰍",
+          "f1": 4,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘯺",
+          "w2": "𘮅𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲽𘱤𘬪",
+          "suffix": "",
+          "w1": "𘲽𘱤𘬪𘯺",
+          "w2": "𘲽𘱤𘬪𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘮡",
+      "g2": "𘲚",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.6666666666666666,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮡",
+          "suffix": "",
+          "w1": "𘮡𘮡",
+          "w2": "𘮡𘲚",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱊",
+          "suffix": "",
+          "w1": "𘱊𘮡",
+          "w2": "𘱊𘲚",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬜𘱓𘭪",
+          "suffix": "𘳕",
+          "w1": "𘬜𘱓𘭪𘮡𘳕",
+          "w2": "𘬜𘱓𘭪𘲚𘳕",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 4
+        }
+      ]
+    },
+    {
+      "g1": "𘭕",
+      "g2": "𘲚",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 0.6666666666666666,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰥",
+          "w1": "𘭕𘰥",
+          "w2": "𘲚𘰥",
+          "f1": 5,
+          "f2": 14,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲀",
+          "w1": "𘭕𘲀",
+          "w2": "𘲚𘲀",
+          "f1": 3,
+          "f2": 4,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬜",
+          "suffix": "𘲳",
+          "w1": "𘬜𘭕𘲳",
+          "w2": "𘬜𘲚𘲳",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘲦",
+      "g2": "𘲫",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘯆𘱦",
+          "suffix": "",
+          "w1": "𘯆𘱦𘲦",
+          "w2": "𘯆𘱦𘲫",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱀",
+          "suffix": "",
+          "w1": "𘱀𘲦",
+          "w2": "𘱀𘲫",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮘",
+          "suffix": "",
+          "w1": "𘮘𘲦",
+          "w2": "𘮘𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯺",
+      "g2": "𘲲",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.6666666666666666,
+      "frac_init": 0.3333333333333333,
+      "examples": [
+        {
+          "prefix": "𘲲𘭦",
+          "suffix": "",
+          "w1": "𘲲𘭦𘯺",
+          "w2": "𘲲𘭦𘲲",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯡",
+          "w1": "𘯺𘯡",
+          "w2": "𘲲𘯡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘯺",
+          "w2": "𘮅𘲲",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘮒",
+      "g2": "𘳕",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮉",
+          "suffix": "",
+          "w1": "𘮉𘮒",
+          "w2": "𘮉𘳕",
+          "f1": 7,
+          "f2": 5,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰷𘱶",
+          "suffix": "",
+          "w1": "𘰷𘱶𘮒",
+          "w2": "𘰷𘱶𘳕",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰬",
+          "suffix": "",
+          "w1": "𘰬𘮒",
+          "w2": "𘰬𘳕",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱥",
+      "g2": "𘲐",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲽",
+          "w1": "𘱥𘲽",
+          "w2": "𘲐𘲽",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰷𘲦",
+          "w1": "𘱥𘰷𘲦",
+          "w2": "𘲐𘰷𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰴",
+          "w1": "𘱥𘰴",
+          "w2": "𘲐𘰴",
+          "f1": 3,
+          "f2": 5,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲲",
+      "g2": "𘲽",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 0.3333333333333333,
+      "frac_init": 0.6666666666666666,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲽",
+          "w1": "𘲲𘲽",
+          "w2": "𘲽𘲽",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯡",
+          "w1": "𘲲𘯡",
+          "w2": "𘲽𘯡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰭𘲐𘲽𘱄",
+          "suffix": "",
+          "w1": "𘰭𘲐𘲽𘱄𘲲",
+          "w2": "𘰭𘲐𘲽𘱄𘲽",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        }
+      ]
+    },
+    {
+      "g1": "𘱤",
+      "g2": "𘲦",
+      "n_frames": 3,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱆",
+          "suffix": "",
+          "w1": "𘱆𘱤",
+          "w2": "𘱆𘲦",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰢",
+          "suffix": "",
+          "w1": "𘰢𘱤",
+          "w2": "𘰢𘲦",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲩𘲚𘲳",
+          "suffix": "",
+          "w1": "𘲩𘲚𘲳𘱤",
+          "w2": "𘲩𘲚𘲳𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘱄",
+      "n_frames": 3,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰆",
+          "w1": "𘬥𘰆",
+          "w2": "𘱄𘰆",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰂",
+          "w1": "𘬥𘰂",
+          "w2": "𘱄𘰂",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬛",
+          "w1": "𘬥𘬛",
+          "w2": "𘱄𘬛",
+          "f1": 1,
+          "f2": 6,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰺",
+      "g2": "𘱦",
+      "n_frames": 3,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘰺",
+          "w2": "𘲩𘱦",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯆",
+          "suffix": "",
+          "w1": "𘯆𘰺",
+          "w2": "𘯆𘱦",
+          "f1": 6,
+          "f2": 7,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬝",
+          "suffix": "",
+          "w1": "𘬝𘰺",
+          "w2": "𘬝𘱦",
+          "f1": 8,
+          "f2": 15,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰭",
+      "g2": "𘰺",
+      "n_frames": 3,
+      "n_strong_frames": 0,
+      "frac_final": 0.6666666666666666,
+      "frac_init": 0.3333333333333333,
+      "examples": [
+        {
+          "prefix": "𘯆",
+          "suffix": "",
+          "w1": "𘯆𘰭",
+          "w2": "𘯆𘰺",
+          "f1": 5,
+          "f2": 6,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱀",
+          "w1": "𘰭𘱀",
+          "w2": "𘰺𘱀",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬝",
+          "suffix": "",
+          "w1": "𘬝𘰭",
+          "w2": "𘬝𘰺",
+          "f1": 2,
+          "f2": 8,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯺",
+      "g2": "𘱤",
+      "n_frames": 3,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬿",
+          "suffix": "",
+          "w1": "𘬿𘯺",
+          "w2": "𘬿𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘯺",
+          "w2": "𘮅𘱤",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱄",
+          "suffix": "",
+          "w1": "𘱄𘯺",
+          "w2": "𘱄𘱤",
+          "f1": 2,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲦",
+      "g2": "𘲽",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱚𘮒",
+          "suffix": "",
+          "w1": "𘱚𘮒𘲦",
+          "w2": "𘱚𘮒𘲽",
+          "f1": 7,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘭃𘭽",
+          "suffix": "",
+          "w1": "𘭃𘭽𘲦",
+          "w2": "𘭃𘭽𘲽",
+          "f1": 1,
+          "f2": 9,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬕",
+      "g2": "𘲼",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲀𘭂𘲐",
+          "w1": "𘬕𘲀𘭂𘲐",
+          "w2": "𘲼𘲀𘭂𘲐",
+          "f1": 5,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲀𘭂𘲀",
+          "w1": "𘬕𘲀𘭂𘲀",
+          "w2": "𘲼𘲀𘭂𘲀",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘲀",
+      "g2": "𘲐",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬕𘲀𘭂",
+          "suffix": "",
+          "w1": "𘬕𘲀𘭂𘲀",
+          "w2": "𘬕𘲀𘭂𘲐",
+          "f1": 1,
+          "f2": 5,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘲼𘲀𘭂",
+          "suffix": "",
+          "w1": "𘲼𘲀𘭂𘲀",
+          "w2": "𘲼𘲀𘭂𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘲌",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲐",
+          "w1": "𘮧𘯺𘲐",
+          "w2": "𘲌𘯺𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲑",
+          "w1": "𘮧𘯺𘲑",
+          "w2": "𘲌𘯺𘲑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰷",
+      "g2": "𘲌",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲐",
+          "w1": "𘰷𘯺𘲐",
+          "w2": "𘲌𘯺𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲑",
+          "w1": "𘰷𘯺𘲑",
+          "w2": "𘲌𘯺𘲑",
+          "f1": 4,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭪",
+      "g2": "𘲵",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰭",
+          "suffix": "𘰍",
+          "w1": "𘰭𘭪𘰍",
+          "w2": "𘰭𘲵𘰍",
+          "f1": 2,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰭",
+          "suffix": "𘲦",
+          "w1": "𘰭𘭪𘲦",
+          "w2": "𘰭𘲵𘲦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭞",
+      "g2": "𘮶",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱄𘮽𘰕",
+          "w1": "𘭞𘱄𘮽𘰕",
+          "w2": "𘮶𘱄𘮽𘰕",
+          "f1": 4,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱄𘮠",
+          "w1": "𘭞𘱄𘮠",
+          "w2": "𘮶𘱄𘮠",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘯺",
+      "g2": "𘲐",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.5,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮧",
+          "suffix": "𘭩𘲦",
+          "w1": "𘮧𘯺𘭩𘲦",
+          "w2": "𘮧𘲐𘭩𘲦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘬦𘬷𘱄𘭂",
+          "suffix": "",
+          "w1": "𘬦𘬷𘱄𘭂𘯺",
+          "w2": "𘬦𘬷𘱄𘭂𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        }
+      ]
+    },
+    {
+      "g1": "𘮅",
+      "g2": "𘮵",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲑",
+          "w1": "𘮅𘯺𘲑",
+          "w2": "𘮵𘯺𘲑",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯺𘮢",
+          "w1": "𘮅𘯺𘮢",
+          "w2": "𘮵𘯺𘮢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘲼",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲑",
+          "w1": "𘮧𘯺𘲑",
+          "w2": "𘲼𘯺𘲑",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯶𘯎",
+          "w1": "𘮧𘯶𘯎",
+          "w2": "𘲼𘯶𘯎",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱄",
+      "g2": "𘱪",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱥𘰷𘱯",
+          "suffix": "",
+          "w1": "𘱥𘰷𘱯𘱄",
+          "w2": "𘱥𘰷𘱯𘱪",
+          "f1": 3,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘱥𘰷𘭽",
+          "suffix": "",
+          "w1": "𘱥𘰷𘭽𘱄",
+          "w2": "𘱥𘰷𘭽𘱪",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘮇",
+      "g2": "𘮡",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲅𘯺",
+          "suffix": "",
+          "w1": "𘲅𘯺𘮇",
+          "w2": "𘲅𘯺𘮡",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰺𘳍",
+          "suffix": "",
+          "w1": "𘰺𘳍𘮇",
+          "w2": "𘰺𘳍𘮡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘯛",
+      "g2": "𘲢",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮽",
+          "suffix": "𘱤",
+          "w1": "𘮽𘯛𘱤",
+          "w2": "𘮽𘲢𘱤",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘮽",
+          "suffix": "𘮡",
+          "w1": "𘮽𘯛𘮡",
+          "w2": "𘮽𘲢𘮡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘯨",
+      "g2": "𘲦",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭖𘱚",
+          "suffix": "",
+          "w1": "𘭖𘱚𘯨",
+          "w2": "𘭖𘱚𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲽𘭕",
+          "suffix": "",
+          "w1": "𘲽𘭕𘯨",
+          "w2": "𘲽𘭕𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰮",
+      "g2": "𘲆",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕",
+          "suffix": "𘮒",
+          "w1": "𘰕𘰮𘮒",
+          "w2": "𘰕𘲆𘮒",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰕",
+          "suffix": "𘭞",
+          "w1": "𘰕𘰮𘭞",
+          "w2": "𘰕𘲆𘭞",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰼",
+      "g2": "𘲆",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕",
+          "suffix": "𘮒",
+          "w1": "𘰕𘰼𘮒",
+          "w2": "𘰕𘲆𘮒",
+          "f1": 5,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰕",
+          "suffix": "𘭞",
+          "w1": "𘰕𘰼𘭞",
+          "w2": "𘰕𘲆𘭞",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮒",
+      "g2": "𘰥",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕𘰼",
+          "suffix": "",
+          "w1": "𘰕𘰼𘮒",
+          "w2": "𘰕𘰼𘰥",
+          "f1": 5,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰭𘲣",
+          "suffix": "",
+          "w1": "𘰭𘲣𘮒",
+          "w2": "𘰭𘲣𘰥",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘰎",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕𘰼",
+          "suffix": "",
+          "w1": "𘰕𘰼𘰍",
+          "w2": "𘰕𘰼𘰎",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰷𘳔",
+          "suffix": "",
+          "w1": "𘰷𘳔𘰍",
+          "w2": "𘰷𘳔𘰎",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘰥",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕𘰼",
+          "suffix": "",
+          "w1": "𘰕𘰼𘰍",
+          "w2": "𘰕𘰼𘰥",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘰷𘭴",
+          "suffix": "",
+          "w1": "𘰷𘭴𘰍",
+          "w2": "𘰷𘭴𘰥",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬿",
+      "g2": "𘳈",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱄𘭂𘲐",
+          "w1": "𘬿𘱄𘭂𘲐",
+          "w2": "𘳈𘱄𘭂𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯺𘮢",
+          "w1": "𘬿𘯺𘮢",
+          "w2": "𘳈𘯺𘮢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮅",
+      "g2": "𘮢",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮧𘯶𘲰𘭂",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘭂𘮅",
+          "w2": "𘮧𘯶𘲰𘭂𘮢",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘭂𘯺",
+          "suffix": "",
+          "w1": "𘭂𘯺𘮅",
+          "w2": "𘭂𘯺𘮢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮢",
+      "g2": "𘲐",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮧𘯶𘲰𘭂",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘭂𘮢",
+          "w2": "𘮧𘯶𘲰𘭂𘲐",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘬐𘱄𘭂",
+          "suffix": "",
+          "w1": "𘬐𘱄𘭂𘮢",
+          "w2": "𘬐𘱄𘭂𘲐",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘭲",
+      "g2": "𘰼",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱵",
+          "suffix": "𘯶𘯎",
+          "w1": "𘱵𘭲𘯶𘯎",
+          "w2": "𘱵𘰼𘯶𘯎",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘰷",
+          "suffix": "𘲀𘲫",
+          "w1": "𘰷𘭲𘲀𘲫",
+          "w2": "𘰷𘰼𘲀𘲫",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘱀",
+      "g2": "𘱯",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰺",
+          "suffix": "𘱄𘱯𘬜",
+          "w1": "𘰺𘱀𘱄𘱯𘬜",
+          "w2": "𘰺𘱯𘱄𘱯𘬜",
+          "f1": 9,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘰺",
+          "suffix": "𘬜",
+          "w1": "𘰺𘱀𘬜",
+          "w2": "𘰺𘱯𘬜",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭔",
+      "g2": "𘰺",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱯𘱦",
+          "w1": "𘭔𘱯𘱦",
+          "w2": "𘰺𘱯𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱄𘱯𘱸",
+          "w1": "𘭔𘱄𘱯𘱸",
+          "w2": "𘰺𘱄𘱯𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘮄",
+      "g2": "𘲚",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱄𘬛",
+          "suffix": "",
+          "w1": "𘱄𘬛𘮄",
+          "w2": "𘱄𘬛𘲚",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱄𘱹",
+          "suffix": "",
+          "w1": "𘱄𘱹𘮄",
+          "w2": "𘱄𘱹𘲚",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬛",
+      "g2": "𘱹",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱄",
+          "suffix": "𘮄",
+          "w1": "𘱄𘬛𘮄",
+          "w2": "𘱄𘱹𘮄",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱄",
+          "suffix": "𘲚",
+          "w1": "𘱄𘬛𘲚",
+          "w2": "𘱄𘱹𘲚",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘯥",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲆𘯨",
+          "w1": "𘬥𘲆𘯨",
+          "w2": "𘯥𘲆𘯨",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲀𘱤",
+          "w1": "𘬥𘲀𘱤",
+          "w2": "𘯥𘲀𘱤",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱚",
+      "g2": "𘱯",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬥𘭋𘱄",
+          "suffix": "𘱦",
+          "w1": "𘬥𘭋𘱄𘱚𘱦",
+          "w2": "𘬥𘭋𘱄𘱯𘱦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘲆𘲀",
+          "suffix": "𘱦",
+          "w1": "𘲆𘲀𘱚𘱦",
+          "w2": "𘲆𘲀𘱯𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘮈",
+      "g2": "𘱦",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰭𘲐𘰣",
+          "suffix": "",
+          "w1": "𘰭𘲐𘰣𘮈",
+          "w2": "𘰭𘲐𘰣𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘲆𘲀𘱯",
+          "suffix": "",
+          "w1": "𘲆𘲀𘱯𘮈",
+          "w2": "𘲆𘲀𘱯𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘭸",
+      "g2": "𘱯",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱥𘱆𘰣",
+          "suffix": "𘬜",
+          "w1": "𘱥𘱆𘰣𘭸𘬜",
+          "w2": "𘱥𘱆𘰣𘱯𘬜",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 4
+        },
+        {
+          "prefix": "𘰺",
+          "suffix": "𘱸",
+          "w1": "𘰺𘭸𘱸",
+          "w2": "𘰺𘱯𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰗",
+      "g2": "𘲩",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲚𘲳𘲦",
+          "w1": "𘰗𘲚𘲳𘲦",
+          "w2": "𘲩𘲚𘲳𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲚𘲳",
+          "w1": "𘰗𘲚𘲳",
+          "w2": "𘲩𘲚𘲳",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬚",
+      "g2": "𘰣",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲜",
+          "suffix": "𘱤",
+          "w1": "𘲜𘬚𘱤",
+          "w2": "𘲜𘰣𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲜",
+          "suffix": "𘰍𘱤",
+          "w1": "𘲜𘬚𘰍𘱤",
+          "w2": "𘲜𘰣𘰍𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘬗",
+      "g2": "𘮅",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲚𘲳",
+          "w1": "𘬗𘲚𘲳",
+          "w2": "𘮅𘲚𘲳",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘮧",
+          "suffix": "𘱤",
+          "w1": "𘮧𘬗𘱤",
+          "w2": "𘮧𘮅𘱤",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰗",
+      "g2": "𘲀",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰺",
+          "suffix": "𘲆𘭢",
+          "w1": "𘰺𘰗𘲆𘭢",
+          "w2": "𘰺𘲀𘲆𘭢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘬥",
+          "suffix": "𘱚𘰷",
+          "w1": "𘬥𘰗𘱚𘰷",
+          "w2": "𘬥𘲀𘱚𘰷",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘭕",
+      "g2": "𘮅",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮧",
+          "suffix": "𘱤",
+          "w1": "𘮧𘭕𘱤",
+          "w2": "𘮧𘮅𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬥",
+          "suffix": "𘰷",
+          "w1": "𘬥𘭕𘰷",
+          "w2": "𘬥𘮅𘰷",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘮽",
+      "n_frames": 2,
+      "n_strong_frames": 2,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲓𘱦",
+          "w1": "𘮧𘲓𘱦",
+          "w2": "𘮽𘲓𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯶𘲰𘱤",
+          "w1": "𘮧𘯶𘲰𘱤",
+          "w2": "𘮽𘯶𘲰𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘰷",
+      "g2": "𘲦",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱚𘮒",
+          "suffix": "",
+          "w1": "𘱚𘮒𘰷",
+          "w2": "𘱚𘮒𘲦",
+          "f1": 1,
+          "f2": 7,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘱀",
+          "suffix": "",
+          "w1": "𘱀𘰷",
+          "w2": "𘱀𘲦",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘯥",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱫",
+          "w1": "𘮧𘱫",
+          "w2": "𘯥𘱫",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲆𘬷",
+          "w1": "𘮧𘲆𘬷",
+          "w2": "𘯥𘲆𘬷",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘲰",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱫",
+          "w1": "𘮧𘱫",
+          "w2": "𘲰𘱫",
+          "f1": 1,
+          "f2": 6,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲑",
+          "w1": "𘮧𘯺𘲑",
+          "w2": "𘲰𘯺𘲑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘯥",
+      "g2": "𘱚",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱫",
+          "w1": "𘯥𘱫",
+          "w2": "𘱚𘱫",
+          "f1": 3,
+          "f2": 10,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲆𘯨",
+          "w1": "𘯥𘲆𘯨",
+          "w2": "𘱚𘲆𘯨",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰷",
+      "g2": "𘲰",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱫",
+          "w1": "𘰷𘱫",
+          "w2": "𘲰𘱫",
+          "f1": 2,
+          "f2": 6,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯺𘲑",
+          "w1": "𘰷𘯺𘲑",
+          "w2": "𘲰𘯺𘲑",
+          "f1": 4,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘲘",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱛",
+          "w1": "𘬥𘱛",
+          "w2": "𘲘𘱛",
+          "f1": 6,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱤𘲦",
+          "w1": "𘬥𘱤𘲦",
+          "w2": "𘲘𘱤𘲦",
+          "f1": 4,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭕",
+      "g2": "𘱚",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱆",
+          "w1": "𘭕𘱆",
+          "w2": "𘱚𘱆",
+          "f1": 1,
+          "f2": 5,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲽",
+          "suffix": "𘲦",
+          "w1": "𘲽𘭕𘲦",
+          "w2": "𘲽𘱚𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭕",
+      "g2": "𘲆",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱆",
+          "w1": "𘭕𘱆",
+          "w2": "𘲆𘱆",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬥",
+          "suffix": "𘯨",
+          "w1": "𘬥𘭕𘯨",
+          "w2": "𘬥𘲆𘯨",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰺",
+      "g2": "𘲢",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘬜",
+          "w1": "𘰺𘬜",
+          "w2": "𘲢𘬜",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱄𘱯𘱸",
+          "w1": "𘰺𘱄𘱯𘱸",
+          "w2": "𘲢𘱄𘱯𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘮧",
+      "g2": "𘲜",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘬚",
+          "w1": "𘮧𘬚",
+          "w2": "𘲜𘬚",
+          "f1": 4,
+          "f2": 8,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬚𘱤",
+          "w1": "𘮧𘬚𘱤",
+          "w2": "𘲜𘬚𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬜",
+      "g2": "𘲫",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭃𘱚",
+          "suffix": "",
+          "w1": "𘭃𘱚𘬜",
+          "w2": "𘭃𘱚𘲫",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬿",
+          "suffix": "",
+          "w1": "𘬿𘬜",
+          "w2": "𘬿𘲫",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱸",
+      "g2": "𘲫",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭃𘱚",
+          "suffix": "",
+          "w1": "𘭃𘱚𘱸",
+          "w2": "𘭃𘱚𘲫",
+          "f1": 7,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘱸",
+          "w2": "𘲩𘲫",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬓",
+      "g2": "𘯃",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰫",
+          "w1": "𘬓𘰫",
+          "w2": "𘯃𘰫",
+          "f1": 6,
+          "f2": 4,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰫𘯨",
+          "w1": "𘬓𘰫𘯨",
+          "w2": "𘯃𘰫𘯨",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬐",
+      "g2": "𘯡",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭅𘭂",
+          "suffix": "",
+          "w1": "𘭅𘭂𘬐",
+          "w2": "𘭅𘭂𘯡",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲲",
+          "suffix": "",
+          "w1": "𘲲𘬐",
+          "w2": "𘲲𘯡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰥",
+      "g2": "𘳕",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬓𘰫",
+          "suffix": "",
+          "w1": "𘬓𘰫𘰥",
+          "w2": "𘬓𘰫𘳕",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘲚",
+          "suffix": "",
+          "w1": "𘲚𘰥",
+          "w2": "𘲚𘳕",
+          "f1": 14,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰕",
+      "g2": "𘲲",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘰕",
+          "w2": "𘲩𘲲",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯶𘲰",
+          "suffix": "",
+          "w1": "𘯶𘲰𘰕",
+          "w2": "𘯶𘲰𘲲",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬝",
+      "g2": "𘯆",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰺",
+          "w1": "𘬝𘰺",
+          "w2": "𘯆𘰺",
+          "f1": 8,
+          "f2": 6,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰴𘲦",
+          "w1": "𘬝𘰴𘲦",
+          "w2": "𘯆𘰴𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮅",
+      "g2": "𘲩",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲲",
+          "w1": "𘮅𘲲",
+          "w2": "𘲩𘲲",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲚𘲳",
+          "w1": "𘮅𘲚𘲳",
+          "w2": "𘲩𘲚𘲳",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰕",
+      "g2": "𘲚",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮡",
+          "suffix": "",
+          "w1": "𘮡𘰕",
+          "w2": "𘮡𘲚",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱄𘬛",
+          "suffix": "",
+          "w1": "𘱄𘬛𘰕",
+          "w2": "𘱄𘬛𘲚",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘱤",
+      "g2": "𘱥",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘬏",
+          "w1": "𘱤𘬏",
+          "w2": "𘱥𘬏",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰣𘰷𘱦",
+          "w1": "𘱤𘰣𘰷𘱦",
+          "w2": "𘱥𘰣𘰷𘱦",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘬐",
+      "g2": "𘱸",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱤",
+          "suffix": "",
+          "w1": "𘱤𘬐",
+          "w2": "𘱤𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮽𘲢",
+          "suffix": "",
+          "w1": "𘮽𘲢𘬐",
+          "w2": "𘮽𘲢𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬆",
+      "g2": "𘱤",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮧𘯶𘲰",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘬆",
+          "w2": "𘮧𘯶𘲰𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘬆",
+          "w2": "𘮅𘱤",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬆",
+      "g2": "𘲫",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮧𘯶𘲰",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘬆",
+          "w2": "𘮧𘯶𘲰𘲫",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘬆",
+          "w2": "𘮅𘲫",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲆",
+      "g2": "𘲚",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "𘮛𘭢",
+          "suffix": "𘲳",
+          "w1": "𘮛𘭢𘲆𘲳",
+          "w2": "𘮛𘭢𘲚𘲳",
+          "f1": 2,
+          "f2": 3,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲳",
+          "w1": "𘲆𘲳",
+          "w2": "𘲚𘲳",
+          "f1": 2,
+          "f2": 4,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲴",
+      "g2": "𘳕",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲚",
+          "suffix": "",
+          "w1": "𘲚𘲴",
+          "w2": "𘲚𘳕",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰷𘱶",
+          "suffix": "",
+          "w1": "𘰷𘱶𘲴",
+          "w2": "𘰷𘱶𘳕",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭞",
+      "g2": "𘰍",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕𘰼",
+          "suffix": "",
+          "w1": "𘰕𘰼𘭞",
+          "w2": "𘰕𘰼𘰍",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘭔",
+          "suffix": "",
+          "w1": "𘭔𘭞",
+          "w2": "𘭔𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭞",
+      "g2": "𘮅",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱄𘲲𘱦",
+          "w1": "𘭞𘱄𘲲𘱦",
+          "w2": "𘮅𘱄𘲲𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬆",
+          "w1": "𘭞𘬆",
+          "w2": "𘮅𘬆",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬜",
+      "g2": "𘱤",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬿",
+          "suffix": "",
+          "w1": "𘬿𘬜",
+          "w2": "𘬿𘱤",
+          "f1": 3,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮛𘭢𘱯",
+          "suffix": "",
+          "w1": "𘮛𘭢𘱯𘬜",
+          "w2": "𘮛𘭢𘱯𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 3
+        }
+      ]
+    },
+    {
+      "g1": "𘬷",
+      "g2": "𘳕",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬦",
+          "suffix": "",
+          "w1": "𘬦𘬷",
+          "w2": "𘬦𘳕",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯥𘲆",
+          "suffix": "",
+          "w1": "𘯥𘲆𘬷",
+          "w2": "𘯥𘲆𘳕",
+          "f1": 1,
+          "f2": 14,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘮽",
+      "g2": "𘰷",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.5,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "𘬾",
+          "suffix": "",
+          "w1": "𘬾𘮽",
+          "w2": "𘬾𘰷",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭪𘲫",
+          "w1": "𘮽𘭪𘲫",
+          "w2": "𘰷𘭪𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰕",
+      "g2": "𘲽",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.5,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲜",
+          "w1": "𘰕𘲜",
+          "w2": "𘲽𘲜",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮧𘯶𘲰𘮽",
+          "suffix": "",
+          "w1": "𘮧𘯶𘲰𘮽𘰕",
+          "w2": "𘮧𘯶𘲰𘮽𘲽",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 4
+        }
+      ]
+    },
+    {
+      "g1": "𘲱",
+      "g2": "𘲲",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮅𘭂𘲐",
+          "w1": "𘲱𘮅𘭂𘲐",
+          "w2": "𘲲𘮅𘭂𘲐",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 3
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯡",
+          "w1": "𘲱𘯡",
+          "w2": "𘲲𘯡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭕",
+      "g2": "𘯟",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "𘱥",
+          "suffix": "𘲳",
+          "w1": "𘱥𘭕𘲳",
+          "w2": "𘱥𘯟𘲳",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲀",
+          "w1": "𘭕𘲀",
+          "w2": "𘯟𘲀",
+          "f1": 3,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭞",
+      "g2": "𘮱",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬘",
+          "suffix": "",
+          "w1": "𘬘𘭞",
+          "w2": "𘬘𘮱",
+          "f1": 4,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰕𘲆",
+          "suffix": "",
+          "w1": "𘰕𘲆𘭞",
+          "w2": "𘰕𘲆𘮱",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭪",
+      "g2": "𘲚",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰭",
+          "suffix": "",
+          "w1": "𘰭𘭪",
+          "w2": "𘰭𘲚",
+          "f1": 2,
+          "f2": 9,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱄𘱹",
+          "suffix": "",
+          "w1": "𘱄𘱹𘭪",
+          "w2": "𘱄𘱹𘲚",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘰺",
+      "g2": "𘱰",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.5,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬝",
+          "suffix": "𘲦",
+          "w1": "𘬝𘰺𘲦",
+          "w2": "𘬝𘱰𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "𘬝",
+          "suffix": "",
+          "w1": "𘬝𘰺",
+          "w2": "𘬝𘱰",
+          "f1": 8,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭕",
+      "g2": "𘰷",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "𘱥",
+          "suffix": "𘲦",
+          "w1": "𘱥𘭕𘲦",
+          "w2": "𘱥𘰷𘲦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭢",
+          "w1": "𘭕𘭢",
+          "w2": "𘰷𘭢",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯟",
+      "g2": "𘲚",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲀",
+          "w1": "𘯟𘲀",
+          "w2": "𘲚𘲀",
+          "f1": 2,
+          "f2": 4,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰺",
+          "suffix": "𘭢",
+          "w1": "𘰺𘯟𘭢",
+          "w2": "𘰺𘲚𘭢",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘭂",
+      "g2": "𘯝",
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮅",
+          "w1": "𘭂𘮅",
+          "w2": "𘯝𘮅",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯺𘮢",
+          "w1": "𘭂𘯺𘮢",
+          "w2": "𘯝𘯺𘮢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 2
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘱥",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮰",
+          "w1": "𘬥𘮰",
+          "w2": "𘱥𘮰",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭕",
+          "w1": "𘬥𘭕",
+          "w2": "𘱥𘭕",
+          "f1": 5,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰷",
+      "g2": "𘱁",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱓",
+          "w1": "𘰷𘱓",
+          "w2": "𘱁𘱓",
+          "f1": 4,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱳",
+          "w1": "𘰷𘱳",
+          "w2": "𘱁𘱳",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯥",
+      "g2": "𘰊",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱫",
+          "w1": "𘯥𘱫",
+          "w2": "𘰊𘱫",
+          "f1": 3,
+          "f2": 6,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬷",
+          "w1": "𘯥𘬷",
+          "w2": "𘰊𘬷",
+          "f1": 11,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬷",
+      "g2": "𘱫",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰊",
+          "suffix": "",
+          "w1": "𘰊𘬷",
+          "w2": "𘰊𘱫",
+          "f1": 2,
+          "f2": 6,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯥",
+          "suffix": "",
+          "w1": "𘯥𘬷",
+          "w2": "𘯥𘱫",
+          "f1": 11,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰺",
+      "g2": "𘱚",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱛",
+          "w1": "𘰺𘱛",
+          "w2": "𘱚𘱛",
+          "f1": 2,
+          "f2": 4,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬜",
+          "w1": "𘰺𘬜",
+          "w2": "𘱚𘬜",
+          "f1": 2,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬜",
+      "g2": "𘱄",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.5,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰆",
+          "w1": "𘬜𘰆",
+          "w2": "𘱄𘰆",
+          "f1": 6,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲢",
+          "suffix": "",
+          "w1": "𘲢𘬜",
+          "w2": "𘲢𘱄",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬥",
+      "g2": "𘲉",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰆",
+          "w1": "𘬥𘰆",
+          "w2": "𘲉𘰆",
+          "f1": 2,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰂",
+          "w1": "𘬥𘰂",
+          "w2": "𘲉𘰂",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱄",
+      "g2": "𘲉",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰆",
+          "w1": "𘱄𘰆",
+          "w2": "𘲉𘰆",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰂",
+          "w1": "𘱄𘰂",
+          "w2": "𘲉𘰂",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲱",
+      "g2": "𘲽",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰆",
+          "w1": "𘲱𘰆",
+          "w2": "𘲽𘰆",
+          "f1": 1,
+          "f2": 6,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯡",
+          "w1": "𘲱𘯡",
+          "w2": "𘲽𘯡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬦",
+      "g2": "𘮄",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘱆",
+          "w1": "𘬦𘱆",
+          "w2": "𘮄𘱆",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘬷",
+          "w1": "𘬦𘬷",
+          "w2": "𘮄𘬷",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘮛",
+      "g2": "𘰺",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘬜",
+          "w1": "𘮛𘬜",
+          "w2": "𘰺𘬜",
+          "f1": 2,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱀",
+          "w1": "𘮛𘱀",
+          "w2": "𘰺𘱀",
+          "f1": 15,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰺",
+      "g2": "𘲐",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘬜",
+          "w1": "𘰺𘬜",
+          "w2": "𘲐𘬜",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘰴",
+          "w1": "𘰺𘰴",
+          "w2": "𘲐𘰴",
+          "f1": 2,
+          "f2": 5,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬘",
+      "g2": "𘯶",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘭞",
+          "w1": "𘬘𘭞",
+          "w2": "𘯶𘭞",
+          "f1": 4,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘲰",
+          "w1": "𘬘𘲰",
+          "w2": "𘯶𘲰",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭔",
+      "g2": "𘯶",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘭞",
+          "w1": "𘭔𘭞",
+          "w2": "𘯶𘭞",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭢",
+          "w1": "𘭔𘭢",
+          "w2": "𘯶𘭢",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱸",
+      "g2": "𘲦",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲝",
+          "suffix": "",
+          "w1": "𘲝𘱸",
+          "w2": "𘲝𘲦",
+          "f1": 1,
+          "f2": 8,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲳",
+          "suffix": "",
+          "w1": "𘲳𘱸",
+          "w2": "𘲳𘲦",
+          "f1": 1,
+          "f2": 15,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰭",
+      "g2": "𘲳",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮊",
+          "suffix": "",
+          "w1": "𘮊𘰭",
+          "w2": "𘮊𘲳",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲆",
+          "suffix": "",
+          "w1": "𘲆𘰭",
+          "w2": "𘲆𘲳",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱦",
+      "g2": "𘲳",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮊",
+          "suffix": "",
+          "w1": "𘮊𘱦",
+          "w2": "𘮊𘲳",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲆",
+          "suffix": "",
+          "w1": "𘲆𘱦",
+          "w2": "𘲆𘲳",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰕",
+      "g2": "𘱸",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘰕",
+          "w2": "𘲩𘱸",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱕",
+          "suffix": "",
+          "w1": "𘱕𘰕",
+          "w2": "𘱕𘱸",
+          "f1": 1,
+          "f2": 8,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱤",
+      "g2": "𘲲",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘱤",
+          "w2": "𘲩𘲲",
+          "f1": 6,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘱤",
+          "w2": "𘮅𘲲",
+          "f1": 2,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘱸",
+      "g2": "𘲲",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲩",
+          "suffix": "",
+          "w1": "𘲩𘱸",
+          "w2": "𘲩𘲲",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮶",
+          "suffix": "",
+          "w1": "𘮶𘱸",
+          "w2": "𘮶𘲲",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲑",
+      "g2": "𘲽",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.5,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲲",
+          "w1": "𘲑𘲲",
+          "w2": "𘲽𘲲",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲲",
+          "suffix": "",
+          "w1": "𘲲𘲑",
+          "w2": "𘲲𘲽",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲩",
+      "g2": "𘲽",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘲲",
+          "w1": "𘲩𘲲",
+          "w2": "𘲽𘲲",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭢",
+          "w1": "𘲩𘭢",
+          "w2": "𘲽𘭢",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬆",
+      "g2": "𘯺",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭞",
+          "suffix": "",
+          "w1": "𘭞𘬆",
+          "w2": "𘭞𘯺",
+          "f1": 3,
+          "f2": 4,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘬆",
+          "w2": "𘮅𘯺",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬆",
+      "g2": "𘰍",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭞",
+          "suffix": "",
+          "w1": "𘭞𘬆",
+          "w2": "𘭞𘰍",
+          "f1": 3,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘬆",
+          "w2": "𘮅𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯺",
+      "g2": "𘲽",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.5,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "𘭞",
+          "suffix": "",
+          "w1": "𘭞𘯺",
+          "w2": "𘭞𘲽",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯡",
+          "w1": "𘯺𘯡",
+          "w2": "𘲽𘯡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬷",
+      "g2": "𘱆",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮄",
+          "suffix": "",
+          "w1": "𘮄𘬷",
+          "w2": "𘮄𘱆",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬦",
+          "suffix": "",
+          "w1": "𘬦𘬷",
+          "w2": "𘬦𘱆",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰭",
+      "g2": "𘱸",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘱕",
+          "suffix": "",
+          "w1": "𘱕𘰭",
+          "w2": "𘱕𘱸",
+          "f1": 1,
+          "f2": 8,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲧",
+          "suffix": "",
+          "w1": "𘲧𘰭",
+          "w2": "𘲧𘱸",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘰭",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲧",
+          "suffix": "",
+          "w1": "𘲧𘰍",
+          "w2": "𘲧𘰭",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘬝",
+          "suffix": "",
+          "w1": "𘬝𘰍",
+          "w2": "𘬝𘰭",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲦",
+      "g2": "𘲲",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮦",
+          "suffix": "",
+          "w1": "𘮦𘲦",
+          "w2": "𘮦𘲲",
+          "f1": 2,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮘",
+          "suffix": "",
+          "w1": "𘮘𘲦",
+          "w2": "𘮘𘲲",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯺",
+      "g2": "𘲫",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬿",
+          "suffix": "",
+          "w1": "𘬿𘯺",
+          "w2": "𘬿𘲫",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘮅",
+          "suffix": "",
+          "w1": "𘮅𘯺",
+          "w2": "𘮅𘲫",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭺",
+      "g2": "𘱮",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭃",
+          "suffix": "",
+          "w1": "𘭃𘭺",
+          "w2": "𘭃𘱮",
+          "f1": 6,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲫",
+          "suffix": "",
+          "w1": "𘲫𘭺",
+          "w2": "𘲫𘱮",
+          "f1": 1,
+          "f2": 5,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘮒",
+      "g2": "𘱆",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲆",
+          "suffix": "",
+          "w1": "𘲆𘮒",
+          "w2": "𘲆𘱆",
+          "f1": 6,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰒",
+          "suffix": "",
+          "w1": "𘰒𘮒",
+          "w2": "𘰒𘱆",
+          "f1": 1,
+          "f2": 6,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭺",
+      "g2": "𘰍",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮒",
+          "suffix": "",
+          "w1": "𘮒𘭺",
+          "w2": "𘮒𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭔",
+          "suffix": "",
+          "w1": "𘭔𘭺",
+          "w2": "𘭔𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭺",
+      "g2": "𘱤",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘮒",
+          "suffix": "",
+          "w1": "𘮒𘭺",
+          "w2": "𘮒𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲫",
+          "suffix": "",
+          "w1": "𘲫𘭺",
+          "w2": "𘲫𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬐",
+      "g2": "𘲑",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲲",
+          "suffix": "",
+          "w1": "𘲲𘬐",
+          "w2": "𘲲𘲑",
+          "f1": 1,
+          "f2": 4,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘰞",
+          "suffix": "",
+          "w1": "𘰞𘬐",
+          "w2": "𘰞𘲑",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘮡",
+      "g2": "𘲽",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.5,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "𘲲",
+          "suffix": "",
+          "w1": "𘲲𘮡",
+          "w2": "𘲲𘲽",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘱊",
+          "w1": "𘮡𘱊",
+          "w2": "𘲽𘱊",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭞",
+      "g2": "𘲰",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬘",
+          "suffix": "",
+          "w1": "𘬘𘭞",
+          "w2": "𘬘𘲰",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘯶",
+          "suffix": "",
+          "w1": "𘯶𘭞",
+          "w2": "𘯶𘲰",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰺",
+      "g2": "𘲜",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮄",
+          "w1": "𘰺𘮄",
+          "w2": "𘲜𘮄",
+          "f1": 1,
+          "f2": 3,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯜",
+          "w1": "𘰺𘯜",
+          "w2": "𘲜𘯜",
+          "f1": 2,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘲜",
+      "g2": "𘲽",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘮄",
+          "w1": "𘲜𘮄",
+          "w2": "𘲽𘮄",
+          "f1": 3,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯜",
+          "w1": "𘲜𘯜",
+          "w2": "𘲽𘯜",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰆",
+      "g2": "𘱤",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰝",
+          "suffix": "",
+          "w1": "𘰝𘰆",
+          "w2": "𘰝𘱤",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱄",
+          "suffix": "",
+          "w1": "𘱄𘰆",
+          "w2": "𘱄𘱤",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯹",
+      "g2": "𘰺",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘰹",
+          "w1": "𘯹𘰹",
+          "w2": "𘰺𘰹",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘯜",
+          "w1": "𘯹𘯜",
+          "w2": "𘰺𘯜",
+          "f1": 3,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰂",
+      "g2": "𘰆",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘲉",
+          "suffix": "",
+          "w1": "𘲉𘰂",
+          "w2": "𘲉𘰆",
+          "f1": 1,
+          "f2": 3,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘱄",
+          "suffix": "",
+          "w1": "𘱄𘰂",
+          "w2": "𘱄𘰆",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭺",
+      "g2": "𘱦",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘰕",
+          "suffix": "",
+          "w1": "𘰕𘭺",
+          "w2": "𘰕𘱦",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘲫",
+          "suffix": "",
+          "w1": "𘲫𘭺",
+          "w2": "𘲫𘱦",
+          "f1": 1,
+          "f2": 2,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯶",
+      "g2": "𘰷",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘭸",
+          "w1": "𘯶𘭸",
+          "w2": "𘰷𘭸",
+          "f1": 16,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘭢",
+          "w1": "𘯶𘭢",
+          "w2": "𘰷𘭢",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘯺",
+      "g2": "𘲱",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.0,
+      "frac_init": 1.0,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘯡",
+          "w1": "𘯺𘯡",
+          "w2": "𘲱𘯡",
+          "f1": 1,
+          "f2": 1,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "",
+          "suffix": "𘮅",
+          "w1": "𘯺𘮅",
+          "w2": "𘲱𘮅",
+          "f1": 4,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘬪",
+      "g2": "𘰷",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 0.5,
+      "frac_init": 0.5,
+      "examples": [
+        {
+          "prefix": "",
+          "suffix": "𘭢",
+          "w1": "𘬪𘭢",
+          "w2": "𘰷𘭢",
+          "f1": 1,
+          "f2": 2,
+          "is_init": true,
+          "is_final": false,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭎",
+          "suffix": "",
+          "w1": "𘭎𘬪",
+          "w2": "𘭎𘰷",
+          "f1": 4,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘭢",
+      "g2": "𘰍",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘬪",
+          "suffix": "",
+          "w1": "𘬪𘭢",
+          "w2": "𘬪𘰍",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭔",
+          "suffix": "",
+          "w1": "𘭔𘭢",
+          "w2": "𘭔𘰍",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘰷",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭧",
+          "suffix": "",
+          "w1": "𘭧𘰍",
+          "w2": "𘭧𘰷",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭎",
+          "suffix": "",
+          "w1": "𘭎𘰍",
+          "w2": "𘭎𘰷",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    },
+    {
+      "g1": "𘰍",
+      "g2": "𘰕",
+      "n_frames": 2,
+      "n_strong_frames": 0,
+      "frac_final": 1.0,
+      "frac_init": 0.0,
+      "examples": [
+        {
+          "prefix": "𘭢",
+          "suffix": "",
+          "w1": "𘭢𘰍",
+          "w2": "𘭢𘰕",
+          "f1": 2,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        },
+        {
+          "prefix": "𘭎",
+          "suffix": "",
+          "w1": "𘭎𘰍",
+          "w2": "𘭎𘰕",
+          "f1": 1,
+          "f2": 1,
+          "is_init": false,
+          "is_final": true,
+          "frame_len": 1
+        }
+      ]
+    }
+  ],
+  "unread_to_known": [
+    {
+      "unread_char": "𘱰",
+      "unread_cp": "18C70",
+      "unread_kane": "350",
+      "unread_pred_class": "LIKELY_PHONOGRAM",
+      "known_char": "𘰺",
+      "known_cp": "18C3A",
+      "known_kane": "247",
+      "known_cat": "phonogram",
+      "known_reading": "t",
+      "known_gloss": null,
+      "n_frames": 2,
+      "n_strong_frames": 1,
+      "examples": [
+        [
+          "𘬝𘰺𘲦",
+          "𘬝𘱰𘲦"
+        ],
+        [
+          "𘬝𘰺",
+          "𘬝𘱰"
+        ]
+      ]
+    }
+  ]
+}

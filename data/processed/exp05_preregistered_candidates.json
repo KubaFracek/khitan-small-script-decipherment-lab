@@ -1,0 +1,2058 @@
+{
+  "seed": 20261213,
+  "train_split": "explore_train_only",
+  "phonogram_proposals": [
+    {
+      "char": "𘳑",
+      "cp": "18CD1",
+      "kane_no": "277",
+      "exp_freq": 7,
+      "p_logogram": 0.0893,
+      "tier": "TIER_B_FEATURE_CONSTRAINED",
+      "pred_harmony_3way": "back_a",
+      "harmony_conf": 0.7874,
+      "n_harmonic_cooc": 7,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.6542,
+      "top3_readings": [
+        {
+          "reading": "ra",
+          "score": 5.504,
+          "harmony": "back_a",
+          "shape": "CV",
+          "mong_seqgain": 1.0337,
+          "basq_seqgain": 0.2449,
+          "finn_seqgain": 0.2881,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "da",
+          "score": 5.038,
+          "harmony": "back_a",
+          "shape": "CV",
+          "mong_seqgain": 1.0176,
+          "basq_seqgain": 0.2202,
+          "finn_seqgain": 0.194,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "ang",
+          "score": 4.938,
+          "harmony": "back_a",
+          "shape": "VC",
+          "mong_seqgain": 0.9007,
+          "basq_seqgain": 0.802,
+          "finn_seqgain": -0.6979,
+          "n_mong_hits": 2
+        }
+      ],
+      "n_anchored_frames": 2,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.593,
+          "U+18C04",
+          "ae"
+        ],
+        [
+          0.458,
+          "U+18C51",
+          "em"
+        ],
+        [
+          0.451,
+          "U+18B5B",
+          "en"
+        ],
+        [
+          0.435,
+          "U+18BFE",
+          "si"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘱛𘳑",
+          "freq": 4,
+          "frame": "ia[ra]",
+          "transcribed": "iara",
+          "mong_score": 1.769,
+          "cognate_gloss": "EXACT WrMong: yar_a (ulcer)"
+        },
+        {
+          "block": "𘱛𘳑𘰕",
+          "freq": 3,
+          "frame": "ia[ra]n",
+          "transcribed": "iaran",
+          "mong_score": 1.665,
+          "cognate_gloss": "1-ED WrMong: yar_a (ulcer)"
+        }
+      ]
+    },
+    {
+      "char": "𘭇",
+      "cp": "18B47",
+      "kane_no": "055",
+      "exp_freq": 5,
+      "p_logogram": 0.2779,
+      "tier": "TIER_A_EXACT_CROSS_READING",
+      "pred_harmony_3way": "front_e",
+      "harmony_conf": 0.4698,
+      "n_harmonic_cooc": 9,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.33,
+      "top3_readings": [
+        {
+          "reading": "ho",
+          "score": 4.194,
+          "harmony": "back_ou",
+          "shape": "CV",
+          "mong_seqgain": 0.6336,
+          "basq_seqgain": 0.164,
+          "finn_seqgain": 0.1337,
+          "n_mong_hits": 4
+        },
+        {
+          "reading": "xi",
+          "score": 3.768,
+          "harmony": "neutral_i",
+          "shape": "CV",
+          "mong_seqgain": 0.1814,
+          "basq_seqgain": -0.0701,
+          "finn_seqgain": 0.0591,
+          "n_mong_hits": 3
+        },
+        {
+          "reading": "deu",
+          "score": 3.65,
+          "harmony": "front_e",
+          "shape": "CV",
+          "mong_seqgain": 0.394,
+          "basq_seqgain": 0.0235,
+          "finn_seqgain": -0.3211,
+          "n_mong_hits": 3
+        }
+      ],
+      "n_anchored_frames": 5,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.702,
+          "U+18BB6",
+          "ho"
+        ],
+        [
+          0.681,
+          "U+18C7F",
+          "qid"
+        ],
+        [
+          0.668,
+          "U+18B54",
+          "tu"
+        ],
+        [
+          0.631,
+          "U+18C75",
+          "ordu"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘭕𘭞𘭇𘱄𘲲𘮡",
+          "freq": 1,
+          "frame": "euho[ho]lhuiu",
+          "transcribed": "euhoholhuiu",
+          "mong_score": 0.0,
+          "cognate_gloss": ""
+        },
+        {
+          "block": "𘭇𘱤",
+          "freq": 1,
+          "frame": "[ho]i",
+          "transcribed": "hoi",
+          "mong_score": 1.741,
+          "cognate_gloss": "EXACT MidMong(SH): hoi (SH freq=4)"
+        },
+        {
+          "block": "𘭇𘱸",
+          "freq": 1,
+          "frame": "[ho]en",
+          "transcribed": "hoen",
+          "mong_score": 1.055,
+          "cognate_gloss": "1-ED Dagur: hen (who)"
+        },
+        {
+          "block": "𘭇𘮈",
+          "freq": 1,
+          "frame": "[ho]en",
+          "transcribed": "hoen",
+          "mong_score": 1.055,
+          "cognate_gloss": "1-ED Dagur: hen (who)"
+        },
+        {
+          "block": "𘭇𘱄𘭂𘯺𘲑",
+          "freq": 1,
+          "frame": "[ho]lhaaar",
+          "transcribed": "holhaaar",
+          "mong_score": 1.006,
+          "cognate_gloss": "1-ED Khamn: xola (weak)"
+        }
+      ]
+    },
+    {
+      "char": "𘭐",
+      "cp": "18B50",
+      "kane_no": "063",
+      "exp_freq": 5,
+      "p_logogram": 0.2394,
+      "tier": "TIER_B_FEATURE_CONSTRAINED",
+      "pred_harmony_3way": "back_a",
+      "harmony_conf": 0.5001,
+      "n_harmonic_cooc": 4,
+      "pred_syllable_shape": "V",
+      "p_vowel_initial_V_VC": 0.5866,
+      "top3_readings": [
+        {
+          "reading": "bai",
+          "score": 3.96,
+          "harmony": "back_a",
+          "shape": "CV",
+          "mong_seqgain": 0.7265,
+          "basq_seqgain": 0.6959,
+          "finn_seqgain": -0.0803,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "ang",
+          "score": 3.85,
+          "harmony": "back_a",
+          "shape": "VC",
+          "mong_seqgain": 0.2514,
+          "basq_seqgain": 0.3741,
+          "finn_seqgain": -0.6979,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "iang",
+          "score": 3.713,
+          "harmony": "back_a",
+          "shape": "VC",
+          "mong_seqgain": 0.194,
+          "basq_seqgain": 0.2245,
+          "finn_seqgain": 0.2365,
+          "n_mong_hits": 2
+        }
+      ],
+      "n_anchored_frames": 2,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.838,
+          "U+18B5A",
+          "deu"
+        ],
+        [
+          0.801,
+          "U+18C88",
+          "tai"
+        ],
+        [
+          0.801,
+          "U+18B5D",
+          "hong"
+        ],
+        [
+          0.801,
+          "U+18BFD",
+          "mu"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘮧𘭐",
+          "freq": 1,
+          "frame": "p[bai]",
+          "transcribed": "pbai",
+          "mong_score": 1.873,
+          "cognate_gloss": "EXACT WrMong: bayi- (exist (Vi);  be)"
+        },
+        {
+          "block": "𘭐𘰱",
+          "freq": 1,
+          "frame": "[bai]cen",
+          "transcribed": "baicen",
+          "mong_score": 1.049,
+          "cognate_gloss": "1-ED WrMong: bayi- (exist (Vi);  be)"
+        }
+      ]
+    },
+    {
+      "char": "𘮷",
+      "cp": "18BB7",
+      "kane_no": "310",
+      "exp_freq": 5,
+      "p_logogram": 0.1048,
+      "tier": "TIER_B_FEATURE_CONSTRAINED",
+      "pred_harmony_3way": "back_a",
+      "harmony_conf": 0.5757,
+      "n_harmonic_cooc": 11,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.5292,
+      "top3_readings": [
+        {
+          "reading": "as",
+          "score": 4.288,
+          "harmony": "back_a",
+          "shape": "VC",
+          "mong_seqgain": -0.5648,
+          "basq_seqgain": -0.6082,
+          "finn_seqgain": -0.5409,
+          "n_mong_hits": 1
+        },
+        {
+          "reading": "al",
+          "score": 4.169,
+          "harmony": "back_a",
+          "shape": "VC",
+          "mong_seqgain": -0.8743,
+          "basq_seqgain": -0.5172,
+          "finn_seqgain": -0.4088,
+          "n_mong_hits": 0
+        },
+        {
+          "reading": "da",
+          "score": 3.794,
+          "harmony": "back_a",
+          "shape": "CV",
+          "mong_seqgain": -0.703,
+          "basq_seqgain": -0.6288,
+          "finn_seqgain": -0.6823,
+          "n_mong_hits": 0
+        }
+      ],
+      "n_anchored_frames": 3,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.351,
+          "U+18C23",
+          "ri"
+        ],
+        [
+          0.33,
+          "U+18CC4",
+          "da"
+        ],
+        [
+          0.291,
+          "U+18C80",
+          "ul"
+        ],
+        [
+          0.279,
+          "U+18C44",
+          "l"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘱥𘬱𘮷𘱚𘲦",
+          "freq": 1,
+          "frame": "xzai[as]gen",
+          "transcribed": "xzaiasgen",
+          "mong_score": 0.0,
+          "cognate_gloss": ""
+        },
+        {
+          "block": "𘰺𘰂𘮷𘭂𘮢",
+          "freq": 1,
+          "frame": "tbu[as]haan",
+          "transcribed": "tbuashaan",
+          "mong_score": 0.808,
+          "cognate_gloss": "1-ED Mongolic/SH match"
+        },
+        {
+          "block": "𘱥𘬱𘮷𘱯𘭢",
+          "freq": 1,
+          "frame": "xzai[as]geii",
+          "transcribed": "xzaiasgeii",
+          "mong_score": 0.0,
+          "cognate_gloss": ""
+        }
+      ]
+    },
+    {
+      "char": "𘮺",
+      "cp": "18BBA",
+      "kane_no": null,
+      "exp_freq": 5,
+      "p_logogram": 0.0386,
+      "tier": "TIER_C_INSUFFICIENT_EVIDENCE",
+      "pred_harmony_3way": "back_a",
+      "harmony_conf": 0.4727,
+      "n_harmonic_cooc": 5,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.7345,
+      "top3_readings": [
+        {
+          "reading": "da",
+          "score": 3.854,
+          "harmony": "back_a",
+          "shape": "CV",
+          "mong_seqgain": 0.2063,
+          "basq_seqgain": 0.3051,
+          "finn_seqgain": 0.5923,
+          "n_mong_hits": 3
+        },
+        {
+          "reading": "mu",
+          "score": 3.828,
+          "harmony": "back_ou",
+          "shape": "CV",
+          "mong_seqgain": 0.3604,
+          "basq_seqgain": 0.0585,
+          "finn_seqgain": 0.0728,
+          "n_mong_hits": 3
+        },
+        {
+          "reading": "al",
+          "score": 3.582,
+          "harmony": "back_a",
+          "shape": "VC",
+          "mong_seqgain": 0.5005,
+          "basq_seqgain": 0.4522,
+          "finn_seqgain": 0.2517,
+          "n_mong_hits": 4
+        }
+      ],
+      "n_anchored_frames": 4,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.64,
+          "U+18B46",
+          "mu"
+        ],
+        [
+          0.606,
+          "U+18BDB",
+          "qo"
+        ],
+        [
+          0.493,
+          "U+18CAE",
+          "ju"
+        ],
+        [
+          0.456,
+          "U+18C73",
+          "i"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘰒𘮺",
+          "freq": 1,
+          "frame": "au[da]",
+          "transcribed": "auda",
+          "mong_score": 0.961,
+          "cognate_gloss": "1-ED Khamn: ata (gelding)"
+        },
+        {
+          "block": "𘯞𘮺𘰍",
+          "freq": 1,
+          "frame": "da[da]de",
+          "transcribed": "dadade",
+          "mong_score": 1.86,
+          "cognate_gloss": "EXACT WrMong: tata- (pull (Vt))"
+        },
+        {
+          "block": "𘮽𘮺𘮡",
+          "freq": 1,
+          "frame": "b[da]iu",
+          "transcribed": "bdaiu",
+          "mong_score": 0.817,
+          "cognate_gloss": "1-ED Mongolic/SH match"
+        },
+        {
+          "block": "𘰫𘮺",
+          "freq": 1,
+          "frame": "u[da]",
+          "transcribed": "uda",
+          "mong_score": 0.0,
+          "cognate_gloss": ""
+        }
+      ]
+    },
+    {
+      "char": "𘰠",
+      "cp": "18C20",
+      "kane_no": "232",
+      "exp_freq": 5,
+      "p_logogram": 0.4088,
+      "tier": "TIER_C_INSUFFICIENT_EVIDENCE",
+      "pred_harmony_3way": "back_a",
+      "harmony_conf": 0.4581,
+      "n_harmonic_cooc": 6,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.2009,
+      "top3_readings": [
+        {
+          "reading": "qid",
+          "score": 4.007,
+          "harmony": "neutral_i",
+          "shape": "CVC",
+          "mong_seqgain": -0.2346,
+          "basq_seqgain": -0.2292,
+          "finn_seqgain": 0.2007,
+          "n_mong_hits": 1
+        },
+        {
+          "reading": "ca",
+          "score": 3.903,
+          "harmony": "back_a",
+          "shape": "CV",
+          "mong_seqgain": 0.3344,
+          "basq_seqgain": -0.3338,
+          "finn_seqgain": -0.2296,
+          "n_mong_hits": 1
+        },
+        {
+          "reading": "ba",
+          "score": 3.887,
+          "harmony": "back_a",
+          "shape": "CV",
+          "mong_seqgain": 0.327,
+          "basq_seqgain": 0.3944,
+          "finn_seqgain": -0.3889,
+          "n_mong_hits": 1
+        }
+      ],
+      "n_anchored_frames": 3,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.8,
+          "U+18C7F",
+          "qid"
+        ],
+        [
+          0.691,
+          "U+18C22",
+          "reng"
+        ],
+        [
+          0.632,
+          "U+18B22",
+          "xi"
+        ],
+        [
+          0.569,
+          "U+18C98",
+          "xa"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘰠𘱤",
+          "freq": 3,
+          "frame": "[qid]i",
+          "transcribed": "qidi",
+          "mong_score": 0.905,
+          "cognate_gloss": "1-ED Mongolic/SH match"
+        },
+        {
+          "block": "𘭁𘲚𘰠𘲦𘲑",
+          "freq": 1,
+          "frame": "liu[qid]enar",
+          "transcribed": "liuqidenar",
+          "mong_score": 0.0,
+          "cognate_gloss": ""
+        },
+        {
+          "block": "𘭁𘲚𘰠𘮘𘰍",
+          "freq": 1,
+          "frame": "liu[qid]angde",
+          "transcribed": "liuqidangde",
+          "mong_score": 0.0,
+          "cognate_gloss": ""
+        }
+      ]
+    },
+    {
+      "char": "𘲏",
+      "cp": "18C8F",
+      "kane_no": "121",
+      "exp_freq": 4,
+      "p_logogram": 0.1051,
+      "tier": "TIER_A_EXACT_CROSS_READING",
+      "pred_harmony_3way": "back_ou",
+      "harmony_conf": 0.5872,
+      "n_harmonic_cooc": 4,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.9077,
+      "top3_readings": [
+        {
+          "reading": "ud",
+          "score": 5.043,
+          "harmony": "back_ou",
+          "shape": "VC",
+          "mong_seqgain": 0.5745,
+          "basq_seqgain": -0.256,
+          "finn_seqgain": -0.5041,
+          "n_mong_hits": 3
+        },
+        {
+          "reading": "ui",
+          "score": 4.582,
+          "harmony": "back_ou",
+          "shape": "V",
+          "mong_seqgain": 0.4306,
+          "basq_seqgain": -0.0906,
+          "finn_seqgain": -0.1299,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "ong",
+          "score": 4.19,
+          "harmony": "back_ou",
+          "shape": "VC",
+          "mong_seqgain": -0.5601,
+          "basq_seqgain": -0.3161,
+          "finn_seqgain": -0.4254,
+          "n_mong_hits": 1
+        }
+      ],
+      "n_anchored_frames": 3,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.75,
+          "U+18B5A",
+          "deu"
+        ],
+        [
+          0.74,
+          "U+18C93",
+          "io"
+        ],
+        [
+          0.683,
+          "U+18BE9",
+          "sh"
+        ],
+        [
+          0.656,
+          "U+18C47",
+          "ui"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘮧𘲏",
+          "freq": 2,
+          "frame": "p[ud]",
+          "transcribed": "pud",
+          "mong_score": 1.792,
+          "cognate_gloss": "EXACT Dagur: bud (adze)"
+        },
+        {
+          "block": "𘬘𘰽𘲏𘱦",
+          "freq": 1,
+          "frame": "soor[ud]er",
+          "transcribed": "sooruder",
+          "mong_score": 0.817,
+          "cognate_gloss": "1-ED Mongolic/SH match"
+        },
+        {
+          "block": "𘲏𘲦𘭗𘭢",
+          "freq": 1,
+          "frame": "[ud]enriii",
+          "transcribed": "udenriii",
+          "mong_score": 0.838,
+          "cognate_gloss": "1-ED Mongolic/SH match"
+        }
+      ]
+    },
+    {
+      "char": "𘲹",
+      "cp": "18CB9",
+      "kane_no": "158",
+      "exp_freq": 4,
+      "p_logogram": 0.1304,
+      "tier": "TIER_A_EXACT_CROSS_READING",
+      "pred_harmony_3way": "back_ou",
+      "harmony_conf": 0.7791,
+      "n_harmonic_cooc": 4,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.3501,
+      "top3_readings": [
+        {
+          "reading": "go",
+          "score": 4.37,
+          "harmony": "back_ou",
+          "shape": "CV",
+          "mong_seqgain": 0.7505,
+          "basq_seqgain": 0.5238,
+          "finn_seqgain": 0.3852,
+          "n_mong_hits": 3
+        },
+        {
+          "reading": "on",
+          "score": 4.343,
+          "harmony": "back_ou",
+          "shape": "VC",
+          "mong_seqgain": 0.6658,
+          "basq_seqgain": 0.4555,
+          "finn_seqgain": 0.5285,
+          "n_mong_hits": 3
+        },
+        {
+          "reading": "ong",
+          "score": 4.219,
+          "harmony": "back_ou",
+          "shape": "VC",
+          "mong_seqgain": 0.4803,
+          "basq_seqgain": 0.2254,
+          "finn_seqgain": 0.5393,
+          "n_mong_hits": 3
+        }
+      ],
+      "n_anchored_frames": 3,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.585,
+          "U+18BCE",
+          "on"
+        ],
+        [
+          0.538,
+          "U+18B78",
+          "oi"
+        ],
+        [
+          0.537,
+          "U+18CB0",
+          "ju"
+        ],
+        [
+          0.522,
+          "U+18C3D",
+          "or"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘮧𘯶𘲹𘭢",
+          "freq": 2,
+          "frame": "po[go]ii",
+          "transcribed": "pogoii",
+          "mong_score": 1.006,
+          "cognate_gloss": "1-ED Dagur: boki (harness)"
+        },
+        {
+          "block": "𘲹𘲐",
+          "freq": 1,
+          "frame": "[go]ai",
+          "transcribed": "goai",
+          "mong_score": 1.942,
+          "cognate_gloss": "1-ED MidMong(SH): qoa (SH freq=18)"
+        },
+        {
+          "block": "𘰓𘲹",
+          "freq": 1,
+          "frame": "mu[go]",
+          "transcribed": "mugo",
+          "mong_score": 0.783,
+          "cognate_gloss": "1-ED Mongolic/SH match"
+        }
+      ]
+    },
+    {
+      "char": "𘭒",
+      "cp": "18B52",
+      "kane_no": null,
+      "exp_freq": 3,
+      "p_logogram": 0.28,
+      "tier": "TIER_C_INSUFFICIENT_EVIDENCE",
+      "pred_harmony_3way": "back_ou",
+      "harmony_conf": 0.4182,
+      "n_harmonic_cooc": 0,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.7429,
+      "top3_readings": [
+        {
+          "reading": "ud",
+          "score": 4.667,
+          "harmony": "back_ou",
+          "shape": "VC",
+          "mong_seqgain": 1.1125,
+          "basq_seqgain": -0.5077,
+          "finn_seqgain": -0.5041,
+          "n_mong_hits": 1
+        },
+        {
+          "reading": "ui",
+          "score": 4.416,
+          "harmony": "back_ou",
+          "shape": "V",
+          "mong_seqgain": 1.2275,
+          "basq_seqgain": -0.3523,
+          "finn_seqgain": -0.3435,
+          "n_mong_hits": 1
+        },
+        {
+          "reading": "us",
+          "score": 4.323,
+          "harmony": "back_ou",
+          "shape": "VC",
+          "mong_seqgain": 0.874,
+          "basq_seqgain": 1.1562,
+          "finn_seqgain": 1.2566,
+          "n_mong_hits": 1
+        }
+      ],
+      "n_anchored_frames": 1,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.925,
+          "U+18C88",
+          "tai"
+        ],
+        [
+          0.925,
+          "U+18B5D",
+          "hong"
+        ],
+        [
+          0.925,
+          "U+18BFD",
+          "mu"
+        ],
+        [
+          0.925,
+          "U+18C81",
+          "zung"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘮽𘭒",
+          "freq": 1,
+          "frame": "b[ud]",
+          "transcribed": "bud",
+          "mong_score": 1.792,
+          "cognate_gloss": "EXACT Dagur: bud (adze)"
+        }
+      ]
+    },
+    {
+      "char": "𘯄",
+      "cp": "18BC4",
+      "kane_no": "318",
+      "exp_freq": 3,
+      "p_logogram": 0.1564,
+      "tier": "TIER_A_EXACT_CROSS_READING",
+      "pred_harmony_3way": "front_e",
+      "harmony_conf": 0.7312,
+      "n_harmonic_cooc": 2,
+      "pred_syllable_shape": "CV",
+      "p_vowel_initial_V_VC": 0.1728,
+      "top3_readings": [
+        {
+          "reading": "de",
+          "score": 3.509,
+          "harmony": "front_e",
+          "shape": "CV",
+          "mong_seqgain": 0.9007,
+          "basq_seqgain": -0.3376,
+          "finn_seqgain": 0.0519,
+          "n_mong_hits": 3
+        },
+        {
+          "reading": "ke",
+          "score": 3.491,
+          "harmony": "front_e",
+          "shape": "CV",
+          "mong_seqgain": 0.9174,
+          "basq_seqgain": -0.127,
+          "finn_seqgain": 0.0678,
+          "n_mong_hits": 3
+        },
+        {
+          "reading": "zung",
+          "score": 3.425,
+          "harmony": "back_ou",
+          "shape": "CVC",
+          "mong_seqgain": 0.4707,
+          "basq_seqgain": -0.4585,
+          "finn_seqgain": -0.1127,
+          "n_mong_hits": 3
+        }
+      ],
+      "n_anchored_frames": 3,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.815,
+          "U+18C19",
+          "ü"
+        ],
+        [
+          0.779,
+          "U+18C26",
+          "du"
+        ],
+        [
+          0.716,
+          "U+18C88",
+          "tai"
+        ],
+        [
+          0.716,
+          "U+18B5D",
+          "hong"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘱄𘱤𘯄",
+          "freq": 1,
+          "frame": "li[de]",
+          "transcribed": "lide",
+          "mong_score": 0.993,
+          "cognate_gloss": "1-ED WrMong: ide- (eat (Vt))"
+        },
+        {
+          "block": "𘯄𘬜",
+          "freq": 1,
+          "frame": "[de]ei",
+          "transcribed": "deei",
+          "mong_score": 1.812,
+          "cognate_gloss": "EXACT MidMong(SH): dei (SH freq=7)"
+        },
+        {
+          "block": "𘯄𘱦",
+          "freq": 1,
+          "frame": "[de]er",
+          "transcribed": "deer",
+          "mong_score": 1.983,
+          "cognate_gloss": "EXACT Dagur: deer (up)"
+        }
+      ]
+    },
+    {
+      "char": "𘯇",
+      "cp": "18BC7",
+      "kane_no": null,
+      "exp_freq": 3,
+      "p_logogram": 0.1374,
+      "tier": "TIER_B_FEATURE_CONSTRAINED",
+      "pred_harmony_3way": "back_a",
+      "harmony_conf": 0.6729,
+      "n_harmonic_cooc": 5,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.3374,
+      "top3_readings": [
+        {
+          "reading": "ung",
+          "score": 3.574,
+          "harmony": "back_ou",
+          "shape": "VC",
+          "mong_seqgain": 0.3114,
+          "basq_seqgain": 0.07,
+          "finn_seqgain": -0.5897,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "ang",
+          "score": 3.483,
+          "harmony": "back_a",
+          "shape": "VC",
+          "mong_seqgain": 0.1858,
+          "basq_seqgain": -0.2287,
+          "finn_seqgain": -0.6979,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "ta",
+          "score": 3.357,
+          "harmony": "back_a",
+          "shape": "CV",
+          "mong_seqgain": 0.6842,
+          "basq_seqgain": 0.5893,
+          "finn_seqgain": 0.0697,
+          "n_mong_hits": 2
+        }
+      ],
+      "n_anchored_frames": 2,
+      "alternants": [],
+      "top_context_neighbors": [
+        [
+          0.845,
+          "U+18BE3",
+          "bu"
+        ],
+        [
+          0.69,
+          "U+18C88",
+          "tai"
+        ],
+        [
+          0.69,
+          "U+18B5D",
+          "hong"
+        ],
+        [
+          0.69,
+          "U+18BFD",
+          "mu"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘬥𘳍𘮇𘯇",
+          "freq": 2,
+          "frame": "siaad[ung]",
+          "transcribed": "siaadung",
+          "mong_score": 0.961,
+          "cognate_gloss": "1-ED Khamn: sidun (tooth; teeth)"
+        },
+        {
+          "block": "𘯇𘲚",
+          "freq": 1,
+          "frame": "[ung]u",
+          "transcribed": "ungu",
+          "mong_score": 1.769,
+          "cognate_gloss": "EXACT WrMong: unu- (ride; mount (Vt))"
+        }
+      ]
+    },
+    {
+      "char": "𘱰",
+      "cp": "18C70",
+      "kane_no": "350",
+      "exp_freq": 3,
+      "p_logogram": 0.0406,
+      "tier": "TIER_B_FEATURE_CONSTRAINED",
+      "pred_harmony_3way": "back_ou",
+      "harmony_conf": 0.5819,
+      "n_harmonic_cooc": 4,
+      "pred_syllable_shape": "VC",
+      "p_vowel_initial_V_VC": 0.6314,
+      "top3_readings": [
+        {
+          "reading": "t",
+          "score": 10.013,
+          "harmony": null,
+          "shape": "C",
+          "mong_seqgain": 1.2145,
+          "basq_seqgain": -0.3828,
+          "finn_seqgain": -0.0723,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "tu",
+          "score": 4.756,
+          "harmony": "back_ou",
+          "shape": "CV",
+          "mong_seqgain": 1.1234,
+          "basq_seqgain": 1.301,
+          "finn_seqgain": 0.2776,
+          "n_mong_hits": 2
+        },
+        {
+          "reading": "to",
+          "score": 4.262,
+          "harmony": "back_ou",
+          "shape": "CV",
+          "mong_seqgain": 0.4968,
+          "basq_seqgain": 0.3618,
+          "finn_seqgain": 0.5317,
+          "n_mong_hits": 2
+        }
+      ],
+      "n_anchored_frames": 2,
+      "alternants": [
+        [
+          "𘰺",
+          "t",
+          2,
+          1
+        ]
+      ],
+      "top_context_neighbors": [
+        [
+          0.501,
+          "U+18BE9",
+          "sh"
+        ],
+        [
+          0.486,
+          "U+18C47",
+          "ui"
+        ],
+        [
+          0.481,
+          "U+18CB4",
+          "ji"
+        ],
+        [
+          0.476,
+          "U+18C66",
+          "er"
+        ]
+      ],
+      "witnesses_for_top1": [
+        {
+          "block": "𘬝𘱰",
+          "freq": 2,
+          "frame": "mo[t]",
+          "transcribed": "mot",
+          "mong_score": 1.792,
+          "cognate_gloss": "EXACT Dagur: mood (tree)"
+        },
+        {
+          "block": "𘬝𘱰𘲦",
+          "freq": 1,
+          "frame": "mo[t]en",
+          "transcribed": "moten",
+          "mong_score": 1.792,
+          "cognate_gloss": "EXACT Dagur: mood (tree)"
+        }
+      ]
+    }
+  ],
+  "logogram_profiles": [
+    {
+      "char": "𘰛",
+      "cp": "18C1B",
+      "kane_no": "227",
+      "exp_freq": 16,
+      "p_logogram": 0.8028,
+      "p_standalone": 0.75,
+      "p_initial_all": 0.938,
+      "inferred_stem_harmony": "front_e",
+      "stem_harmony_conf": 0.686,
+      "n_harmonic_cooc": 1,
+      "frac_near_calendar": 0.062,
+      "frac_near_title": 0.0,
+      "external_anchor": null,
+      "in_langjun_bilingual": true,
+      "attached_suffix_paradigm": [
+        [
+          "g",
+          3
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘰛",
+          "?(18C1B)",
+          12
+        ],
+        [
+          "𘰛𘱚",
+          "?(18C1B).g",
+          3
+        ],
+        [
+          "𘮉𘰛",
+          "deu.?(18C1B)",
+          1
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "al.u.ji",
+          2
+        ],
+        [
+          "ia",
+          1
+        ],
+        [
+          "p.o.ju.ha.ai",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "k.em",
+          3
+        ],
+        [
+          "ja.ha.al.ha.a",
+          1
+        ],
+        [
+          "so.ju",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘮴",
+      "cp": "18BB4",
+      "kane_no": "306",
+      "exp_freq": 11,
+      "p_logogram": 0.7063,
+      "p_standalone": 0.0,
+      "p_initial_all": 1.0,
+      "inferred_stem_harmony": "front_e",
+      "stem_harmony_conf": 0.7708,
+      "n_harmonic_cooc": 7,
+      "frac_near_calendar": 0.091,
+      "frac_near_title": 0.091,
+      "external_anchor": null,
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [
+        [
+          "ei",
+          7
+        ],
+        [
+          "s.ii",
+          3
+        ],
+        [
+          "ii",
+          1
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘮴𘬜",
+          "?(18BB4).ei",
+          7
+        ],
+        [
+          "𘮴𘰷𘭢",
+          "?(18BB4).s.ii",
+          3
+        ],
+        [
+          "𘮴𘭢",
+          "?(18BB4).ii",
+          1
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "eu.ul.ge.ei",
+          2
+        ],
+        [
+          "o.ji.en",
+          1
+        ],
+        [
+          "iu.li",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "qa.ha.en",
+          1
+        ],
+        [
+          "yo.un",
+          1
+        ],
+        [
+          "t.eng.ho",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘯂",
+      "cp": "18BC2",
+      "kane_no": "316",
+      "exp_freq": 9,
+      "p_logogram": 0.68,
+      "p_standalone": 0.667,
+      "p_initial_all": 0.889,
+      "inferred_stem_harmony": "back_a",
+      "stem_harmony_conf": 0.3769,
+      "n_harmonic_cooc": 4,
+      "frac_near_calendar": 0.222,
+      "frac_near_title": 0.111,
+      "external_anchor": null,
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [
+        [
+          "en",
+          1
+        ],
+        [
+          "de",
+          1
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘯂",
+          "?(18BC2)",
+          6
+        ],
+        [
+          "𘱘𘯂𘳕",
+          "nai.?(18BC2).un",
+          1
+        ],
+        [
+          "𘯂𘱸",
+          "?(18BC2).en",
+          1
+        ],
+        [
+          "𘯂𘰍",
+          "?(18BC2).de",
+          1
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "ng.iu",
+          1
+        ],
+        [
+          "al.i",
+          1
+        ],
+        [
+          "m.in.de.i",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "b.qo.i",
+          1
+        ],
+        [
+          "sio",
+          1
+        ],
+        [
+          "doro.l.ha.ai",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘱒",
+      "cp": "18C52",
+      "kane_no": "326",
+      "exp_freq": 8,
+      "p_logogram": 0.6354,
+      "p_standalone": 0.0,
+      "p_initial_all": 1.0,
+      "inferred_stem_harmony": "front_e",
+      "stem_harmony_conf": 0.4376,
+      "n_harmonic_cooc": 16,
+      "frac_near_calendar": 0.125,
+      "frac_near_title": 0.0,
+      "external_anchor": null,
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [
+        [
+          "l.ha.ai",
+          4
+        ],
+        [
+          "l.ha.ri.en",
+          1
+        ],
+        [
+          "i.?(18BB7).ge.en",
+          1
+        ],
+        [
+          "e",
+          1
+        ],
+        [
+          "l.ha.an.de",
+          1
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘱒𘱄𘭂𘲐",
+          "?(18C52).l.ha.ai",
+          4
+        ],
+        [
+          "𘱒𘱄𘭂𘭗𘱸",
+          "?(18C52).l.ha.ri.en",
+          1
+        ],
+        [
+          "𘱒𘱤𘮷𘱯𘱸",
+          "?(18C52).i.?(18BB7).ge.en",
+          1
+        ],
+        [
+          "𘱒𘭺",
+          "?(18C52).e",
+          1
+        ],
+        [
+          "𘱒𘱄𘭂𘮢𘰍",
+          "?(18C52).l.ha.an.de",
+          1
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "ren.l.ge.en",
+          1
+        ],
+        [
+          "s.as.ud",
+          1
+        ],
+        [
+          "[REGION].a.al.er",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "ji.en",
+          1
+        ],
+        [
+          "g.u.uh",
+          1
+        ],
+        [
+          "?(18B61)",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘲧",
+      "cp": "18CA7",
+      "kane_no": "141",
+      "exp_freq": 8,
+      "p_logogram": 0.6857,
+      "p_standalone": 0.5,
+      "p_initial_all": 1.0,
+      "inferred_stem_harmony": "front_e",
+      "stem_harmony_conf": 0.7187,
+      "n_harmonic_cooc": 3,
+      "frac_near_calendar": 0.375,
+      "frac_near_title": 0.125,
+      "external_anchor": "CALENDAR_ANCHOR: seven",
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [
+        [
+          "n",
+          1
+        ],
+        [
+          "en",
+          1
+        ],
+        [
+          "er",
+          1
+        ],
+        [
+          "de",
+          1
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘲧",
+          "?(18CA7)",
+          4
+        ],
+        [
+          "𘲧𘰭",
+          "?(18CA7).n",
+          1
+        ],
+        [
+          "𘲧𘱸",
+          "?(18CA7).en",
+          1
+        ],
+        [
+          "𘲧𘱦",
+          "?(18CA7).er",
+          1
+        ],
+        [
+          "𘲧𘰍",
+          "?(18CA7).de",
+          1
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "i.ri",
+          1
+        ],
+        [
+          "ge.er",
+          1
+        ],
+        [
+          "[ONE♂]",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "ai",
+          2
+        ],
+        [
+          "c.ur.en.en",
+          1
+        ],
+        [
+          "[RECORD].er.d",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘮬",
+      "cp": "18BAC",
+      "kane_no": "299",
+      "exp_freq": 7,
+      "p_logogram": 0.6343,
+      "p_standalone": 0.714,
+      "p_initial_all": 0.857,
+      "inferred_stem_harmony": "back_a",
+      "stem_harmony_conf": 0.5437,
+      "n_harmonic_cooc": 3,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "external_anchor": null,
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [
+        [
+          "a.am.n.er",
+          1
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘮬",
+          "?(18BAC)",
+          5
+        ],
+        [
+          "𘲽𘮬",
+          "c.?(18BAC)",
+          1
+        ],
+        [
+          "𘮬𘯺𘯴𘰕𘱦",
+          "?(18BAC).a.am.n.er",
+          1
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "ku.u.un",
+          2
+        ],
+        [
+          "[HEAVEN]",
+          2
+        ],
+        [
+          "i.?(18B0F)",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "us.g.de",
+          1
+        ],
+        [
+          "xi.u.ji",
+          1
+        ],
+        [
+          "t.iu.ren",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘱝",
+      "cp": "18C5D",
+      "kane_no": "336",
+      "exp_freq": 7,
+      "p_logogram": 0.9481,
+      "p_standalone": 1.0,
+      "p_initial_all": 1.0,
+      "inferred_stem_harmony": "back_ou",
+      "stem_harmony_conf": 0.4404,
+      "n_harmonic_cooc": 0,
+      "frac_near_calendar": 0.286,
+      "frac_near_title": 0.0,
+      "external_anchor": null,
+      "in_langjun_bilingual": true,
+      "attached_suffix_paradigm": [],
+      "top_blocks": [
+        [
+          "𘱝",
+          "?(18C5D)",
+          7
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "?(18CC1).u",
+          1
+        ],
+        [
+          "jau.ul.ha.al",
+          1
+        ],
+        [
+          "ii.de",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "al.u.ji",
+          1
+        ],
+        [
+          "?(18C20).i",
+          1
+        ],
+        [
+          "u.hu.ud",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘳁",
+      "cp": "18CC1",
+      "kane_no": "212",
+      "exp_freq": 7,
+      "p_logogram": 0.7099,
+      "p_standalone": 0.0,
+      "p_initial_all": 1.0,
+      "inferred_stem_harmony": "back_ou",
+      "stem_harmony_conf": 0.7743,
+      "n_harmonic_cooc": 2,
+      "frac_near_calendar": 0.429,
+      "frac_near_title": 0.0,
+      "external_anchor": null,
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [
+        [
+          "i",
+          5
+        ],
+        [
+          "u",
+          2
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘳁𘱤",
+          "?(18CC1).i",
+          5
+        ],
+        [
+          "𘳁𘲚",
+          "?(18CC1).u",
+          2
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "jau.ul.ha.ai",
+          2
+        ],
+        [
+          "t.z",
+          1
+        ],
+        [
+          "yo.cen.i",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "ke.[NINE]",
+          1
+        ],
+        [
+          "ku.ka",
+          1
+        ],
+        [
+          "?(18C5D)",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘭡",
+      "cp": "18B61",
+      "kane_no": "079",
+      "exp_freq": 6,
+      "p_logogram": 0.9459,
+      "p_standalone": 1.0,
+      "p_initial_all": 1.0,
+      "inferred_stem_harmony": "back_ou",
+      "stem_harmony_conf": 0.4404,
+      "n_harmonic_cooc": 0,
+      "frac_near_calendar": 0.0,
+      "frac_near_title": 0.0,
+      "external_anchor": null,
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [],
+      "top_blocks": [
+        [
+          "𘭡",
+          "?(18B61)",
+          6
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "au.ul.ha.al.un",
+          1
+        ],
+        [
+          "n.o.ur",
+          1
+        ],
+        [
+          "a.an",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "s.iang",
+          1
+        ],
+        [
+          "s.mi.cen.er",
+          1
+        ],
+        [
+          "a.iu",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘮜",
+      "cp": "18B9C",
+      "kane_no": "284",
+      "exp_freq": 4,
+      "p_logogram": 0.7638,
+      "p_standalone": 0.0,
+      "p_initial_all": 1.0,
+      "inferred_stem_harmony": "back_ou",
+      "stem_harmony_conf": 0.8176,
+      "n_harmonic_cooc": 4,
+      "frac_near_calendar": 0.75,
+      "frac_near_title": 0.0,
+      "external_anchor": null,
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [
+        [
+          "zu",
+          4
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘮜𘭱",
+          "?(18B9C).zu",
+          4
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "reng.i",
+          1
+        ],
+        [
+          "pu.[NINE].n",
+          1
+        ],
+        [
+          "ha.ai.u.er",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "[DAY].i",
+          2
+        ],
+        [
+          "p.io.en",
+          1
+        ],
+        [
+          "x.ur.cen.u.ud",
+          1
+        ]
+      ]
+    },
+    {
+      "char": "𘮟",
+      "cp": "18B9F",
+      "kane_no": "287",
+      "exp_freq": 3,
+      "p_logogram": 0.5698,
+      "p_standalone": 0.0,
+      "p_initial_all": 1.0,
+      "inferred_stem_harmony": "back_a",
+      "stem_harmony_conf": 0.6443,
+      "n_harmonic_cooc": 4,
+      "frac_near_calendar": 0.667,
+      "frac_near_title": 0.667,
+      "external_anchor": null,
+      "in_langjun_bilingual": false,
+      "attached_suffix_paradigm": [
+        [
+          "TENT",
+          2
+        ],
+        [
+          "ar.ha.al.un",
+          1
+        ]
+      ],
+      "top_blocks": [
+        [
+          "𘮟𘭦",
+          "?(18B9F).[TENT]",
+          2
+        ],
+        [
+          "𘮟𘲑𘭂𘮅𘲫",
+          "?(18B9F).ar.ha.al.un",
+          1
+        ]
+      ],
+      "top_left_ctx": [
+        [
+          "n.o.ur",
+          1
+        ],
+        [
+          "p.o.or",
+          1
+        ],
+        [
+          "c.ie.ra.u.ji.de",
+          1
+        ]
+      ],
+      "top_right_ctx": [
+        [
+          "qi",
+          1
+        ],
+        [
+          "p.od.i",
+          1
+        ],
+        [
+          "c.ur.en",
+          1
+        ]
+      ]
+    }
+  ],
+  "frostbyrne_audit": [
+    {
+      "char": "𘯂",
+      "cp": "U+18BC2",
+      "fb_proposed": "ho",
+      "fb_via": "𘭞",
+      "fb_word_pairs": 3,
+      "corpus_freq": 10,
+      "our_struct_class": "LIKELY_LOGOGRAM",
+      "our_p_logogram": 0.68,
+      "our_pred_harmony": "back_a",
+      "our_pred_shape": "CV",
+      "audit_flags": [
+        "TWO_CONDITION_VIOLATION (p_logogram=0.68, p_standalone=0.67)",
+        "HARMONY_MISMATCH (proposed=back_ou vs empirical=back_a conf=0.38)",
+        "TRIVIAL_LOGOGRAM_FRAME (also alternates with numerals ['7', 'TWO', 'ji', 'ün'])"
+      ],
+      "audit_verdict": "REJECTED"
+    },
+    {
+      "char": "𘮴",
+      "cp": "U+18BB4",
+      "fb_proposed": "s",
+      "fb_via": "𘰷",
+      "fb_word_pairs": 2,
+      "corpus_freq": 12,
+      "our_struct_class": "LIKELY_LOGOGRAM",
+      "our_p_logogram": 0.7063,
+      "our_pred_harmony": "front_e",
+      "our_pred_shape": "CV",
+      "audit_flags": [
+        "TWO_CONDITION_VIOLATION (p_logogram=0.71, p_standalone=0.00)",
+        "UNDER_WITNESS_GATE (only 2 word pairs < 3)"
+      ],
+      "audit_verdict": "REJECTED"
+    },
+    {
+      "char": "𘯿",
+      "cp": "U+18BFF",
+      "fb_proposed": "c",
+      "fb_via": "𘲽",
+      "fb_word_pairs": 1,
+      "corpus_freq": 2,
+      "our_struct_class": "LIKELY_LOGOGRAM",
+      "our_p_logogram": 0.6678,
+      "our_pred_harmony": null,
+      "our_pred_shape": null,
+      "audit_flags": [
+        "TWO_CONDITION_VIOLATION (p_logogram=0.67, p_standalone=0.00)",
+        "UNDER_WITNESS_GATE (only 1 word pairs < 3)",
+        "ULTRA_RARE_FREQ (corpus_freq=2)"
+      ],
+      "audit_verdict": "REJECTED"
+    },
+    {
+      "char": "𘰔",
+      "cp": "U+18C14",
+      "fb_proposed": "hor",
+      "fb_via": "𘬾",
+      "fb_word_pairs": 1,
+      "corpus_freq": 1,
+      "our_struct_class": "NOT_IN_EXPLORE",
+      "our_p_logogram": null,
+      "our_pred_harmony": null,
+      "our_pred_shape": null,
+      "audit_flags": [
+        "UNDER_WITNESS_GATE (only 1 word pairs < 3)",
+        "ULTRA_RARE_FREQ (corpus_freq=1)"
+      ],
+      "audit_verdict": "REJECTED"
+    },
+    {
+      "char": "𘮟",
+      "cp": "U+18B9F",
+      "fb_proposed": "a",
+      "fb_via": "𘯺",
+      "fb_word_pairs": 2,
+      "corpus_freq": 6,
+      "our_struct_class": "LIKELY_LOGOGRAM",
+      "our_p_logogram": 0.5698,
+      "our_pred_harmony": "back_a",
+      "our_pred_shape": "CV",
+      "audit_flags": [
+        "TWO_CONDITION_VIOLATION (p_logogram=0.57, p_standalone=0.00)",
+        "UNDER_WITNESS_GATE (only 2 word pairs < 3)",
+        "TRIVIAL_LOGOGRAM_FRAME (also alternates with numerals ['ss', 'NINE', 'bả', 'al'])"
+      ],
+      "audit_verdict": "REJECTED"
+    },
+    {
+      "char": "𘳑",
+      "cp": "U+18CD1",
+      "fb_proposed": "ra",
+      "fb_via": "𘭪",
+      "fb_word_pairs": 1,
+      "corpus_freq": 10,
+      "our_struct_class": "LIKELY_PHONOGRAM",
+      "our_p_logogram": 0.0893,
+      "our_pred_harmony": "back_a",
+      "our_pred_shape": "CV",
+      "audit_flags": [
+        "UNDER_WITNESS_GATE (only 1 word pairs < 3)"
+      ],
+      "audit_verdict": "REJECTED"
+    },
+    {
+      "char": "𘭟",
+      "cp": "U+18B5F",
+      "fb_proposed": "hu",
+      "fb_via": "𘲲",
+      "fb_word_pairs": 1,
+      "corpus_freq": 2,
+      "our_struct_class": "LIKELY_PHONOGRAM",
+      "our_p_logogram": 0.0473,
+      "our_pred_harmony": null,
+      "our_pred_shape": null,
+      "audit_flags": [
+        "UNDER_WITNESS_GATE (only 1 word pairs < 3)",
+        "ULTRA_RARE_FREQ (corpus_freq=2)"
+      ],
+      "audit_verdict": "REJECTED"
+    },
+    {
+      "char": "𘬽",
+      "cp": "U+18B3D",
+      "fb_proposed": "ei",
+      "fb_via": "𘬜",
+      "fb_word_pairs": 1,
+      "corpus_freq": 1,
+      "our_struct_class": "LIKELY_PHONOGRAM",
+      "our_p_logogram": 0.5007,
+      "our_pred_harmony": null,
+      "our_pred_shape": null,
+      "audit_flags": [
+        "UNDER_WITNESS_GATE (only 1 word pairs < 3)",
+        "ULTRA_RARE_FREQ (corpus_freq=1)"
+      ],
+      "audit_verdict": "REJECTED"
+    }
+  ],
+  "langjun_bilingual_lines": [
+    {
+      "line_no": 1,
+      "text": "[GREAT]  [GOLD]  g.ur.en  qa.ha.an  deu  cau.j  hur.u  g.ing  l.iau.u  z.a.ri  c.ar  am.s  [REGION].a.an  ui  eu.n  l.iang"
+    },
+    {
+      "line_no": 2,
+      "text": "s.a.an  ja.ung.i  m.an.un  s.mu.i  ta.ang.en  ki.en  l.ing.de  x.ui.c  g.iu.ung  t.ie.en  x.iu.cen  p.o.ui.i  x.n  **?(18C5D)**"
+    },
+    {
+      "line_no": 3,
+      "text": "ho.l.hu.er  l.i  c.eu.en  nai.d.er  b.ang.hu.ai  s.de.u.j.d  **?(18C1B)**  s.qo.zo.l.ha.al.un  un.e  mo.qu.ui  x.ui.ku.s.ii  un.yo  [TWO].en  s.en  p.o.ul.ii"
+    },
+    {
+      "line_no": 4,
+      "text": "l.ang.go.c  ku.ud.u.ui  ta.en.er  x.i.cen  nen.un  em.en  nai.d  deu.ur  **?(18C68)**.b.[TWO].c  x.i.[NINE].u.ui  p.od.l.un.qi  po  [HEAVEN]  t.iu.er  [TEN]  [TWO]"
+    },
+    {
+      "line_no": 5,
+      "text": "s.iau.ie  qa.ha.er  ai  dau.ur.un  u.ul  [TEN]  [FOUR]  [DAY]  p.o.on"
+    },
+    {
+      "line_no": 6,
+      "text": "ei.au  g.ün  pu.ka.x.er  c.iau  qu.ui  i.ri  ong  g.ui  so.or.c.er  c.iau  qu.ui  us.g  c.ang  s.iu  tz  pong  l.ang  ju.ung  hong  ing  x.i  c.er"
+    }
+  ],
+  "langjun_chinese_parallel": "《大金皇弟都統經略郎君行記》\n大金　皇弟都統經略郎君嚮㠯疆場無事，獵於梁山之陽，至唐乾陵，殿廡頹然，一無所睹，爰命有司鳩工修飾。今復謁陵下，繪像一新，回廊四起，不勝欣懌，與醴陽太守酣飲而歸。時天會十二年歲次甲寅仲冬十有四日。<small>尚書職方郎中黃應期，宥州刺史王圭從行，奉命題。</small>\n右譯前言。"
+}

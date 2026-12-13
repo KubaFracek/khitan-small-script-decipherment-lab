@@ -1,0 +1,1240 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Historical corpus of the Mongolian language</title>
+	<meta name="description" content="Searchable corpus of Mongolian written monuments from the 13th century onward: Uighur-Mongolian, ʼPhags-pa, the Secret History of the Mongols, Oirat texts; with morphological annotation and translations.">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="static/bootstrap-5.0.0-beta1-dist/css/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="static/css/search.css?v=20261213">
+	<link rel="stylesheet" type="text/css" href="static/css/span_styles.css">
+	<link rel="stylesheet" type="text/css" href="static/css/gramm_gloss_selection.css">
+	<link rel="stylesheet" type="text/css" href="static/css/index.css">
+	<!-- <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css"> -->
+	<!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css"> -->
+	<link rel="stylesheet" type="text/css" href="static/icons-1.4.1/font/bootstrap-icons.css">
+	<script src="static/jquery-3.5.1-dist/jquery-3.5.1.min.js"></script>
+	<script src="static/autocomplete_devbridge/jquery.autocomplete.min.js"></script>
+	<script type='text/javascript' src='static/bootstrap-5.0.0-beta1-dist/js/bootstrap.bundle.min.js'></script>
+	<script type='text/javascript' src='static/js/common_interface_functions.js?v=20261213'></script>
+	<script type='text/javascript' src='static/js/virtual_keyboards.js'></script>
+	<script type='text/javascript' src='static/js/special_chars.js'></script>
+	<script type='text/javascript' src='static/js/result_parser.js'></script>
+	<script type='text/javascript' src='static/js/json_loaders.js'></script>
+	<script type='text/javascript' src='static/js/query_share_load.js'></script>
+	<script type="'text/javascript" src="static/js/search_result.js"></script>
+	<script>
+	// Secret History hits: the Chinese-character lines are hidden until asked for (or unless the hit is in them)
+	$(document).on('click', '.hz_toggle', function () { $(this).closest('.context').toggleClass('show_hz'); });
+	// Above the results: results per page and sorting re-run the search with new options
+	$(document).on('change', '.res_page_size', function () { $('#page_size').val($(this).val()); $('#search_sent').click(); });
+	$(document).on('change', '.res_sort', function () { $('#sort').val($(this).val()); $('#search_sent').click(); });
+	// Download all results (not only the pages seen) as XLSX: the server runs the query again
+	$(document).on('click', '#res_download_btn, .res_download_btn2', function () {
+		window.location.href = 'download_results_xlsx?' + $('#search_main').serialize();
+	});
+	// Distribution of the results over centuries and texts: computed only on request
+	$(document).on('click', '#res_distribution_btn', function () {
+		var box = $('#res_distribution');
+		if (box.children().length > 0) { box.empty(); $(this).removeClass('active'); return; }
+		$(this).addClass('active');
+		box.html('<span class="spinner-border spinner-border-sm"></span>');
+		$.get('hit_distribution', function (html) { box.html(html); });
+	});
+	$(document).on('click', '.dist_text', function () {
+		$('#text_id').val($(this).attr('data-text-id'));
+		$('#search_sent').click();
+	});
+	$(document).on('click', '.dist_century', function () {
+		$('#year_from').val($(this).attr('data-from'));
+		$('#year_to').val($(this).attr('data-to'));
+		$('#search_sent').click();
+	});
+	// "Show layers" switches above the results (remembered in the browser): the normalized text and the
+	// translation are shown by default, the original records only on request. A tier with the match stays visible.
+	var resLayerDefault = {norm: true, orig: false, trans: true};
+	function resLayerOn(l) {
+		var v = null;
+		try { v = localStorage.getItem('res_layer_' + l); } catch (e) {}
+		return v === null ? resLayerDefault[l] : v === '1';
+	}
+	window.syncResLayers = function () {
+		['norm', 'orig', 'trans'].forEach(function (l) {
+			var on = resLayerOn(l);
+			document.body.classList.toggle('rl_' + l + (resLayerDefault[l] ? '_off' : '_on'), on !== resLayerDefault[l]);
+			$('.res_layer[data-layer="' + l + '"]').prop('checked', on);
+		});
+	};
+	$(window.syncResLayers);
+	$(document).on('change', '.res_layer', function () {
+		try { localStorage.setItem('res_layer_' + this.dataset.layer, this.checked ? '1' : '0'); } catch (e) {}
+		window.syncResLayers();
+	});
+	// Search hits: buttons (and the translations drop-down) under the title switch the hit's other tiers on and off
+	$(document).on('click', '.tier_btn', function (e) {
+		e.preventDefault();
+		var tier = $(this).attr('data-tier');
+		var span = $(this).closest('.context').find('.sent_lang[data-tier="' + tier + '"]');
+		span.toggleClass('tier_on');
+		$(this).toggleClass('active', span.hasClass('tier_on'));
+	});
+	// Secret History hits: Ligeti 1971 or Street 2013 transcription of the § (whole §, loaded on click),
+	// chosen separately in the "Other transcriptions" menu; a second click hides it
+	var shAltLabels = {ligeti: "Ligeti 1971 (restored text)", street: "Street 2013 (version 24, morpheme boundaries)"};
+	var shAltCite = "Ligeti L. Mongqol-un niu\u010da tob\u010da\u2019an. Budapest, 1971 (MLMC I); Street J.C. Text of the Secret History of the Mongols. Version 24, 2013. Folio marks [30a] in Ligeti refer to the same Sibu congkan edition.";
+	var shAltData = {};
+	$(document).on('click', '.sh_alt_hit', function (e) {
+		e.preventDefault();
+		var b = this, par = b.dataset.par, src = b.dataset.src, slot = $(b).closest('.context').find('.sh_comm_slot')[0];
+		if (!slot) return;
+		var box = slot.querySelector('.sh_alt_only[data-par="' + par + '"][data-src="' + src + '"]');
+		if (box) { box.remove(); $(b).removeClass('active'); return; }
+		$(b).addClass('active');
+		box = document.createElement('div'); box.className = 'sh_alt_box sh_alt_only'; box.dataset.par = par; box.dataset.src = src; box.textContent = '…';
+		slot.appendChild(box);
+		(shAltData[par] || (shAltData[par] = fetch('/sh_alt/' + par).then(function (r) { return r.json(); }))).then(function (d) {
+			box.textContent = '';
+			var h = document.createElement('div'); h.className = 'sh_alt_src'; h.textContent = '§' + par + ' — ' + shAltLabels[src]; box.appendChild(h);
+			var txt = document.createElement('div'); txt.className = 'sh_alt_txt'; txt.textContent = d[src] || '—'; box.appendChild(txt);
+			var c = document.createElement('div'); c.className = 'sh_alt_cite'; c.textContent = shAltCite; box.appendChild(c);
+		}).catch(function () { delete shAltData[par]; box.textContent = '—'; });
+	});
+	// Secret History hits: Rachewiltz's commentary to the § (loaded only on click; results come in via AJAX)
+	$(document).on('click', '.sh_comm_hit', function () {
+		var b = this, slot = $(b).closest('.context').find('.sh_comm_slot')[0];
+		if (!slot) return;
+		var box = slot.querySelector('.sh_comm_box[data-par="' + b.dataset.par + '"]');
+		if (box) { box.remove(); return; }
+		box = document.createElement('div'); box.className = 'sh_alt_box sh_comm_box'; box.dataset.par = b.dataset.par; box.textContent = '…';
+		slot.appendChild(box);
+		fetch('/sh_comm/' + b.dataset.par).then(function (r) { return r.json(); }).then(function (d) {
+			if (!d.html) { box.textContent = '—'; return; }
+			box.innerHTML = '<div class="sh_alt_src">§' + b.dataset.par + '</div>' + d.html;
+			var c = document.createElement('div'); c.className = 'sh_alt_cite';
+			c.textContent = b.dataset.src + ' ' + (d.pages.length > 1 ? d.pages[0] + '–' + d.pages[d.pages.length - 1] : d.pages[0]) + '.';
+			box.appendChild(c);
+		}).catch(function () { box.textContent = '—'; });
+	});
+	</script>
+	<script type='text/javascript'>
+	var max_request_time=61;
+	var moreFieldsCaption = "more fields";
+	var lessFieldsCaption = "fewer fields";
+	var addDistCaption = "add&nbsp;distance";
+	var removeWordCaption = "remove&nbsp;word";
+	var distToWordCaption = "Distance to word #";
+	var fromCaption = "from ";
+	var toCaption = "to ";
+	var selectGrammTagsCaption = "Select combinations of tags";
+	var selectGlossCaption = "Select glosses";
+	var forTheQueryCaption = "the query";
+	var nothingFoundCaption = "Nothing found.";
+	var queryWordCaption = "Query word";
+	var autoSwitchTiers = {};
+	var wordFieldsByTier = {};
+	var keyboardsByTier = {
+"middle_mongolian": "mmong",
+"deed_mongol": "ipa",
+"grp_norm": "mmong"
+};
+	</script>
+	<!-- <link href="https://fonts.googleapis.com/css?family=Lato:400,400i" rel="stylesheet"> -->
+	
+	
+	<link rel="stylesheet" href="static/kioskboard-1.4.0/kioskboard-1.4.0.min.css" />
+	<script src="static/kioskboard-1.4.0/kioskboard-1.4.0.js"></script>
+	
+
+	<!-- If you want to add custom head statements to be included in index.html, you can do it here. -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+	(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+	m[i].l=1*new Date();
+	for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+	k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+	(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+ 
+	ym(101268973, "init", {
+		 clickmap:true,
+		 trackLinks:true,
+		 accurateTrackBounce:true
+	});
+ </script>
+ <noscript><div><img src="https://mc.yandex.ru/watch/101268973" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+ <!-- /Yandex.Metrika counter -->
+
+</head>
+<body>
+<div class="page__content">
+	<div class="box_column">
+		<h1 class="site_title"><a href="/search">Historical corpus of the Mongolian language</a><span class="site_compiler">compiled by <span class="person_name">Ilya Gruntov</span></span></h1>
+
+<nav>
+<ul class="upper_menu">
+	<li class="menu_item menu_selected"><a href="/search">Search</a></li>
+	<li class="menu_item "><a href="/sources">Texts</a></li>
+	<li class="menu_item "><a href="/lexicon">Lexicon</a></li>
+	<li class="menu_item "><a href="/morphemes">Morphemes</a></li>
+	<li class="menu_item "><a href="/stats">Statistics</a></li>
+	
+	<li class="menu_item"><a id="show_help" href="#" title="Show help">Help</a></li>
+	
+	<li class="menu_item "><a href="/about">About</a></li>
+	
+	<li class="lang_switch">
+		
+		<a href="#" class="site_locale site_locale_selected" data-locale="en" title="English">EN</a>
+		
+		<a href="#" class="site_locale " data-locale="ru" title="Русский">RU</a>
+		
+		<a href="#" class="site_locale " data-locale="mn" title="Монгол">MN</a>
+		
+	</li>
+	
+	
+	<li class="login_switch">
+		
+		<a class="login_icon" href="/login?next=/%3F" rel="nofollow" title="Log in" aria-label="Log in"><i class="bi bi-person-circle"></i></a>
+		
+	</li>
+</ul>
+</nav>
+
+<div id="corpus_updating_notice" class="corpus_updating_notice" style="display:none; margin:6px 0; padding:6px 10px; border:1px solid #e0c36a; background:#fff8dc; border-radius:4px; font-size:90%;">The corpus is being updated. Until the update is finished (from a few minutes up to an hour and a half), the site shows the previous version; new and corrected texts will appear afterwards.</div>
+<script>
+fetch('/static/corpus_status.json?t=' + Date.now(), {cache: 'no-store'})
+	.then(function (r) { return r.ok ? r.json() : null; })
+	.then(function (st) { if (st && st.updating) { document.getElementById('corpus_updating_notice').style.display = ''; } })
+	.catch(function () {});
+document.querySelectorAll('.site_locale').forEach(function (el) {
+	el.addEventListener('click', function (e) {
+		e.preventDefault();
+		fetch('/set_locale/' + el.dataset.locale, {credentials: 'same-origin'})
+			.then(function () { location.reload(); });
+	});
+});
+document.addEventListener('click', function (e) {
+	if (e.target.classList && e.target.classList.contains('open_help')) {
+		e.preventDefault();
+		var h = document.getElementById('show_help');
+		if (h) { h.click(); }
+	}
+});
+</script>
+
+
+		<div class="row_section_fixed">
+			<div id="search_div" class="transitions init-hidden centered">
+	<div class="show-hide">
+	<div class="query_slide">
+		<form id="search_main">
+			<input type="hidden" name="n_words" id="n_words" value="1">
+			<input type="hidden" name="random_seed" id="random_seed" value=460052>
+			<div class="vertical_settings_pane">
+				<a id="show_settings" class="bi bi-gear-fill link_icon" data-tooltip="tooltip" data-placement="bottom" title="Options"></a>
+				<a id="show_history" class="bi bi-clock-history link_icon" data-tooltip="tooltip" data-placement="bottom" title="Query history"></a>
+				
+				
+					<a id="enable_virtual_keyboard" class="bi bi-keyboard-fill link_icon" data-tooltip="tooltip" data-placement="bottom" title="Virtual keyboard"></a>
+				
+	        </div>
+	        <!-- Tab panes -->
+	        <div class="tab-content">
+				<div class="words_search">
+					<div class="word_search" id="first_word">
+						<div class="word_search_l">
+							<div class="query_word_header"><div class="circle circle_w1"></div>Word #1</div>
+							<div class="autocomplete_word_input_div">
+								<label for="wf1" id="_label_wf1" class="search_label">Word:</label>
+								<input type="text" class="search_input virtual-keyboard word_autocomplete" data-kioskboard-type="keyboard" data-kioskboard-specialcharacters="true" name="wf1" id="wf1"><br>
+							</div>
+							<div class="autocomplete_word_input_div">
+								<label for="lex1" id="_label_lex1" class="search_label">Lemma:</label>
+								<input type="text" class="search_input virtual-keyboard word_autocomplete" data-kioskboard-type="keyboard" data-kioskboard-specialcharacters="true" name="lex1" id="lex1"><br>
+							</div>
+							<label for="gr1" id="_label_gr1" class="search_label">Grammar:</label>
+							<input type="text" class="search_input gram_selector_input" name="gr1" id="gr1"><span class="gram_selector_link bi bi-table" data-field="gr" data-nword="1"></span><br>
+							<input type="hidden" class="search_input" name="w_id1" id="w_id1">
+							<input type="hidden" class="search_input" name="l_id1" id="l_id1">
+							
+							<label for="gloss_index1" id="_label_gloss1" class="search_label">Gloss:</label> <input type="text" class="search_input gram_selector_input" name="gloss_index1" id="gloss_index1"><span class="gram_selector_link bi bi-table" data-field="gloss_index" data-nword="1"></span><br>
+							
+							<hr class="separator">
+							<div class="add_word_fields"></div>
+							
+								
+								<label for="lang1">Search in:</label>
+								<select name="lang1" id="lang1" class="tier_select search_input">
+								
+								<option value="grp_norm">Mongolian text (normalized)</option>
+								
+								<option value="grp_orig">as published (not normalized)</option>
+								
+								<option value="grp_trans">translations</option>
+								
+								
+								<option value="all">everywhere (all tiers)</option>
+								
+								<option disabled class="tier_sep">──────────────</option>
+								<optgroup label="Individual tier">
+								
+								<option value="middle_mongolian">Middle Mongolian</option>
+								
+								<option value="orig">text as published (not normalized)</option>
+								
+								<option value="english">English</option>
+								
+								<option value="russian">Russian</option>
+								
+								<option value="french">French</option>
+								
+								<option value="khalkha">Khalkha</option>
+								
+								<option value="german">German</option>
+								
+								<option value="deed_mongol">Deed Mongol</option>
+								
+								<option value="old_deed_mongol">Old Deed Mongol</option>
+								
+								<option value="hanzi">Chinese-character transcription (Kuribayashi 2009)</option>
+								
+								<option value="hanzi_gloss">Chinese interlinear gloss (Kuribayashi 2009)</option>
+								
+								<option value="transcription">Editor's transcription or transliteration</option>
+								
+								<option value="equivalent">Arabic/Persian/Turkic equivalent</option>
+								
+								<option value="transcription_ligeti">Transcription (Ligeti 1962)</option>
+								
+								<option value="transliteration_ligeti">Transliteration (Ligeti 1965)</option>
+								
+								<option value="transliteration_boyle">Transliteration (Boyle 1963)</option>
+								
+								<option value="cyrillic_khanlaryan">Cyrillic forms (Khanlaryan 1976)</option>
+								
+								<option value="context_georgian">Georgian context (Metreveli 2008)</option>
+								
+								<option value="context_english">Context, English translation</option>
+								
+								<option value="context_russian">Context, Russian translation</option>
+								
+								<option value="cyrillic_vladimircov">Cyrillic forms (Vladimircov 1917)</option>
+								
+								<option value="arabic_golden">Arabic script (Golden 2000)</option>
+								
+								<option value="transcription_golden">Transcription (Golden 2000: Ligeti, Kara)</option>
+								
+								<option value="transcription_lk">Transcription (Ligeti & Kara 2012)</option>
+								
+								<option value="transliteration_ankhbayar">Letter transliteration (Ankhbayar 2023)</option>
+								
+								<option value="transcription_ankhbayar">Sound transliteration (Ankhbayar 2023)</option>
+								
+								<option value="mongolian_forms_ankhbayar">Written Mongolian and Khalkha forms (Ankhbayar 2023)</option>
+								
+								<option value="context_latin">Context, Latin original</option>
+								
+								<option value="context_italian">Context, Italian translation</option>
+								
+								<option value="japanese">Japanese translation</option>
+								
+								<option value="chinese_translation">Chinese translation</option>
+								
+								<option value="manchu">Manchu text (transcription)</option>
+								
+								<option value="transcription_zh_sumyabatar">Transcription of the Chinese reading (Sumyabator 1985)</option>
+								
+								<option value="korean">Korean reading (Hangul)</option>
+								
+								<option value="transcription_ko_sumyabatar">Transcription of the Korean reading (Sumyabator 1985)</option>
+								
+								<option value="sh_hanzi">Secret History spelling (Chinese characters)</option>
+								
+								<option value="sh_transcription_sumyabatar">Transcription of the Secret History spelling (Sumyabator 1985)</option>
+								
+								<option value="tibetan">Tibetan text (transliteration)</option>
+								
+								<option value="transcription_zh_wadegiles">Chinese text in Wade-Giles transcription (Haenisch)</option>
+								
+								<option value="german_continuous">German translation (continuous)</option>
+								
+								<option value="transcription_cleaves">Transcription (Cleaves)</option>
+								
+								<option value="english_cleaves">English translation (Cleaves)</option>
+								
+								<option value="chinese_parallel">Chinese parallel text (characters)</option>
+								
+								</optgroup>
+								</select>
+								
+							
+						</div>
+						<div class="word_search_r">
+							
+							<a class="neg_query bi bi-power" data-tooltip="tooltip" data-placement="right" title="negative&nbsp;query"></a><br>
+							
+							<a class="word_plus bi bi-plus-circle-fill" data-tooltip="tooltip" data-placement="right" title="add word"></a><br>
+							<a class="add_minus_stub"></a>
+							<a class="add_distance_stub"></a>
+							<a class="word_expand bi bi-box-arrow-down" data-tooltip="tooltip" data-placement="right" title="more fields"></a><br>
+							<input type="checkbox" class="hidden_input neg_query_checkbox" name="negq1" id="negq1" onclick="negative_query();">
+						</div>
+					</div>
+				</div>
+				<br>
+	
+				<label for="txt">Full-text search:</label>
+				<input type="text" class="search_input virtual-keyboard" data-kioskboard-type="keyboard" data-kioskboard-specialcharacters="true" name="txt" id="txt">
+				<input type="checkbox" name="precise" id="precise" checked> <label for="precise">Precise match</label><br>
+	
+			</div>
+		</form>
+		<br>
+		<div class="search_buttons">
+			<div class="btn-group">
+			<button type="button" class="btn btn-primary" aria-label="Search sentences" value="Search sentences" id="search_sent">Search sentences</button>
+			<button type="button" class="btn btn-primary" aria-label="Search words" value="Search words" id="search_word" style="padding-right: 5px;">Search words</button>
+			<button type="button" class="btn btn-primary" aria-label="/ lemmata" value="/ lemmata" id="search_lemma" style="padding-left: 5px;">/ lemmata</button>
+			<button type="button" class="btn btn-primary" aria-label="Words statistics" value="Words statistics" title="Words statistics" id="show_word_stat"><span class="stat_w bi bi-bar-chart-line-fill"> </span></button>
+			</div>
+			<button type="button" class="btn btn-outline-primary" data-tooltip="tooltip" data-placement="bottom" title="Select subcorpus" value="Select subcorpus" id="search_doc">Select subcorpus</button>
+			<div class="btn-group">
+			<button type="button" class="btn btn-outline-dark bi bi-link-45deg" data-tooltip="tooltip" data-placement="bottom" title="Share this query" id="share_query"></button>
+			<button type="button" class="btn btn-outline-dark bi bi-download" data-tooltip="tooltip" data-placement="bottom" title="Load external query" id="load_query"></button>
+			</div>
+			
+		</div>
+	</div>
+<button id="hide_query_button" title=Back to search rel="toggle-query_slide"><i id="hide_query_icon" class="bi bi-arrow-bar-up"></i><span id="hide_query_caption">Back to search</span></button>
+<div class="alert alert-warning alert-dismissible fade show" role="alert" id="greeting">
+	<p><strong>Welcome to the Historical Corpus of the Mongolian Language!</strong> It contains Mongolian monuments from the 13th century onward in Uighur-Mongolian, ʼPhags-pa and other scripts, with morphological annotation and translations.</p>
+
+<div class="corpus_overview">
+	<a class="overview_total" href="/sources"><b>872</b> texts · <b>532 160</b> words</a>
+	
+	<a class="overview_script" href="/sources?script=Uighur" title="1220–1979">Uighur-Mongolian: 594</a>
+	
+	<a class="overview_script" href="/sources?script=hPags-pa" title="1200–1767">ʼPhags-pa: 89</a>
+	
+	<a class="overview_script" href="/sources?script=Sinomongolic" title="1228–1610">Sino-Mongolian: 9</a>
+	
+	<a class="overview_script" href="/sources?script=Todo" title="1600–1911">Clear script (Todo): 130</a>
+	
+	<a class="overview_script" href="/sources?script=Soyombo" title="1600–1600">Soyombo script: 1</a>
+	
+	<a class="overview_script" href="/sources?script=Armenian" title="1241–1272">Armenian: 2</a>
+	
+	<a class="overview_script" href="/sources?script=Latin" title="1246–1298">Latin: 4</a>
+	
+	<a class="overview_script" href="/sources?script=Arabic" title="1300–1669">Arabic: 7</a>
+	
+	<a class="overview_script" href="/sources?script=Georgian" title="1301–1301">Georgian: 1</a>
+	
+	<a class="overview_script" href="/sources?script=Tibetan" title="1800–1800">Tibetan: 1</a>
+	
+	<a class="overview_script" href="/sources?script=ipa" title="2011–2011">Modern Deed Mongol (phonetic transcription): 34</a>
+	
+</div>
+
+<p><strong>Try an example</strong> (click to run):</p>
+
+<ul class="example_queries">
+
+	<li><a href="/search?n_words=1&amp;wf1=jarliq&amp;lang1=grp_norm"><i>jarliq</i> ‘order, edict’: all occurrences</a></li>
+
+	<li><a href="/search?n_words=1&amp;lex1=bol-&amp;lang1=grp_norm&amp;script=hPags-pa">all forms of <i>bol-</i> ‘to become, to be’ in ʼPhags-pa texts</a></li>
+
+	<li><a href="/search?n_words=1&amp;gloss_index1=case.abl&amp;lang1=grp_norm">ablative case forms (gloss <i>case.abl</i>)</a></li>
+
+	<li><a href="/search?n_words=2&amp;wf1=ke%27en&amp;lang1=grp_norm&amp;wf2=jarliq&amp;lang2=grp_norm&amp;word_rel_2_1=2&amp;word_dist_from_2_1=1&amp;word_dist_to_2_1=1">the formula <i>ke’en jarliq …</i> ‘so he ordered’</a></li>
+
+	<li><a href="/search?n_words=1&amp;gr1=VERB&amp;lang1=grp_norm&amp;year_from=1300&amp;year_to=1399">verbs in texts of the 14th century</a></li>
+
+	<li><a href="/search?n_words=1&amp;wf1=khan&amp;lang1=english">search the English translations: <i>khan</i></a></li>
+
+</ul>
+<p>Type a word form or a lemma in the boxes above; <em>*</em> stands for any sequence of characters. <em>Search sentences</em> shows examples in context, <em>Search words</em> gives a frequency list. Use <em>Select subcorpus</em> to restrict the search to a script, genre or period. More in <a href="#" class="open_help">Help</a>.</p>
+	<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+</div>
+</div> <!-- query area: boxes for word search, settings, search buttons -->
+		</div>
+		<div class="row_section_fixed">
+			<div id="search_spinner" role="status" aria-live="polite"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span> Searching…</div>
+
+<img src="static/img/search_in_progress.gif" id="progress_gif" />
+<div class="progress">
+	<p id="seconds_elapsed">0</p>
+	<div class="progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="61" aria-valuemin="0" aria-valuemax="61" style="width:100%">
+		<span>Max seconds left: <span id="progress_bar_seconds">61</span></span>
+		</div>
+</div> <!-- progress bar and mokey GIF -->
+		</div>
+		<div class="row_section_expand">
+			<div id="lower_part">
+	
+	
+	<div id="search_results"class="search_results_novideo">
+		
+	</div>
+</div> <!-- area where the results are displayed -->
+		</div>
+
+	</div>
+
+	
+	
+<div class="footer">Copyright: <a href="https://altaica.ru/e_gruntov_publications.html">İlya Gruntov </a> 2024 - 2026</div> <!-- user-defined footer, if any -->
+
+	<div id="analysis"></div>
+<div id="glossed_copy_successful" class="alert alert-success" role="alert">
+<i class="bi-check-circle-fill"></i> Glossed example copied to clipboard.
+</div>
+
+<div class="modal fade" id="display_settings" tabindex="-1" role="dialog" aria-labelledby="display_settings_header" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="display_settings_header">Additional search and display options</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="display_settings_body">
+				<div class="settings_div">
+					<div class="settings_column">
+						<div class="row">
+							<label for="page_size" class="col-sm-6 col-form-label">Results per page:</label>
+							<input form="search_main" type="number" name="page_size" id="page_size" value="10" min="1" max="100" class="search_input distance_input">
+						</div>
+						<div class="row">
+							<label for="sort" class="col-sm-6 col-form-label">Sorting:</label>
+							<select form="search_main" name="sort" id="sort" class="search_input">
+								
+								<option value="year" selected>by date, oldest first</option>
+								<option value="year_desc">by date, newest first</option>
+								<option value="title">by title of the text</option>
+								
+								<option value="random">random</option>
+								<option value="wf">by word (word queries)</option>
+								<option value="lemma">by lemma (word queries)</option>
+								<option value="freq">by frequency</option>
+								
+							</select>
+						</div>
+						<div class="row">
+							<input form="search_main" type="checkbox" name="distance_strict" id="distance_strict" class="row_checkbox" checked>
+							<label for="distance_strict" class="">Word distance requirements are strict</label>
+						</div>
+					</div>
+					<div class="settings_column">
+						<div class="row">
+							<label for="viewing_mode" class="col-sm-6 col-form-label">View:</label>
+							<select name="viewing_mode" id="viewing_mode" class="search_input">
+								<option value="standard" selected>standard</option>
+								<option value="glossed" >glossed</option>
+							</select>
+						</div>
+						
+						<div class="row">
+							<label for="translit" class="col-sm-6 col-form-label">Transliteration: </label>
+							<select form="search_main" name="translit" id="translit" class="search_input">
+							
+								<option value="original">original</option>
+							
+								<option value="IPA">IPA</option>
+							
+							</select>
+						</div>
+						
+						
+					</div>
+					<div class="settings_column_leftalign">
+						<h5>Annotation layers in glossed mode:</h5>
+						<div class="row">
+							<input type="checkbox" name="toggle_lemma" data="lex" class="toggle_glossed_layer row_checkbox" id="toggle_lemma" checked>
+							<label for="toggle_lemma" class="col-sm-6">Lemma</label>
+						</div>
+						<div class="row">
+							<input type="checkbox" name="toggle_grammar" data="gramm" class="toggle_glossed_layer row_checkbox" id="toggle_grammar" checked>
+							<label for="toggle_grammar" class="col-sm-6">Grammar</label>
+						</div>
+						
+						<div class="row">
+							<input type="checkbox" name="toggle_gloss" data="gloss" class="toggle_glossed_layer row_checkbox" id="toggle_gloss" checked>
+							<label for="toggle_gloss" class="col-sm-6">Gloss</label>
+						</div>
+						
+						<div class="row">
+							<input type="checkbox" name="toggle_additional_ana_fields" data="field_ana_other" class="toggle_glossed_layer row_checkbox" id="toggle_additional_ana_fields" checked>
+							<label for="toggle_additional_ana_fields" class="col-sm-6">Additional fields</label>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default btn-success" aria-label="OK" id="display_settings_ok">OK</button>
+			</div>
+		</div>
+	</div>
+</div> <!-- results per page, sorting, transliteration, etc. -->
+
+<div class="modal fade modal-dialog-scrollable" id="query_history" tabindex="-1" role="dialog" aria-labelledby="query_history_header" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="query_history_header">Query history</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="query_history_body">
+				<div class="alert alert-warning" role="alert">
+					<i class="bi bi-info-circle-fill info_icon" aria-hidden="true"></i> Click on <i class="bi bi-arrow-repeat info_icon" title="Repeat query"></i> to repeat a query.
+				</div>
+				<div class="alert alert-danger" role="alert" id="no_queries_alert">
+					<i class="bi bi-cart-x-fill info_icon" aria-hidden="true"></i> You have not made any queries yet.
+				</div>
+				<table class="table table-hover">
+					<thead>
+						<th>Word</th>
+						<th>Lemma</th>
+						<th>Grammar</th>
+						<th>Subcorpus</th>
+						<th>Search type</th>
+						<th>Time</th>
+						<th><i id="repeat_query_header" class="bi bi-arrow-repeat info_icon" data-tooltip="tooltip" data-placement="top" title="Repeat query"></i></th>
+					</thead>
+					<tbody id="query_history_table_body">
+					</tbody>
+				</table>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default btn-success" aria-label="OK" data-bs-dismiss="modal">OK</button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade modal-dialog-scrollable" id="gram_selector" tabindex="-1" role="dialog" aria-labelledby="gram_sel_header" aria-hidden="true" data-field="gr1">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="gram_sel_header">Grammar selection header</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="gram_sel_body">
+				<p>Grammar selection body</p>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default btn-success" aria-label="OK" id="gramm_selector_ok">OK</button>
+				<button type="button" class="btn btn-default btn-danger" aria-label="Cancel" id="gramm_selector_cancel" data-bs-dismiss="modal">Cancel</button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade modal-dialog-scrollable" id="help_dialogue" tabindex="-1" role="dialog" aria-labelledby="help_dialogue_header" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="help_dialogue_header">Help</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="help_dialogue_body">
+			<p>The help text should be loaded here.</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" id="dictionary_dialogue" tabindex="-1" role="dialog" aria-labelledby="dictionary_dialogue_header" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="dictionary_dialogue_header">Dictionary</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="dictionary_dialogue_body">
+			<p>The dictionary text should be loaded here.</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" id="metadata_dialogue" tabindex="-1" role="dialog" aria-labelledby="metadata_dialogue_header" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="metadata_dialogue_header">Metadata</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="metadata_dialogue_body">
+			<p>The metadata table should be loaded here.</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+ <!-- modal windows, analysis tooltip etc. -->
+	<div class="modal fade" id="query_share_dialogue" tabindex="-1" role="dialog" aria-labelledby="query_share_dialogue_header" aria-hidden="true" data-field="gr1">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="query_share_dialogue_header">Share query</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="query_share_dialogue_body">
+				<p>If you want to share your query with someone, send them the text you see below. The person who loads this query will see the same results in the same order, unless the corpus has been re-indexed.</p>
+				<div id="query_to_share"></div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="modal fade" id="query_load_dialogue" tabindex="-1" role="dialog" aria-labelledby="query_load_dialogue_header" aria-hidden="true" data-field="gr1">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="query_load_dialogue_header">Load query</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="query_load_dialogue_body">
+				<p>Here you can load a corpus query someone sent you. Please enter the query below:</p>
+				<textarea id="query_to_load"></textarea>
+				<div class="selector_buttons">
+					<button type="button" class="btn btn-default btn-success" id="query_load_ok">OK</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+	<script src="static/d3/d3.min.js"></script>
+	<div class="modal fade" id="subcorpus_selector" tabindex="-1" role="dialog" aria-labelledby="subcorpus_sel_header" aria-hidden="true">
+	<div class="modal-dialog modal-xl modal-dialog-scrollable subcorpus_dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="subcorpus_sel_header">Select subcorpus</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="subcorpus_sel_body">
+				<input type="hidden" name="text_ids" id="text_ids" class="search_input subcorpus_input" form="search_main">
+				<input type="hidden" name="main_tier" id="main_tier" class="search_input subcorpus_input" form="search_main">
+				
+				<div class="ready_subcorpora">
+					<span class="ready_subcorpora_label">Ready-made subcorpora:</span>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;year_from&#34;: &#34;1200&#34;, &#34;year_to&#34;: &#34;1399&#34;}">13th–14th c.</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;script&#34;: &#34;Uighur&#34;}">Uighur-Mongolian script</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;script&#34;: &#34;hPags-pa&#34;}">ʼPhags-pa script</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;script&#34;: &#34;Sinomongolic&#34;}">Sino-Mongolian</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;script&#34;: &#34;Arabic&#34;}">Arabic script</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;script&#34;: &#34;Latin|Armenian|Georgian&#34;}">Latin, Armenian, Georgian sources</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;script&#34;: &#34;Todo&#34;}">Clear script (Todo)</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;main_tier&#34;: &#34;old_deed_mongol&#34;}">Old Deed Mongol</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;main_tier&#34;: &#34;deed_mongol&#34;}">Deed Mongol</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;genre&#34;: &#34;edict|letter|document&#34;}">Edicts, letters, documents</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;genre&#34;: &#34;chronicle&#34;}">Chronicles</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;genre&#34;: &#34;Buddhist text&#34;}">Buddhist texts</button>
+					
+					<button type="button" class="btn btn-sm btn-outline-secondary ready_subcorpus" data-params="{&#34;genre&#34;: &#34;dictionary|glosses in texts&#34;}">Glossaries and glosses</button>
+					
+				</div>
+				
+				<ul class="nav nav-tabs" id="subcorpus_sel_tabs" role="tablist">
+					<li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#select_subcorpus_parameters" id="subcorpus_parameters_link" type="button" role="tab" aria-controls="Specify parameters" aria-selected="true">Specify parameters</button></li>
+					<li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#select_subcorpus_documents" id="subcorpus_texts_link" type="button" role="tab" aria-controls="Choose from a list" aria-selected="false">Choose from a list</button></li>
+					<li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#subcorpus_stats" id="subcorpus_stats_link" type="button" role="tab" aria-controls="Subcorpus statistics" aria-selected="false">Subcorpus statistics</a></li>
+				</ul>
+				<div class="tab-content">
+					<div id="select_subcorpus_parameters" class="tab-pane fade show active" role="tabpanel" aria-labeledby="subcorpus_parameters_link">
+						<h4>Select parameters</h4>
+						
+							<div class="subcorpus_column">
+							
+								
+									<div class="autocomplete_input_div">
+									<input type="text" name="title" id="title" class="search_input subcorpus_input subcorpus_autocomplete" form="search_main" placeholder="Title" title="Title">
+									</div>
+								
+							
+								
+									<div class="autocomplete_input_div">
+									<input type="text" name="text_id" id="text_id" class="search_input subcorpus_input subcorpus_autocomplete" form="search_main" placeholder="Text id" title="Text id">
+									</div>
+								
+							
+								
+									<div class="autocomplete_input_div">
+									<input type="text" name="author" id="author" class="search_input subcorpus_input subcorpus_autocomplete" form="search_main" placeholder="Author" title="Author">
+									</div>
+								
+							
+								
+									<hr class="separator subcorpus_separator">
+								
+							
+								
+									<input type="number" name="year_from" id="year_from" class="search_input subcorpus_input" form="search_main" placeholder="Year: from" title="Year: from">
+								
+							
+								
+									<input type="number" name="year_to" id="year_to" class="search_input subcorpus_input" form="search_main" placeholder="Year: to" title="Year: to">
+								
+							
+							</div>
+						
+							<div class="subcorpus_column">
+							
+								
+									<div class="subcorpus_header">Script</div>
+								
+							
+								
+									<div class="autocomplete_input_div">
+									<input type="text" name="script" id="script" class="search_input subcorpus_input subcorpus_autocomplete" form="search_main" placeholder="Writing system" title="Writing system">
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Uighur">Uighur-Mongolian <span class="option_count">(594)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Todo">Clear script (Todo) <span class="option_count">(130)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="hPags-pa">ʼPhags-pa <span class="option_count">(89)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Sinomongolic">Sino-Mongolian <span class="option_count">(9)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Arabic">Arabic <span class="option_count">(7)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Latin">Latin <span class="option_count">(4)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Armenian">Armenian <span class="option_count">(2)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Georgian">Georgian <span class="option_count">(1)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Soyombo">Soyombo script <span class="option_count">(1)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="script" data-value="Tibetan">Tibetan <span class="option_count">(1)</span>
+									</div>
+								
+							
+							</div>
+						
+							<div class="subcorpus_column">
+							
+								
+									<div class="subcorpus_header">Genre</div>
+								
+							
+								
+									<div class="autocomplete_input_div">
+									<input type="text" name="genre" id="genre" class="search_input subcorpus_input subcorpus_autocomplete" form="search_main" placeholder="Genre" title="Genre">
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="document">administrative / legal document <span class="option_count">(92)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="astrological text">astrological text <span class="option_count">(2)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="Buddhist text">Buddhist text <span class="option_count">(223)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="calendar">calendar <span class="option_count">(32)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="chronicle">chronicle <span class="option_count">(14)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="dictionary">dictionary <span class="option_count">(15)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="edict">edict <span class="option_count">(58)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="fragment">fragment <span class="option_count">(49)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="glosses in texts">glosses in texts <span class="option_count">(5)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="inscription">inscription <span class="option_count">(24)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="legend">legend <span class="option_count">(10)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="letter">letter <span class="option_count">(216)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="literature">literature <span class="option_count">(20)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="narrative">narrative <span class="option_count">(24)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="other">other <span class="option_count">(64)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="paiza">paiza <span class="option_count">(15)</span>
+									</div>
+								
+							
+								
+									<div class="switchable_subcorpus_option" data-name="genre" data-value="seal">seal <span class="option_count">(8)</span>
+									</div>
+								
+							
+							</div>
+						
+					</div>
+						<div id="select_subcorpus_documents" class="tab-pane fade" role="tabpanel" aria-labeledby="subcorpus_texts_link">
+						<div class="sct_filters">
+							<input type="text" id="sct_filter" class="form-control form-control-sm" placeholder="Filter by title, ID, author, year…">
+							<select id="sct_script" class="form-select form-select-sm"><option value="">All scripts</option></select>
+							<select id="sct_genre" class="form-select form-select-sm"><option value="">All genres</option></select>
+							<label class="sct_only_sel"><input type="checkbox" id="sct_only_selected"> only selected</label>
+							<button type="button" class="btn btn-sm btn-outline-secondary" id="sct_select_shown">Select shown</button>
+							<button type="button" class="btn btn-sm btn-outline-secondary" id="sct_unselect_all">Clear selection</button>
+						</div>
+						<div class="sct_counter"><span id="sct_counter_text" data-tpl="Selected: {n} of {total} texts."></span> <span class="sct_hint">If no text is ticked, the list does not restrict the search. The parameters of the first tab are applied as well.</span></div>
+						<div class="sct_table_wrap">
+							<table class="table table-sm table-hover sct_table">
+								<thead><tr><th></th><th>ID</th><th>Title</th><th>Date</th><th>writing system</th><th>Genre</th><th class="num_col">words</th></tr></thead>
+								<tbody id="sct_tbody"><tr><td colspan="7"><span class="spinner-border spinner-border-sm"></span></td></tr></tbody>
+							</table>
+						</div>
+					</div>
+					<div id="subcorpus_stats" class="tab-pane fade" role="tabpanel">
+						<h4>Selected subcorpus composition</h4>
+						<label for="select_meta_stat">Parameter: </label>
+						<select name="select_meta_stat" id="select_meta_stat" class="search_input" aria-labeledby="subcorpus_stats_link">
+						
+						
+							<option value="script">writing system</option>
+						
+						
+						
+							<option value="genre">Genre</option>
+						
+						
+						
+							<option value="author">Author</option>
+						
+						
+						
+							<option value="title">Title</option>
+						
+						
+						
+							<option value="year">Year</option>
+						
+						
+						</select>
+						
+							<label for="select_meta_lang">Language/tier:</label>
+							<select name="select_meta_lang" id="select_meta_lang" class="search_input">
+							<option value="all">all</option>
+							
+							<option value="middle_mongolian" selected>Middle Mongolian</option>
+							
+							<option value="orig" >text as published (not normalized)</option>
+							
+							<option value="english" >English</option>
+							
+							<option value="russian" >Russian</option>
+							
+							<option value="french" >French</option>
+							
+							<option value="khalkha" >Khalkha</option>
+							
+							<option value="german" >German</option>
+							
+							<option value="deed_mongol" >Deed Mongol</option>
+							
+							<option value="old_deed_mongol" >Old Deed Mongol</option>
+							
+							<option value="hanzi" >Chinese-character transcription (Kuribayashi 2009)</option>
+							
+							<option value="hanzi_gloss" >Chinese interlinear gloss (Kuribayashi 2009)</option>
+							
+							<option value="transcription" >Editor's transcription or transliteration</option>
+							
+							<option value="equivalent" >Arabic/Persian/Turkic equivalent</option>
+							
+							<option value="transcription_ligeti" >Transcription (Ligeti 1962)</option>
+							
+							<option value="transliteration_ligeti" >Transliteration (Ligeti 1965)</option>
+							
+							<option value="transliteration_boyle" >Transliteration (Boyle 1963)</option>
+							
+							<option value="cyrillic_khanlaryan" >Cyrillic forms (Khanlaryan 1976)</option>
+							
+							<option value="context_georgian" >Georgian context (Metreveli 2008)</option>
+							
+							<option value="context_english" >Context, English translation</option>
+							
+							<option value="context_russian" >Context, Russian translation</option>
+							
+							<option value="cyrillic_vladimircov" >Cyrillic forms (Vladimircov 1917)</option>
+							
+							<option value="arabic_golden" >Arabic script (Golden 2000)</option>
+							
+							<option value="transcription_golden" >Transcription (Golden 2000: Ligeti, Kara)</option>
+							
+							<option value="transcription_lk" >Transcription (Ligeti & Kara 2012)</option>
+							
+							<option value="transliteration_ankhbayar" >Letter transliteration (Ankhbayar 2023)</option>
+							
+							<option value="transcription_ankhbayar" >Sound transliteration (Ankhbayar 2023)</option>
+							
+							<option value="mongolian_forms_ankhbayar" >Written Mongolian and Khalkha forms (Ankhbayar 2023)</option>
+							
+							<option value="context_latin" >Context, Latin original</option>
+							
+							<option value="context_italian" >Context, Italian translation</option>
+							
+							<option value="japanese" >Japanese translation</option>
+							
+							<option value="chinese_translation" >Chinese translation</option>
+							
+							<option value="manchu" >Manchu text (transcription)</option>
+							
+							<option value="transcription_zh_sumyabatar" >Transcription of the Chinese reading (Sumyabator 1985)</option>
+							
+							<option value="korean" >Korean reading (Hangul)</option>
+							
+							<option value="transcription_ko_sumyabatar" >Transcription of the Korean reading (Sumyabator 1985)</option>
+							
+							<option value="sh_hanzi" >Secret History spelling (Chinese characters)</option>
+							
+							<option value="sh_transcription_sumyabatar" >Transcription of the Secret History spelling (Sumyabator 1985)</option>
+							
+							<option value="tibetan" >Tibetan text (transliteration)</option>
+							
+							<option value="transcription_zh_wadegiles" >Chinese text in Wade-Giles transcription (Haenisch)</option>
+							
+							<option value="german_continuous" >German translation (continuous)</option>
+							
+							<option value="transcription_cleaves" >Transcription (Cleaves)</option>
+							
+							<option value="english_cleaves" >English translation (Cleaves)</option>
+							
+							<option value="chinese_parallel" >Chinese parallel text (characters)</option>
+							
+							</select>
+						
+						<div id="subcorpus_stats_max_bars" class="alert alert-warning" role="alert" style="display:none;">
+							<span class="bi bi-exclamation-triangle-fill" aria-hidden="true"></span>&nbsp; A maximum of 25 metadata values can be displayed, sorted by the number of words in the relevant texts.
+						</div>
+						<div id="subcorpus_stats_plot">(please wait for the plot to load)</div>
+						<table id="subcorpus_stats_table" class="table table-hover">
+							<thead>
+								<tr>
+									<th>Value</th>
+									<th>Size in words</th>
+									<th>Number of documents</th>
+								</tr>
+							</thead>
+							<tbody>
+
+							</tbody>
+						</table>
+						<div id="subcorpus_stats_wait" class="alert alert-warning" role="alert">
+							<span class="bi bi-exclamation-triangle-fill" aria-hidden="true"></span> please wait for the plot to load
+						</div>
+						<div id="subcorpus_stats_nothing_found" class="alert alert-danger" role="alert" style="display:none;">
+							<span class="bi bi-exclamation-triangle" aria-hidden="true"></span> Nothing found.
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default btn-success" aria-label="OK" id="subcorpus_selector_ok" data-bs-dismiss="modal">OK</button>
+				<button type="button" class="btn btn-default btn-danger" aria-label="Clear subcorpus" id="subcorpus_selector_clear">Clear subcorpus</button>
+			</div>
+		</div>
+	</div>
+</div>
+	<div class="modal fade" id="word_stats" tabindex="-1" role="dialog" aria-labelledby="word_stats_header" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h5 class="modal-title" id="word_stats_header">Word statistics</h5>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body" id="word_stats_body">
+				<ul class="nav nav-tabs" id="word_stats_tabs" role="tablist">
+					<li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#word_stats_by_meta" id="load_word_meta_stats" type="button" role="tab" aria-controls="By metadata values" aria-selected="true">By metadata values</button></li>
+					<li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#word_stats_by_freq" id="load_word_freq_stats" type="button" role="tab" aria-controls="By frequency" aria-selected="true">By frequency</button></li>
+				</ul>
+				<div class="tab-content">
+					<div id="word_stats_by_meta" class="tab-pane fade show active">
+						<h4>Word statistics for  <span id="word_stats_wf"></span></h4>
+						<label for="select_meta_word_stat">Parameter: </label>
+						<select name="select_meta_word_stat" id="select_meta_word_stat" class="search_input">
+							
+								<option value="script">writing system</option>
+							
+								<option value="genre">Genre</option>
+							
+								<option value="author">Author</option>
+							
+								<option value="title">Title</option>
+							
+								<option value="year">Year</option>
+							
+						</select>&nbsp;
+						<label for="select_meta_query_type">Query type: </label>
+						<select name="select_meta_query_type" id="select_meta_query_type" class="search_input">
+							<option value="context">search the whole query</option>
+							<option value="compare" selected>compare words in the query</option>
+						</select>
+						<div id="word_stats_max_bars" class="alert alert-warning" role="alert" style="display:none;">
+							<span class="bi bi-exclamation-triangle-fill" aria-hidden="true"></span>&nbsp; A maximum of 25 metadata values can be displayed, sorted by the number of words in the relevant texts.
+						</div>
+						<div id="word_stats_plot"></div>
+						<table id="word_stats_table" class="table table-hover">
+							<thead>
+								<tr id="word_stats_table_header_top">
+									<th></th>
+									<th colspan="2">Query word  1</th>
+								</tr>
+								<tr id="word_stats_table_header_bottom">
+								</tr>
+								<tr id="header_template_start" class="hidden">
+									<th>value</th>
+								</tr>
+								<tr id="header_template_end" class="hidden">
+									<th>frequency (ipm)</th>
+									<th>90% conf. int. </th>
+								</tr>
+							</thead>
+							<tbody>
+
+							</tbody>
+						</table>
+						<div id="word_stats_wait" class="alert alert-warning" role="alert">
+							<span class="bi bi-exclamation-triangle-fill" aria-hidden="true"></span> please wait for the plot to load
+						</div>
+						<div id="word_stats_nothing_found" class="alert alert-danger" role="alert" style="display:none;">
+							<span class="bi bi-exclamation-triangle" aria-hidden="true"></span> Nothing found.
+						</div>
+					</div>
+					<div id="word_stats_by_freq" class="tab-pane fade">
+						<h4>Distribution by frequency rank</h4>
+						<p>The plot below works as follows. On the <i>x</i> axis, you see frequency ranks, i.e. positions in the full list of all word forms / lemmata of the corpus, ordered by decreasing frequency. If multiple words/lemmata have the same frequency, they get the same rank equal to the average of their positions. For each frequency rank <i>r</i>, <strong>the plot shows the proportion of words/lemmata that conform to your query (each word counts only once) among all words with frequency rank less or equal to <i>r</i></strong> on the <i>y</i> axis. The rightmost point, therefore, shows the total proportion of such words/lemmata among all types (different words) in the corpus. In the case of lemmata, all lemmata that have at least one word form conforming to the query are counted.</p><p>The subcorpus constraints and all words in the query, except the first one, are not taken into account here.</p>
+						<select name="select_freq_stat_type" id="select_freq_stat_type" class="search_input">
+							<option value="word" selected>words</option>
+							<option value="lemma">lemmata</option>
+						</select>&nbsp;
+						<label for="select_x_axis_scale">Scale of the x axis: </label>
+						<select name="select_x_axis_scale" id="select_x_axis_scale" class="search_input">
+							<option value="linear" selected>linear</option>
+							<option value="logarithmic">logarithmic</option>
+						</select>
+						<label for="select_max_y">Max y: </label>
+						<select name="select_max_y" id="select_max_y" class="search_input">
+							<option value="as_in_data" selected>as in data</option>
+							<option value="100">100%</option>
+							<option value="50">50%</option>
+							<option value="25">25%</option>
+							<option value="10">10%</option>
+							<option value="5">5%</option>
+							<option value="1">1%</option>
+							<option value="0.1">0.1%</option>
+						</select>
+						<div id="word_freq_rank_stats_plot">(please wait for the plot to load)</div>
+					</div>
+				</div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default btn-success" aria-label="OK" data-bs-dismiss="modal">OK</button>
+			</div>
+		</div>
+	</div>
+</div>
+<script type='text/javascript' src='static/js/word_stats.js'></script>
+	<script type='text/javascript' src='static/js/select_subcorpus.js'></script>
+</body>
+<script>
+// пункт «Справка» с других страниц ведёт на /search#help: открываем окно справки
+$(window).on('load', function () {
+	if (location.hash === '#help') {
+		history.replaceState(null, '', location.pathname + location.search);
+		show_help();
+	}
+});
+</script>
+
+
+
+</div>
+</html>

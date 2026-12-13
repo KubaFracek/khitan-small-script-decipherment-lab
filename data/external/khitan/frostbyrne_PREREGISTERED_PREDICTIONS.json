@@ -1,0 +1,448 @@
+{
+ "created": "2026-12-07",
+ "method": "src/distributional_test.py (kNN k=5 on position+PPMI neighbour profiles; labels from Kane 2009 via BabelStone)",
+ "predictions": [
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "codepoint": "U+18C1B",
+   "corpus_freq": 15,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘰛",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "codepoint": "U+18BB4",
+   "corpus_freq": 12,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘮴",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "codepoint": "U+18CD1",
+   "corpus_freq": 10,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "grapheme": "𘳑",
+   "initV": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": true,
+    "vote_share": 0.6
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "codepoint": "U+18BC2",
+   "corpus_freq": 10,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘯂",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "codepoint": "U+18C52",
+   "corpus_freq": 9,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘱒",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "codepoint": "U+18BAC",
+   "corpus_freq": 8,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘮬",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "codepoint": "U+18CC1",
+   "corpus_freq": 8,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘳁",
+   "initV": {
+    "pred": false,
+    "vote_share": 1.0
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "codepoint": "U+18C5D",
+   "corpus_freq": 8,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘱝",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "codepoint": "U+18B9C",
+   "corpus_freq": 6,
+   "finalV": {
+    "pred": false,
+    "vote_share": 1.0
+   },
+   "grapheme": "𘮜",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "codepoint": "U+18C20",
+   "corpus_freq": 6,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘰠",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8
+   }
+  },
+  {
+   "back": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "codepoint": "U+18B47",
+   "corpus_freq": 6,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘭇",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "codepoint": "U+18B9F",
+   "corpus_freq": 6,
+   "finalV": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "grapheme": "𘮟",
+   "initV": {
+    "pred": false,
+    "vote_share": 1.0
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "codepoint": "U+18B61",
+   "corpus_freq": 6,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘭡",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "codepoint": "U+18B3C",
+   "corpus_freq": 5,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "grapheme": "𘬼",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 1.0
+   },
+   "codepoint": "U+18CB9",
+   "corpus_freq": 5,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "grapheme": "𘲹",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "codepoint": "U+18BB7",
+   "corpus_freq": 5,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘮷",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "codepoint": "U+18C69",
+   "corpus_freq": 4,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘱩",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "codepoint": "U+18C8F",
+   "corpus_freq": 4,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "grapheme": "𘲏",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.8
+   },
+   "codepoint": "U+18C7D",
+   "corpus_freq": 3,
+   "finalV": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘱽",
+   "initV": {
+    "pred": false,
+    "vote_share": 1.0
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": true,
+    "vote_share": 0.6
+   },
+   "codepoint": "U+18BC4",
+   "corpus_freq": 3,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "grapheme": "𘯄",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.8
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 1.0
+   }
+  },
+  {
+   "back": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "codepoint": "U+18C70",
+   "corpus_freq": 3,
+   "finalV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "grapheme": "𘱰",
+   "initV": {
+    "pred": false,
+    "vote_share": 0.6
+   },
+   "pureV": {
+    "pred": false,
+    "vote_share": 0.8
+   }
+  }
+ ],
+ "validation": "LOO balanced accuracy initV 0.70, finalV 0.62, pureV 0.60, back 0.74 (all permutation p<=0.002)"
+}

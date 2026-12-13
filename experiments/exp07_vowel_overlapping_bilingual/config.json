@@ -1,0 +1,18 @@
+{
+  "experiment": "exp07_vowel_overlapping_bilingual",
+  "seed": 20261213,
+  "n_perm": 1000,
+  "n_boot": 1000,
+  "train_docs": [
+    "Epitaph_for_Yelü_Dilie",
+    "Epitaph_for_Xiao_Hudujin",
+    "大金皇弟都統經略郎君行記",
+    "Kaesong_mirror_inscription",
+    "Khitan_inscription_A_on_the_White_Pagoda"
+  ],
+  "blind_docs": [
+    "Epitaph_for_Empress_Xuanyi",
+    "Epitaph_for_Grand_Preceptor_Shilu",
+    "Khitan_inscription_B_on_the_White_Pagoda"
+  ]
+}

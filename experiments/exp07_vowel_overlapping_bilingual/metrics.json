@@ -1,0 +1,3770 @@
+{
+  "g1_vowel_overlapping": {
+    "train_pair_stats": {
+      "split": "explore_train",
+      "cv_to_vc_adjacent": {
+        "n": 1420,
+        "n_non_i": 1218,
+        "exact_vowel_match": 0.5472,
+        "exact_vowel_match_non_i": 0.6108,
+        "h3_match_non_i": 0.6601,
+        "mi_vowel_bits": 0.4636,
+        "mi_h3_bits": 0.3031,
+        "null_exact_vowel_match": 0.2146,
+        "z_exact_vowel": 8.52,
+        "perm_p_exact_vowel": 0.001,
+        "null_mi_vowel_bits": 0.0896,
+        "perm_p_mi_vowel": 0.001
+      },
+      "vc_to_cv_reverse": {
+        "n": 553,
+        "n_non_i": 323,
+        "exact_vowel_match": 0.2007,
+        "exact_vowel_match_non_i": 0.2632,
+        "h3_match_non_i": 0.418,
+        "mi_vowel_bits": 0.1632,
+        "mi_h3_bits": 0.0573
+      },
+      "other_adjacent": {
+        "n": 561,
+        "n_non_i": 465,
+        "exact_vowel_match": 0.3351,
+        "exact_vowel_match_non_i": 0.3957,
+        "h3_match_non_i": 0.4989,
+        "mi_vowel_bits": 0.2344,
+        "mi_h3_bits": 0.0766
+      },
+      "non_adjacent_within_block": {
+        "n": 1529,
+        "n_non_i": 1193,
+        "exact_vowel_match": 0.291,
+        "exact_vowel_match_non_i": 0.3479,
+        "h3_match_non_i": 0.4434,
+        "mi_vowel_bits": 0.0688,
+        "mi_h3_bits": 0.0501
+      },
+      "vowel_transition_matrix": {
+        "a": {
+          "a": 316,
+          "e": 45,
+          "o": 13,
+          "u": 85,
+          "i": 16
+        },
+        "e": {
+          "a": 23,
+          "e": 115,
+          "o": 0,
+          "u": 78,
+          "i": 36
+        },
+        "o": {
+          "a": 19,
+          "e": 47,
+          "o": 95,
+          "u": 46,
+          "i": 6
+        },
+        "u": {
+          "a": 51,
+          "e": 49,
+          "o": 13,
+          "u": 223,
+          "i": 27
+        },
+        "i": {
+          "a": 7,
+          "e": 52,
+          "o": 3,
+          "u": 22,
+          "i": 33
+        }
+      }
+    },
+    "blind_pair_stats": {
+      "split": "blind_test",
+      "cv_to_vc_adjacent": {
+        "n": 388,
+        "n_non_i": 338,
+        "exact_vowel_match": 0.518,
+        "exact_vowel_match_non_i": 0.5828,
+        "h3_match_non_i": 0.6538,
+        "mi_vowel_bits": 0.4259,
+        "mi_h3_bits": 0.3571,
+        "null_exact_vowel_match": 0.2207,
+        "z_exact_vowel": 6.17,
+        "perm_p_exact_vowel": 0.001,
+        "null_mi_vowel_bits": 0.1459,
+        "perm_p_mi_vowel": 0.001
+      },
+      "vc_to_cv_reverse": {
+        "n": 161,
+        "n_non_i": 112,
+        "exact_vowel_match": 0.2981,
+        "exact_vowel_match_non_i": 0.3661,
+        "h3_match_non_i": 0.4286,
+        "mi_vowel_bits": 0.2924,
+        "mi_h3_bits": 0.1252
+      },
+      "other_adjacent": {
+        "n": 128,
+        "n_non_i": 112,
+        "exact_vowel_match": 0.3516,
+        "exact_vowel_match_non_i": 0.3929,
+        "h3_match_non_i": 0.4732,
+        "mi_vowel_bits": 0.2748,
+        "mi_h3_bits": 0.0438
+      },
+      "non_adjacent_within_block": {
+        "n": 438,
+        "n_non_i": 369,
+        "exact_vowel_match": 0.2922,
+        "exact_vowel_match_non_i": 0.3252,
+        "h3_match_non_i": 0.3794,
+        "mi_vowel_bits": 0.1452,
+        "mi_h3_bits": 0.0297
+      },
+      "vowel_transition_matrix": {
+        "a": {
+          "a": 87,
+          "e": 7,
+          "o": 5,
+          "u": 27,
+          "i": 3
+        },
+        "e": {
+          "a": 4,
+          "e": 38,
+          "o": 0,
+          "u": 20,
+          "i": 2
+        },
+        "o": {
+          "a": 3,
+          "e": 12,
+          "o": 18,
+          "u": 19,
+          "i": 2
+        },
+        "u": {
+          "a": 12,
+          "e": 25,
+          "o": 5,
+          "u": 56,
+          "i": 3
+        },
+        "i": {
+          "a": 2,
+          "e": 11,
+          "o": 3,
+          "u": 20,
+          "i": 4
+        }
+      }
+    },
+    "loo_vowel_calibration": {
+      "freq_ge_3": {
+        "n_total": 171,
+        "bag_only": {
+          "acc_5way_vowel": 0.4444,
+          "acc_non_i_exact_vowel": 0.48,
+          "acc_3way_harmony": 0.5533,
+          "n_dir_ge_2": 148,
+          "acc_5way_when_dir_ge_2": 0.473
+        },
+        "dir_only": {
+          "acc_5way_vowel": 0.4737,
+          "acc_non_i_exact_vowel": 0.5133,
+          "acc_3way_harmony": 0.58,
+          "n_dir_ge_2": 148,
+          "acc_5way_when_dir_ge_2": 0.4932
+        },
+        "combined": {
+          "acc_5way_vowel": 0.4678,
+          "acc_non_i_exact_vowel": 0.5067,
+          "acc_3way_harmony": 0.5733,
+          "n_dir_ge_2": 148,
+          "acc_5way_when_dir_ge_2": 0.5068
+        }
+      },
+      "freq_ge_5": {
+        "n_total": 152,
+        "bag_only": {
+          "acc_5way_vowel": 0.4737,
+          "acc_non_i_exact_vowel": 0.5,
+          "acc_3way_harmony": 0.5735,
+          "n_dir_ge_2": 136,
+          "acc_5way_when_dir_ge_2": 0.5
+        },
+        "dir_only": {
+          "acc_5way_vowel": 0.5066,
+          "acc_non_i_exact_vowel": 0.5368,
+          "acc_3way_harmony": 0.5956,
+          "n_dir_ge_2": 136,
+          "acc_5way_when_dir_ge_2": 0.5221
+        },
+        "combined": {
+          "acc_5way_vowel": 0.5,
+          "acc_non_i_exact_vowel": 0.5294,
+          "acc_3way_harmony": 0.5882,
+          "n_dir_ge_2": 136,
+          "acc_5way_when_dir_ge_2": 0.5368
+        }
+      },
+      "freq_ge_10": {
+        "n_total": 123,
+        "bag_only": {
+          "acc_5way_vowel": 0.4959,
+          "acc_non_i_exact_vowel": 0.5221,
+          "acc_3way_harmony": 0.6106,
+          "n_dir_ge_2": 111,
+          "acc_5way_when_dir_ge_2": 0.5225
+        },
+        "dir_only": {
+          "acc_5way_vowel": 0.5447,
+          "acc_non_i_exact_vowel": 0.5664,
+          "acc_3way_harmony": 0.6283,
+          "n_dir_ge_2": 111,
+          "acc_5way_when_dir_ge_2": 0.5586
+        },
+        "combined": {
+          "acc_5way_vowel": 0.5366,
+          "acc_non_i_exact_vowel": 0.5575,
+          "acc_3way_harmony": 0.6195,
+          "n_dir_ge_2": 111,
+          "acc_5way_when_dir_ge_2": 0.5766
+        }
+      }
+    },
+    "unread_phonogram_directional_predictions": [
+      {
+        "char": "𘳑",
+        "cp": "18CD1",
+        "kane_no": "277",
+        "exp_freq": 7,
+        "n_dir_overlap_train": 7,
+        "pred_primary_vowel_combined": "a",
+        "conf_combined": 0.9946,
+        "pred_primary_vowel_dir_only": "a",
+        "conf_dir_only": 0.9736,
+        "left_cv_triggers_train": [
+          [
+            "ia",
+            "a",
+            7
+          ]
+        ],
+        "right_vc_triggers_train": [],
+        "blind_left_cv_triggers": [
+          [
+            "ia",
+            "a",
+            3
+          ]
+        ],
+        "blind_right_vc_triggers": [
+          [
+            "er",
+            "e",
+            1
+          ]
+        ],
+        "blind_dir_dominant_vowel": "a",
+        "blind_dir_match": true
+      },
+      {
+        "char": "𘭇",
+        "cp": "18B47",
+        "kane_no": "055",
+        "exp_freq": 5,
+        "n_dir_overlap_train": 4,
+        "pred_primary_vowel_combined": "e",
+        "conf_combined": 0.4206,
+        "pred_primary_vowel_dir_only": "e",
+        "conf_dir_only": 0.4799,
+        "left_cv_triggers_train": [
+          [
+            "ho",
+            "o",
+            1
+          ]
+        ],
+        "right_vc_triggers_train": [
+          [
+            "i",
+            "i",
+            1
+          ],
+          [
+            "en",
+            "e",
+            1
+          ],
+          [
+            "en",
+            "e",
+            1
+          ]
+        ],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [
+          [
+            "ei",
+            "e",
+            1
+          ]
+        ],
+        "blind_dir_dominant_vowel": "e",
+        "blind_dir_match": true
+      },
+      {
+        "char": "𘭐",
+        "cp": "18B50",
+        "kane_no": "063",
+        "exp_freq": 5,
+        "n_dir_overlap_train": 0,
+        "pred_primary_vowel_combined": "a",
+        "conf_combined": 0.7196,
+        "pred_primary_vowel_dir_only": null,
+        "conf_dir_only": null,
+        "left_cv_triggers_train": [],
+        "right_vc_triggers_train": [],
+        "blind_left_cv_triggers": [
+          [
+            "lo",
+            "o",
+            2
+          ],
+          [
+            "qu",
+            "u",
+            1
+          ]
+        ],
+        "blind_right_vc_triggers": [
+          [
+            "ei",
+            "e",
+            1
+          ]
+        ],
+        "blind_dir_dominant_vowel": "o",
+        "blind_dir_match": false
+      },
+      {
+        "char": "𘮷",
+        "cp": "18BB7",
+        "kane_no": "310",
+        "exp_freq": 5,
+        "n_dir_overlap_train": 4,
+        "pred_primary_vowel_combined": "a",
+        "conf_combined": 0.4806,
+        "pred_primary_vowel_dir_only": "a",
+        "conf_dir_only": 0.4843,
+        "left_cv_triggers_train": [
+          [
+            "zai",
+            "a",
+            2
+          ],
+          [
+            "bu",
+            "u",
+            1
+          ],
+          [
+            "i",
+            "i",
+            1
+          ]
+        ],
+        "right_vc_triggers_train": [],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [],
+        "blind_dir_dominant_vowel": null,
+        "blind_dir_match": null
+      },
+      {
+        "char": "𘮺",
+        "cp": "18BBA",
+        "kane_no": null,
+        "exp_freq": 5,
+        "n_dir_overlap_train": 4,
+        "pred_primary_vowel_combined": "u",
+        "conf_combined": 0.4742,
+        "pred_primary_vowel_dir_only": "u",
+        "conf_dir_only": 0.4885,
+        "left_cv_triggers_train": [
+          [
+            "au",
+            "a",
+            1
+          ],
+          [
+            "da",
+            "a",
+            1
+          ],
+          [
+            "u",
+            "u",
+            1
+          ]
+        ],
+        "right_vc_triggers_train": [
+          [
+            "iu",
+            "u",
+            1
+          ]
+        ],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [],
+        "blind_dir_dominant_vowel": null,
+        "blind_dir_match": null
+      },
+      {
+        "char": "𘰠",
+        "cp": "18C20",
+        "kane_no": "232",
+        "exp_freq": 5,
+        "n_dir_overlap_train": 7,
+        "pred_primary_vowel_combined": "i",
+        "conf_combined": 0.4339,
+        "pred_primary_vowel_dir_only": "i",
+        "conf_dir_only": 0.418,
+        "left_cv_triggers_train": [
+          [
+            "u",
+            "u",
+            2
+          ]
+        ],
+        "right_vc_triggers_train": [
+          [
+            "i",
+            "i",
+            3
+          ],
+          [
+            "en",
+            "e",
+            1
+          ],
+          [
+            "ang",
+            "a",
+            1
+          ]
+        ],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [
+          [
+            "un",
+            "u",
+            1
+          ]
+        ],
+        "blind_dir_dominant_vowel": "u",
+        "blind_dir_match": false
+      },
+      {
+        "char": "𘲏",
+        "cp": "18C8F",
+        "kane_no": "121",
+        "exp_freq": 4,
+        "n_dir_overlap_train": 2,
+        "pred_primary_vowel_combined": "e",
+        "conf_combined": 0.7045,
+        "pred_primary_vowel_dir_only": "e",
+        "conf_dir_only": 0.9064,
+        "left_cv_triggers_train": [],
+        "right_vc_triggers_train": [
+          [
+            "er",
+            "e",
+            1
+          ],
+          [
+            "en",
+            "e",
+            1
+          ]
+        ],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [],
+        "blind_dir_dominant_vowel": null,
+        "blind_dir_match": null
+      },
+      {
+        "char": "𘲹",
+        "cp": "18CB9",
+        "kane_no": "158",
+        "exp_freq": 4,
+        "n_dir_overlap_train": 6,
+        "pred_primary_vowel_combined": "o",
+        "conf_combined": 0.3321,
+        "pred_primary_vowel_dir_only": "o",
+        "conf_dir_only": 0.3273,
+        "left_cv_triggers_train": [
+          [
+            "o",
+            "o",
+            2
+          ],
+          [
+            "mu",
+            "u",
+            1
+          ]
+        ],
+        "right_vc_triggers_train": [
+          [
+            "ii",
+            "i",
+            2
+          ],
+          [
+            "ai",
+            "a",
+            1
+          ]
+        ],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [],
+        "blind_dir_dominant_vowel": null,
+        "blind_dir_match": null
+      },
+      {
+        "char": "𘭒",
+        "cp": "18B52",
+        "kane_no": null,
+        "exp_freq": 3,
+        "n_dir_overlap_train": 0,
+        "pred_primary_vowel_combined": "u",
+        "conf_combined": 0.3041,
+        "pred_primary_vowel_dir_only": null,
+        "conf_dir_only": null,
+        "left_cv_triggers_train": [],
+        "right_vc_triggers_train": [],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [],
+        "blind_dir_dominant_vowel": null,
+        "blind_dir_match": null
+      },
+      {
+        "char": "𘯄",
+        "cp": "18BC4",
+        "kane_no": "318",
+        "exp_freq": 3,
+        "n_dir_overlap_train": 3,
+        "pred_primary_vowel_combined": "e",
+        "conf_combined": 0.6583,
+        "pred_primary_vowel_dir_only": "e",
+        "conf_dir_only": 0.6275,
+        "left_cv_triggers_train": [
+          [
+            "i",
+            "i",
+            1
+          ]
+        ],
+        "right_vc_triggers_train": [
+          [
+            "ei",
+            "e",
+            1
+          ],
+          [
+            "er",
+            "e",
+            1
+          ]
+        ],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [],
+        "blind_dir_dominant_vowel": null,
+        "blind_dir_match": null
+      },
+      {
+        "char": "𘯇",
+        "cp": "18BC7",
+        "kane_no": null,
+        "exp_freq": 3,
+        "n_dir_overlap_train": 1,
+        "pred_primary_vowel_combined": "u",
+        "conf_combined": 0.5488,
+        "pred_primary_vowel_dir_only": "u",
+        "conf_dir_only": 0.8608,
+        "left_cv_triggers_train": [],
+        "right_vc_triggers_train": [
+          [
+            "u",
+            "u",
+            1
+          ]
+        ],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [],
+        "blind_dir_dominant_vowel": null,
+        "blind_dir_match": null
+      },
+      {
+        "char": "𘱰",
+        "cp": "18C70",
+        "kane_no": "350",
+        "exp_freq": 3,
+        "n_dir_overlap_train": 4,
+        "pred_primary_vowel_combined": "o",
+        "conf_combined": 0.743,
+        "pred_primary_vowel_dir_only": "o",
+        "conf_dir_only": 0.7165,
+        "left_cv_triggers_train": [
+          [
+            "mo",
+            "o",
+            3
+          ]
+        ],
+        "right_vc_triggers_train": [
+          [
+            "en",
+            "e",
+            1
+          ]
+        ],
+        "blind_left_cv_triggers": [],
+        "blind_right_vc_triggers": [],
+        "blind_dir_dominant_vowel": null,
+        "blind_dir_match": null
+      }
+    ]
+  },
+  "g2_ou_front_back_split": {
+    "train_base_p_front_vs_back_a": 0.4909,
+    "n_kane_ou_scored_fb_ge_5": 43,
+    "ou_subclass_counts": {
+      "CANDIDATE_FRONT_ROUNDED_oe_ue": 14,
+      "LEAN_FRONT_ROUNDED": 5,
+      "NEUTRAL_OR_MIXED": 7,
+      "LEAN_BACK_ROUNDED": 7,
+      "CONFIRMED_BACK_ROUNDED_o_u": 10
+    },
+    "blind_validation_1_unseen_epitaphs": {
+      "n_ou_in_both_splits": 27,
+      "spearman_rho_ou": 0.854,
+      "spearman_p_parametric": 0.0,
+      "spearman_p_perm": 0.001,
+      "pearson_r_ou": 0.8205,
+      "n_strong_polarized_ou": 21,
+      "strong_sign_agreement_hits": 19,
+      "strong_sign_agreement_rate": 0.9048,
+      "all_phonograms_spearman_rho": 0.791,
+      "all_phonograms_n": 88
+    },
+    "blind_validation_2_otake2017_external": {
+      "n_otake_mapped": 21,
+      "all_front_palatal_vs_plain_back_auc": 0.8571,
+      "all_front_palatal_vs_plain_back_perm_p": 0.008,
+      "n_rounded_only": 8,
+      "n_front_rounded_otake": 2,
+      "n_back_rounded_otake": 6,
+      "rounded_only_front_vs_back_auc": 0.75,
+      "rounded_only_perm_p": 0.2308,
+      "otake_rows": [
+        {
+          "ch_no": "283",
+          "char": "𘮛",
+          "cp": "18B9B",
+          "kane_reading": "k",
+          "kane_h3": null,
+          "otake_val": "kee",
+          "otake_group": "front_palatal",
+          "H_fb_train": 4.0253,
+          "train_n_fb": 27,
+          "H_fb_blind": 1.9616
+        },
+        {
+          "ch_no": "137",
+          "char": "𘲢",
+          "cp": "18CA2",
+          "kane_reading": "ren",
+          "kane_h3": "front_e",
+          "otake_val": "ür",
+          "otake_group": "front_rounded",
+          "H_fb_train": 1.8566,
+          "train_n_fb": 17,
+          "H_fb_blind": 0.875
+        },
+        {
+          "ch_no": "348",
+          "char": "𘱮",
+          "cp": "18C6E",
+          "kane_reading": "e",
+          "kane_h3": "front_e",
+          "otake_val": "ee",
+          "otake_group": "front_palatal",
+          "H_fb_train": 1.4952,
+          "train_n_fb": 7,
+          "H_fb_blind": 3.4517
+        },
+        {
+          "ch_no": "327",
+          "char": "𘱓",
+          "cp": "18C53",
+          "kane_reading": "ie",
+          "kane_h3": "front_e",
+          "otake_val": "ëë",
+          "otake_group": "front_palatal",
+          "H_fb_train": 0.804,
+          "train_n_fb": 29,
+          "H_fb_blind": 0.029
+        },
+        {
+          "ch_no": "172",
+          "char": "𘯟",
+          "cp": "18BDF",
+          "kane_reading": "uh",
+          "kane_h3": "back_ou",
+          "otake_val": "ugw",
+          "otake_group": "back_rounded",
+          "H_fb_train": 0.6184,
+          "train_n_fb": 6,
+          "H_fb_blind": 1.1109
+        },
+        {
+          "ch_no": "131",
+          "char": "𘲚",
+          "cp": "18C9A",
+          "kane_reading": "u",
+          "kane_h3": "back_ou",
+          "otake_val": "uu",
+          "otake_group": "back_rounded",
+          "H_fb_train": 0.5586,
+          "train_n_fb": 89,
+          "H_fb_blind": 0.3861
+        },
+        {
+          "ch_no": "241",
+          "char": "𘰩",
+          "cp": "18C29",
+          "kane_reading": "pu",
+          "kane_h3": "back_ou",
+          "otake_val": "puu",
+          "otake_group": "back_rounded",
+          "H_fb_train": 0.5375,
+          "train_n_fb": 3,
+          "H_fb_blind": 0.0311
+        },
+        {
+          "ch_no": "229",
+          "char": "𘰝",
+          "cp": "18C1D",
+          "kane_reading": "ta",
+          "kane_h3": "back_a",
+          "otake_val": "taa",
+          "otake_group": "back_plain",
+          "H_fb_train": 0.033,
+          "train_n_fb": 10,
+          "H_fb_blind": 0.283
+        },
+        {
+          "ch_no": "335",
+          "char": "𘱛",
+          "cp": "18C5B",
+          "kane_reading": "ia",
+          "kane_h3": "back_a",
+          "otake_val": "ää",
+          "otake_group": "front_palatal",
+          "H_fb_train": -0.0656,
+          "train_n_fb": 19,
+          "H_fb_blind": -1.7054
+        },
+        {
+          "ch_no": "289",
+          "char": "𘮡",
+          "cp": "18BA1",
+          "kane_reading": "iu",
+          "kane_h3": "back_ou",
+          "otake_val": "üü",
+          "otake_group": "front_rounded",
+          "H_fb_train": -0.3512,
+          "train_n_fb": 20,
+          "H_fb_blind": -0.5867
+        },
+        {
+          "ch_no": "139",
+          "char": "𘲤",
+          "cp": "18CA4",
+          "kane_reading": "na",
+          "kane_h3": "back_a",
+          "otake_val": "naa",
+          "otake_group": "back_plain",
+          "H_fb_train": -0.7818,
+          "train_n_fb": 30,
+          "H_fb_blind": 0.0311
+        },
+        {
+          "ch_no": "053",
+          "char": "𘭅",
+          "cp": "18B45",
+          "kane_reading": "qa",
+          "kane_h3": "back_a",
+          "otake_val": "xaa",
+          "otake_group": "back_plain",
+          "H_fb_train": -1.0645,
+          "train_n_fb": 21,
+          "H_fb_blind": 0.5375
+        },
+        {
+          "ch_no": "130",
+          "char": "𘲘",
+          "cp": "18C98",
+          "kane_reading": "xa",
+          "kane_h3": "back_a",
+          "otake_val": "xää",
+          "otake_group": "front_palatal",
+          "H_fb_train": -1.0704,
+          "train_n_fb": 5,
+          "H_fb_blind": -1.9305
+        },
+        {
+          "ch_no": "186",
+          "char": "𘯶",
+          "cp": "18BF6",
+          "kane_reading": "o",
+          "kane_h3": "back_ou",
+          "otake_val": "oo",
+          "otake_group": "back_rounded",
+          "H_fb_train": -1.3899,
+          "train_n_fb": 48,
+          "H_fb_blind": -2.1677
+        },
+        {
+          "ch_no": "189",
+          "char": "𘯺",
+          "cp": "18BFA",
+          "kane_reading": "a",
+          "kane_h3": "back_a",
+          "otake_val": "aa",
+          "otake_group": "back_plain",
+          "H_fb_train": -1.623,
+          "train_n_fb": 196,
+          "H_fb_blind": -2.1084
+        },
+        {
+          "ch_no": "245",
+          "char": "𘰫",
+          "cp": "18C2B",
+          "kane_reading": "u",
+          "kane_h3": "back_ou",
+          "otake_val": "ʊʊ",
+          "otake_group": "back_rounded",
+          "H_fb_train": -1.7054,
+          "train_n_fb": 9,
+          "H_fb_blind": -2.1813
+        },
+        {
+          "ch_no": "003",
+          "char": "𘬆",
+          "cp": "18B06",
+          "kane_reading": "c",
+          "kane_h3": null,
+          "otake_val": "xwaa",
+          "otake_group": "back_plain",
+          "H_fb_train": -1.9305,
+          "train_n_fb": 3,
+          "H_fb_blind": null
+        },
+        {
+          "ch_no": "150",
+          "char": "𘲱",
+          "cp": "18CB1",
+          "kane_reading": "ja",
+          "kane_h3": "back_a",
+          "otake_val": "jaa",
+          "otake_group": "back_plain",
+          "H_fb_train": -1.975,
+          "train_n_fb": 54,
+          "H_fb_blind": -1.4375
+        },
+        {
+          "ch_no": "375",
+          "char": "𘲉",
+          "cp": "18C89",
+          "kane_reading": "ca",
+          "kane_h3": "back_a",
+          "otake_val": "caa",
+          "otake_group": "back_plain",
+          "H_fb_train": -2.3816,
+          "train_n_fb": 5,
+          "H_fb_blind": null
+        },
+        {
+          "ch_no": "160",
+          "char": "𘲻",
+          "cp": "18CBB",
+          "kane_reading": "gio",
+          "kane_h3": "back_ou",
+          "otake_val": "baa",
+          "otake_group": "back_plain",
+          "H_fb_train": -2.6913,
+          "train_n_fb": 7,
+          "H_fb_blind": -1.5951
+        },
+        {
+          "ch_no": "178",
+          "char": "𘯥",
+          "cp": "18BE5",
+          "kane_reading": "ku",
+          "kane_h3": "back_ou",
+          "otake_val": "kuu",
+          "otake_group": "back_rounded",
+          "H_fb_train": -3.2785,
+          "train_n_fb": 13,
+          "H_fb_blind": 0.484
+        }
+      ]
+    },
+    "blind_validation_3_paramongolic_cognates": {
+      "contingency_2x2_pred_front_back_x_mong_front_back": [
+        [
+          4,
+          15
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "fisher_odds_ratio": "inf",
+      "fisher_p_one_sided": 0.52987,
+      "pred_front_ou_examples": [
+        [
+          "got",
+          "got",
+          "back",
+          "SH(f=7)"
+        ],
+        [
+          "uur",
+          "uur",
+          "back",
+          "ILCAA:chakhar_raw:nest"
+        ],
+        [
+          "uri",
+          "uri",
+          "back",
+          "ILCAA:wm_raw:invite (Vt)"
+        ],
+        [
+          "uur",
+          "uur",
+          "back",
+          "ILCAA:chakhar_raw:nest"
+        ],
+        [
+          "tur",
+          "tur",
+          "back",
+          "SH(f=1)"
+        ],
+        [
+          "udur",
+          "üdür",
+          "front",
+          "SH(f=28)"
+        ],
+        [
+          "xuu",
+          "xuu",
+          "back",
+          "ILCAA:chakhar_raw:son"
+        ],
+        [
+          "uun",
+          "ʤuun",
+          "back",
+          "ILCAA:chakhar_raw:wear; put on (Vt)"
+        ],
+        [
+          "tau",
+          "tau",
+          "back",
+          "ILCAA:dagur_raw:drive; run after (Vt)"
+        ],
+        [
+          "namur",
+          "namur",
+          "back",
+          "ILCAA:wm_raw:autumn; fall"
+        ],
+        [
+          "nuur",
+          "nuur",
+          "back",
+          "ILCAA:chakhar_raw:face"
+        ],
+        [
+          "sur",
+          "sur",
+          "back",
+          "ILCAA:wm_raw:learn (Vt)"
+        ]
+      ],
+      "pred_back_ou_examples": [
+        [
+          "poor",
+          "poor",
+          "back",
+          "SH(f=1)"
+        ],
+        [
+          "kuung",
+          "kuɡuŋ",
+          "back",
+          "ILCAA:dagur_raw:cotton; wadding"
+        ],
+        [
+          "uun",
+          "ʤuun",
+          "back",
+          "ILCAA:chakhar_raw:wear; put on (Vt)"
+        ]
+      ]
+    },
+    "blind_epitaph_2way_harmony_improvement": {
+      "kane_original_blind_h2_rate": 0.6831,
+      "kane_original_blind_h2_mi_bits": 0.0144,
+      "refined_4way_blind_h2_rate": 0.6692,
+      "refined_4way_blind_h2_mi_bits": 0.061,
+      "mi_gain_factor": 4.24,
+      "n_blind_pairs": 931
+    },
+    "top_reclassified_front_rounded": [
+      {
+        "char": "𘭱",
+        "cp": "18B71",
+        "kane_no": "089",
+        "reading": "zu",
+        "raw_reading": "zủ",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 22,
+        "train_n_front_e": 37,
+        "train_n_back_a": 0,
+        "train_n_fb": 37,
+        "train_p_front": 1.0,
+        "H_fb_train": 4.3356,
+        "H_fb_ci95": [
+          4.3356,
+          4.3356
+        ],
+        "p_binom_vs_base": 0.0,
+        "blind_freq": 6,
+        "blind_n_front_e": 9,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 9,
+        "H_fb_blind": 2.9618,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘭔",
+        "cp": "18B54",
+        "kane_no": "066",
+        "reading": "tu",
+        "raw_reading": "tủ",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 12,
+        "train_n_front_e": 14,
+        "train_n_back_a": 0,
+        "train_n_fb": 14,
+        "train_p_front": 1.0,
+        "H_fb_train": 3.385,
+        "H_fb_ci95": [
+          3.385,
+          3.385
+        ],
+        "p_binom_vs_base": 5e-05,
+        "blind_freq": 2,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘬛",
+        "cp": "18B1B",
+        "kane_no": "019",
+        "reading": "iu",
+        "raw_reading": "iu",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 31,
+        "train_n_front_e": 11,
+        "train_n_back_a": 0,
+        "train_n_fb": 11,
+        "train_p_front": 1.0,
+        "H_fb_train": 3.153,
+        "H_fb_ci95": [
+          3.153,
+          3.153
+        ],
+        "p_binom_vs_base": 0.0004,
+        "blind_freq": 12,
+        "blind_n_front_e": 9,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 9,
+        "H_fb_blind": 2.9618,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘬝",
+        "cp": "18B1D",
+        "kane_no": "021",
+        "reading": "mo",
+        "raw_reading": "mó",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 53,
+        "train_n_front_e": 27,
+        "train_n_back_a": 1,
+        "train_n_fb": 28,
+        "train_p_front": 0.9643,
+        "H_fb_train": 2.9387,
+        "H_fb_ci95": [
+          2.0193,
+          4.061
+        ],
+        "p_binom_vs_base": 0.0,
+        "blind_freq": 17,
+        "blind_n_front_e": 7,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 7,
+        "H_fb_blind": 2.7252,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘰗",
+        "cp": "18C17",
+        "kane_no": "224",
+        "reading": "mu",
+        "raw_reading": "mu",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 21,
+        "train_n_front_e": 8,
+        "train_n_back_a": 0,
+        "train_n_fb": 8,
+        "train_p_front": 1.0,
+        "H_fb_train": 2.8505,
+        "H_fb_ci95": [
+          2.8505,
+          2.8505
+        ],
+        "p_binom_vs_base": 0.00337,
+        "blind_freq": 12,
+        "blind_n_front_e": 7,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 7,
+        "H_fb_blind": 2.7252,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘯌",
+        "cp": "18BCC",
+        "kane_no": "320",
+        "reading": "yo",
+        "raw_reading": "yỏ",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 12,
+        "train_n_front_e": 7,
+        "train_n_back_a": 0,
+        "train_n_fb": 7,
+        "train_p_front": 1.0,
+        "H_fb_train": 2.7252,
+        "H_fb_ci95": [
+          2.7252,
+          2.7252
+        ],
+        "p_binom_vs_base": 0.00687,
+        "blind_freq": 7,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 2,
+        "H_fb_blind": 1.6241,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘯆",
+        "cp": "18BC6",
+        "kane_no": "319",
+        "reading": "go",
+        "raw_reading": "go",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 26,
+        "train_n_front_e": 18,
+        "train_n_back_a": 1,
+        "train_n_fb": 19,
+        "train_p_front": 0.9474,
+        "H_fb_train": 2.5421,
+        "H_fb_ci95": [
+          1.5838,
+          3.6814
+        ],
+        "p_binom_vs_base": 3e-05,
+        "blind_freq": 3,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘭸",
+        "cp": "18B78",
+        "kane_no": "107",
+        "reading": "oi",
+        "raw_reading": "oi",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 29,
+        "train_n_front_e": 9,
+        "train_n_back_a": 1,
+        "train_n_fb": 10,
+        "train_p_front": 0.9,
+        "H_fb_train": 1.8751,
+        "H_fb_ci95": [
+          0.7946,
+          3.062
+        ],
+        "p_binom_vs_base": 0.01041,
+        "blind_freq": 5,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 2,
+        "H_fb_blind": 1.6241,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘱪",
+        "cp": "18C6A",
+        "kane_no": "344",
+        "reading": "ud",
+        "raw_reading": "ud",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 30,
+        "train_n_front_e": 23,
+        "train_n_back_a": 5,
+        "train_n_fb": 28,
+        "train_p_front": 0.8214,
+        "H_fb_train": 1.4865,
+        "H_fb_ci95": [
+          0.754,
+          2.9387
+        ],
+        "p_binom_vs_base": 0.00045,
+        "blind_freq": 4,
+        "blind_n_front_e": 5,
+        "blind_n_back_a": 1,
+        "blind_n_fb": 6,
+        "H_fb_blind": 1.3279,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘲆",
+        "cp": "18C86",
+        "kane_no": "372",
+        "reading": "u",
+        "raw_reading": "û",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 79,
+        "train_n_front_e": 28,
+        "train_n_back_a": 7,
+        "train_n_fb": 35,
+        "train_p_front": 0.8,
+        "H_fb_train": 1.3698,
+        "H_fb_ci95": [
+          0.6665,
+          2.2619
+        ],
+        "p_binom_vs_base": 0.00026,
+        "blind_freq": 23,
+        "blind_n_front_e": 9,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 13,
+        "H_fb_blind": 0.7805,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘰥",
+        "cp": "18C25",
+        "kane_no": "236",
+        "reading": "ur",
+        "raw_reading": "ur",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 63,
+        "train_n_front_e": 35,
+        "train_n_back_a": 9,
+        "train_n_fb": 44,
+        "train_p_front": 0.7955,
+        "H_fb_train": 1.3533,
+        "H_fb_ci95": [
+          0.679,
+          2.2313
+        ],
+        "p_binom_vs_base": 5e-05,
+        "blind_freq": 9,
+        "blind_n_front_e": 3,
+        "blind_n_back_a": 1,
+        "blind_n_fb": 4,
+        "H_fb_blind": 0.875,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘮶",
+        "cp": "18BB6",
+        "kane_no": "309",
+        "reading": "ho",
+        "raw_reading": "hó",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 25,
+        "train_n_front_e": 5,
+        "train_n_back_a": 1,
+        "train_n_fb": 6,
+        "train_p_front": 0.8333,
+        "H_fb_train": 1.3279,
+        "H_fb_ci95": [
+          0.0311,
+          2.5819
+        ],
+        "p_binom_vs_base": 0.1185,
+        "blind_freq": 1,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘮒",
+        "cp": "18B92",
+        "kane_no": "097",
+        "reading": "ur",
+        "raw_reading": "úr",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 105,
+        "train_n_front_e": 35,
+        "train_n_back_a": 16,
+        "train_n_fb": 51,
+        "train_p_front": 0.6863,
+        "H_fb_train": 0.8017,
+        "H_fb_ci95": [
+          0.3065,
+          1.5333
+        ],
+        "p_binom_vs_base": 0.00718,
+        "blind_freq": 32,
+        "blind_n_front_e": 13,
+        "blind_n_back_a": 5,
+        "blind_n_fb": 18,
+        "H_fb_blind": 0.9319,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘯍",
+        "cp": "18BCD",
+        "kane_no": "321",
+        "reading": "yo",
+        "raw_reading": "yô",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 8,
+        "train_n_front_e": 6,
+        "train_n_back_a": 3,
+        "train_n_fb": 9,
+        "train_p_front": 0.6667,
+        "H_fb_train": 0.6514,
+        "H_fb_ci95": [
+          -0.5867,
+          1.7638
+        ],
+        "p_binom_vs_base": 0.33547,
+        "blind_freq": 3,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 2,
+        "H_fb_blind": 1.6241,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘯟",
+        "cp": "18BDF",
+        "kane_no": "172",
+        "reading": "uh",
+        "raw_reading": "uh",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 21,
+        "train_n_front_e": 4,
+        "train_n_back_a": 2,
+        "train_n_fb": 6,
+        "train_p_front": 0.6667,
+        "H_fb_train": 0.6184,
+        "H_fb_ci95": [
+          -0.5571,
+          2.5819
+        ],
+        "p_binom_vs_base": 0.44501,
+        "blind_freq": 7,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘲚",
+        "cp": "18C9A",
+        "kane_no": "131",
+        "reading": "u",
+        "raw_reading": "ú",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 160,
+        "train_n_front_e": 56,
+        "train_n_back_a": 33,
+        "train_n_fb": 89,
+        "train_p_front": 0.6292,
+        "H_fb_train": 0.5586,
+        "H_fb_ci95": [
+          0.1471,
+          0.9638
+        ],
+        "p_binom_vs_base": 0.01061,
+        "blind_freq": 51,
+        "blind_n_front_e": 13,
+        "blind_n_back_a": 9,
+        "blind_n_fb": 22,
+        "H_fb_blind": 0.3861,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘰹",
+        "cp": "18C39",
+        "kane_no": "246",
+        "reading": "qu",
+        "raw_reading": "qu",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 25,
+        "train_n_front_e": 7,
+        "train_n_back_a": 4,
+        "train_n_fb": 11,
+        "train_p_front": 0.6364,
+        "H_fb_train": 0.5439,
+        "H_fb_ci95": [
+          -0.4777,
+          1.9753
+        ],
+        "p_binom_vs_base": 0.37973,
+        "blind_freq": 3,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘯨",
+        "cp": "18BE8",
+        "kane_no": "179",
+        "reading": "ud",
+        "raw_reading": "úd",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 20,
+        "train_n_front_e": 5,
+        "train_n_back_a": 3,
+        "train_n_fb": 8,
+        "train_p_front": 0.625,
+        "H_fb_train": 0.484,
+        "H_fb_ci95": [
+          -0.9242,
+          1.6385
+        ],
+        "p_binom_vs_base": 0.50038,
+        "blind_freq": 3,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘬾",
+        "cp": "18B3E",
+        "kane_no": "047",
+        "reading": "hor",
+        "raw_reading": "hor",
+        "kane_h3": "back_ou",
+        "shape": "CVC",
+        "train_freq": 21,
+        "train_n_front_e": 7,
+        "train_n_back_a": 5,
+        "train_n_fb": 12,
+        "train_p_front": 0.5833,
+        "H_fb_train": 0.3436,
+        "H_fb_ci95": [
+          -0.6028,
+          1.4669
+        ],
+        "p_binom_vs_base": 0.57475,
+        "blind_freq": 0,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      }
+    ],
+    "top_confirmed_back_rounded": [
+      {
+        "char": "𘯥",
+        "cp": "18BE5",
+        "kane_no": "178",
+        "reading": "ku",
+        "raw_reading": "ku",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 70,
+        "train_n_front_e": 0,
+        "train_n_back_a": 13,
+        "train_n_fb": 13,
+        "train_p_front": 0.0,
+        "H_fb_train": -3.2785,
+        "H_fb_ci95": [
+          -3.2785,
+          -3.2785
+        ],
+        "p_binom_vs_base": 0.00025,
+        "blind_freq": 11,
+        "blind_n_front_e": 5,
+        "blind_n_back_a": 3,
+        "blind_n_fb": 8,
+        "H_fb_blind": 0.484,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘱵",
+        "cp": "18C75",
+        "kane_no": "355",
+        "reading": "ordu",
+        "raw_reading": "ordu",
+        "kane_h3": "back_ou",
+        "shape": "POLY",
+        "train_freq": 13,
+        "train_n_front_e": 0,
+        "train_n_back_a": 7,
+        "train_n_fb": 7,
+        "train_p_front": 0.0,
+        "H_fb_train": -2.6913,
+        "H_fb_ci95": [
+          -2.6913,
+          -2.6913
+        ],
+        "p_binom_vs_base": 0.01573,
+        "blind_freq": 0,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘲻",
+        "cp": "18CBB",
+        "kane_no": "160",
+        "reading": "gio",
+        "raw_reading": "giỏ",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 6,
+        "train_n_front_e": 0,
+        "train_n_back_a": 7,
+        "train_n_fb": 7,
+        "train_p_front": 0.0,
+        "H_fb_train": -2.6913,
+        "H_fb_ci95": [
+          -2.6913,
+          -2.6913
+        ],
+        "p_binom_vs_base": 0.01573,
+        "blind_freq": 1,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 2,
+        "blind_n_fb": 2,
+        "H_fb_blind": -1.5951,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘮄",
+        "cp": "18B84",
+        "kane_no": "118",
+        "reading": "qu",
+        "raw_reading": "qú",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 22,
+        "train_n_front_e": 0,
+        "train_n_back_a": 7,
+        "train_n_fb": 7,
+        "train_p_front": 0.0,
+        "H_fb_train": -2.6913,
+        "H_fb_ci95": [
+          -2.6913,
+          -2.6913
+        ],
+        "p_binom_vs_base": 0.01573,
+        "blind_freq": 5,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 2,
+        "blind_n_fb": 3,
+        "H_fb_blind": -0.4842,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘲰",
+        "cp": "18CB0",
+        "kane_no": "149",
+        "reading": "ju",
+        "raw_reading": "ju",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 46,
+        "train_n_front_e": 3,
+        "train_n_back_a": 30,
+        "train_n_fb": 33,
+        "train_p_front": 0.0909,
+        "H_fb_train": -2.1316,
+        "H_fb_ci95": [
+          -4.187,
+          -1.4078
+        ],
+        "p_binom_vs_base": 0.0,
+        "blind_freq": 5,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 6,
+        "blind_n_fb": 6,
+        "H_fb_blind": -2.5484,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘰫",
+        "cp": "18C2B",
+        "kane_no": "245",
+        "reading": "u",
+        "raw_reading": "û",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 29,
+        "train_n_front_e": 1,
+        "train_n_back_a": 8,
+        "train_n_fb": 9,
+        "train_p_front": 0.1111,
+        "H_fb_train": -1.7054,
+        "H_fb_ci95": [
+          -2.9274,
+          -0.5867
+        ],
+        "p_binom_vs_base": 0.03934,
+        "blind_freq": 7,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 4,
+        "H_fb_blind": -2.1813,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘰻",
+        "cp": "18C3B",
+        "kane_no": "249",
+        "reading": "du",
+        "raw_reading": "dû",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 10,
+        "train_n_front_e": 1,
+        "train_n_back_a": 6,
+        "train_n_fb": 7,
+        "train_p_front": 0.1429,
+        "H_fb_train": -1.4375,
+        "H_fb_ci95": [
+          -2.6913,
+          -0.2196
+        ],
+        "p_binom_vs_base": 0.12543,
+        "blind_freq": 5,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 4,
+        "H_fb_blind": -2.1813,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘯶",
+        "cp": "18BF6",
+        "kane_no": "186",
+        "reading": "o",
+        "raw_reading": "o",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 127,
+        "train_n_front_e": 9,
+        "train_n_back_a": 39,
+        "train_n_fb": 48,
+        "train_p_front": 0.1875,
+        "H_fb_train": -1.3899,
+        "H_fb_ci95": [
+          -2.2573,
+          -0.8314
+        ],
+        "p_binom_vs_base": 2e-05,
+        "blind_freq": 20,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 13,
+        "blind_n_fb": 14,
+        "H_fb_blind": -2.1677,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘬗",
+        "cp": "18B17",
+        "kane_no": "016",
+        "reading": "od",
+        "raw_reading": "od",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 14,
+        "train_n_front_e": 2,
+        "train_n_back_a": 8,
+        "train_n_fb": 10,
+        "train_p_front": 0.2,
+        "H_fb_train": -1.1922,
+        "H_fb_ci95": [
+          -3.0274,
+          0.033
+        ],
+        "p_binom_vs_base": 0.10995,
+        "blind_freq": 3,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 6,
+        "H_fb_blind": -0.5571,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘲲",
+        "cp": "18CB2",
+        "kane_no": "151",
+        "reading": "hu",
+        "raw_reading": "hu",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 114,
+        "train_n_front_e": 28,
+        "train_n_back_a": 78,
+        "train_n_fb": 106,
+        "train_p_front": 0.2642,
+        "H_fb_train": -0.9773,
+        "H_fb_ci95": [
+          -1.4055,
+          -0.58
+        ],
+        "p_binom_vs_base": 0.0,
+        "blind_freq": 28,
+        "blind_n_front_e": 8,
+        "blind_n_back_a": 24,
+        "blind_n_fb": 32,
+        "H_fb_blind": -1.0237,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘯜",
+        "cp": "18BDC",
+        "kane_no": "169",
+        "reading": "qo",
+        "raw_reading": "qó",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 23,
+        "train_n_front_e": 3,
+        "train_n_back_a": 9,
+        "train_n_fb": 12,
+        "train_p_front": 0.25,
+        "H_fb_train": -0.9658,
+        "H_fb_ci95": [
+          -2.0074,
+          0.0335
+        ],
+        "p_binom_vs_base": 0.14679,
+        "blind_freq": 3,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘯎",
+        "cp": "18BCE",
+        "kane_no": "322",
+        "reading": "on",
+        "raw_reading": "ón",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 18,
+        "train_n_front_e": 4,
+        "train_n_back_a": 10,
+        "train_n_fb": 14,
+        "train_p_front": 0.2857,
+        "H_fb_train": -0.8139,
+        "H_fb_ci95": [
+          -2.1677,
+          0.0406
+        ],
+        "p_binom_vs_base": 0.18057,
+        "blind_freq": 6,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 5,
+        "blind_n_fb": 6,
+        "H_fb_blind": -1.2707,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘯹",
+        "cp": "18BF9",
+        "kane_no": "188",
+        "reading": "zo",
+        "raw_reading": "zỏ",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 11,
+        "train_n_front_e": 2,
+        "train_n_back_a": 5,
+        "train_n_fb": 7,
+        "train_p_front": 0.2857,
+        "H_fb_train": -0.7574,
+        "H_fb_ci95": [
+          -2.6913,
+          0.8195
+        ],
+        "p_binom_vs_base": 0.45367,
+        "blind_freq": 3,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 3,
+        "blind_n_fb": 4,
+        "H_fb_blind": -0.8197,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘳈",
+        "cp": "18CC8",
+        "kane_no": "218",
+        "reading": "doro",
+        "raw_reading": "doro",
+        "kane_h3": "back_ou",
+        "shape": "POLY",
+        "train_freq": 20,
+        "train_n_front_e": 2,
+        "train_n_back_a": 4,
+        "train_n_fb": 6,
+        "train_p_front": 0.3333,
+        "H_fb_train": -0.5571,
+        "H_fb_ci95": [
+          -2.5484,
+          0.6184
+        ],
+        "p_binom_vs_base": 0.68781,
+        "blind_freq": 10,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 2,
+        "blind_n_fb": 3,
+        "H_fb_blind": -0.4842,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘲀",
+        "cp": "18C80",
+        "kane_no": "366",
+        "reading": "ul",
+        "raw_reading": "ul",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 79,
+        "train_n_front_e": 40,
+        "train_n_back_a": 68,
+        "train_n_fb": 108,
+        "train_p_front": 0.3704,
+        "H_fb_train": -0.4896,
+        "H_fb_ci95": [
+          -0.9095,
+          -0.1111
+        ],
+        "p_binom_vs_base": 0.01234,
+        "blind_freq": 31,
+        "blind_n_front_e": 15,
+        "blind_n_back_a": 14,
+        "blind_n_fb": 29,
+        "H_fb_blind": 0.1018,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘭲",
+        "cp": "18B72",
+        "kane_no": "090",
+        "reading": "o",
+        "raw_reading": "ó",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 51,
+        "train_n_front_e": 12,
+        "train_n_back_a": 18,
+        "train_n_fb": 30,
+        "train_p_front": 0.4,
+        "H_fb_train": -0.357,
+        "H_fb_ci95": [
+          -1.1074,
+          0.4271
+        ],
+        "p_binom_vs_base": 0.36398,
+        "blind_freq": 22,
+        "blind_n_front_e": 8,
+        "blind_n_back_a": 11,
+        "blind_n_fb": 19,
+        "H_fb_blind": -0.2678,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘮡",
+        "cp": "18BA1",
+        "kane_no": "289",
+        "reading": "iu",
+        "raw_reading": "iú",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 44,
+        "train_n_front_e": 8,
+        "train_n_back_a": 12,
+        "train_n_fb": 20,
+        "train_p_front": 0.4,
+        "H_fb_train": -0.3512,
+        "H_fb_ci95": [
+          -1.2655,
+          0.4202
+        ],
+        "p_binom_vs_base": 0.50487,
+        "blind_freq": 9,
+        "blind_n_front_e": 3,
+        "blind_n_back_a": 6,
+        "blind_n_fb": 9,
+        "H_fb_blind": -0.5867,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      }
+    ],
+    "all_ou_profiles": [
+      {
+        "char": "𘭱",
+        "cp": "18B71",
+        "kane_no": "089",
+        "reading": "zu",
+        "raw_reading": "zủ",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 22,
+        "train_n_front_e": 37,
+        "train_n_back_a": 0,
+        "train_n_fb": 37,
+        "train_p_front": 1.0,
+        "H_fb_train": 4.3356,
+        "H_fb_ci95": [
+          4.3356,
+          4.3356
+        ],
+        "p_binom_vs_base": 0.0,
+        "blind_freq": 6,
+        "blind_n_front_e": 9,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 9,
+        "H_fb_blind": 2.9618,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘭔",
+        "cp": "18B54",
+        "kane_no": "066",
+        "reading": "tu",
+        "raw_reading": "tủ",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 12,
+        "train_n_front_e": 14,
+        "train_n_back_a": 0,
+        "train_n_fb": 14,
+        "train_p_front": 1.0,
+        "H_fb_train": 3.385,
+        "H_fb_ci95": [
+          3.385,
+          3.385
+        ],
+        "p_binom_vs_base": 5e-05,
+        "blind_freq": 2,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘬛",
+        "cp": "18B1B",
+        "kane_no": "019",
+        "reading": "iu",
+        "raw_reading": "iu",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 31,
+        "train_n_front_e": 11,
+        "train_n_back_a": 0,
+        "train_n_fb": 11,
+        "train_p_front": 1.0,
+        "H_fb_train": 3.153,
+        "H_fb_ci95": [
+          3.153,
+          3.153
+        ],
+        "p_binom_vs_base": 0.0004,
+        "blind_freq": 12,
+        "blind_n_front_e": 9,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 9,
+        "H_fb_blind": 2.9618,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘬝",
+        "cp": "18B1D",
+        "kane_no": "021",
+        "reading": "mo",
+        "raw_reading": "mó",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 53,
+        "train_n_front_e": 27,
+        "train_n_back_a": 1,
+        "train_n_fb": 28,
+        "train_p_front": 0.9643,
+        "H_fb_train": 2.9387,
+        "H_fb_ci95": [
+          2.0193,
+          4.061
+        ],
+        "p_binom_vs_base": 0.0,
+        "blind_freq": 17,
+        "blind_n_front_e": 7,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 7,
+        "H_fb_blind": 2.7252,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘰗",
+        "cp": "18C17",
+        "kane_no": "224",
+        "reading": "mu",
+        "raw_reading": "mu",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 21,
+        "train_n_front_e": 8,
+        "train_n_back_a": 0,
+        "train_n_fb": 8,
+        "train_p_front": 1.0,
+        "H_fb_train": 2.8505,
+        "H_fb_ci95": [
+          2.8505,
+          2.8505
+        ],
+        "p_binom_vs_base": 0.00337,
+        "blind_freq": 12,
+        "blind_n_front_e": 7,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 7,
+        "H_fb_blind": 2.7252,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘯌",
+        "cp": "18BCC",
+        "kane_no": "320",
+        "reading": "yo",
+        "raw_reading": "yỏ",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 12,
+        "train_n_front_e": 7,
+        "train_n_back_a": 0,
+        "train_n_fb": 7,
+        "train_p_front": 1.0,
+        "H_fb_train": 2.7252,
+        "H_fb_ci95": [
+          2.7252,
+          2.7252
+        ],
+        "p_binom_vs_base": 0.00687,
+        "blind_freq": 7,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 2,
+        "H_fb_blind": 1.6241,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘯆",
+        "cp": "18BC6",
+        "kane_no": "319",
+        "reading": "go",
+        "raw_reading": "go",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 26,
+        "train_n_front_e": 18,
+        "train_n_back_a": 1,
+        "train_n_fb": 19,
+        "train_p_front": 0.9474,
+        "H_fb_train": 2.5421,
+        "H_fb_ci95": [
+          1.5838,
+          3.6814
+        ],
+        "p_binom_vs_base": 3e-05,
+        "blind_freq": 3,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘭸",
+        "cp": "18B78",
+        "kane_no": "107",
+        "reading": "oi",
+        "raw_reading": "oi",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 29,
+        "train_n_front_e": 9,
+        "train_n_back_a": 1,
+        "train_n_fb": 10,
+        "train_p_front": 0.9,
+        "H_fb_train": 1.8751,
+        "H_fb_ci95": [
+          0.7946,
+          3.062
+        ],
+        "p_binom_vs_base": 0.01041,
+        "blind_freq": 5,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 2,
+        "H_fb_blind": 1.6241,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘱪",
+        "cp": "18C6A",
+        "kane_no": "344",
+        "reading": "ud",
+        "raw_reading": "ud",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 30,
+        "train_n_front_e": 23,
+        "train_n_back_a": 5,
+        "train_n_fb": 28,
+        "train_p_front": 0.8214,
+        "H_fb_train": 1.4865,
+        "H_fb_ci95": [
+          0.754,
+          2.9387
+        ],
+        "p_binom_vs_base": 0.00045,
+        "blind_freq": 4,
+        "blind_n_front_e": 5,
+        "blind_n_back_a": 1,
+        "blind_n_fb": 6,
+        "H_fb_blind": 1.3279,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘲆",
+        "cp": "18C86",
+        "kane_no": "372",
+        "reading": "u",
+        "raw_reading": "û",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 79,
+        "train_n_front_e": 28,
+        "train_n_back_a": 7,
+        "train_n_fb": 35,
+        "train_p_front": 0.8,
+        "H_fb_train": 1.3698,
+        "H_fb_ci95": [
+          0.6665,
+          2.2619
+        ],
+        "p_binom_vs_base": 0.00026,
+        "blind_freq": 23,
+        "blind_n_front_e": 9,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 13,
+        "H_fb_blind": 0.7805,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘰥",
+        "cp": "18C25",
+        "kane_no": "236",
+        "reading": "ur",
+        "raw_reading": "ur",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 63,
+        "train_n_front_e": 35,
+        "train_n_back_a": 9,
+        "train_n_fb": 44,
+        "train_p_front": 0.7955,
+        "H_fb_train": 1.3533,
+        "H_fb_ci95": [
+          0.679,
+          2.2313
+        ],
+        "p_binom_vs_base": 5e-05,
+        "blind_freq": 9,
+        "blind_n_front_e": 3,
+        "blind_n_back_a": 1,
+        "blind_n_fb": 4,
+        "H_fb_blind": 0.875,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘮶",
+        "cp": "18BB6",
+        "kane_no": "309",
+        "reading": "ho",
+        "raw_reading": "hó",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 25,
+        "train_n_front_e": 5,
+        "train_n_back_a": 1,
+        "train_n_fb": 6,
+        "train_p_front": 0.8333,
+        "H_fb_train": 1.3279,
+        "H_fb_ci95": [
+          0.0311,
+          2.5819
+        ],
+        "p_binom_vs_base": 0.1185,
+        "blind_freq": 1,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘮒",
+        "cp": "18B92",
+        "kane_no": "097",
+        "reading": "ur",
+        "raw_reading": "úr",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 105,
+        "train_n_front_e": 35,
+        "train_n_back_a": 16,
+        "train_n_fb": 51,
+        "train_p_front": 0.6863,
+        "H_fb_train": 0.8017,
+        "H_fb_ci95": [
+          0.3065,
+          1.5333
+        ],
+        "p_binom_vs_base": 0.00718,
+        "blind_freq": 32,
+        "blind_n_front_e": 13,
+        "blind_n_back_a": 5,
+        "blind_n_fb": 18,
+        "H_fb_blind": 0.9319,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘯍",
+        "cp": "18BCD",
+        "kane_no": "321",
+        "reading": "yo",
+        "raw_reading": "yô",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 8,
+        "train_n_front_e": 6,
+        "train_n_back_a": 3,
+        "train_n_fb": 9,
+        "train_p_front": 0.6667,
+        "H_fb_train": 0.6514,
+        "H_fb_ci95": [
+          -0.5867,
+          1.7638
+        ],
+        "p_binom_vs_base": 0.33547,
+        "blind_freq": 3,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 2,
+        "H_fb_blind": 1.6241,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘯟",
+        "cp": "18BDF",
+        "kane_no": "172",
+        "reading": "uh",
+        "raw_reading": "uh",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 21,
+        "train_n_front_e": 4,
+        "train_n_back_a": 2,
+        "train_n_fb": 6,
+        "train_p_front": 0.6667,
+        "H_fb_train": 0.6184,
+        "H_fb_ci95": [
+          -0.5571,
+          2.5819
+        ],
+        "p_binom_vs_base": 0.44501,
+        "blind_freq": 7,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘲚",
+        "cp": "18C9A",
+        "kane_no": "131",
+        "reading": "u",
+        "raw_reading": "ú",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 160,
+        "train_n_front_e": 56,
+        "train_n_back_a": 33,
+        "train_n_fb": 89,
+        "train_p_front": 0.6292,
+        "H_fb_train": 0.5586,
+        "H_fb_ci95": [
+          0.1471,
+          0.9638
+        ],
+        "p_binom_vs_base": 0.01061,
+        "blind_freq": 51,
+        "blind_n_front_e": 13,
+        "blind_n_back_a": 9,
+        "blind_n_fb": 22,
+        "H_fb_blind": 0.3861,
+        "inferred_ou_subclass": "CANDIDATE_FRONT_ROUNDED_oe_ue"
+      },
+      {
+        "char": "𘰹",
+        "cp": "18C39",
+        "kane_no": "246",
+        "reading": "qu",
+        "raw_reading": "qu",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 25,
+        "train_n_front_e": 7,
+        "train_n_back_a": 4,
+        "train_n_fb": 11,
+        "train_p_front": 0.6364,
+        "H_fb_train": 0.5439,
+        "H_fb_ci95": [
+          -0.4777,
+          1.9753
+        ],
+        "p_binom_vs_base": 0.37973,
+        "blind_freq": 3,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘯨",
+        "cp": "18BE8",
+        "kane_no": "179",
+        "reading": "ud",
+        "raw_reading": "úd",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 20,
+        "train_n_front_e": 5,
+        "train_n_back_a": 3,
+        "train_n_fb": 8,
+        "train_p_front": 0.625,
+        "H_fb_train": 0.484,
+        "H_fb_ci95": [
+          -0.9242,
+          1.6385
+        ],
+        "p_binom_vs_base": 0.50038,
+        "blind_freq": 3,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 1,
+        "H_fb_blind": 1.1109,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘬾",
+        "cp": "18B3E",
+        "kane_no": "047",
+        "reading": "hor",
+        "raw_reading": "hor",
+        "kane_h3": "back_ou",
+        "shape": "CVC",
+        "train_freq": 21,
+        "train_n_front_e": 7,
+        "train_n_back_a": 5,
+        "train_n_fb": 12,
+        "train_p_front": 0.5833,
+        "H_fb_train": 0.3436,
+        "H_fb_ci95": [
+          -0.6028,
+          1.4669
+        ],
+        "p_binom_vs_base": 0.57475,
+        "blind_freq": 0,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "LEAN_FRONT_ROUNDED"
+      },
+      {
+        "char": "𘳕",
+        "cp": "18CD5",
+        "kane_no": "273",
+        "reading": "un",
+        "raw_reading": "un",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 62,
+        "train_n_front_e": 17,
+        "train_n_back_a": 14,
+        "train_n_fb": 31,
+        "train_p_front": 0.5484,
+        "H_fb_train": 0.2232,
+        "H_fb_ci95": [
+          -0.543,
+          0.8972
+        ],
+        "p_binom_vs_base": 0.59175,
+        "blind_freq": 12,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 2,
+        "H_fb_blind": 1.6241,
+        "inferred_ou_subclass": "NEUTRAL_OR_MIXED"
+      },
+      {
+        "char": "𘭞",
+        "cp": "18B5E",
+        "kane_no": "076",
+        "reading": "ho",
+        "raw_reading": "ho",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 73,
+        "train_n_front_e": 20,
+        "train_n_back_a": 20,
+        "train_n_fb": 40,
+        "train_p_front": 0.5,
+        "H_fb_train": 0.0354,
+        "H_fb_ci95": [
+          -0.5677,
+          0.5332
+        ],
+        "p_binom_vs_base": 1.0,
+        "blind_freq": 18,
+        "blind_n_front_e": 7,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 11,
+        "H_fb_blind": 0.5439,
+        "inferred_ou_subclass": "NEUTRAL_OR_MIXED"
+      },
+      {
+        "char": "𘲵",
+        "cp": "18CB5",
+        "kane_no": "154",
+        "reading": "on",
+        "raw_reading": "on",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 23,
+        "train_n_front_e": 6,
+        "train_n_back_a": 6,
+        "train_n_fb": 12,
+        "train_p_front": 0.5,
+        "H_fb_train": 0.0335,
+        "H_fb_ci95": [
+          -0.9658,
+          1.0313
+        ],
+        "p_binom_vs_base": 1.0,
+        "blind_freq": 2,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 2,
+        "blind_n_fb": 2,
+        "H_fb_blind": -1.5951,
+        "inferred_ou_subclass": "NEUTRAL_OR_MIXED"
+      },
+      {
+        "char": "𘰁",
+        "cp": "18C01",
+        "kane_no": "195",
+        "reading": "u",
+        "raw_reading": "ủ",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 10,
+        "train_n_front_e": 3,
+        "train_n_back_a": 3,
+        "train_n_fb": 6,
+        "train_p_front": 0.5,
+        "H_fb_train": 0.0311,
+        "H_fb_ci95": [
+          -1.2707,
+          1.3279
+        ],
+        "p_binom_vs_base": 1.0,
+        "blind_freq": 2,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "NEUTRAL_OR_MIXED"
+      },
+      {
+        "char": "𘲫",
+        "cp": "18CAB",
+        "kane_no": "144",
+        "reading": "un",
+        "raw_reading": "ún",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 115,
+        "train_n_front_e": 39,
+        "train_n_back_a": 43,
+        "train_n_fb": 82,
+        "train_p_front": 0.4756,
+        "H_fb_train": -0.0606,
+        "H_fb_ci95": [
+          -0.4558,
+          0.3283
+        ],
+        "p_binom_vs_base": 0.82561,
+        "blind_freq": 44,
+        "blind_n_front_e": 29,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 33,
+        "H_fb_blind": 1.9143,
+        "inferred_ou_subclass": "NEUTRAL_OR_MIXED"
+      },
+      {
+        "char": "𘰂",
+        "cp": "18C02",
+        "kane_no": "196",
+        "reading": "bu",
+        "raw_reading": "bu",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 42,
+        "train_n_front_e": 18,
+        "train_n_back_a": 21,
+        "train_n_fb": 39,
+        "train_p_front": 0.4615,
+        "H_fb_train": -0.1149,
+        "H_fb_ci95": [
+          -0.7532,
+          0.4932
+        ],
+        "p_binom_vs_base": 0.75082,
+        "blind_freq": 11,
+        "blind_n_front_e": 7,
+        "blind_n_back_a": 11,
+        "blind_n_fb": 18,
+        "H_fb_blind": -0.3931,
+        "inferred_ou_subclass": "NEUTRAL_OR_MIXED"
+      },
+      {
+        "char": "𘱆",
+        "cp": "18C46",
+        "kane_no": "262",
+        "reading": "ui",
+        "raw_reading": "ui",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 115,
+        "train_n_front_e": 26,
+        "train_n_back_a": 31,
+        "train_n_fb": 57,
+        "train_p_front": 0.4561,
+        "H_fb_train": -0.1372,
+        "H_fb_ci95": [
+          -0.6446,
+          0.4196
+        ],
+        "p_binom_vs_base": 0.69143,
+        "blind_freq": 29,
+        "blind_n_front_e": 19,
+        "blind_n_back_a": 11,
+        "blind_n_fb": 30,
+        "H_fb_blind": 0.5631,
+        "inferred_ou_subclass": "NEUTRAL_OR_MIXED"
+      },
+      {
+        "char": "𘮡",
+        "cp": "18BA1",
+        "kane_no": "289",
+        "reading": "iu",
+        "raw_reading": "iú",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 44,
+        "train_n_front_e": 8,
+        "train_n_back_a": 12,
+        "train_n_fb": 20,
+        "train_p_front": 0.4,
+        "H_fb_train": -0.3512,
+        "H_fb_ci95": [
+          -1.2655,
+          0.4202
+        ],
+        "p_binom_vs_base": 0.50487,
+        "blind_freq": 9,
+        "blind_n_front_e": 3,
+        "blind_n_back_a": 6,
+        "blind_n_fb": 9,
+        "H_fb_blind": -0.5867,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘭲",
+        "cp": "18B72",
+        "kane_no": "090",
+        "reading": "o",
+        "raw_reading": "ó",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 51,
+        "train_n_front_e": 12,
+        "train_n_back_a": 18,
+        "train_n_fb": 30,
+        "train_p_front": 0.4,
+        "H_fb_train": -0.357,
+        "H_fb_ci95": [
+          -1.1074,
+          0.4271
+        ],
+        "p_binom_vs_base": 0.36398,
+        "blind_freq": 22,
+        "blind_n_front_e": 8,
+        "blind_n_back_a": 11,
+        "blind_n_fb": 19,
+        "H_fb_blind": -0.2678,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘲀",
+        "cp": "18C80",
+        "kane_no": "366",
+        "reading": "ul",
+        "raw_reading": "ul",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 79,
+        "train_n_front_e": 40,
+        "train_n_back_a": 68,
+        "train_n_fb": 108,
+        "train_p_front": 0.3704,
+        "H_fb_train": -0.4896,
+        "H_fb_ci95": [
+          -0.9095,
+          -0.1111
+        ],
+        "p_binom_vs_base": 0.01234,
+        "blind_freq": 31,
+        "blind_n_front_e": 15,
+        "blind_n_back_a": 14,
+        "blind_n_fb": 29,
+        "H_fb_blind": 0.1018,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘳈",
+        "cp": "18CC8",
+        "kane_no": "218",
+        "reading": "doro",
+        "raw_reading": "doro",
+        "kane_h3": "back_ou",
+        "shape": "POLY",
+        "train_freq": 20,
+        "train_n_front_e": 2,
+        "train_n_back_a": 4,
+        "train_n_fb": 6,
+        "train_p_front": 0.3333,
+        "H_fb_train": -0.5571,
+        "H_fb_ci95": [
+          -2.5484,
+          0.6184
+        ],
+        "p_binom_vs_base": 0.68781,
+        "blind_freq": 10,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 2,
+        "blind_n_fb": 3,
+        "H_fb_blind": -0.4842,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘯹",
+        "cp": "18BF9",
+        "kane_no": "188",
+        "reading": "zo",
+        "raw_reading": "zỏ",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 11,
+        "train_n_front_e": 2,
+        "train_n_back_a": 5,
+        "train_n_fb": 7,
+        "train_p_front": 0.2857,
+        "H_fb_train": -0.7574,
+        "H_fb_ci95": [
+          -2.6913,
+          0.8195
+        ],
+        "p_binom_vs_base": 0.45367,
+        "blind_freq": 3,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 3,
+        "blind_n_fb": 4,
+        "H_fb_blind": -0.8197,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘯎",
+        "cp": "18BCE",
+        "kane_no": "322",
+        "reading": "on",
+        "raw_reading": "ón",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 18,
+        "train_n_front_e": 4,
+        "train_n_back_a": 10,
+        "train_n_fb": 14,
+        "train_p_front": 0.2857,
+        "H_fb_train": -0.8139,
+        "H_fb_ci95": [
+          -2.1677,
+          0.0406
+        ],
+        "p_binom_vs_base": 0.18057,
+        "blind_freq": 6,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 5,
+        "blind_n_fb": 6,
+        "H_fb_blind": -1.2707,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘯜",
+        "cp": "18BDC",
+        "kane_no": "169",
+        "reading": "qo",
+        "raw_reading": "qó",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 23,
+        "train_n_front_e": 3,
+        "train_n_back_a": 9,
+        "train_n_fb": 12,
+        "train_p_front": 0.25,
+        "H_fb_train": -0.9658,
+        "H_fb_ci95": [
+          -2.0074,
+          0.0335
+        ],
+        "p_binom_vs_base": 0.14679,
+        "blind_freq": 3,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘲲",
+        "cp": "18CB2",
+        "kane_no": "151",
+        "reading": "hu",
+        "raw_reading": "hu",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 114,
+        "train_n_front_e": 28,
+        "train_n_back_a": 78,
+        "train_n_fb": 106,
+        "train_p_front": 0.2642,
+        "H_fb_train": -0.9773,
+        "H_fb_ci95": [
+          -1.4055,
+          -0.58
+        ],
+        "p_binom_vs_base": 0.0,
+        "blind_freq": 28,
+        "blind_n_front_e": 8,
+        "blind_n_back_a": 24,
+        "blind_n_fb": 32,
+        "H_fb_blind": -1.0237,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘬗",
+        "cp": "18B17",
+        "kane_no": "016",
+        "reading": "od",
+        "raw_reading": "od",
+        "kane_h3": "back_ou",
+        "shape": "VC",
+        "train_freq": 14,
+        "train_n_front_e": 2,
+        "train_n_back_a": 8,
+        "train_n_fb": 10,
+        "train_p_front": 0.2,
+        "H_fb_train": -1.1922,
+        "H_fb_ci95": [
+          -3.0274,
+          0.033
+        ],
+        "p_binom_vs_base": 0.10995,
+        "blind_freq": 3,
+        "blind_n_front_e": 2,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 6,
+        "H_fb_blind": -0.5571,
+        "inferred_ou_subclass": "LEAN_BACK_ROUNDED"
+      },
+      {
+        "char": "𘯶",
+        "cp": "18BF6",
+        "kane_no": "186",
+        "reading": "o",
+        "raw_reading": "o",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 127,
+        "train_n_front_e": 9,
+        "train_n_back_a": 39,
+        "train_n_fb": 48,
+        "train_p_front": 0.1875,
+        "H_fb_train": -1.3899,
+        "H_fb_ci95": [
+          -2.2573,
+          -0.8314
+        ],
+        "p_binom_vs_base": 2e-05,
+        "blind_freq": 20,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 13,
+        "blind_n_fb": 14,
+        "H_fb_blind": -2.1677,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘰻",
+        "cp": "18C3B",
+        "kane_no": "249",
+        "reading": "du",
+        "raw_reading": "dû",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 10,
+        "train_n_front_e": 1,
+        "train_n_back_a": 6,
+        "train_n_fb": 7,
+        "train_p_front": 0.1429,
+        "H_fb_train": -1.4375,
+        "H_fb_ci95": [
+          -2.6913,
+          -0.2196
+        ],
+        "p_binom_vs_base": 0.12543,
+        "blind_freq": 5,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 4,
+        "H_fb_blind": -2.1813,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘰫",
+        "cp": "18C2B",
+        "kane_no": "245",
+        "reading": "u",
+        "raw_reading": "û",
+        "kane_h3": "back_ou",
+        "shape": "V",
+        "train_freq": 29,
+        "train_n_front_e": 1,
+        "train_n_back_a": 8,
+        "train_n_fb": 9,
+        "train_p_front": 0.1111,
+        "H_fb_train": -1.7054,
+        "H_fb_ci95": [
+          -2.9274,
+          -0.5867
+        ],
+        "p_binom_vs_base": 0.03934,
+        "blind_freq": 7,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 4,
+        "blind_n_fb": 4,
+        "H_fb_blind": -2.1813,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘲰",
+        "cp": "18CB0",
+        "kane_no": "149",
+        "reading": "ju",
+        "raw_reading": "ju",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 46,
+        "train_n_front_e": 3,
+        "train_n_back_a": 30,
+        "train_n_fb": 33,
+        "train_p_front": 0.0909,
+        "H_fb_train": -2.1316,
+        "H_fb_ci95": [
+          -4.187,
+          -1.4078
+        ],
+        "p_binom_vs_base": 0.0,
+        "blind_freq": 5,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 6,
+        "blind_n_fb": 6,
+        "H_fb_blind": -2.5484,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘮄",
+        "cp": "18B84",
+        "kane_no": "118",
+        "reading": "qu",
+        "raw_reading": "qú",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 22,
+        "train_n_front_e": 0,
+        "train_n_back_a": 7,
+        "train_n_fb": 7,
+        "train_p_front": 0.0,
+        "H_fb_train": -2.6913,
+        "H_fb_ci95": [
+          -2.6913,
+          -2.6913
+        ],
+        "p_binom_vs_base": 0.01573,
+        "blind_freq": 5,
+        "blind_n_front_e": 1,
+        "blind_n_back_a": 2,
+        "blind_n_fb": 3,
+        "H_fb_blind": -0.4842,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘲻",
+        "cp": "18CBB",
+        "kane_no": "160",
+        "reading": "gio",
+        "raw_reading": "giỏ",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 6,
+        "train_n_front_e": 0,
+        "train_n_back_a": 7,
+        "train_n_fb": 7,
+        "train_p_front": 0.0,
+        "H_fb_train": -2.6913,
+        "H_fb_ci95": [
+          -2.6913,
+          -2.6913
+        ],
+        "p_binom_vs_base": 0.01573,
+        "blind_freq": 1,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 2,
+        "blind_n_fb": 2,
+        "H_fb_blind": -1.5951,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘱵",
+        "cp": "18C75",
+        "kane_no": "355",
+        "reading": "ordu",
+        "raw_reading": "ordu",
+        "kane_h3": "back_ou",
+        "shape": "POLY",
+        "train_freq": 13,
+        "train_n_front_e": 0,
+        "train_n_back_a": 7,
+        "train_n_fb": 7,
+        "train_p_front": 0.0,
+        "H_fb_train": -2.6913,
+        "H_fb_ci95": [
+          -2.6913,
+          -2.6913
+        ],
+        "p_binom_vs_base": 0.01573,
+        "blind_freq": 0,
+        "blind_n_front_e": 0,
+        "blind_n_back_a": 0,
+        "blind_n_fb": 0,
+        "H_fb_blind": null,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      },
+      {
+        "char": "𘯥",
+        "cp": "18BE5",
+        "kane_no": "178",
+        "reading": "ku",
+        "raw_reading": "ku",
+        "kane_h3": "back_ou",
+        "shape": "CV",
+        "train_freq": 70,
+        "train_n_front_e": 0,
+        "train_n_back_a": 13,
+        "train_n_fb": 13,
+        "train_p_front": 0.0,
+        "H_fb_train": -3.2785,
+        "H_fb_ci95": [
+          -3.2785,
+          -3.2785
+        ],
+        "p_binom_vs_base": 0.00025,
+        "blind_freq": 11,
+        "blind_n_front_e": 5,
+        "blind_n_back_a": 3,
+        "blind_n_fb": 8,
+        "H_fb_blind": 0.484,
+        "inferred_ou_subclass": "CONFIRMED_BACK_ROUNDED_o_u"
+      }
+    ]
+  },
+  "g3_epigraphic_case_files": {
+    "g3_1_u18cd1_ligature_resolution": {
+      "total_occurrences": 10,
+      "preceded_by_u18c5b_count": 10,
+      "preceded_by_u18c5b_rate": 1.0,
+      "kane_ligature_entry": "#380: U+18C5B + ZWJ + U+18CD1 = qudug ('blessing/good fortune', MMo. qutuq)",
+      "bilingual_chinese_confirmation": "Epitaph for Xiao Hudujin (1091): 萧胡睹堇 (Hu-du-jin) = U+18C5B U+18CD1 U+18C15 (qudug-in)",
+      "frostbyrne_2026_artifact_explanation": "Wikisource/Frostbyrne strip U+200D ZWJ from #380, exposing U+18C5B (#335 `ia`, back_a) directly before U+18CD1 (#277), tricking distributional models into predicting a `back_a` phonogram (`ra`).",
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 3,
+          "block": "𘱛𘳑",
+          "reading_unmerged": "ia.?(18CD1)",
+          "reading_as_ligature_380": "qudug",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 29,
+          "block": "𘱛𘳑",
+          "reading_unmerged": "ia.?(18CD1)",
+          "reading_as_ligature_380": "qudug",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 2,
+          "block": "𘱛𘳑𘰕",
+          "reading_unmerged": "ia.?(18CD1).n",
+          "reading_as_ligature_380": "qudug.n",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 7,
+          "block": "𘱛𘳑𘰕",
+          "reading_unmerged": "ia.?(18CD1).n",
+          "reading_as_ligature_380": "qudug.n",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 8,
+          "block": "𘱛𘳑𘰕",
+          "reading_unmerged": "ia.?(18CD1).n",
+          "reading_as_ligature_380": "qudug.n",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 32,
+          "block": "𘱛𘳑",
+          "reading_unmerged": "ia.?(18CD1)",
+          "reading_as_ligature_380": "qudug",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 6,
+          "block": "𘱛𘳑",
+          "reading_unmerged": "ia.?(18CD1)",
+          "reading_as_ligature_380": "qudug",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 12,
+          "block": "𘱛𘳑𘱦",
+          "reading_unmerged": "ia.?(18CD1).er",
+          "reading_as_ligature_380": "qudug.er",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 24,
+          "block": "𘱛𘳑",
+          "reading_unmerged": "ia.?(18CD1)",
+          "reading_as_ligature_380": "qudug",
+          "preceded_by_18C5B": true
+        },
+        {
+          "doc": "WhitePagodaA",
+          "line": 4,
+          "block": "𘱛𘳑",
+          "reading_unmerged": "ia.?(18CD1)",
+          "reading_as_ligature_380": "qudug",
+          "preceded_by_18C5B": true
+        }
+      ]
+    },
+    "g3_2_langjun_bilingual_and_c5d_vs_giu": {
+      "u18c5d_profile": {
+        "total": 9,
+        "standalone": 9,
+        "p_standalone": 1.0,
+        "by_doc": {
+          "XiaoHudujin_1091": 6,
+          "EmpressXuanyi_1101": 2,
+          "Langjun_1134": 1
+        },
+        "top_left_block_final_graphemes": [
+          [
+            "i",
+            2
+          ],
+          [
+            "u",
+            1
+          ],
+          [
+            "al",
+            1
+          ],
+          [
+            "de",
+            1
+          ],
+          [
+            "18CB7",
+            1
+          ],
+          [
+            "yo",
+            1
+          ],
+          [
+            "ii",
+            1
+          ],
+          [
+            "n",
+            1
+          ]
+        ],
+        "top_right_block_initial_graphemes": [
+          [
+            "t",
+            2
+          ],
+          [
+            "al",
+            1
+          ],
+          [
+            "18C20",
+            1
+          ],
+          [
+            "u",
+            1
+          ],
+          [
+            "a",
+            1
+          ],
+          [
+            "ei",
+            1
+          ],
+          [
+            "b",
+            1
+          ]
+        ]
+      },
+      "u18cad_giu_profile": {
+        "total": 45,
+        "standalone": 44,
+        "p_standalone": 0.9778,
+        "by_doc": {
+          "YeluDilie_1092": 16,
+          "XiaoHudujin_1091": 22,
+          "EmpressXuanyi_1101": 3,
+          "Shilu_1100": 3,
+          "WhitePagodaB": 1
+        },
+        "top_left_block_final_graphemes": [
+          [
+            "un",
+            4
+          ],
+          [
+            "an",
+            4
+          ],
+          [
+            "i",
+            4
+          ],
+          [
+            "en",
+            2
+          ],
+          [
+            "a",
+            2
+          ],
+          [
+            "oi",
+            2
+          ],
+          [
+            "ar",
+            2
+          ],
+          [
+            "de",
+            2
+          ]
+        ],
+        "top_right_block_initial_graphemes": [
+          [
+            "ri",
+            4
+          ],
+          [
+            "t",
+            4
+          ],
+          [
+            "KNOW",
+            4
+          ],
+          [
+            "p",
+            2
+          ],
+          [
+            "hu",
+            2
+          ],
+          [
+            "al",
+            2
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "u",
+            2
+          ]
+        ]
+      },
+      "babelstone_vs_wikisource_variant": "Langjun 1134 Line 2 blk #29: BabelStone KSS_Record.html reads U+18CAD (giu, 45 tok, 97.8% standalone); Wikisource reads U+18C5D (9 tok, 100.0% standalone).",
+      "langjun_aligned_lines": [
+        {
+          "line_no": 1,
+          "n_blocks": 16,
+          "khitan_reading": "GREAT  GOLD  g.ur.en  qa.ha.an  deu  cau.j  hur.u  g.ing  l.iau.u  z.a.ri  c.ar  am.s  REGION.a.an  ui  eu.n  l.iang",
+          "parallel_chinese_clause": "大金皇弟都統經略郎君嚮以疆場無事，獵於梁山之陽，",
+          "unread_blocks": []
+        },
+        {
+          "line_no": 2,
+          "n_blocks": 14,
+          "khitan_reading": "s.a.an  ja.ung.i  m.an.un  s.mu.i  ta.ang.en  ki.en  l.ing.de  x.ui.c  g.iu.ung  t.ie.en  x.iu.cen  p.o.ui.i  x.n  ?(18C5D)",
+          "parallel_chinese_clause": "至唐乾陵，殿廡頹然，一無所睹，",
+          "unread_blocks": [
+            {
+              "cp": "U+18C5D",
+              "char": "𘱝",
+              "block_idx": 13,
+              "block_reading": "?(18C5D)"
+            }
+          ]
+        },
+        {
+          "line_no": 3,
+          "n_blocks": 15,
+          "khitan_reading": "ho.l.hu.er  l.i  c.eu.en  nai.d.er  b.ang.hu.ai  s.de.u.j.d  ?(18C1B)  s.qo.zo.l.ha.al.un  un.e  mo.qu.ui  x.ui.ku.s.ii  un.yo  TWO.en  s.en  p.o.ul.ii",
+          "parallel_chinese_clause": "爰命有司鳩工修飾。今復謁陵下，繪像一新，回廊四起，",
+          "unread_blocks": [
+            {
+              "cp": "U+18C1B",
+              "char": "𘰛",
+              "block_idx": 6,
+              "block_reading": "?(18C1B)"
+            }
+          ]
+        },
+        {
+          "line_no": 4,
+          "n_blocks": 16,
+          "khitan_reading": "l.ang.go.c  ku.ud.u.ui  ta.en.er  x.i.cen  nen.un  em.en  nai.d  deu.ur  ?(18C68).b.TWO.c  x.i.NINE.u.ui  p.od.l.un.qi  po  HEAVEN  t.iu.er  TEN  TWO",
+          "parallel_chinese_clause": "不勝欣懌，與醴陽太守酣飲而歸。時天會十二[年]",
+          "unread_blocks": [
+            {
+              "cp": "U+18C68",
+              "char": "𘱨",
+              "block_idx": 8,
+              "block_reading": "?(18C68).b.TWO.c"
+            }
+          ]
+        },
+        {
+          "line_no": 5,
+          "n_blocks": 9,
+          "khitan_reading": "s.iau.ie  qa.ha.er  ai  dau.ur.un  u.ul  TEN  FOUR  DAY  p.o.on",
+          "parallel_chinese_clause": "[年]歲次甲寅仲冬十有四日。",
+          "unread_blocks": []
+        },
+        {
+          "line_no": 6,
+          "n_blocks": 22,
+          "khitan_reading": "ei.au  g.ün  pu.ka.x.er  c.iau  qu.ui  i.ri  ong  g.ui  so.or.c.er  c.iau  qu.ui  us.g  c.ang  s.iu  tz  pong  l.ang  ju.ung  hong  ing  x.i  c.er",
+          "parallel_chinese_clause": "尚書職方郎中黃應期，宥州刺史王圭從行，奉命題。",
+          "unread_blocks": []
+        }
+      ]
+    },
+    "g3_3_validated_unread_root_case_files": {
+      "U+18C1B": {
+        "char": "𘰛",
+        "cp": "U+18C1B",
+        "kane_no": "227",
+        "total_tokens": 16,
+        "n_docs": 3,
+        "by_doc": {
+          "YeluDilie_1092": 11,
+          "XiaoHudujin_1091": 4,
+          "Langjun_1134": 1
+        },
+        "inflected_forms": [
+          [
+            "?(18C1B)",
+            12
+          ],
+          [
+            "?(18C1B).g",
+            3
+          ],
+          [
+            "deu.?(18C1B)",
+            1
+          ]
+        ],
+        "top_left_collocates": [
+          [
+            "al.u.ji",
+            2
+          ],
+          [
+            "ia",
+            1
+          ],
+          [
+            "p.o.ju.ha.ai",
+            1
+          ],
+          [
+            "nen.a",
+            1
+          ],
+          [
+            "p.o.ju.ha.ar",
+            1
+          ],
+          [
+            "ai",
+            1
+          ]
+        ],
+        "top_right_collocates_w2": [
+          [
+            "k.em",
+            3
+          ],
+          [
+            "ja.al.ha.ai",
+            2
+          ],
+          [
+            "giu",
+            2
+          ],
+          [
+            "u.ji",
+            2
+          ],
+          [
+            "so.ju",
+            1
+          ],
+          [
+            "s.ii",
+            1
+          ],
+          [
+            "ja.eng.ii",
+            1
+          ],
+          [
+            "s.ia",
+            1
+          ]
+        ]
+      },
+      "U+18C52": {
+        "char": "𘱒",
+        "cp": "U+18C52",
+        "kane_no": "326",
+        "total_tokens": 9,
+        "n_docs": 3,
+        "by_doc": {
+          "YeluDilie_1092": 3,
+          "XiaoHudujin_1091": 5,
+          "EmpressXuanyi_1101": 1
+        },
+        "inflected_forms": [
+          [
+            "?(18C52).l.ha.ai",
+            4
+          ],
+          [
+            "?(18C52).l.ha.ri.en",
+            1
+          ],
+          [
+            "?(18C52).i.?(18BB7).ge.en",
+            1
+          ],
+          [
+            "?(18C52).e",
+            1
+          ],
+          [
+            "?(18C52).l.ha.an.de",
+            1
+          ],
+          [
+            "?(18C52).l.ha.a.an",
+            1
+          ]
+        ],
+        "top_left_collocates": [
+          [
+            "ren.l.ge.en",
+            1
+          ],
+          [
+            "s.as.ud",
+            1
+          ],
+          [
+            "REGION.a.al.er",
+            1
+          ],
+          [
+            "ji",
+            1
+          ],
+          [
+            "al.a",
+            1
+          ],
+          [
+            "l.bu.qo",
+            1
+          ]
+        ],
+        "top_right_collocates_w2": [
+          [
+            "ji.en",
+            1
+          ],
+          [
+            "eu.ur",
+            1
+          ],
+          [
+            "g.u.uh",
+            1
+          ],
+          [
+            "ui.il.ha.en",
+            1
+          ],
+          [
+            "?(18B61)",
+            1
+          ],
+          [
+            "gio.ai",
+            1
+          ],
+          [
+            "deu",
+            1
+          ],
+          [
+            "s.ul.o.ur.en",
+            1
+          ]
+        ]
+      },
+      "U+18BB4": {
+        "char": "𘮴",
+        "cp": "U+18BB4",
+        "kane_no": "306",
+        "total_tokens": 12,
+        "n_docs": 3,
+        "by_doc": {
+          "YeluDilie_1092": 5,
+          "XiaoHudujin_1091": 6,
+          "EmpressXuanyi_1101": 1
+        },
+        "inflected_forms": [
+          [
+            "?(18BB4).ei",
+            8
+          ],
+          [
+            "?(18BB4).s.ii",
+            3
+          ],
+          [
+            "?(18BB4).ii",
+            1
+          ]
+        ],
+        "top_left_collocates": [
+          [
+            "o.ji.en",
+            1
+          ],
+          [
+            "iu.li",
+            1
+          ],
+          [
+            "s.mi.l.ge.ei",
+            1
+          ],
+          [
+            "ang.il.ia",
+            1
+          ],
+          [
+            "c.eu.ul.un",
+            1
+          ],
+          [
+            "eu.ul.ge.ei",
+            1
+          ]
+        ],
+        "top_right_collocates_w2": [
+          [
+            "ku.u.un",
+            3
+          ],
+          [
+            "qa.ha.en",
+            1
+          ],
+          [
+            "x.s.ge.ud",
+            1
+          ],
+          [
+            "yo.un",
+            1
+          ],
+          [
+            "t.eng.ho",
+            1
+          ],
+          [
+            "RECORD.g.en",
+            1
+          ],
+          [
+            "t.em.NINE.er",
+            1
+          ],
+          [
+            "giu",
+            1
+          ]
+        ]
+      },
+      "U+18B9C": {
+        "char": "𘮜",
+        "cp": "U+18B9C",
+        "kane_no": "284",
+        "total_tokens": 6,
+        "n_docs": 3,
+        "by_doc": {
+          "YeluDilie_1092": 3,
+          "XiaoHudujin_1091": 1,
+          "EmpressXuanyi_1101": 2
+        },
+        "inflected_forms": [
+          [
+            "?(18B9C).zu",
+            6
+          ]
+        ],
+        "top_left_collocates": [
+          [
+            "reng.i",
+            1
+          ],
+          [
+            "pu.NINE.n",
+            1
+          ],
+          [
+            "ha.ai.u.er",
+            1
+          ],
+          [
+            "au.n",
+            1
+          ],
+          [
+            "z.iu",
+            1
+          ],
+          [
+            "so.or.l.ha.a.an",
+            1
+          ]
+        ],
+        "top_right_collocates_w2": [
+          [
+            "DAY.i",
+            3
+          ],
+          [
+            "ui",
+            2
+          ],
+          [
+            "p.io.en",
+            1
+          ],
+          [
+            "ca.?(18C0B)",
+            1
+          ],
+          [
+            "x.ur.cen.u.ud",
+            1
+          ],
+          [
+            "ku.ka",
+            1
+          ],
+          [
+            "ui.de",
+            1
+          ],
+          [
+            "t.od.ha.ai",
+            1
+          ]
+        ]
+      }
+    }
+  }
+}
