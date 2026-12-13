@@ -1,37 +1,25 @@
-# Khitan Small Script Computational Decipherment & Epigraphic Research Lab
+[Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)  /  **Khitan Small Script**
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Reproducible Seed](https://img.shields.io/badge/seed-20261213-brightgreen.svg)](data/processed/splits.json)
-[![Experiments](https://img.shields.io/badge/experiments-exp00--exp07-orange.svg)](experiments/)
-[![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
-[![CI](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml)
-[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
+# Khitan Small Script
 
-A fully reproducible, blind-validated computational, linguistic, and epigraphic investigation of the **Khitan Small Script (KSS, Liao & Jin dynasties, 10th–12th c. CE)** — built with strict anti-hallucination methodology: frozen epitaph-level blind holdout validation (**3 completely unseen inscriptions**), Leave-One-Out calibration against **Daniel Kane (2009)**, shuffled-label permutation nulls, size-matched unrelated-language negative controls (**Basque** & harmonic **Finnish**), and independent external validation against **Masami Ōtake (2017)** and bilingual Chinese–Khitan epigraphy.
+**Can vowel patterns predict how a sign behaves in an unseen epitaph?**
 
-> **Full scientific monograph:** **[`REPORT.md`](REPORT.md)**  
-> **Master Research Hub:** **[`ancient-scripts-decipherment-lab`](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)**  
-> **Companion decipherment labs:** [`byblos-decipherment-lab`](https://github.com/KubaFracek/byblos-decipherment-lab) · [`rongorongo-decipherment-lab`](https://github.com/KubaFracek/rongorongo-decipherment-lab) · [`linear-a-decipherment-lab`](https://github.com/KubaFracek/linear-a-decipherment-lab)
+The experiments compare word blocks in Khitan epitaphs with published readings and Chinese parallels. Three epitaphs are reserved for testing. A consistent vowel pattern can narrow the possible readings of a sign, but several sounds may fit the same pattern.
 
----
+[Research report](REPORT.md) · [Vowel harmony](experiments/exp07_vowel_overlapping_bilingual/) · [All experiments](experiments/) · [Data split](data/processed/splits.json) · [Cite](CITATION.cff)
 
-## What Does Khitan Small Script Look Like? (Visual Primer for General Readers)
+## Reading the signs
 
-Because **Khitan Small Script** (`Unicode U+18B00–U+18CFF`) is an extinct 10th–12th century script, most web browsers and phones do **not** have a Khitan font installed and display raw characters as empty boxes (`□`). Every glyph below is rendered using Andrew West's authentic **BabelStone Khitan Small Linear** font (`assets/fonts/KhitanSmallLinear.ttf`) so anyone can immediately see what the script looks like and how words are built:
+![Khitan Small Script inscriptions and annotated sign sequences](assets/khitan_script_primer_blocks.png)
 
-- **It looks like Chinese calligraphy, but works more like Korean Hangul + logograms:** A single Khitan word is written as a compact **vertical block of 1 to 7 smaller signs**, stacked in 2 columns and read **left-to-right, top-to-bottom**.
-- **Two kinds of signs live side by side:** **Logograms** represent a whole word in 1 sign (e.g., `GREAT`, `GOLD / JIN`, `SEVEN`), while **phonograms** represent short sounds (`CV`, `VC`, `V`) that stack together to spell Para-Mongolic words and suffixes — for example, `qa + ha + an` stacks into one 3-sign block meaning **`Qaghan` ("Emperor")**.
-- **Vowel harmony & vowel overlapping:** Just like Mongolian, front-vowel words take front suffixes (`-en`, `-er`, `-de`) and back-vowel words take back suffixes (`-an`, `-un`), and adjacent `CV → VC` signs inside a block repeat the same vowel (`ha → an`).
+<details>
+<summary>Explore the glyph atlas</summary>
 
-### Plate 1 — How Khitan Word Blocks Work & Real 12th-Century Inscription Readings
-![How Khitan Small Script Works — Visual Primer](assets/khitan_script_primer_blocks.png)
+![Khitan Small Script sign groups and candidate correspondences](assets/khitan_glyph_atlas_discoveries.png)
 
-### Plate 2 — Visual Glyph Atlas of Key Decipherment Discoveries (`exp01`–`exp07`)
-![Visual Glyph Atlas of Key Decipherment Discoveries](assets/khitan_glyph_atlas_discoveries.png)
+</details>
 
----
-
-## Core Verified Findings (`exp00`–`exp07`, `seed = 20261213`)
+## Experimental results (`exp00`–`exp07`, `seed = 20261213`)
 
 | Stage | Investigation | Headline Quantitative Result | Calibration / Blind Control |
 |---|---|---|---|
@@ -141,3 +129,8 @@ khitan-small-script-decipherment-lab/
     ├── exp06_blind_epitaph_validation/             # Strict blind holdout validation, Xuanyi readings, frontier curve + PNG
     └── exp07_vowel_overlapping_bilingual/          # Vowel-Overlapping Law, blind /ö,ü/ split, Langjun & U+18CD1 + PNG
 ```
+
+---
+
+[![CI](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml)
+[Python 3.10+](requirements.txt) · [Code license](LICENSE) · [Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
