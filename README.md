@@ -8,7 +8,8 @@
 A fully reproducible, blind-validated computational, linguistic, and epigraphic investigation of the **Khitan Small Script (KSS, Liao & Jin dynasties, 10th–12th c. CE)** — built with strict anti-hallucination methodology: frozen epitaph-level blind holdout validation (**3 completely unseen inscriptions**), Leave-One-Out calibration against **Daniel Kane (2009)**, shuffled-label permutation nulls, size-matched unrelated-language negative controls (**Basque** & harmonic **Finnish**), and independent external validation against **Masami Ōtake (2017)** and bilingual Chinese–Khitan epigraphy.
 
 > **Full scientific monograph:** **[`REPORT.md`](REPORT.md)**  
-> **Companion decipherment labs:** [`byblos-decipherment-lab`](https://github.com/KubaFracek/byblos-decipherment-lab) · [`rongorongo-decipherment-lab`](https://github.com/KubaFracek/rongorongo-decipherment-lab)
+> **Master Research Hub:** **[`ancient-scripts-decipherment-lab`](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)**  
+> **Companion decipherment labs:** [`byblos-decipherment-lab`](https://github.com/KubaFracek/byblos-decipherment-lab) · [`rongorongo-decipherment-lab`](https://github.com/KubaFracek/rongorongo-decipherment-lab) · [`linear-a-decipherment-lab`](https://github.com/KubaFracek/linear-a-decipherment-lab)
 
 ---
 
