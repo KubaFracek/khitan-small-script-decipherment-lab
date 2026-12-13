@@ -25,6 +25,13 @@ Applying the strict falsification and separation methodology developed in our pr
 | **Stage F (`exp06`)** Blind Epitaph Validation & Frontier | Frozen structural classifier generalizes to the 3 unseen epitaphs at **Blind ROC-AUC = 0.8578**. **8/9 (88.9%)** pre-registered unread logograms pass blind validation (`p_init = 1.000`, incl. `U+18CA7 = SEVEN`, `U+18C5D` in *Langjun*, causative root `U+18C52`, calendar compound `U+18B9C`). Phonogram blind features: **2-way VH = 4/4 (100%)**, **Shape = 4/5 (80%)**. | **Exact Decipherment Frontier:** **38/67 (56.7%)** of all unread KSS types occur only **1–2 times** in the public Unicode corpus, where known Kane phonograms drop to chance (`23.5%` 3-way VH, `52.9%` 2-way VH). |
 | **Stage G (`exp07`)** Vowel-Overlapping Law, Blind `/ö,ü/` Split & Bilingual Resolution | **Directional `(C)V → VC` Vowel-Overlapping Law:** Train exact vowel match **54.7%** ($z=+8.5, p=0.0010$, MI `0.464` bits), **Blind 51.8%** ($z=+6.2, p=0.0010$); lifts LOO 5-way vowel prediction to **57.7%** (`n_dir >= 2`). **Blind `/ö,ü/` vs `/o,u/` Split inside Kane (2009):** replicates on 3 unseen epitaphs at **Spearman $\rho = 0.854$** ($p=0.0010$, **19/21 = 90.5%** sign agreement), quadrupling blind 2-way harmony MI **$4.24\times$** (`0.0144 → 0.0610` bits)! **Definitive epigraphic resolution of `U+18CD1` (`#277`):** 10/10 occurrences follow `U+18C5B` (`#335 ia`), proving it is the ZWJ-stripped right half of Kane `#380` ligature **`qudug`** (confirmed by bilingual *Xiao Hudujin* `萧胡睹堇 = 𘱛𘳑𘰕`), explaining Frostbyrne (2026)'s false `ra` reading! | **Independent external blind test vs. Ōtake (2017) Table 7 (`N=21`, zero training leakage):** **ROC-AUC = 0.8571 ($p = 0.0080$)**, independently confirming Ōtake's revisions `#283 kee`, `#160 baa`, `#003 xʷaa`, `#137 ür` and separating Kane homographic `u` pairs (`#372 𘲆` = front `/ü/` vs `#245 𘰫` = back `/u, ʊ/`). |
 
+### Visual Primer & Glyph Reference Plates
+To make all Khitan graphemes and stacked 2-column word blocks legible even on systems without Unicode Khitan Small Script fonts installed, all key inscriptions and discoveries are rendered with Andrew West's BabelStone Khitan Small Linear font (`assets/fonts/KhitanSmallLinear.ttf`) via `src/render_visual_guides.py`:
+
+![How Khitan Small Script Works — Visual Primer](assets/khitan_script_primer_blocks.png)
+
+![Visual Glyph Atlas of Key Decipherment Discoveries](assets/khitan_glyph_atlas_discoveries.png)
+
 ---
 
 ## 1. Stage A (`exp00`): Corpus Acquisition, Lossless Parsing & Frozen Blind Splits

@@ -12,6 +12,22 @@ A fully reproducible, blind-validated computational, linguistic, and epigraphic 
 
 ---
 
+## What Does Khitan Small Script Look Like? (Visual Primer for General Readers)
+
+Because **Khitan Small Script** (`Unicode U+18B00–U+18CFF`) is an extinct 10th–12th century script, most web browsers and phones do **not** have a Khitan font installed and display raw characters as empty boxes (`□`). Every glyph below is rendered using Andrew West's authentic **BabelStone Khitan Small Linear** font (`assets/fonts/KhitanSmallLinear.ttf`) so anyone can immediately see what the script looks like and how words are built:
+
+- **It looks like Chinese calligraphy, but works more like Korean Hangul + logograms:** A single Khitan word is written as a compact **vertical block of 1 to 7 smaller signs**, stacked in 2 columns and read **left-to-right, top-to-bottom**.
+- **Two kinds of signs live side by side:** **Logograms** represent a whole word in 1 sign (e.g., `GREAT`, `GOLD / JIN`, `SEVEN`), while **phonograms** represent short sounds (`CV`, `VC`, `V`) that stack together to spell Para-Mongolic words and suffixes — for example, `qa + ha + an` stacks into one 3-sign block meaning **`Qaghan` ("Emperor")**.
+- **Vowel harmony & vowel overlapping:** Just like Mongolian, front-vowel words take front suffixes (`-en`, `-er`, `-de`) and back-vowel words take back suffixes (`-an`, `-un`), and adjacent `CV → VC` signs inside a block repeat the same vowel (`ha → an`).
+
+### Plate 1 — How Khitan Word Blocks Work & Real 12th-Century Inscription Readings
+![How Khitan Small Script Works — Visual Primer](assets/khitan_script_primer_blocks.png)
+
+### Plate 2 — Visual Glyph Atlas of Key Decipherment Discoveries (`exp01`–`exp07`)
+![Visual Glyph Atlas of Key Decipherment Discoveries](assets/khitan_glyph_atlas_discoveries.png)
+
+---
+
 ## Core Verified Findings (`exp00`–`exp07`, `seed = 20261213`)
 
 | Stage | Investigation | Headline Quantitative Result | Calibration / Blind Control |
@@ -86,6 +102,7 @@ python experiments/exp04_anchored_solver_calibration/run.py
 python experiments/exp05_unread_candidates_and_bilingual_audit/run.py
 python experiments/exp06_blind_epitaph_validation/run.py
 python experiments/exp07_vowel_overlapping_bilingual/run.py
+python src/render_visual_guides.py
 ```
 
 ---
@@ -95,14 +112,19 @@ python experiments/exp07_vowel_overlapping_bilingual/run.py
 ```text
 khitan-small-script-decipherment-lab/
 ├── REPORT.md                                       # Complete publication-grade English monograph
-├── README.md                                       # Visual overview & headline findings
-├── LICENSE                                         # MIT (code) + external corpus attribution
+├── README.md                                       # Visual primer, glyph atlas & headline findings
+├── LICENSE                                         # MIT (code) + external corpus & font attribution
 ├── requirements.txt                                # Minimal Python dependencies
 ├── run_all.py                                      # Deterministic one-command pipeline runner
 ├── MANIFEST.sha256                                 # Cryptographic SHA-256 manifest of all tracked files
+├── assets/
+│   ├── fonts/KhitanSmallLinear.ttf                 # BabelStone Khitan Small Linear TTF (Unicode U+18B00..U+18CFF)
+│   ├── khitan_script_primer_blocks.png             # Plate 1: Layperson visual primer & real inscription blocks
+│   └── khitan_glyph_atlas_discoveries.png          # Plate 2: Visual glyph atlas of exp01-exp07 discoveries
 ├── src/
 │   ├── khitan_corpus.py                            # Lossless Wikisource KSS parser & Kane 2009 lexicon
-│   └── comparanda.py                               # Secret History, ILCAA Dagur/Mongolic, Baxter-Sagart MC, UD controls
+│   ├── comparanda.py                               # Secret History, ILCAA Dagur/Mongolic, Baxter-Sagart MC, UD controls
+│   └── render_visual_guides.py                     # Renders authentic KSS visual primer & discovery glyph atlas PNGs
 ├── data/
 │   ├── external/                                   # Downloaded primary corpora (Khitan, Mongolic/Dagur, Middle Chinese)
 │   └── processed/                                  # Frozen corpus_blocks.json, kane2009_lexicon.json, splits.json
