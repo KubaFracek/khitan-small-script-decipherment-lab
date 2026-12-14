@@ -1,0 +1,708 @@
+{
+  "experiment": "exp16_corpus_scaling_v4",
+  "seed": 20261213,
+  "mode": "cached_json_verification",
+  "corpus_v4_sha256": "d33c5a1f3aec12d17e899649d0f5aca9a7639a0c3db1a21d9adde26e8aba2b23",
+  "splits_v3_sha256": "027515a6c98f74129e3144ddf4bf565506d0747ce90a84525d7e9df7c409eee5",
+  "validation_benchmarks": {
+    "wj2010_heldout_pp331_372": {
+      "total_rows": 437,
+      "accepted_rows": 391,
+      "exact_match_rows": 387,
+      "precision": 0.9898,
+      "by_rule": {
+        "cc_full_rom_lock": {
+          "ok": 379,
+          "n": 383,
+          "prec": 0.9896
+        },
+        "unique_rom_head_lock": {
+          "ok": 8,
+          "n": 8,
+          "prec": 1.0
+        }
+      }
+    },
+    "ch85_vs_wikisource8": {
+      "Empress_Xuanyi_宣": {
+        "covered_blocks": 445,
+        "ws_blocks": 628,
+        "coverage_pct": 70.86,
+        "collisions_dropped": 0,
+        "seq_block_match": 369,
+        "seq_block_precision_pct": 82.92,
+        "seq_grapheme_match": 1124,
+        "seq_grapheme_total": 1201,
+        "seq_grapheme_precision_pct": 93.59
+      },
+      "Langjun_郎": {
+        "covered_blocks": 70,
+        "ws_blocks": 92,
+        "coverage_pct": 76.09,
+        "collisions_dropped": 0,
+        "seq_block_match": 56,
+        "seq_block_precision_pct": 80.0,
+        "seq_grapheme_match": 149,
+        "seq_grapheme_total": 156,
+        "seq_grapheme_precision_pct": 95.51
+      }
+    }
+  },
+  "scale_progression": {
+    "ws8_docs": 8,
+    "ws8_blocks": 4148,
+    "ws8_graphemes": 10399,
+    "v3_docs": 11,
+    "v3_blocks": 7108,
+    "v3_graphemes": 17663,
+    "v4_docs": 18,
+    "v4_blocks": 13168,
+    "v4_graphemes": 33114,
+    "v4_gain_vs_ws8_blocks_pct": 217.45,
+    "v4_gain_vs_v3_blocks_pct": 85.26,
+    "v4_unique_graphemes": 402
+  },
+  "splits_v3_summary": {
+    "explore_v3_full_docs": 15,
+    "explore_v3_full_blocks": 11188,
+    "explore_v3_full_graphemes": 28144,
+    "blind_test_v2_docs": [
+      "Epitaph_for_Yelü_Han_Gaoshi"
+    ],
+    "blind_test_v2_blocks": 744,
+    "blind_test_v2_graphemes": 1715,
+    "blind_test_v3_docs": [
+      "Epitaph_for_Emperor_Daozong",
+      "Epitaph_for_Empress_Renyi"
+    ],
+    "blind_test_v3_blocks": 1236,
+    "blind_test_v3_graphemes": 3255
+  },
+  "corpus_v4_summary": {
+    "n_documents": 18,
+    "total_legible_blocks": 13168,
+    "total_legible_graphemes": 33114,
+    "total_lacuna_slots": 2997,
+    "by_fidelity_tier": {
+      "ch85_template_verified": {
+        "docs": 7,
+        "blocks": 5885,
+        "graphemes": 14975
+      },
+      "ocr_index_verified_v3": {
+        "docs": 2,
+        "blocks": 2391,
+        "graphemes": 6025
+      },
+      "vector_exact": {
+        "docs": 9,
+        "blocks": 4892,
+        "graphemes": 12114
+      }
+    },
+    "documents": [
+      {
+        "doc_id": "Epitaph_for_Yelü_Dilie",
+        "short_id": "YeluDilie_1092",
+        "date_ce": 1092,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 41,
+        "n_blocks": 1659,
+        "n_graphemes": 4175,
+        "n_lacuna_slots": 86
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Hudujin",
+        "short_id": "XiaoHudujin_1091",
+        "date_ce": 1091,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 39,
+        "n_blocks": 1532,
+        "n_graphemes": 3760,
+        "n_lacuna_slots": 48
+      },
+      {
+        "doc_id": "Epitaph_for_Empress_Xuanyi",
+        "short_id": "EmpressXuanyi_1101",
+        "date_ce": 1101,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 31,
+        "n_blocks": 628,
+        "n_graphemes": 1699,
+        "n_lacuna_slots": 0
+      },
+      {
+        "doc_id": "Epitaph_for_Grand_Preceptor_Shilu",
+        "short_id": "Shilu_1100",
+        "date_ce": 1100,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 14,
+        "n_blocks": 144,
+        "n_graphemes": 345,
+        "n_lacuna_slots": 22
+      },
+      {
+        "doc_id": "大金皇弟都統經略郎君行記",
+        "short_id": "Langjun_1134",
+        "date_ce": 1134,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 6,
+        "n_blocks": 92,
+        "n_graphemes": 225,
+        "n_lacuna_slots": 0
+      },
+      {
+        "doc_id": "Kaesong_mirror_inscription",
+        "short_id": "KaesongMirror",
+        "date_ce": 1100,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 7,
+        "n_blocks": 28,
+        "n_graphemes": 77,
+        "n_lacuna_slots": 0
+      },
+      {
+        "doc_id": "Khitan_inscription_A_on_the_White_Pagoda",
+        "short_id": "WhitePagodaA",
+        "date_ce": 1100,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 4,
+        "n_blocks": 31,
+        "n_graphemes": 63,
+        "n_lacuna_slots": 1
+      },
+      {
+        "doc_id": "Khitan_inscription_B_on_the_White_Pagoda",
+        "short_id": "WhitePagodaB",
+        "date_ce": 1100,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 3,
+        "n_blocks": 34,
+        "n_graphemes": 55,
+        "n_lacuna_slots": 5
+      },
+      {
+        "doc_id": "Epitaph_for_Yelü_Han_Gaoshi",
+        "short_id": "Gaoshi_1078",
+        "date_ce": 1078,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 26,
+        "n_blocks": 744,
+        "n_graphemes": 1715,
+        "n_lacuna_slots": 5
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Dilu",
+        "short_id": "XiaoDilu_1114",
+        "date_ce": 1114,
+        "fidelity_tier": "ocr_index_verified_v3",
+        "has_parallel_chinese": false,
+        "n_lines": 51,
+        "n_blocks": 974,
+        "n_graphemes": 2516,
+        "n_lacuna_slots": 161
+      },
+      {
+        "doc_id": "Epitaph_for_Yelü_Xiangwen",
+        "short_id": "YeluXiangwen_1091",
+        "date_ce": 1091,
+        "fidelity_tier": "ocr_index_verified_v3",
+        "has_parallel_chinese": false,
+        "n_lines": 48,
+        "n_blocks": 1417,
+        "n_graphemes": 3509,
+        "n_lacuna_slots": 187
+      },
+      {
+        "doc_id": "Epitaph_for_Emperor_Daozong",
+        "short_id": "Dao",
+        "date_ce": 1101,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": true,
+        "n_lines": 37,
+        "n_blocks": 793,
+        "n_graphemes": 2162,
+        "n_lacuna_slots": 319
+      },
+      {
+        "doc_id": "Epitaph_for_Empress_Renyi",
+        "short_id": "Ren",
+        "date_ce": 1076,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": true,
+        "n_lines": 32,
+        "n_blocks": 443,
+        "n_graphemes": 1093,
+        "n_lacuna_slots": 122
+      },
+      {
+        "doc_id": "Epitaph_for_Emperor_Xingzong",
+        "short_id": "Xing",
+        "date_ce": 1055,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 36,
+        "n_blocks": 583,
+        "n_graphemes": 1524,
+        "n_lacuna_slots": 261
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Linggong",
+        "short_id": "Ling",
+        "date_ce": 1057,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 32,
+        "n_blocks": 413,
+        "n_graphemes": 968,
+        "n_lacuna_slots": 172
+      },
+      {
+        "doc_id": "Epitaph_for_Prince_of_Xu",
+        "short_id": "Xu",
+        "date_ce": 1105,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 64,
+        "n_blocks": 1459,
+        "n_graphemes": 3486,
+        "n_lacuna_slots": 678
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Zhonggong",
+        "short_id": "Zhong",
+        "date_ce": 1150,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 50,
+        "n_blocks": 1688,
+        "n_graphemes": 4441,
+        "n_lacuna_slots": 748
+      },
+      {
+        "doc_id": "Epitaph_for_Gu_Yelu",
+        "short_id": "Gu",
+        "date_ce": 1115,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 25,
+        "n_blocks": 506,
+        "n_graphemes": 1301,
+        "n_lacuna_slots": 182
+      }
+    ]
+  },
+  "frontier_progression": {
+    "n_orig67": 67,
+    "n_unres31": 31,
+    "n_new_kane_unread_outside_ws8": 49,
+    "orig67_ge5": {
+      "ws8": 19,
+      "v3_total": 25,
+      "v4_explore": 40,
+      "v4_total": 45
+    },
+    "orig67_ge10": {
+      "ws8": 5,
+      "v3_total": 13,
+      "v4_explore": 21,
+      "v4_total": 27
+    },
+    "unres31_ge5": {
+      "ws8": 9,
+      "v3_total": 11,
+      "v4_explore": 17,
+      "v4_total": 19
+    },
+    "unres31_ge10": {
+      "ws8": 2,
+      "v3_total": 5,
+      "v4_explore": 9,
+      "v4_total": 10
+    },
+    "unres31_tokens": {
+      "ws8": 110,
+      "v3_total": 165,
+      "v4_explore": 249,
+      "v4_total": 283
+    }
+  },
+  "conflict_5_growth": [
+    {
+      "codepoint": "U+18BC4",
+      "glyph": "𘯄",
+      "rt_proposal": "na2",
+      "ws8": 3,
+      "v3_total": 7,
+      "v4_explore": 9,
+      "v4_blind_v2_gao": 1,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 11
+    },
+    {
+      "codepoint": "U+18CA7",
+      "glyph": "𘲧",
+      "rt_proposal": "dalu",
+      "ws8": 9,
+      "v3_total": 17,
+      "v4_explore": 24,
+      "v4_blind_v2_gao": 2,
+      "v4_blind_v3_daorenyi": 4,
+      "v4_total": 30
+    },
+    {
+      "codepoint": "U+18B50",
+      "glyph": "𘭐",
+      "rt_proposal": "ETERNAL",
+      "ws8": 12,
+      "v3_total": 24,
+      "v4_explore": 33,
+      "v4_blind_v2_gao": 1,
+      "v4_blind_v3_daorenyi": 6,
+      "v4_total": 40
+    },
+    {
+      "codepoint": "U+18C0C",
+      "glyph": "𘰌",
+      "rt_proposal": "de2",
+      "ws8": 3,
+      "v3_total": 4,
+      "v4_explore": 9,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 9
+    },
+    {
+      "codepoint": "U+18C7D",
+      "glyph": "𘱽",
+      "rt_proposal": "che",
+      "ws8": 3,
+      "v3_total": 3,
+      "v4_explore": 8,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 4,
+      "v4_total": 12
+    }
+  ],
+  "unresolved_31_growth": [
+    {
+      "codepoint": "U+18C1B",
+      "glyph": "𘰛",
+      "ws8": 16,
+      "v3_total": 25,
+      "v4_explore": 42,
+      "v4_blind_v2_gao": 1,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 44
+    },
+    {
+      "codepoint": "U+18BB4",
+      "glyph": "𘮴",
+      "ws8": 12,
+      "v3_total": 23,
+      "v4_explore": 28,
+      "v4_blind_v2_gao": 1,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 29
+    },
+    {
+      "codepoint": "U+18C52",
+      "glyph": "𘱒",
+      "ws8": 9,
+      "v3_total": 14,
+      "v4_explore": 22,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 2,
+      "v4_total": 24
+    },
+    {
+      "codepoint": "U+18BAC",
+      "glyph": "𘮬",
+      "ws8": 8,
+      "v3_total": 11,
+      "v4_explore": 14,
+      "v4_blind_v2_gao": 2,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 17
+    },
+    {
+      "codepoint": "U+18C20",
+      "glyph": "𘰠",
+      "ws8": 6,
+      "v3_total": 11,
+      "v4_explore": 12,
+      "v4_blind_v2_gao": 2,
+      "v4_blind_v3_daorenyi": 2,
+      "v4_total": 16
+    },
+    {
+      "codepoint": "U+18B61",
+      "glyph": "𘭡",
+      "ws8": 6,
+      "v3_total": 8,
+      "v4_explore": 14,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 15
+    },
+    {
+      "codepoint": "U+18B5F",
+      "glyph": "𘭟",
+      "ws8": 2,
+      "v3_total": 3,
+      "v4_explore": 11,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 12
+    },
+    {
+      "codepoint": "U+18BA3",
+      "glyph": "𘮣",
+      "ws8": 3,
+      "v3_total": 7,
+      "v4_explore": 11,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 12
+    },
+    {
+      "codepoint": "U+18CB7",
+      "glyph": "𘲷",
+      "ws8": 2,
+      "v3_total": 8,
+      "v4_explore": 10,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 2,
+      "v4_total": 12
+    },
+    {
+      "codepoint": "U+18B79",
+      "glyph": "𘭹",
+      "ws8": 2,
+      "v3_total": 4,
+      "v4_explore": 8,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 2,
+      "v4_total": 10
+    },
+    {
+      "codepoint": "U+18B47",
+      "glyph": "𘭇",
+      "ws8": 6,
+      "v3_total": 6,
+      "v4_explore": 7,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 8
+    },
+    {
+      "codepoint": "U+18B2C",
+      "glyph": "𘬬",
+      "ws8": 1,
+      "v3_total": 1,
+      "v4_explore": 7,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 7
+    },
+    {
+      "codepoint": "U+18B9C",
+      "glyph": "𘮜",
+      "ws8": 6,
+      "v3_total": 7,
+      "v4_explore": 6,
+      "v4_blind_v2_gao": 1,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 7
+    },
+    {
+      "codepoint": "U+18C00",
+      "glyph": "𘰀",
+      "ws8": 2,
+      "v3_total": 4,
+      "v4_explore": 7,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 7
+    },
+    {
+      "codepoint": "U+18C9B",
+      "glyph": "𘲛",
+      "ws8": 2,
+      "v3_total": 2,
+      "v4_explore": 5,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 2,
+      "v4_total": 7
+    },
+    {
+      "codepoint": "U+18B3C",
+      "glyph": "𘬼",
+      "ws8": 5,
+      "v3_total": 5,
+      "v4_explore": 6,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 6
+    },
+    {
+      "codepoint": "U+18BF1",
+      "glyph": "𘯱",
+      "ws8": 2,
+      "v3_total": 2,
+      "v4_explore": 3,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 3,
+      "v4_total": 6
+    },
+    {
+      "codepoint": "U+18C0B",
+      "glyph": "𘰋",
+      "ws8": 2,
+      "v3_total": 2,
+      "v4_explore": 4,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 2,
+      "v4_total": 6
+    },
+    {
+      "codepoint": "U+18B60",
+      "glyph": "𘭠",
+      "ws8": 1,
+      "v3_total": 1,
+      "v4_explore": 5,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 5
+    },
+    {
+      "codepoint": "U+18B12",
+      "glyph": "𘬒",
+      "ws8": 2,
+      "v3_total": 2,
+      "v4_explore": 3,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 4
+    },
+    {
+      "codepoint": "U+18B3D",
+      "glyph": "𘬽",
+      "ws8": 1,
+      "v3_total": 1,
+      "v4_explore": 2,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 2,
+      "v4_total": 4
+    },
+    {
+      "codepoint": "U+18B52",
+      "glyph": "𘭒",
+      "ws8": 3,
+      "v3_total": 4,
+      "v4_explore": 4,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 4
+    },
+    {
+      "codepoint": "U+18B82",
+      "glyph": "𘮂",
+      "ws8": 1,
+      "v3_total": 1,
+      "v4_explore": 2,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 2,
+      "v4_total": 4
+    },
+    {
+      "codepoint": "U+18C1F",
+      "glyph": "𘰟",
+      "ws8": 1,
+      "v3_total": 2,
+      "v4_explore": 4,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 4
+    },
+    {
+      "codepoint": "U+18B93",
+      "glyph": "𘮓",
+      "ws8": 1,
+      "v3_total": 1,
+      "v4_explore": 2,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 1,
+      "v4_total": 3
+    },
+    {
+      "codepoint": "U+18BC7",
+      "glyph": "𘯇",
+      "ws8": 3,
+      "v3_total": 3,
+      "v4_explore": 3,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 3
+    },
+    {
+      "codepoint": "U+18B14",
+      "glyph": "𘬔",
+      "ws8": 1,
+      "v3_total": 2,
+      "v4_explore": 2,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 2
+    },
+    {
+      "codepoint": "U+18BFC",
+      "glyph": "𘯼",
+      "ws8": 1,
+      "v3_total": 2,
+      "v4_explore": 2,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 2
+    },
+    {
+      "codepoint": "U+18C3F",
+      "glyph": "𘰿",
+      "ws8": 1,
+      "v3_total": 1,
+      "v4_explore": 1,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 1
+    },
+    {
+      "codepoint": "U+18C99",
+      "glyph": "𘲙",
+      "ws8": 1,
+      "v3_total": 1,
+      "v4_explore": 1,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 1
+    },
+    {
+      "codepoint": "U+18CA5",
+      "glyph": "𘲥",
+      "ws8": 1,
+      "v3_total": 1,
+      "v4_explore": 1,
+      "v4_blind_v2_gao": 0,
+      "v4_blind_v3_daorenyi": 0,
+      "v4_total": 1
+    }
+  ]
+}

@@ -1,0 +1,1453 @@
+{
+  "experiment": "exp18_khitan_root_and_verb_lexicon",
+  "seed": 20261213,
+  "corpus_used": "corpus_v3_expanded.json",
+  "track_a_scholarly_roots": {
+    "n_rt_sec4_single_parsed": 1256,
+    "n_wj2010_verified": 70,
+    "n_merged_scholarly_roots": 790,
+    "n_attested_outside_gaoshi": 628,
+    "n_gaoshi_only_excluded_in_strict_blind": 162,
+    "consensus_tier_counts": {
+      "CONFIRMED_BILINGUAL": 134,
+      "CROSS_AUTHOR_CONSENSUS": 435,
+      "SINGLE_AUTHOR_PROPOSAL": 221
+    },
+    "pos_scholarly_counts": {
+      "VERB": 131,
+      "NOUN_COMMON": 412,
+      "TITLE_PROPER": 141,
+      "MODIFIER_PARTICLE": 106
+    },
+    "tier_c_coverage_audit": {
+      "total_tier_c_blocks": 3938,
+      "total_tier_c_unique_stems": 1359,
+      "recurring_tier_c_stems_freq_ge_3": 351,
+      "recurring_tier_c_tokens_freq_ge_3": 2728,
+      "rescued_blocks_strict_blind_outside_gaoshi": 1948,
+      "rescued_blocks_strict_blind_pct": 49.47,
+      "rescued_blocks_all_scholarly": 2292,
+      "rescued_blocks_all_scholarly_pct": 58.2,
+      "rescued_recurring_stems_freq3_strict_blind": 169,
+      "rescued_recurring_stems_freq3_strict_blind_pct": 48.15,
+      "rescued_recurring_stems_freq3_all": 210,
+      "rescued_recurring_stems_freq3_all_pct": 59.83
+    },
+    "n_scholarly_phrases_extracted": 776,
+    "n_scholarly_phrases_outside_gaoshi": 607,
+    "top_35_tier_c_roots_rescued_outside_gaoshi": [
+      {
+        "stem_kane": "au",
+        "stem_refined": "au",
+        "tier_c_freq": 46,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "elder sister, honorific; elder sister",
+        "gloss_pl": "starsza siostra / brać, otrzymać (czas.)",
+        "gloss_zh": "姐 / 娘子",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "DiX",
+          "Gao",
+          "Xiang"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "u",
+        "stem_refined": "u",
+        "tier_c_freq": 43,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "water",
+        "gloss_pl": "być / urząd / nie (neg.)",
+        "gloss_zh": "平原 / 达领 / 文",
+        "consensus_tier": "CONFIRMED_BILINGUAL",
+        "provenance_docs": [
+          "Dao",
+          "DiX",
+          "Gao",
+          "Jue",
+          "Liang",
+          "Tu"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "ho",
+        "stem_refined": "hö",
+        "tier_c_freq": 40,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "body, oneself, person, incarnation; incarnation",
+        "gloss_pl": "wszystek, razem / północny",
+        "gloss_zh": "身",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "DiX",
+          "Hu",
+          "Xiang"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "ri",
+        "stem_refined": "ri",
+        "tier_c_freq": 39,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "great grand child; child of one",
+        "gloss_pl": "imię / wchodzić / dzień",
+        "gloss_zh": "曾孙 / 赐 / 尚",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Cha",
+          "Hu"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "c.ur",
+        "stem_refined": "c.ür",
+        "tier_c_freq": 37,
+        "pos_scholarly": "MODIFIER_PARTICLE",
+        "gloss_en": "two",
+        "gloss_pl": "drugi / zastępca / rozkaz, stopień",
+        "gloss_zh": "二 / 第二",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "s.a.ri",
+        "stem_refined": "s.a.ri",
+        "tier_c_freq": 37,
+        "pos_scholarly": "TITLE_PROPER",
+        "gloss_en": "court attendant, courtier, langjun; to supress",
+        "gloss_pl": "dworzanin, dostojnik (shari)",
+        "gloss_zh": "郎君",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "eu",
+        "stem_refined": "eu",
+        "tier_c_freq": 36,
+        "pos_scholarly": "VERB",
+        "gloss_en": "to die",
+        "gloss_pl": "ten, niniejszy / wewnętrzny",
+        "gloss_zh": "卒 / 无 / 岁",
+        "consensus_tier": "CONFIRMED_BILINGUAL",
+        "provenance_docs": [
+          "Dao",
+          "DiX",
+          "Gao",
+          "Xiang",
+          "Yu"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "t.em",
+        "stem_refined": "t.em",
+        "tier_c_freq": 36,
+        "pos_scholarly": "VERB",
+        "gloss_en": "to grant, to give (a title)",
+        "gloss_pl": "nadać, obdarzyć (tytułem), zapisać",
+        "gloss_zh": "封 / 天眷 / 特末里",
+        "consensus_tier": "CONFIRMED_BILINGUAL",
+        "provenance_docs": [
+          "Dao",
+          "DiX",
+          "Gao",
+          "Xiang",
+          "Yu"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "a",
+        "stem_refined": "a",
+        "tier_c_freq": 35,
+        "pos_scholarly": "VERB",
+        "gloss_en": "to be",
+        "gloss_pl": "być, istnieć (czas.)",
+        "gloss_zh": "安",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "sio",
+        "stem_refined": "sio",
+        "tier_c_freq": 34,
+        "pos_scholarly": "MODIFIER_PARTICLE",
+        "gloss_en": "south, southern",
+        "gloss_pl": "młodszy, mały / Xiao",
+        "gloss_zh": "四 / 同胞",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "n.u",
+        "stem_refined": "n.ü",
+        "tier_c_freq": 29,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "slave, bondsman; slave",
+        "gloss_pl": "i, także / sługa / Nu (imię)",
+        "gloss_zh": "奴",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "DiX",
+          "Gao",
+          "Jue",
+          "Tu",
+          "Xiang"
+        ],
+        "sources": [
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "ji",
+        "stem_refined": "ji",
+        "tier_c_freq": 28,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "heir ?",
+        "gloss_pl": "środek, wewnątrz / urząd",
+        "gloss_zh": "中 / 吾展",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao",
+          "Hu",
+          "Tu",
+          "Xiang",
+          "Zhong"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "sh",
+        "stem_refined": "sh",
+        "tier_c_freq": 28,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "history",
+        "gloss_pl": "urząd, komisarz (shi)",
+        "gloss_zh": "使 / 诗 / 氏",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao",
+          "Zhong"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "t.ge",
+        "stem_refined": "t.ge",
+        "tier_c_freq": 28,
+        "pos_scholarly": "VERB",
+        "gloss_en": "south, southern",
+        "gloss_pl": "zmarł / umrzeć / mówić",
+        "gloss_zh": "四 / 故 / 南",
+        "consensus_tier": "CONFIRMED_BILINGUAL",
+        "provenance_docs": [
+          "DiX",
+          "Gao",
+          "Hong",
+          "Nu",
+          "Xiang",
+          "Xing"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "ia",
+        "stem_refined": "ia",
+        "tier_c_freq": 26,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "elder brother",
+        "gloss_pl": "wielki, starszy / również",
+        "gloss_zh": "兄",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao"
+        ],
+        "sources": [
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "x.s.ge",
+        "stem_refined": "x.s.ge",
+        "tier_c_freq": 25,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "region, area, section",
+        "gloss_pl": "łaska cesarska, edykt, przychylność (kesig)",
+        "gloss_zh": "",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao"
+        ],
+        "sources": [
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "mo.t",
+        "stem_refined": "mö.t",
+        "tier_c_freq": 24,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "wives",
+        "gloss_pl": "żony, małżonki",
+        "gloss_zh": "",
+        "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+        "provenance_docs": [
+          "DiX",
+          "Xiang"
+        ],
+        "sources": [
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "p.ur",
+        "stem_refined": "p.ür",
+        "tier_c_freq": 23,
+        "pos_scholarly": "VERB",
+        "gloss_en": "all descendants",
+        "gloss_pl": "potomek, dziecko / zasługa",
+        "gloss_zh": "",
+        "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+        "provenance_docs": [
+          "Zhen",
+          "Zhong"
+        ],
+        "sources": [
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "n.o",
+        "stem_refined": "n.o",
+        "tier_c_freq": 22,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "spouse",
+        "gloss_pl": "okręg, plemię / pan",
+        "gloss_zh": "配 / 代 / 配偶",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "DiX",
+          "Gao",
+          "Xiang"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "o",
+        "stem_refined": "o",
+        "tier_c_freq": 21,
+        "pos_scholarly": "VERB",
+        "gloss_en": "was giving",
+        "gloss_pl": "stać się, otrzymać / być",
+        "gloss_zh": "授 / 乌 / 乌隗",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "s.i",
+        "stem_refined": "s.i",
+        "tier_c_freq": 21,
+        "pos_scholarly": "MODIFIER_PARTICLE",
+        "gloss_en": "wife",
+        "gloss_pl": "zachodni / urząd / umierać",
+        "gloss_zh": "西 / 妻",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao",
+          "Gu",
+          "Xu"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "tu",
+        "stem_refined": "tü",
+        "tier_c_freq": 20,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "begin(ning)",
+        "gloss_pl": "ziemia, prefektura / mieć",
+        "gloss_zh": "薨",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Xian"
+        ],
+        "sources": [
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "em",
+        "stem_refined": "em",
+        "tier_c_freq": 19,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "from this; from oneself",
+        "gloss_pl": "matka, kobieta / woda, rzeka",
+        "gloss_zh": "城 / 诸城 / 命",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "DiX",
+          "Gao",
+          "Xiang",
+          "Zhong"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "qi",
+        "stem_refined": "qi",
+        "tier_c_freq": 19,
+        "pos_scholarly": "MODIFIER_PARTICLE",
+        "gloss_en": "that",
+        "gloss_pl": "północ / urząd / końcówka",
+        "gloss_zh": "该",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao",
+          "Wu"
+        ],
+        "sources": [
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "t.bu",
+        "stem_refined": "t.bu",
+        "tier_c_freq": 19,
+        "pos_scholarly": "VERB",
+        "gloss_en": "a person",
+        "gloss_pl": "złożyć, ustanowić / Tabuye",
+        "gloss_zh": "挞 / 挞不 / 越",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Hai",
+          "Jue"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "un",
+        "stem_refined": "un",
+        "tier_c_freq": 19,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "people; people",
+        "gloss_pl": "obecnie, teraz / rok",
+        "gloss_zh": "民 / 今",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao",
+          "Nu"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "hur.u",
+        "stem_refined": "hur.u",
+        "tier_c_freq": 18,
+        "pos_scholarly": "TITLE_PROPER",
+        "gloss_en": "dendrobium, an orchidea",
+        "gloss_pl": "straż, oddział, zarządzać",
+        "gloss_zh": "统 / 统和",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "DiX",
+          "Gao",
+          "Hu",
+          "Xiang"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "ren",
+        "stem_refined": "ren",
+        "tier_c_freq": 18,
+        "pos_scholarly": "VERB",
+        "gloss_en": "door, household, family",
+        "gloss_pl": "człowiek / panowanie",
+        "gloss_zh": "户 / 改",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "yo",
+        "stem_refined": "yo",
+        "tier_c_freq": 18,
+        "pos_scholarly": "MODIFIER_PARTICLE",
+        "gloss_en": "black",
+        "gloss_pl": "być, istnieć / czarny",
+        "gloss_zh": "黑",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao",
+          "Han"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "g.ui",
+        "stem_refined": "g.ui",
+        "tier_c_freq": 17,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "a name",
+        "gloss_pl": "państwo, kraj (guo) / biegnąć",
+        "gloss_zh": "囯 / 国 / 瑰引",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "p.u",
+        "stem_refined": "p.ü",
+        "tier_c_freq": 17,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "was",
+        "gloss_pl": "czas, okres / świątynia / ojciec",
+        "gloss_zh": "是 / 子嗣",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "DiX",
+          "Gao",
+          "Xiang"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      },
+      {
+        "stem_kane": "s.yu",
+        "stem_refined": "s.yu",
+        "tier_c_freq": 17,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "arrow, an administrative unit",
+        "gloss_pl": "pisać, księga / urząd",
+        "gloss_zh": "矢",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Ling"
+        ],
+        "sources": [
+          "CWJ2017",
+          "Kane2009",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "xi",
+        "stem_refined": "xi",
+        "tier_c_freq": 17,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "adopted by the paternal uncle, who has no son; main, primary, host",
+        "gloss_pl": "zachód / radość / tytuł",
+        "gloss_zh": "解领 / 承 / 承祧",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Gao",
+          "Tai",
+          "Yu"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "g.e",
+        "stem_refined": "g.e",
+        "tier_c_freq": 16,
+        "pos_scholarly": "VERB",
+        "gloss_en": "to mourn",
+        "gloss_pl": "czynić, mówić / jasny",
+        "gloss_zh": "哀",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026"
+        ]
+      },
+      {
+        "stem_kane": "hu",
+        "stem_refined": "hu",
+        "tier_c_freq": 16,
+        "pos_scholarly": "NOUN_COMMON",
+        "gloss_en": "pains",
+        "gloss_pl": "pains [EN]",
+        "gloss_zh": "苦 / 第三",
+        "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+        "provenance_docs": [
+          "Xiang"
+        ],
+        "sources": [
+          "CWJ2017",
+          "RonaTas2026",
+          "WuJanhunen2010"
+        ]
+      }
+    ]
+  },
+  "track_b_pos_classifier": {
+    "n_gold_stems_outside_gaoshi": 283,
+    "n_all_recurring_stems_predicted": 509,
+    "n_permutations": 500,
+    "ridge_loo_observed": {
+      "accuracy": 0.5265,
+      "macro_f1": 0.4263,
+      "per_class": {
+        "VERB": {
+          "support": 53,
+          "precision": 0.5098,
+          "recall": 0.4906,
+          "f1": 0.5,
+          "roc_auc": 0.7396
+        },
+        "NOUN_COMMON": {
+          "support": 150,
+          "precision": 0.6098,
+          "recall": 0.6667,
+          "f1": 0.6369,
+          "roc_auc": 0.5861
+        },
+        "TITLE_PROPER": {
+          "support": 29,
+          "precision": 0.2,
+          "recall": 0.1724,
+          "f1": 0.1852,
+          "roc_auc": 0.6527
+        },
+        "MODIFIER_PARTICLE": {
+          "support": 51,
+          "precision": 0.4186,
+          "recall": 0.3529,
+          "f1": 0.383,
+          "roc_auc": 0.6733
+        }
+      },
+      "confusion_matrix": [
+        [
+          26,
+          18,
+          4,
+          5
+        ],
+        [
+          19,
+          100,
+          13,
+          18
+        ],
+        [
+          3,
+          19,
+          5,
+          2
+        ],
+        [
+          3,
+          27,
+          3,
+          18
+        ]
+      ]
+    },
+    "logreg_loo_observed": {
+      "accuracy": 0.4735,
+      "macro_f1": 0.3919,
+      "per_class": {
+        "VERB": {
+          "support": 53,
+          "precision": 0.451,
+          "recall": 0.434,
+          "f1": 0.4423,
+          "roc_auc": 0.7226
+        },
+        "NOUN_COMMON": {
+          "support": 150,
+          "precision": 0.5724,
+          "recall": 0.58,
+          "f1": 0.5762,
+          "roc_auc": 0.5719
+        },
+        "TITLE_PROPER": {
+          "support": 29,
+          "precision": 0.1515,
+          "recall": 0.1724,
+          "f1": 0.1613,
+          "roc_auc": 0.6641
+        },
+        "MODIFIER_PARTICLE": {
+          "support": 51,
+          "precision": 0.4043,
+          "recall": 0.3725,
+          "f1": 0.3878,
+          "roc_auc": 0.675
+        }
+      },
+      "confusion_matrix": [
+        [
+          23,
+          22,
+          5,
+          3
+        ],
+        [
+          22,
+          87,
+          19,
+          22
+        ],
+        [
+          4,
+          17,
+          5,
+          3
+        ],
+        [
+          2,
+          26,
+          4,
+          19
+        ]
+      ]
+    },
+    "perm_null_macro_f1_mean": 0.2336,
+    "perm_null_macro_f1_sd": 0.029,
+    "perm_p_macro_f1": 0.002,
+    "perm_p_per_class_f1": {
+      "VERB": 0.002,
+      "NOUN_COMMON": 0.0539,
+      "TITLE_PROPER": 0.0439,
+      "MODIFIER_PARTICLE": 0.002
+    },
+    "top_features_by_class": {
+      "VERB": [
+        {
+          "feature": "rate_verbal_fin_cvb",
+          "weight": 0.1252
+        },
+        {
+          "feature": "mean_stem_units",
+          "weight": 0.0835
+        },
+        {
+          "feature": "rate_obl_case",
+          "weight": 0.0779
+        },
+        {
+          "feature": "n_distinct_suffixes",
+          "weight": 0.076
+        },
+        {
+          "feature": "doc_dispersion",
+          "weight": 0.0599
+        }
+      ],
+      "NOUN_COMMON": [
+        {
+          "feature": "is_monosyllabic",
+          "weight": 0.0765
+        },
+        {
+          "feature": "n_distinct_suffixes",
+          "weight": 0.0618
+        },
+        {
+          "feature": "rate_preceded_by_title_or_clan",
+          "weight": 0.0585
+        },
+        {
+          "feature": "rate_pl",
+          "weight": 0.0367
+        },
+        {
+          "feature": "doc_dispersion",
+          "weight": 0.027
+        }
+      ],
+      "TITLE_PROPER": [
+        {
+          "feature": "suffix_entropy",
+          "weight": 0.1225
+        },
+        {
+          "feature": "mean_stem_units",
+          "weight": 0.0768
+        },
+        {
+          "feature": "rate_near_title_anchor",
+          "weight": 0.0575
+        },
+        {
+          "feature": "rate_gen",
+          "weight": 0.0572
+        },
+        {
+          "feature": "rate_span_initial",
+          "weight": 0.0481
+        }
+      ],
+      "MODIFIER_PARTICLE": [
+        {
+          "feature": "log_freq",
+          "weight": 0.0317
+        },
+        {
+          "feature": "rate_before_gen_or_noun",
+          "weight": 0.0307
+        },
+        {
+          "feature": "rate_caus",
+          "weight": 0.0296
+        },
+        {
+          "feature": "mean_rel_pos",
+          "weight": 0.0176
+        },
+        {
+          "feature": "rate_before_clause_end_anchor",
+          "weight": 0.0084
+        }
+      ]
+    }
+  },
+  "track_b_comparanda": {
+    "mongolic_pos_counts": {
+      "VERB": 1057,
+      "NOUN": 1941,
+      "MODIFIER": 785
+    },
+    "jurchen_pos_counts": {
+      "VERB": 111,
+      "NOUN": 148,
+      "MODIFIER": 105
+    },
+    "basque_raw_pos_counts": {
+      "VERB": 550,
+      "NOUN": 1930,
+      "MODIFIER": 721
+    },
+    "basque_matched_pos_counts": {
+      "VERB": 550,
+      "NOUN": 1930,
+      "MODIFIER": 721
+    },
+    "finnish_raw_pos_counts": {
+      "VERB": 745,
+      "NOUN": 1899,
+      "MODIFIER": 846
+    },
+    "finnish_matched_pos_counts": {
+      "VERB": 745,
+      "NOUN": 1899,
+      "MODIFIER": 785
+    },
+    "n_ilcaa_concepts": 921,
+    "n_robbeets_mongolic_forms_loaded": 2711,
+    "n_robbeets_jurchen_manchu_forms_loaded": 471,
+    "n_shm_pos_stems_added": 16
+  },
+  "track_b_cognate_induction": {
+    "loo_validation": {
+      "n_known_native_stems_evaluated": 397,
+      "equalized_pool_sizes_per_pos": {
+        "VERB": 550,
+        "NOUN": 1899,
+        "MODIFIER": 721
+      },
+      "pos_constrained": {
+        "mean_mongolic_sim": 0.7781,
+        "mean_basque_sim": 0.693,
+        "mean_finnish_sim": 0.7004,
+        "seq_gain_over_basque": 0.0852,
+        "seq_gain_over_finnish": 0.0778,
+        "p_over_basque": 0.001,
+        "p_over_finnish": 0.001,
+        "top1_semantic_hit_rate": 0.0428,
+        "top1_semantic_hits": 17
+      },
+      "pos_constrained_gold_pos": {
+        "mean_mongolic_sim": 0.7774,
+        "mean_basque_sim": 0.6885,
+        "mean_finnish_sim": 0.6962,
+        "seq_gain_over_basque": 0.0889,
+        "seq_gain_over_finnish": 0.0813,
+        "p_over_basque": 0.001,
+        "p_over_finnish": 0.001,
+        "top1_semantic_hit_rate": 0.0479,
+        "top1_semantic_hits": 19
+      },
+      "unconstrained": {
+        "mean_mongolic_sim": 0.82,
+        "mean_basque_sim": 0.7367,
+        "mean_finnish_sim": 0.7405,
+        "seq_gain_over_basque": 0.0833,
+        "seq_gain_over_finnish": 0.0795,
+        "p_over_basque": 0.001,
+        "p_over_finnish": 0.001,
+        "top1_semantic_hit_rate": 0.0428,
+        "top1_semantic_hits": 17
+      }
+    },
+    "tier_c_discovery": {
+      "n_tier_c_recurring_tested": 141,
+      "n_permutations": 2000,
+      "tier_c_mean_mongolic_sim": 0.7588,
+      "tier_c_mean_basque_sim": 0.6903,
+      "tier_c_mean_finnish_sim": 0.7008,
+      "tier_c_seq_gain_over_basque": 0.0685,
+      "tier_c_seq_gain_over_finnish": 0.058,
+      "tier_c_p_over_basque": 0.001,
+      "tier_c_p_over_finnish": 0.001,
+      "n_passing_bh_fdr_05": 0,
+      "n_passing_bh_fdr_10": 0,
+      "n_novel_unglossed_passing_fdr_10": 0,
+      "track_a_overlap_in_fdr10": 0,
+      "track_a_semantic_hits_in_fdr10": 0,
+      "top_fdr_candidates": []
+    }
+  },
+  "track_c_poetry_and_parallelism": {
+    "XiaoDilu_poem_lines43_50_by_4block_cola": {
+      "n_lines": 8,
+      "n_poetic_units": 40,
+      "n_legible_blocks": 126,
+      "head_alliteration": {
+        "onset_match_rate": 0.0,
+        "onset_hits": 0,
+        "onset_pairs": 39,
+        "null_onset_mean": 0.0265,
+        "p_onset": 1.0,
+        "cv_match_rate": 0.0,
+        "cv_hits": 0,
+        "null_cv_mean": 0.0122,
+        "p_cv": 1.0
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [
+          "L44:xi.ri",
+          "L46:z.d.ha.[TENT]",
+          "L48:al.a.al"
+        ],
+        "stem_reduplications": [],
+        "total_redup_pairs": 3,
+        "valid_adj_pairs": 95,
+        "rate_per_100_pairs": 3.158,
+        "null_rate_per_100_mean": 0.158,
+        "p_reduplication": 0.001
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.15,
+        "null_verbal_suffix_rate_mean": 0.1983,
+        "p_unit_final_verbal": 0.8861,
+        "adj_inflected_tag_match_rate": 0.0,
+        "adj_inflected_tag_hits": 0,
+        "adj_inflected_tag_pairs": 8,
+        "null_tag_match_mean": 0.1819,
+        "p_adj_tag_match": 1.0,
+        "adj_exact_suffix_hits": 0
+      },
+      "repeated_opening_frames": [
+        {
+          "stem": "l.iang.ü",
+          "count": 2
+        }
+      ]
+    },
+    "XiaoDilu_poem_lines43_50_by_line": {
+      "n_lines": 8,
+      "n_poetic_units": 8,
+      "n_legible_blocks": 126,
+      "head_alliteration": {
+        "onset_match_rate": 0.0,
+        "onset_hits": 0,
+        "onset_pairs": 7,
+        "null_onset_mean": 0.0343,
+        "p_onset": 1.0,
+        "cv_match_rate": 0.0,
+        "cv_hits": 0,
+        "null_cv_mean": 0.0,
+        "p_cv": 1.0
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [
+          "L44:xi.ri",
+          "L46:z.d.ha.[TENT]",
+          "L48:al.a.al"
+        ],
+        "stem_reduplications": [],
+        "total_redup_pairs": 3,
+        "valid_adj_pairs": 95,
+        "rate_per_100_pairs": 3.158,
+        "null_rate_per_100_mean": 0.134,
+        "p_reduplication": 0.001
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.125,
+        "null_verbal_suffix_rate_mean": 0.1966,
+        "p_unit_final_verbal": 0.8342,
+        "adj_inflected_tag_match_rate": 0.0,
+        "adj_inflected_tag_hits": 0,
+        "adj_inflected_tag_pairs": 0,
+        "null_tag_match_mean": 0.1395,
+        "p_adj_tag_match": 1.0,
+        "adj_exact_suffix_hits": 0
+      },
+      "repeated_opening_frames": []
+    },
+    "XiaoDilu_prose_lines1_41_control": {
+      "n_lines": 41,
+      "n_poetic_units": 41,
+      "n_legible_blocks": 748,
+      "head_alliteration": {
+        "onset_match_rate": 0.0,
+        "onset_hits": 0,
+        "onset_pairs": 40,
+        "null_onset_mean": 0.0352,
+        "p_onset": 1.0,
+        "cv_match_rate": 0.0,
+        "cv_hits": 0,
+        "null_cv_mean": 0.0169,
+        "p_cv": 1.0
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [],
+        "stem_reduplications": [
+          "L11:t.ge-er+t.ge-ei"
+        ],
+        "total_redup_pairs": 1,
+        "valid_adj_pairs": 578,
+        "rate_per_100_pairs": 0.173,
+        "null_rate_per_100_mean": 0.374,
+        "p_reduplication": 0.7762
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.2439,
+        "null_verbal_suffix_rate_mean": 0.1342,
+        "p_unit_final_verbal": 0.039,
+        "adj_inflected_tag_match_rate": 0.3077,
+        "adj_inflected_tag_hits": 4,
+        "adj_inflected_tag_pairs": 13,
+        "null_tag_match_mean": 0.2324,
+        "p_adj_tag_match": 0.2797,
+        "adj_exact_suffix_hits": 2
+      },
+      "repeated_opening_frames": [
+        {
+          "stem": "tai",
+          "count": 3
+        },
+        {
+          "stem": "pu.[NINE]",
+          "count": 2
+        }
+      ]
+    },
+    "EmpressXuanyi_elegy_lines11_31": {
+      "n_lines": 21,
+      "n_poetic_units": 21,
+      "n_legible_blocks": 461,
+      "head_alliteration": {
+        "onset_match_rate": 0.15,
+        "onset_hits": 3,
+        "onset_pairs": 20,
+        "null_onset_mean": 0.0875,
+        "p_onset": 0.2537,
+        "cv_match_rate": 0.05,
+        "cv_hits": 1,
+        "null_cv_mean": 0.033,
+        "p_cv": 0.5125
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [
+          "L15:m.g",
+          "L15:mu",
+          "L17:t.l.yö",
+          "L17:p.t",
+          "L17:bun.un",
+          "L18:s.ri.un",
+          "L27:s.yu",
+          "L27:so.mu",
+          "L29:u.b",
+          "L30:g.e.cen",
+          "L31:ei.ho.s"
+        ],
+        "stem_reduplications": [],
+        "total_redup_pairs": 11,
+        "valid_adj_pairs": 431,
+        "rate_per_100_pairs": 2.552,
+        "null_rate_per_100_mean": 0.191,
+        "p_reduplication": 0.001
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.1905,
+        "null_verbal_suffix_rate_mean": 0.1534,
+        "p_unit_final_verbal": 0.4056,
+        "adj_inflected_tag_match_rate": 0.5,
+        "adj_inflected_tag_hits": 2,
+        "adj_inflected_tag_pairs": 4,
+        "null_tag_match_mean": 0.2506,
+        "p_adj_tag_match": 0.2028,
+        "adj_exact_suffix_hits": 1
+      },
+      "repeated_opening_frames": [
+        {
+          "stem": "neu.e",
+          "count": 3
+        },
+        {
+          "stem": "mü.ü",
+          "count": 2
+        }
+      ]
+    },
+    "EmpressXuanyi_prose_lines1_10_control": {
+      "n_lines": 10,
+      "n_poetic_units": 10,
+      "n_legible_blocks": 156,
+      "head_alliteration": {
+        "onset_match_rate": 0.1111,
+        "onset_hits": 1,
+        "onset_pairs": 9,
+        "null_onset_mean": 0.1362,
+        "p_onset": 0.8432,
+        "cv_match_rate": 0.1111,
+        "cv_hits": 1,
+        "null_cv_mean": 0.1362,
+        "p_cv": 0.8432
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [],
+        "stem_reduplications": [
+          "L3:z.i+z.i",
+          "L7:b.qo-i+b.qo"
+        ],
+        "total_redup_pairs": 2,
+        "valid_adj_pairs": 145,
+        "rate_per_100_pairs": 1.379,
+        "null_rate_per_100_mean": 0.276,
+        "p_reduplication": 0.006
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.3,
+        "null_verbal_suffix_rate_mean": 0.1494,
+        "p_unit_final_verbal": 0.1718,
+        "adj_inflected_tag_match_rate": 1.0,
+        "adj_inflected_tag_hits": 1,
+        "adj_inflected_tag_pairs": 1,
+        "null_tag_match_mean": 0.0725,
+        "p_adj_tag_match": 0.04,
+        "adj_exact_suffix_hits": 0
+      },
+      "repeated_opening_frames": [
+        {
+          "stem": "s.y.üan",
+          "count": 3
+        }
+      ]
+    },
+    "YeluDilie_elegy_lines37_41": {
+      "n_lines": 5,
+      "n_poetic_units": 5,
+      "n_legible_blocks": 161,
+      "head_alliteration": {
+        "onset_match_rate": 0.0,
+        "onset_hits": 0,
+        "onset_pairs": 4,
+        "null_onset_mean": 0.0,
+        "p_onset": 1.0,
+        "cv_match_rate": 0.0,
+        "cv_hits": 0,
+        "null_cv_mean": 0.0,
+        "p_cv": 1.0
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [],
+        "stem_reduplications": [],
+        "total_redup_pairs": 0,
+        "valid_adj_pairs": 149,
+        "rate_per_100_pairs": 0.0,
+        "null_rate_per_100_mean": 0.074,
+        "p_reduplication": 1.0
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.0,
+        "null_verbal_suffix_rate_mean": 0.1696,
+        "p_unit_final_verbal": 1.0,
+        "adj_inflected_tag_match_rate": 0.0,
+        "adj_inflected_tag_hits": 0,
+        "adj_inflected_tag_pairs": 0,
+        "null_tag_match_mean": 0.0956,
+        "p_adj_tag_match": 1.0,
+        "adj_exact_suffix_hits": 0
+      },
+      "repeated_opening_frames": []
+    },
+    "YeluDilie_prose_lines1_36_control": {
+      "n_lines": 36,
+      "n_poetic_units": 36,
+      "n_legible_blocks": 1469,
+      "head_alliteration": {
+        "onset_match_rate": 0.0286,
+        "onset_hits": 1,
+        "onset_pairs": 35,
+        "null_onset_mean": 0.0478,
+        "p_onset": 0.8332,
+        "cv_match_rate": 0.0,
+        "cv_hits": 0,
+        "null_cv_mean": 0.0175,
+        "p_cv": 1.0
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [],
+        "stem_reduplications": [
+          "L3:b.qo-i+b.qo",
+          "L11:b.qo-i+b.qo",
+          "L36:[RECORD].g-er+[RECORD].g-en"
+        ],
+        "total_redup_pairs": 3,
+        "valid_adj_pairs": 1368,
+        "rate_per_100_pairs": 0.219,
+        "null_rate_per_100_mean": 0.245,
+        "p_reduplication": 0.5015
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.2222,
+        "null_verbal_suffix_rate_mean": 0.1405,
+        "p_unit_final_verbal": 0.1309,
+        "adj_inflected_tag_match_rate": 0.0,
+        "adj_inflected_tag_hits": 0,
+        "adj_inflected_tag_pairs": 6,
+        "null_tag_match_mean": 0.2069,
+        "p_adj_tag_match": 1.0,
+        "adj_exact_suffix_hits": 0
+      },
+      "repeated_opening_frames": [
+        {
+          "stem": "ai",
+          "count": 2
+        },
+        {
+          "stem": "au",
+          "count": 2
+        },
+        {
+          "stem": "eu",
+          "count": 2
+        }
+      ]
+    },
+    "XiaoHudujin_elegy_lines34_39": {
+      "n_lines": 6,
+      "n_poetic_units": 6,
+      "n_legible_blocks": 196,
+      "head_alliteration": {
+        "onset_match_rate": 0.0,
+        "onset_hits": 0,
+        "onset_pairs": 5,
+        "null_onset_mean": 0.0,
+        "p_onset": 1.0,
+        "cv_match_rate": 0.0,
+        "cv_hits": 0,
+        "null_cv_mean": 0.0,
+        "p_cv": 1.0
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [],
+        "stem_reduplications": [],
+        "total_redup_pairs": 0,
+        "valid_adj_pairs": 183,
+        "rate_per_100_pairs": 0.0,
+        "null_rate_per_100_mean": 0.301,
+        "p_reduplication": 1.0
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.0,
+        "null_verbal_suffix_rate_mean": 0.0913,
+        "p_unit_final_verbal": 1.0,
+        "adj_inflected_tag_match_rate": 0.0,
+        "adj_inflected_tag_hits": 0,
+        "adj_inflected_tag_pairs": 1,
+        "null_tag_match_mean": 0.11,
+        "p_adj_tag_match": 1.0,
+        "adj_exact_suffix_hits": 0
+      },
+      "repeated_opening_frames": []
+    },
+    "XiaoHudujin_prose_lines1_33_control": {
+      "n_lines": 33,
+      "n_poetic_units": 33,
+      "n_legible_blocks": 1301,
+      "head_alliteration": {
+        "onset_match_rate": 0.125,
+        "onset_hits": 4,
+        "onset_pairs": 32,
+        "null_onset_mean": 0.0325,
+        "p_onset": 0.016,
+        "cv_match_rate": 0.0938,
+        "cv_hits": 3,
+        "null_cv_mean": 0.0073,
+        "p_cv": 0.001
+      },
+      "reduplication_and_figura_etymologica": {
+        "exact_reduplications": [],
+        "stem_reduplications": [
+          "L33:[RECORD].g-er+[RECORD].g-en"
+        ],
+        "total_redup_pairs": 1,
+        "valid_adj_pairs": 1210,
+        "rate_per_100_pairs": 0.083,
+        "null_rate_per_100_mean": 0.265,
+        "p_reduplication": 0.8621
+      },
+      "parallel_final_morphology": {
+        "unit_final_verbal_suffix_rate": 0.1212,
+        "null_verbal_suffix_rate_mean": 0.1219,
+        "p_unit_final_verbal": 0.5844,
+        "adj_inflected_tag_match_rate": 0.0,
+        "adj_inflected_tag_hits": 0,
+        "adj_inflected_tag_pairs": 4,
+        "null_tag_match_mean": 0.1803,
+        "p_adj_tag_match": 1.0,
+        "adj_exact_suffix_hits": 0
+      },
+      "repeated_opening_frames": [
+        {
+          "stem": "deu",
+          "count": 2
+        }
+      ]
+    },
+    "pooled_poetry_vs_prose_summary": {
+      "n_tgu_elegy_sections_audited": 4,
+      "poetry_redup_pairs": 14,
+      "poetry_adj_pairs": 858,
+      "poetry_redup_per_100": 1.632,
+      "prose_redup_pairs": 7,
+      "prose_adj_pairs": 3301,
+      "prose_redup_per_100": 0.212,
+      "poetry_over_prose_enrichment_x": 7.69,
+      "p_pooled_enrichment_hypergeom": 0.001
+    }
+  }
+}

@@ -1,21 +1,26 @@
-"""Khitan Small Script (KSS) Interlinear Reader & Para-Mongolic Morphological Glossing Engine.
+"""Khitan Small Script (KSS) Interlinear Reader v2 & SOV Clause Translator.
 
 Production-grade, deterministic, scientifically honest reader combining:
   1. Unified Multi-Layer Lexicon (Kane 2009 + Otake 2017 + EXP07 blind-validated /ö,ü/ split
      + EXP08/EXP12 Róna-Tas 2026 verdicts + Scout 2010–2025 literature additions + U+18C99 fix
      + automatic ZWJ-stripped U+18C5B+U+18CD1 'qudug' ligature resolution).
-  2. Block-Level Para-Mongolic Morphological Analyzer (multi-suffix stacking, 4-class vowel
+  2. Zero-Leakage Provenance-Tracked Scholarly Root & Phrase Lexicon (EXP18: 790 roots & 776
+     phrases across Kane 2009 / Wu & Janhunen 2010 / CWJ 2017 / Róna-Tas 2026, with strict
+     per-document siglum quarantine in ``mode="strict_blind"``).
+  3. High-Precision 3–4 Block Liao/Jin Historical Onomasticon (EXP17: official titles,
+     prefectures, and reign eras with Liao Late Middle Chinese phonology) + Baxter-Sagart
+     Liao Early Mandarin fallback + ILCAA Dagur / Written Mongolian cognate matcher.
+  4. Block-Level Para-Mongolic Morphological Analyzer (multi-suffix stacking, 4-class vowel
      harmony & (C)V->VC vowel-overlapping consistency audit).
-  3. Gap-Aware Phrase, Sexagenary Calendar, Liao/Jin Chinese Loanword/Title (curated +
-     Baxter-Sagart Liao Early Mandarin phonology), Established Khitan Core Lexicon (EN+PL),
-     and Strict High-Precision ILCAA Dagur / Written Mongolian Cognate Matcher.
-  4. Calibrated 4-Tier Confidence Model (TIER_A_CONFIRMED, TIER_B_LITERATURE_OR_COGNATE,
+  5. Para-Mongolic SOV Clause Chunker & Honest EN+PL Translator (``translate_line_sov``),
+     explicitly marking unglossed Tier C stems as ``[stem?]`` with zero fabricated words.
+  6. Calibrated 4-Tier Confidence Model (TIER_A_CONFIRMED, TIER_B_LITERATURE_OR_COGNATE,
      TIER_C_PHONO_MORPH_ONLY, TIER_D_UNRESOLVED_OR_GAP) with explicit conflict flagging.
 
 CLI usage:
-    python -m src.khitan_reader --doc 大金皇弟都統經略郎君行記
-    python -m src.khitan_reader --doc Langjun_1134 --format markdown
-    python -m src.khitan_reader --text "𘲇 𘮝 𘱚𘮒𘲦 𘭅𘭂𘬐 𘮉"
+    python -m src.khitan_reader --doc 大金皇弟都統經略郎君行記 --translate
+    python -m src.khitan_reader --doc Gaoshi_1078 --mode strict_blind --exclude-sigla Gao --translate
+    python -m src.khitan_reader --text "𘲇 𘮝 𘱚𘮒𘲦 𘭅𘭂𘬐 𘮉" --format markdown --translate
 """
 from __future__ import annotations
 
@@ -24,9 +29,9 @@ import json
 import pathlib
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field, asdict
-from typing import Any
+from typing import Any, Iterable
 
 from src.comparanda import (
     load_ilcaa_mongolic_dagur,
@@ -69,6 +74,430 @@ PROV_RT_PROP = "RONATAS_2026_PROPOSAL"
 PROV_SCOUT = "SCOUT_LITERATURE_2010_2025"
 PROV_CONTEXT = "CONTEXTUAL_GLOSS"
 PROV_UNRES = "UNRESOLVED"
+
+# Reader v2 execution modes
+READER_MODE_V1 = "v1_core"
+READER_MODE_STRICT_BLIND = "strict_blind"
+READER_MODE_FULL_SCHOLARLY = "full_scholarly"
+VALID_READER_MODES = {READER_MODE_V1, READER_MODE_STRICT_BLIND, READER_MODE_FULL_SCHOLARLY}
+
+# Canonical document ID / short_id -> Róna-Tas / Chinggeltei provenance siglum mapping
+DOC_SIGLUM_ALIASES: dict[str, str] = {
+    "epitaph_for_yelü_han_gaoshi": "Gao",
+    "epitaph_for_yelu_han_gaoshi": "Gao",
+    "gaoshi_1078": "Gao",
+    "gaoshi": "Gao",
+    "gao": "Gao",
+    "epitaph_for_emperor_daozong": "Dao",
+    "daozong": "Dao",
+    "dao": "Dao",
+    "epitaph_for_empress_renyi": "Ren",
+    "renyi": "Ren",
+    "ren": "Ren",
+    "大金皇弟都統經略郎君行記": "Lang",
+    "langjun_1134": "Lang",
+    "langjun": "Lang",
+    "lang": "Lang",
+    "epitaph_for_empress_xuanyi": "Xuan",
+    "empressxuanyi_1101": "Xuan",
+    "xuanyi": "Xuan",
+    "xuan": "Xuan",
+    "epitaph_for_xiao_dilu": "DiX",
+    "xiaodilu_1114": "DiX",
+    "dix": "DiX",
+    "epitaph_for_yelü_xiangwen": "Xiang",
+    "yeluxiangwen_1091": "Xiang",
+    "xiang": "Xiang",
+    "epitaph_for_yelü_dilie": "Di",
+    "yeludilie_1092": "Di",
+    "di": "Di",
+    "epitaph_for_xiao_hudujin": "Hu",
+    "xiaohudujin_1091": "Hu",
+    "hu": "Hu",
+    "epitaph_for_grand_preceptor_shilu": "Shi",
+    "shilu_1100": "Shi",
+    "epitaph_for_emperor_xingzong": "Xing",
+    "xingzong": "Xing",
+    "xing": "Xing",
+    "epitaph_for_xiao_linggong": "Ling",
+    "ling": "Ling",
+    "epitaph_for_prince_of_xu": "Xu",
+    "xu": "Xu",
+    "epitaph_for_xiao_zhonggong": "Zhong",
+    "zhong": "Zhong",
+    "epitaph_for_gu_yelu": "Gu",
+    "gu": "Gu",
+}
+
+
+def normalize_doc_siglum(token: str) -> str:
+    """Normalize a document ID, short_id, or siglum to its canonical provenance siglum."""
+    t = token.strip()
+    if not t:
+        return ""
+    return DOC_SIGLUM_ALIASES.get(t.lower(), t)
+
+
+def normalize_doc_sigla(sigla: Iterable[str] | None) -> set[str]:
+    """Normalize an iterable of document IDs/sigla to canonical provenance sigla."""
+    if not sigla:
+        return set()
+    return {s for item in sigla if (s := normalize_doc_siglum(str(item)))}
+
+
+# Module-level caches for heavy JSON resources (read-only)
+_ROOT_LEXICON_CACHE: dict[str, Any] | None = None
+_ONOMASTICON_CACHE: dict[str, Any] | None = None
+
+
+def load_scholarly_root_lexicon(path: pathlib.Path | None = None) -> dict[str, Any]:
+    """Load EXP18 provenance-tagged scholarly root & phrase lexicon (read-only)."""
+    global _ROOT_LEXICON_CACHE
+    if path is None and _ROOT_LEXICON_CACHE is not None:
+        return _ROOT_LEXICON_CACHE
+    target = path or (PROCESSED / "khitan_root_lexicon.json")
+    if not target.exists():
+        return {"scholarly_roots": {}, "scholarly_phrases": [], "pos_predictions_recurring_stems": {}}
+    data = json.loads(target.read_text(encoding="utf-8"))
+    if path is None:
+        _ROOT_LEXICON_CACHE = data
+    return data
+
+
+def load_liao_jin_onomasticon(path: pathlib.Path | None = None) -> dict[str, Any]:
+    """Load EXP17 Liao Shi / Jin Shi historical onomasticon with Liao LMC phonology (read-only)."""
+    global _ONOMASTICON_CACHE
+    if path is None and _ONOMASTICON_CACHE is not None:
+        return _ONOMASTICON_CACHE
+    target = path or (PROCESSED / "liao_jin_onomasticon.json")
+    if not target.exists():
+        return {"entries": []}
+    data = json.loads(target.read_text(encoding="utf-8"))
+    if path is None:
+        _ONOMASTICON_CACHE = data
+    return data
+
+
+# Liao LMC phonological matching helpers (aligned with EXP17 low-FPR 3-4 block tier)
+_KSS_VOWELS = set("aeiouöü")
+_LIAO_ONSET_COMPAT: dict[tuple[str, str], float] = {
+    ("LAB_STOP", "LAB_FRIC"): 0.85,
+    ("LAB_FRIC", "LAB_STOP"): 0.85,
+    ("ALV_SIB", "PAL_SIB"): 0.82,
+    ("PAL_SIB", "ALV_SIB"): 0.82,
+    ("VEL_FRIC", "ZERO"): 0.58,
+    ("ZERO", "VEL_FRIC"): 0.58,
+    ("VEL_NAS", "ZERO"): 0.68,
+    ("ZERO", "VEL_NAS"): 0.68,
+    ("VEL_STOP", "VEL_FRIC"): 0.62,
+    ("VEL_FRIC", "VEL_STOP"): 0.62,
+    ("VEL_FRIC", "ALV_SIB"): 0.55,
+    ("ALV_SIB", "VEL_FRIC"): 0.55,
+    ("COR_NAS", "LIQ"): 0.60,
+    ("LIQ", "COR_NAS"): 0.60,
+}
+_LIAO_VOICING_TRANS = str.maketrans("bdgqzxh", "ptkcsjj")
+_LIAO_FEAT_CACHE: dict[str, tuple[str, str, str, frozenset[str], bool, str, str]] = {}
+_LIAO_SIM_CACHE: dict[tuple[str, str], float] = {}
+
+
+def _collapse_kss_phonetics(unit_readings: list[str]) -> str:
+    """Collapse KSS (C)V->VC vowel-overlapping spellings into a single Liao-comparable syllable."""
+    res = ""
+    for part in unit_readings:
+        p = re.sub(r"[^a-zöü]", "", part.lower())
+        if not p:
+            continue
+        if not res:
+            res = p
+            continue
+        if len(res) >= 2 and len(p) >= 2 and res[-2:] == p[:2] and all(c in _KSS_VOWELS for c in p[:2]):
+            res = res + p[2:]
+        elif res[-1] in _KSS_VOWELS and p[0] == res[-1]:
+            res = res + p[1:]
+        elif (
+            (res.endswith(("au", "eu", "iu", "ü")) and p.startswith("u"))
+            or (res.endswith("ie") and p.startswith("e"))
+            or (res.endswith("ia") and p.startswith("a"))
+            or (res.endswith("ö") and p.startswith("o"))
+        ):
+            res = res + p[1:]
+        else:
+            res = res + p
+    return re.sub(r"([aeiouöü])\1+", r"\1", res)
+
+
+def _is_plausible_cn_syllable_block(collapsed: str, n_units: int) -> bool:
+    """Return True if a collapsed Khitan stem plausibly transcribes a single Chinese syllable."""
+    if not collapsed or n_units > 4 or len(collapsed) > 7:
+        return False
+    v_runs = re.findall(r"[aeiouöüy]+", collapsed)
+    if len(v_runs) > 2:
+        return False
+    if len(v_runs) == 2 and len(collapsed) > 5:
+        return False
+    return True
+
+
+def _liao_syl_feat(syl: str) -> tuple[str, str, str, frozenset[str], bool, str, str]:
+    cached = _LIAO_FEAT_CACHE.get(syl)
+    if cached is not None:
+        return cached
+    s = syl.lower()
+    if not s:
+        feat = ("ZERO", "", "", frozenset(), False, "OPEN", "")
+        _LIAO_FEAT_CACHE[syl] = feat
+        return feat
+    if s.startswith("ng"):
+        oclass, rest = "VEL_NAS", s[2:]
+    elif s.startswith(("zh", "ch", "sh")):
+        oclass, rest = "PAL_SIB", s[2:]
+    elif s.startswith(("ts", "dz")):
+        oclass, rest = "ALV_SIB", s[2:]
+    elif s[0] in "zcs":
+        oclass, rest = "ALV_SIB", s[1:]
+    elif s[0] == "j":
+        oclass, rest = "PAL_SIB", s[1:]
+    elif s[0] in "pb":
+        oclass, rest = "LAB_STOP", s[1:]
+    elif s[0] in "fv":
+        oclass, rest = "LAB_FRIC", s[1:]
+    elif s[0] == "m":
+        oclass, rest = "LAB_NAS", s[1:]
+    elif s[0] in "td":
+        oclass, rest = "COR_STOP", s[1:]
+    elif s[0] == "n":
+        oclass, rest = "COR_NAS", s[1:]
+    elif s[0] in "lr":
+        oclass, rest = "LIQ", s[1:]
+    elif s[0] in "kgq":
+        oclass, rest = "VEL_STOP", s[1:]
+    elif s[0] in "xh":
+        oclass, rest = "VEL_FRIC", s[1:]
+    elif s[0] in "yw":
+        oclass, rest = "ZERO", s[1:]
+    elif s[0] in _KSS_VOWELS:
+        oclass, rest = "ZERO", s
+    else:
+        oclass, rest = "OTH", s[1:]
+
+    if rest.endswith("ng"):
+        nuc, cclass = rest[:-2], "NG"
+    elif rest.endswith("m"):
+        nuc, cclass = rest[:-1], "M"
+    elif rest.endswith("n"):
+        nuc, cclass = rest[:-1], "N"
+    elif rest and rest[-1] in "ptkbdghr":
+        nuc, cclass = rest[:-1], "ENT"
+    elif rest and rest[-1] == "l":
+        nuc, cclass = rest[:-1], "LIQ_C"
+    else:
+        nuc, cclass = rest, "OPEN"
+    nuc = re.sub(r"[^aeiouöüyw]", "", nuc)
+    has_fr = ("ö" in nuc) or ("ü" in nuc)
+    nplain = nuc.replace("ö", "o").replace("ü", "u").replace("y", "i").replace("w", "u")
+    vnorm = s.replace("ö", "o").replace("ü", "u").translate(_LIAO_VOICING_TRANS)
+    feat = (oclass, nuc, nplain, frozenset(nplain), has_fr, cclass, vnorm)
+    _LIAO_FEAT_CACHE[syl] = feat
+    return feat
+
+
+def _liao_syllable_similarity(kss_syl: str, liao_syl: str) -> float:
+    """Liao LMC <-> Khitan syllable similarity matching EXP17 phonology."""
+    key = (kss_syl, liao_syl)
+    cached = _LIAO_SIM_CACHE.get(key)
+    if cached is not None:
+        return cached
+    if not kss_syl or not liao_syl:
+        return 0.0
+    if kss_syl == liao_syl:
+        _LIAO_SIM_CACHE[key] = 1.0
+        return 1.0
+    oca, nraw_a, na, sa, fra, ca, va = _liao_syl_feat(kss_syl)
+    ocb, nraw_b, nb, sb, frb, cb, vb = _liao_syl_feat(liao_syl)
+    if oca == ocb:
+        onset_score = 1.0
+    else:
+        onset_score = _LIAO_ONSET_COMPAT.get((oca, ocb), 0.0)
+        if onset_score == 0.0:
+            _LIAO_SIM_CACHE[key] = 0.0
+            return 0.0
+
+    if not na or not nb:
+        v_score = 0.35
+    elif na == nb:
+        v_score = 1.0 if (fra == frb) else 0.92
+    elif sa & sb:
+        v_score = 0.78 if (fra == frb) else 0.70
+    elif (sa & {"o", "u"}) and (sb & {"o", "u"}):
+        v_score = 0.72
+    elif (sa & {"e", "i"}) and (sb & {"e", "i"}):
+        v_score = 0.66
+    else:
+        v_score = 0.15
+
+    if ca == cb:
+        coda_score = 1.0
+    elif {ca, cb} <= {"N", "M"}:
+        coda_score = 0.78
+    elif {ca, cb} <= {"N", "NG"}:
+        coda_score = 0.72
+    elif {ca, cb} <= {"ENT", "LIQ_C"}:
+        coda_score = 0.80
+    elif {ca, cb} <= {"ENT", "OPEN"}:
+        coda_score = 0.55
+    else:
+        coda_score = 0.20
+
+    ed = _edit_similarity(va, vb)
+    score = round(0.40 * onset_score + 0.25 * v_score + 0.15 * coda_score + 0.20 * ed, 4)
+    _LIAO_SIM_CACHE[key] = score
+    return score
+
+
+# Concise scholarly EN -> PL fallback dictionary for frequent roots from EXP18
+_EN_TO_PL_FALLBACK: dict[str, str] = {
+    "to pass away, die (honorific)": "zmarł / odszedł (hon.)",
+    "to die, to expire, to finish (hon)": "zmarł / zakończył życie (hon.)",
+    "to die": "umrzeć",
+    "not exist, die": "nie istnieć / umrzeć",
+    "to be": "być",
+    "was": "był",
+    "was giving": "dawał / nadał",
+    "to grant, to give (a title)": "nadać (tytuł)",
+    "to arrive to": "przybyć do",
+    "live somewhere, reside": "mieszkać / przebywać",
+    "to mourn": "opłakiwać",
+    "to kill, being killed": "zabić",
+    "to bear, give birth to": "zrodzić / urodzić",
+    "had managed, had organized": "zarządzał / zorganizował",
+    "recorded, was recorded?": "zapisany",
+    "elder sister, honorific": "starsza siostra (hon.)",
+    "elder brother": "starszy brat",
+    "great grand child": "prawnuk",
+    "all descendants": "wszyscy potomkowie",
+    "wives": "żony / małżonki",
+    "of the wife": "żony",
+    "wife": "żona",
+    "spouse": "małżonek / małżonka",
+    "husband": "mąż",
+    "father": "ojciec",
+    "court attendant, courtier, langjun": "dworzanin / dostojnik (shari)",
+    "tribal chief, plural": "wodzowie plemienni",
+    "heir ?": "dziedzic (?)",
+    "slave, bondsman": "sługa / poddany",
+    "people": "lud / ludzie",
+    "body, oneself, person, incarnation": "ciało / sam / osoba",
+    "water": "woda",
+    "life, breath": "życie / tchnienie",
+    "harmony": "harmonia",
+    "history": "historia / kronika",
+    "writing, book": "pismo / księga",
+    "composition, composed (text)": "utwór / tekst ułożony",
+    "writing, script": "pismo / tekst",
+    "mausoleum, imperial tomb": "mauzoleum cesarskie",
+    "dynasty": "dynastia / pokolenie",
+    "region, area, section": "kraina / obszar",
+    "door, household, family": "dom / rodzina",
+    "south, southern": "południe / południowy",
+    "north, northern": "północ / północny",
+    "middle": "środek / środkowy",
+    "black": "czarny",
+    "two": "dwa / drugi",
+    "three times": "trzy razy / trzeci",
+    "begin(ning)": "początek",
+    "(all) together, all": "wszyscy / razem",
+    "that": "tamten / ten",
+    "from this": "stąd / od tego",
+    "a name": "imię własne",
+    "a title": "tytuł",
+    "a person": "osoba",
+    "pains": "trud / cierpienie",
+    "arrow, an administrative unit": "strzała / jednostka administracyjna",
+    "jurchen, tribe name": "Dżurdżeni (plemię)",
+    "order of years": "porządek lat",
+    "put to peace, buried": "pochowany / spoczął w pokoju",
+    "(ancestral) temple, shrine, monastery": "świątynia przodków / klasztor",
+    "local officials": "lokalni urzędnicy",
+    "palace hall": "sala pałacowa",
+    "some times ago": "dawniej / przedtem",
+    "to hunt": "polować",
+    "travel, move": "podróżować / wyruszyć",
+    "image, portrait": "wizerunek / posąg",
+    "life, age, longevity": "życie / długowieczność",
+    "call": "wezwać / polecić",
+    "name of a prefecture": "nazwa prefektury",
+    "ancient chinese administrative division name": "dawna prefektura chińska (Youjun)",
+    "chinese": "chiński (Han)",
+}
+
+
+def _clean_scholarly_gloss_en(raw_en: str) -> str:
+    """Clean raw EXP18 scholarly English gloss for concise interlinear & translation display."""
+    s = (raw_en or "").strip()
+    if not s:
+        return ""
+    # Strip leading uncertainty markers & numbered sense prefixes
+    s = re.sub(r"^\?{2,}\s*", "", s)
+    s = re.sub(r"^1\.\s*", "", s)
+    # Strip trailing bibliographic citation tails (e.g., ', K91, beng 崩 C449, ?to Mo...')
+    s = re.split(r",\s*(?:K\d+|C\d+|\d+x\b|\?to\s+Mo|cf\.\s+Mo)", s, maxsplit=1)[0]
+    s = re.split(r"\s+(?:K\d+|C\d+)\b", s, maxsplit=1)[0]
+    # Keep first primary sense if semicolon list is overly long
+    if len(s) > 58 and ";" in s:
+        s = s.split(";")[0].strip()
+    s = s.strip(" ,;:")
+    if len(s) > 62:
+        s = s[:59].rstrip(" ,;:") + "…"
+    return s
+
+
+def _select_scholarly_gloss_pl(clean_en: str, raw_pl: str) -> str:
+    """Return a clean, consistent Polish gloss matching clean_en without fabricating."""
+    en_low = clean_en.lower().strip()
+    if en_low in _EN_TO_PL_FALLBACK:
+        return _EN_TO_PL_FALLBACK[en_low]
+    first_clause = en_low.split(";")[0].split(",")[0].strip()
+    if first_clause in _EN_TO_PL_FALLBACK:
+        return _EN_TO_PL_FALLBACK[first_clause]
+    pl = (raw_pl or "").strip()
+    if pl and "[EN]" not in pl and len(pl) <= 55:
+        # Guard against mismatched homophone Polish glosses where EN is clear simple noun
+        if en_low == "water" and "woda" not in pl.lower():
+            return "woda"
+        if en_low == "to die" and "umrz" not in pl.lower() and "zmar" not in pl.lower():
+            return "umrzeć"
+        if en_low == "south, southern" and "połud" not in pl.lower():
+            return "południe / południowy"
+        return pl.split("/")[0].strip() if len(pl) > 42 else pl
+    return f"{clean_en} [EN]"
+
+
+def _format_onomasticon_gloss(entry: dict[str, Any]) -> tuple[str, str]:
+    """Build clean EN & PL display glosses for a 3-4 block Liao/Jin onomasticon entry."""
+    zh = entry["zh"]
+    cat = entry["category"]
+    raw_g = (entry.get("gloss") or "").strip()
+    if raw_g and not raw_g.startswith(("official_title_", "toponym_", "person_", "era_")):
+        en_clean = raw_g.replace("_", " ")
+        en = f"{en_clean} ({zh})"
+    elif cat == "OFFICIAL_TITLE":
+        en = f"Liao/Jin Official Title ({zh})"
+    elif cat == "PREFECTURE_TOPONYM":
+        en = f"Liao/Jin Prefecture/Place ({zh})"
+    elif cat == "REIGN_ERA_DYNASTY":
+        en = f"Liao/Jin Imperial/Era ({zh})"
+    else:
+        en = f"Liao/Jin Name ({zh})"
+
+    pl_cat = {
+        "OFFICIAL_TITLE": "tytuł urzędowy Liao/Jin",
+        "PREFECTURE_TOPONYM": "prefektura/miejsce Liao/Jin",
+        "REIGN_ERA_DYNASTY": "tytuł cesarski/era Liao/Jin",
+        "BIOGRAPHICAL_PERSON_CLAN": "imię/klan Liao/Jin",
+    }.get(cat, "termin Liao/Jin")
+    pl = f"{pl_cat} ({zh})"
+    return en, pl
 
 
 # ---------------------------------------------------------------------------
@@ -958,16 +1387,26 @@ def load_unified_lexicon(
 # 6. KhitanReader Engine
 # ---------------------------------------------------------------------------
 class KhitanReader:
-    """Production Khitan Small Script Interlinear Reader & Morphological Glossing Engine."""
+    """Production Khitan Small Script Interlinear Reader v2 & SOV Clause Translator."""
 
     def __init__(
         self,
         enable_cognate_matcher: bool = True,
         enable_baxter_sagart: bool = True,
+        mode: str = READER_MODE_FULL_SCHOLARLY,
+        exclude_doc_sigla: Iterable[str] | None = None,
+        enable_onomasticon: bool = True,
+        root_lexicon_path: pathlib.Path | None = None,
+        onomasticon_path: pathlib.Path | None = None,
     ) -> None:
+        if mode not in VALID_READER_MODES:
+            raise ValueError(f"Invalid reader mode '{mode}'. Expected one of {sorted(VALID_READER_MODES)}.")
+        self.mode = mode
+        self.exclude_doc_sigla: set[str] = normalize_doc_sigla(exclude_doc_sigla)
         self.lexicon: dict[str, SignEntry] = load_unified_lexicon()
         self.enable_cognate_matcher = enable_cognate_matcher
         self.enable_baxter_sagart = enable_baxter_sagart
+        self.enable_onomasticon = enable_onomasticon and (mode != READER_MODE_V1)
 
         # Precompute Chinese Liao Early Mandarin syllable patterns from Baxter-Sagart TSV
         self._mc_by_zi = load_middle_chinese_lexicon() if enable_baxter_sagart else {}
@@ -978,6 +1417,127 @@ class KhitanReader:
         self._wm_index: dict[str, list[dict[str, str]]] = {}
         if enable_cognate_matcher:
             self._build_cognate_indices()
+
+        # v2 assets: EXP18 scholarly roots & phrases + EXP17 3-4 block Liao/Jin onomasticon
+        self._scholarly_roots: dict[str, dict[str, Any]] = {}
+        self._scholarly_roots_refined: dict[str, dict[str, Any]] = {}
+        self._scholarly_phrases_by_len: dict[int, list[dict[str, Any]]] = defaultdict(list)
+        self._pos_predictions: dict[str, dict[str, Any]] = {}
+        self._n_roots_excluded = 0
+        self._n_phrases_excluded = 0
+        self._n_phrases_loaded = 0
+
+        if self.mode != READER_MODE_V1:
+            self._load_and_filter_scholarly_lexicon(root_lexicon_path)
+
+        self._onomasticon_34_by_len_onset: dict[tuple[int, str], list[dict[str, Any]]] = defaultdict(list)
+        self._n_onomasticon_34_loaded = 0
+        if self.enable_onomasticon:
+            self._load_and_index_onomasticon(onomasticon_path)
+
+    def _is_entry_excluded_blind(self, entry: dict[str, Any]) -> bool:
+        """Zero-leakage quarantine filter for strict_blind mode."""
+        if entry.get("entry_kind") == "COMPUTATIONAL_COGNATE_CANDIDATE":
+            return True
+        if self.mode != READER_MODE_STRICT_BLIND or not self.exclude_doc_sigla:
+            return False
+        # Rule 1: Strict Gao Shi quarantine via EXP18 attested_outside_gaoshi flag
+        # (excludes ALL 162 Gao-only roots & 169 Gao-only phrases while keeping
+        #  the 628 roots / 607 phrases verified outside Gao Shi in Kane/WJ/CWJ/other inscriptions)
+        if "Gao" in self.exclude_doc_sigla and entry.get("attested_outside_gaoshi") is False:
+            return True
+        # Rule 2: For any non-Gao excluded sigla (e.g., Dao, Ren, Lang, Xuan, etc.),
+        # quarantine every entry whose non-empty provenance_docs are ALL inside exclude_doc_sigla
+        other_excl = self.exclude_doc_sigla - {"Gao"}
+        if other_excl:
+            pdocs = {
+                normalize_doc_siglum(str(d))
+                for d in (entry.get("provenance_docs") or [])
+                if str(d).strip()
+            }
+            if pdocs and pdocs <= self.exclude_doc_sigla:
+                return True
+        return False
+
+    def _load_and_filter_scholarly_lexicon(self, path: pathlib.Path | None = None) -> None:
+        raw = load_scholarly_root_lexicon(path)
+        for key, entry in (raw.get("scholarly_roots") or {}).items():
+            if self._is_entry_excluded_blind(entry):
+                self._n_roots_excluded += 1
+                continue
+            self._scholarly_roots[key] = entry
+            s_ref = entry.get("stem_refined")
+            if s_ref and s_ref != key and s_ref not in self._scholarly_roots_refined:
+                self._scholarly_roots_refined[s_ref] = entry
+
+        for ph in (raw.get("scholarly_phrases") or []):
+            seq = ph.get("stem_sequence") or []
+            if len(seq) < 2 or len(seq) > 6:
+                continue
+            if self._is_entry_excluded_blind(ph):
+                self._n_phrases_excluded += 1
+                continue
+            clean_stem_seq = tuple(self._clean_seq_key(x) for x in seq)
+            kseq = ph.get("kane_sequence") or seq
+            clean_kane_seq = tuple(self._clean_seq_key(x) for x in kseq)
+            self._scholarly_phrases_by_len[len(seq)].append({
+                **ph,
+                "_stem_tuple": clean_stem_seq,
+                "_kane_tuple": clean_kane_seq,
+            })
+            self._n_phrases_loaded += 1
+
+        self._pos_predictions = raw.get("pos_predictions_recurring_stems") or {}
+
+    @staticmethod
+    def _clean_seq_key(token_key: str) -> str:
+        parts = []
+        for p in token_key.split("."):
+            if p.startswith("?") and not p.startswith("?("):
+                p = p[1:]
+            if p.endswith("!"):
+                p = p[:-1]
+            parts.append(p)
+        return ".".join(parts)
+
+    def _load_and_index_onomasticon(self, path: pathlib.Path | None = None) -> None:
+        """Index high-specificity 3-4 block Official Titles, Prefectures & Reign Eras by
+        (length, compatible first-syllable onset class) for fast, low-FPR matching."""
+        raw = load_liao_jin_onomasticon(path)
+        allowed_cats = {"OFFICIAL_TITLE", "PREFECTURE_TOPONYM", "REIGN_ERA_DYNASTY"}
+        # Build compatible onset class adjacency for fast lookup
+        compat_neighbors: dict[str, set[str]] = defaultdict(set)
+        for (a, b) in _LIAO_ONSET_COMPAT:
+            compat_neighbors[a].add(b)
+            compat_neighbors[b].add(a)
+
+        for e in (raw.get("entries") or []):
+            plen = e.get("length", 0)
+            if plen not in (3, 4) or e.get("category") not in allowed_cats:
+                continue
+            vars_list = e.get("liao_variants") or []
+            if len(vars_list) != plen or any(not v for v in vars_list):
+                continue
+            self._n_onomasticon_34_loaded += 1
+            first_onsets: set[str] = set()
+            for v in vars_list[0]:
+                oc = _liao_syl_feat(v)[0]
+                first_onsets.add(oc)
+                first_onsets.update(compat_neighbors.get(oc, ()))
+            for oc in first_onsets:
+                self._onomasticon_34_by_len_onset[(plen, oc)].append(e)
+
+    def get_lexicon_audit(self) -> dict[str, Any]:
+        """Return a zero-leakage audit summary of active v2 lexical resources."""
+        return {
+            "mode": self.mode,
+            "exclude_doc_sigla": sorted(self.exclude_doc_sigla),
+            "n_scholarly_roots_loaded": len(self._scholarly_roots),
+            "n_scholarly_roots_excluded": self._n_roots_excluded,
+            "n_scholarly_phrases_loaded": self._n_phrases_loaded,
+            "n_scholarly_phrases_excluded": self._n_phrases_excluded,
+            "n_onomasticon_34_loaded": self._n_onomasticon_34_loaded,
+        }
 
     def _compile_phrase_table(self) -> list[dict[str, Any]]:
         """Compile curated Liao/Jin historical phrases with exact KSS patterns +
@@ -1412,18 +1972,29 @@ class KhitanReader:
         refined_full = ".".join(u.refined_display for u in units)
         clean_stem = ".".join(self._unit_clean_key(u) for u in morph["stem_units"])
         clean_full = ".".join(self._unit_clean_key(u) for u in units)
+        clean_stem_ref = ".".join(
+            (u.refined_display[1:] if u.refined_display.startswith("?") and not u.refined_display.startswith("?(") else u.refined_display).rstrip("!")
+            for u in morph["stem_units"]
+        )
+        clean_full_ref = ".".join(
+            (u.refined_display[1:] if u.refined_display.startswith("?") and not u.refined_display.startswith("?(") else u.refined_display).rstrip("!")
+            for u in units
+        )
 
         gloss_en: str | None = None
         gloss_pl: str | None = None
         gloss_source: str | None = None
         concept_tags: list[str] = []
         confidence_tier = TIER_D
+        pos_tag: str | None = None
+        scholarly_meta: dict[str, Any] | None = None
 
         if is_gap:
             gloss_en = "[LACUNA]"
             gloss_pl = "[LUKA]"
             gloss_source = "GAP"
             confidence_tier = TIER_D
+            pos_tag = "GAP"
         else:
             # 1. Check exact Zodiac animal / Celestial color
             for pats, en_z, pl_z, stem_zh in ZODIAC_PATTERNS:
@@ -1433,6 +2004,7 @@ class KhitanReader:
                     gloss_source = "CALENDAR_ZODIAC"
                     concept_tags = ["zodiac", "calendar", en_z.split("/")[0]]
                     confidence_tier = TIER_A
+                    pos_tag = "CALENDAR"
                     break
 
             if not gloss_en:
@@ -1443,6 +2015,7 @@ class KhitanReader:
                         gloss_source = "CALENDAR_COLOR"
                         concept_tags = ["color", "calendar", en_c.split("/")[0].split()[0]]
                         confidence_tier = TIER_A
+                        pos_tag = "CALENDAR"
                         break
 
             # 2. Check Core Khitan Lexicon (full block or stem)
@@ -1454,6 +2027,7 @@ class KhitanReader:
                     gloss_pl = pl_g
                     gloss_source = "CORE_KHITAN_LEXICON"
                     concept_tags = list(tags)
+                    pos_tag = pos
                     stem_provs = {u.provenance_tier for u in morph["stem_units"]}
                     all_stem_confirmed = stem_provs <= {PROV_KANE, PROV_CALENDAR, PROV_LIGATURE}
                     if has_unresolved:
@@ -1476,6 +2050,11 @@ class KhitanReader:
                         if lg in NUMERAL_VALUES:
                             concept_tags.append(str(NUMERAL_VALUES[lg]))
                             concept_tags.append("numeral")
+                            pos_tag = "NUM"
+                        elif lg in ("COMPOSE", "KNOW", "BORN"):
+                            pos_tag = "V"
+                        else:
+                            pos_tag = "N"
                         if head_u.provenance_tier in (PROV_KANE, PROV_CALENDAR, PROV_LIGATURE) and not has_unresolved:
                             confidence_tier = TIER_A
                         elif not has_unresolved:
@@ -1487,6 +2066,7 @@ class KhitanReader:
                         gloss_pl = lg
                         gloss_source = PROV_CONTEXT
                         confidence_tier = TIER_B
+                        pos_tag = "PARTICLE"
 
             # 4. Check Contextual #307-y / #232-i single-block particles
             if not gloss_en and not has_unresolved:
@@ -1496,18 +2076,63 @@ class KhitanReader:
                     gloss_source = PROV_CONTEXT
                     concept_tags = ["assertion"]
                     confidence_tier = TIER_B
+                    pos_tag = "PARTICLE"
                 elif any(u.codepoints == ["18C20"] for u in units):
                     gloss_en = "awarded/received? (#232)"
                     gloss_pl = "nadany/otrzymany? (#232)"
                     gloss_source = PROV_CONTEXT
                     concept_tags = ["award"]
                     confidence_tier = TIER_B
+                    pos_tag = "V"
                 elif any(u.codepoints == ["18B9C"] for u in units):
                     gloss_en = "imperial? (#284)"
                     gloss_pl = "cesarski? (#284)"
                     gloss_source = PROV_CONTEXT
                     concept_tags = ["imperial"]
                     confidence_tier = TIER_B
+                    pos_tag = "ADJ"
+
+            # 4b. v2 Scholarly Root Lexicon (EXP18 — strictly filtered in strict_blind mode!)
+            if not gloss_en and not has_unresolved and self._scholarly_roots:
+                s_hit = (
+                    self._scholarly_roots.get(clean_full)
+                    or self._scholarly_roots.get(clean_stem)
+                    or self._scholarly_roots_refined.get(clean_full_ref)
+                    or self._scholarly_roots_refined.get(clean_stem_ref)
+                )
+                if s_hit:
+                    clean_en = _clean_scholarly_gloss_en(s_hit.get("gloss_en", ""))
+                    if clean_en:
+                        gloss_en = clean_en
+                        gloss_pl = _select_scholarly_gloss_pl(clean_en, s_hit.get("gloss_pl", ""))
+                        c_tier = s_hit.get("consensus_tier", "SINGLE_AUTHOR_PROPOSAL")
+                        pos_tag = s_hit.get("pos_scholarly") or "NOUN_COMMON"
+                        stem_provs = {u.provenance_tier for u in morph["stem_units"]}
+                        all_stem_confirmed = stem_provs <= {PROV_KANE, PROV_CALENDAR, PROV_LIGATURE}
+                        # Strictly prevent Tier A inflation: ONLY CONFIRMED_BILINGUAL -> TIER_A;
+                        # CROSS_AUTHOR_CONSENSUS & SINGLE_AUTHOR_PROPOSAL stay in TIER_B with provenance!
+                        if c_tier == "CONFIRMED_BILINGUAL" and all_stem_confirmed:
+                            confidence_tier = TIER_A
+                            gloss_source = "SCHOLARLY_ROOT_CONFIRMED_BILINGUAL"
+                        elif c_tier == "CROSS_AUTHOR_CONSENSUS":
+                            confidence_tier = TIER_B
+                            gloss_source = "SCHOLARLY_ROOT_CROSS_AUTHOR"
+                        else:
+                            confidence_tier = TIER_B
+                            gloss_source = "SCHOLARLY_ROOT_SINGLE_AUTHOR"
+                        concept_tags = [
+                            w.lower() for w in re.findall(r"[A-Za-z]{2,}", clean_en)
+                            if w.lower() not in {"to", "the", "of", "in", "an", "or", "by", "on", "at", "be"}
+                        ]
+                        if clean_stem in ("s.a.ri", "sh.a.ri", "z.a.ri") and "shari" not in concept_tags:
+                            concept_tags.append("shari")
+                        scholarly_meta = {
+                            "consensus_tier": c_tier,
+                            "sources": s_hit.get("sources", []),
+                            "provenance_docs": s_hit.get("provenance_docs", []),
+                            "attested_outside_gaoshi": s_hit.get("attested_outside_gaoshi"),
+                            "pos_scholarly": pos_tag,
+                        }
 
             # 5. Dynamic Dagur / Written Mongolian cognate fallback (only if fully resolved)
             if not gloss_en and not has_unresolved:
@@ -1518,6 +2143,7 @@ class KhitanReader:
                     gloss_source = "COGNATE_CANDIDATE"
                     concept_tags = cog["tags"]
                     confidence_tier = TIER_B
+                    pos_tag = "COGNATE"
 
             # 6. Fallback confidence tiers when no lexical gloss matched
             if not gloss_en:
@@ -1526,6 +2152,7 @@ class KhitanReader:
                     gloss_pl = "[NIEROZPOZNANY]"
                     gloss_source = PROV_UNRES
                     confidence_tier = TIER_D
+                    pos_tag = "UNRESOLVED"
                 else:
                     # Fully readable phonetically! Check if corroborated/scout sign present
                     if any(t in (PROV_RT_CORR, PROV_SCOUT) for t in provenance_tiers):
@@ -1535,6 +2162,13 @@ class KhitanReader:
                     gloss_en = f"[{morph['stem_refined']}]"
                     gloss_pl = f"[{morph['stem_refined']}]"
                     gloss_source = "PHONO_MORPH_ONLY"
+                    # Attach morphological/EXP18 POS hint WITHOUT upgrading tier or claiming gloss
+                    if any(t in ("PST/CVB", "CAUS-PST", "CVB", "PTCP", "CAUS", "CAUS/PTCP", "PASS", "CAUS.FUT", "PROG-CAUS-PST") for t in morph["morph_tags"]):
+                        pos_tag = "VERB_INFERRED"
+                    elif clean_stem in self._pos_predictions:
+                        pos_tag = f"{self._pos_predictions[clean_stem].get('predicted_pos', 'UNKNOWN')}_PRED"
+                    else:
+                        pos_tag = "UNKNOWN"
 
         # Compose full morphological gloss string (e.g. 'state-GEN', 'path-INS')
         if morph["morph_tags"] and gloss_en and not is_gap:
@@ -1563,6 +2197,8 @@ class KhitanReader:
             "gloss_en": gloss_en,
             "gloss_pl": gloss_pl,
             "gloss_source": gloss_source,
+            "pos": pos_tag,
+            "scholarly_meta": scholarly_meta,
             "concept_tags": concept_tags,
             "confidence_tier": confidence_tier,
             "provenance_tiers": provenance_tiers,
@@ -1605,8 +2241,11 @@ class KhitanReader:
         claimed = [False] * n
         matches: list[dict[str, Any]] = []
 
+        tier_rank = {TIER_A: 4, TIER_B: 3, TIER_C: 2, TIER_D: 1}
+
         # Helper to record a non-overlapping span match
         def claim_span(start: int, end: int, info: dict[str, Any]) -> None:
+            new_tier = info.get("tier", TIER_A)
             for k in range(start, end):
                 claimed[k] = True
                 span_blocks[k]["phrase_match"] = {
@@ -1616,15 +2255,15 @@ class KhitanReader:
                     "phrase_len": end - start,
                     **info,
                 }
-                # Upgrade confidence & gloss cleanly (preserve suffix tags on final block!)
+                # Upgrade confidence & gloss cleanly (preserve suffix tags & never downgrade TIER_A!)
                 if not span_blocks[k]["has_unresolved"] and not span_blocks[k]["is_gap"]:
-                    span_blocks[k]["confidence_tier"] = info.get("tier", TIER_A)
+                    cur_t = span_blocks[k]["confidence_tier"]
+                    if tier_rank.get(new_tier, 0) >= tier_rank.get(cur_t, 0):
+                        span_blocks[k]["confidence_tier"] = new_tier
                     if k == start:
                         span_blocks[k]["gloss_en"] = info["en"]
                         span_blocks[k]["gloss_pl"] = info["pl"]
                         span_blocks[k]["gloss_source"] = info["source"]
-                        if span_blocks[end - 1]["morph_tags"] and end - start == 1:
-                            pass
                     else:
                         span_blocks[k]["gloss_en"] = f"↳ ({info['en']})"
                         span_blocks[k]["gloss_pl"] = f"↳ ({info['pl']})"
@@ -1763,7 +2402,154 @@ class KhitanReader:
                     continue
             i += 1
 
-        # Pass 4: Algorithmic Baxter-Sagart Liao Early Mandarin Phonological Matcher (2..4 blocks)
+        # Pass 3b (v2): Multi-Block Scholarly Phrases from EXP18 (strictly gap-aware & blind-filtered!)
+        if self._scholarly_phrases_by_len:
+            span_stems = [self._clean_seq_key(b["stem_kane"]) for b in span_blocks]
+            span_kanes = [self._clean_seq_key(b["kane_reading"]) for b in span_blocks]
+            for plen in sorted(self._scholarly_phrases_by_len.keys(), reverse=True):
+                if plen > n:
+                    continue
+                plist = self._scholarly_phrases_by_len[plen]
+                for i in range(n - plen + 1):
+                    if any(claimed[i : i + plen]):
+                        continue
+                    win = span_blocks[i : i + plen]
+                    if any(b["is_gap"] or b["has_unresolved"] for b in win):
+                        continue
+                    st_slice = tuple(span_stems[i : i + plen])
+                    kn_slice = tuple(span_kanes[i : i + plen])
+                    for ph in plist:
+                        if st_slice == ph["_stem_tuple"] or kn_slice == ph["_kane_tuple"]:
+                            c_tier = ph.get("consensus_tier", "SINGLE_AUTHOR_PROPOSAL")
+                            zh_val = (ph.get("gloss_zh") or "").strip()
+                            # Skip single-author native phrase without Chinese gloss if all blocks are already TIER_A
+                            if c_tier == "SINGLE_AUTHOR_PROPOSAL" and not zh_val and all(b["confidence_tier"] == TIER_A for b in win):
+                                continue
+                            en_p = _clean_scholarly_gloss_en(ph.get("gloss_en", ""))
+                            if not en_p:
+                                continue
+                            pl_p = _select_scholarly_gloss_pl(en_p, ph.get("gloss_pl", ""))
+                            all_conf = all(
+                                set(b["provenance_tiers"]) <= {PROV_KANE, PROV_CALENDAR, PROV_LIGATURE}
+                                for b in win
+                            )
+                            p_tier = TIER_A if (c_tier == "CONFIRMED_BILINGUAL" and all_conf) else TIER_B
+                            p_src = (
+                                "SCHOLARLY_PHRASE_CONFIRMED"
+                                if c_tier == "CONFIRMED_BILINGUAL"
+                                else ("SCHOLARLY_PHRASE_CROSS_AUTHOR" if c_tier == "CROSS_AUTHOR_CONSENSUS" else "SCHOLARLY_PHRASE_SINGLE_AUTHOR")
+                            )
+                            pos_s = ph.get("pos_scholarly", "NOUN_COMMON")
+                            cat_s = "TITLE" if pos_s == "TITLE_PROPER" else "SCHOLARLY_PHRASE"
+                            p_tags = [
+                                w.lower() for w in re.findall(r"[A-Za-z]{2,}", en_p)
+                                if w.lower() not in {"to", "the", "of", "in", "an", "or", "by", "on", "at", "be"}
+                            ]
+                            claim_span(i, i + plen, {
+                                "zh": zh_val or ph.get("rt_headword", ""),
+                                "pinyin": ph.get("rt_headword", ""),
+                                "en": en_p,
+                                "pl": pl_p,
+                                "category": cat_s,
+                                "tags": p_tags,
+                                "source": p_src,
+                                "consensus_tier": c_tier,
+                                "match_score": 1.0,
+                                "tier": p_tier,
+                            })
+                            break
+
+        # Pass 4a (v2): High-Precision 3-4 Block Liao/Jin Historical Onomasticon (EXP17 Liao LMC!)
+        if self._onomasticon_34_by_len_onset:
+            core_title_tags = {
+                "title", "capital", "prefecture", "military", "prince", "duke",
+                "minister", "general", "chief", "great", "junior", "palace",
+                "hall", "mountain", "east", "south", "west", "north", "wang",
+            }
+            for plen in (4, 3):
+                if plen > n:
+                    continue
+                min_mean = 0.84 if plen == 4 else 0.88
+                min_syl = 0.80
+                for i in range(n - plen + 1):
+                    if any(claimed[i : i + plen]):
+                        continue
+                    window = span_blocks[i : i + plen]
+                    if any(b["is_gap"] or b["has_unresolved"] for b in window):
+                        continue
+                    # Do not overwrite established native non-title core Khitan words
+                    if any(
+                        b["gloss_source"] == "CORE_KHITAN_LEXICON"
+                        and not (core_title_tags & set(b["concept_tags"]))
+                        for b in window
+                    ):
+                        continue
+                    ksyls: list[str] = []
+                    ok_mono = True
+                    for b in window:
+                        n_stem = max(1, len(b["units"]) - len(b["suffix_chain"]))
+                        parts = [u["refined_display"] for u in b["units"][:n_stem]]
+                        if any("[" in p or "?" in p for p in parts):
+                            ok_mono = False
+                            break
+                        col = _collapse_kss_phonetics(parts)
+                        if not _is_plausible_cn_syllable_block(col, n_stem):
+                            ok_mono = False
+                            break
+                        ksyls.append(col)
+                    if not ok_mono:
+                        continue
+                    first_oc = _liao_syl_feat(ksyls[0])[0]
+                    cands = self._onomasticon_34_by_len_onset.get((plen, first_oc))
+                    if not cands:
+                        continue
+                    best_e: dict[str, Any] | None = None
+                    best_sc = 0.0
+                    for e in cands:
+                        vars_list = e["liao_variants"]
+                        scs = []
+                        ok = True
+                        for j in range(plen):
+                            s = max(_liao_syllable_similarity(ksyls[j], v) for v in vars_list[j])
+                            if s < min_syl:
+                                ok = False
+                                break
+                            scs.append(s)
+                        if ok:
+                            m = sum(scs) / plen
+                            if m >= min_mean and (m > best_sc or (m == best_sc and best_e and e.get("chronicle_freq", 0) > best_e.get("chronicle_freq", 0))):
+                                best_sc = m
+                                best_e = e
+                    if best_e is not None:
+                        en_o, pl_o = _format_onomasticon_gloss(best_e)
+                        cat_map = {
+                            "OFFICIAL_TITLE": "TITLE",
+                            "PREFECTURE_TOPONYM": "PLACE",
+                            "REIGN_ERA_DYNASTY": "ERA",
+                        }
+                        tags_o = [
+                            w.lower() for w in re.findall(r"[A-Za-z]{2,}", en_o)
+                            if w.lower() not in {"liao", "jin", "official"}
+                        ]
+                        if best_e["category"] == "OFFICIAL_TITLE":
+                            tags_o.append("title")
+                        elif best_e["category"] == "PREFECTURE_TOPONYM":
+                            tags_o.extend(["prefecture", "place"])
+                        elif best_e["category"] == "REIGN_ERA_DYNASTY":
+                            tags_o.extend(["era", "imperial"])
+                        claim_span(i, i + plen, {
+                            "zh": best_e["zh"],
+                            "pinyin": best_e["zh"],
+                            "en": f"{en_o} [Liao-LMC~{best_sc:.2f}]",
+                            "pl": f"{pl_o} [Liao-LMC~{best_sc:.2f}]",
+                            "category": cat_map.get(best_e["category"], "TITLE"),
+                            "tags": sorted(set(tags_o)),
+                            "source": "LIAO_JIN_ONOMASTICON_3_4",
+                            "match_score": round(best_sc, 4),
+                            "tier": TIER_B,
+                        })
+
+        # Pass 4b: Algorithmic Baxter-Sagart Liao Early Mandarin Phonological Matcher (2..4 blocks)
         # Strictly requires monosyllabic Khitan blocks (<=3 glyphs, 1 vowel cluster) and tight
         # onset/edit similarity so native polysyllabic Khitan words are never falsely matched.
         if self.enable_baxter_sagart:
@@ -2000,6 +2786,337 @@ class KhitanReader:
         }
 
     # -----------------------------------------------------------------------
+    # Para-Mongolic SOV Clause Chunker & Honest EN+PL Sentence Translator
+    # -----------------------------------------------------------------------
+    _FINITE_VERBAL_TAGS = {"PST/CVB", "CAUS-PST", "PROG-CAUS-PST", "CAUS.FUT", "PASS"}
+    _ALL_VERBAL_TAGS = {
+        "PST/CVB", "CAUS-PST", "PROG-CAUS-PST", "CAUS.FUT", "PASS",
+        "CVB", "PTCP", "CAUS", "CAUS/PTCP", "CAUS-PTCP", "CAUS-PTCP-GEN", "CAUS-PTCP.GEN",
+    }
+
+    @staticmethod
+    def _short_gloss(raw: str | None, fallback_stem: str) -> str:
+        if not raw:
+            return f"[{fallback_stem}?]"
+        s = raw.strip()
+        if s.startswith("[") and s.endswith("]") and not s.startswith("[sentence-final"):
+            return f"[{fallback_stem}?]"
+        # Trim parenthetical disambiguators for fluent clause text, keeping concise core meaning
+        s = re.sub(r"\s*\[Liao-(?:EM|LMC)~[\d.]+\]", "", s)
+        s = re.sub(r"\s*\[EN\]$", "", s)
+        if " / " in s and len(s) > 26:
+            s = s.split(" / ")[0].strip()
+        if ";" in s and len(s) > 30:
+            s = s.split(";")[0].strip()
+        return s.strip()
+
+    @classmethod
+    def _classify_chunk_slot(cls, chunk: dict[str, Any]) -> str:
+        """Assign functional SOV slot: [DATE/ERA], [TITLE/CLAN], [VERB], [PARTICLE], or [NOUN/OBJ]."""
+        if chunk.get("is_gap"):
+            return "[LACUNA]"
+        cat = (chunk.get("phrase_category") or "").upper()
+        src = chunk.get("gloss_source") or ""
+        pos = (chunk.get("pos") or "").upper()
+        tags = set(chunk.get("concept_tags") or [])
+        mtags = set(chunk.get("morph_tags") or [])
+
+        if cat in ("ERA", "CALENDAR") or src in ("CALENDAR_ZODIAC", "CALENDAR_COLOR", "SEXAGENARY_CALENDAR", "CALENDAR_NUMERAL_PHRASE"):
+            return "[DATE/ERA]"
+        if tags & {"era", "sexagenary", "zodiac", "year", "month", "day", "winter", "spring", "summer", "autumn"} and not (mtags & cls._ALL_VERBAL_TAGS):
+            return "[DATE/ERA]"
+        if chunk.get("is_assert_307") or pos in ("NEG", "PARTICLE", "PRON", "ADV", "MODIFIER_PARTICLE"):
+            return "[PARTICLE]"
+        if pos in ("V", "VERB", "N/V", "VERB_INFERRED") or (mtags & cls._ALL_VERBAL_TAGS):
+            return "[VERB]"
+        if cat in ("DYNASTY", "TITLE", "CAPITAL", "CLAN", "PLACE") or pos == "TITLE_PROPER" or (
+            tags & {"title", "emperor", "empress", "prince", "duke", "minister", "general", "marshal", "clan", "yelu", "xiao", "khitan", "jin", "liao", "capital", "prefecture", "mausoleum"}
+        ):
+            return "[TITLE/CLAN]"
+        return "[NOUN/OBJ]"
+
+    @staticmethod
+    def _format_chunk_with_case(text: str, morph_tags: list[str], lang: str, is_unknown: bool) -> str:
+        if not morph_tags:
+            return text
+        if is_unknown:
+            # Keep unknown stem visibly bracketed with its morphological tags: [stem?-PST]
+            inner = text.strip("[]")
+            return f"[{inner}-{'-'.join(morph_tags)}]"
+        tset = set(morph_tags)
+        out = text
+        if "PL" in tset:
+            out = f"{out} (pl.)" if lang == "en" else f"{out} (lm.)"
+        if "GEN" in tset:
+            out = f"of {out}" if lang == "en" else f"{out} [GEN]"
+        elif "DAT.LOC" in tset:
+            out = f"at/in {out}" if lang == "en" else f"w/przy {out}"
+        elif "INS" in tset:
+            out = f"by/with {out}" if lang == "en" else f"przez/z {out}"
+        elif "ACC/GEN" in tset:
+            out = f"{out} [ACC/GEN]"
+        elif "POSS/ADJ" in tset:
+            out = f"having {out}" if lang == "en" else f"posiadający {out}"
+        elif "CAUS-PST" in tset or "PROG-CAUS-PST" in tset:
+            out = f"caused to {out} [pst]" if lang == "en" else f"kazał {out} [przesz.]"
+        elif "PST/CVB" in tset:
+            out = f"{out} [pst]" if lang == "en" else f"{out} [przesz.]"
+        elif "CVB" in tset:
+            out = f"{out} [cvb]" if lang == "en" else f"{out} [imiesł.]"
+        elif "CAUS" in tset or "CAUS/PTCP" in tset or "CAUS-PTCP" in tset or "CAUS-PTCP-GEN" in tset:
+            out = f"caused to {out}" if lang == "en" else f"sprawił: {out}"
+        elif "PASS" in tset:
+            out = f"was {out} [pass]" if lang == "en" else f"został {out} [bier.]"
+        elif "CAUS.FUT" in tset:
+            out = f"will cause to {out}" if lang == "en" else f"sprawi: {out}"
+        return out
+
+    def translate_line_sov(self, line_result: dict[str, Any]) -> dict[str, Any]:
+        """Segment an analyzed line into SOV clauses and render honest EN + PL translations.
+
+        Guarantees:
+          - Clauses strictly break at □ lacunae, sentence-final verbs (PST/CVB, CAUS-PST, etc.),
+            and #307 sentence-closing assertion particles.
+          - Every unglossed Tier C/D block is explicitly rendered as ``[stem?]`` (ZERO fabrication!).
+        """
+        blocks = line_result.get("blocks", [])
+        # Step 1: Collapse multi-block phrases into single semantic chunks while preserving order & gaps
+        chunks: list[dict[str, Any]] = []
+        i = 0
+        n = len(blocks)
+        while i < n:
+            b = blocks[i]
+            if b["is_gap"]:
+                chunks.append({
+                    "is_gap": True,
+                    "surface": "□",
+                    "en": "[LACUNA]",
+                    "pl": "[LUKA]",
+                    "tier": TIER_D,
+                    "morph_tags": [],
+                    "is_unknown": True,
+                    "is_assert_307": False,
+                    "is_clause_final_verb": False,
+                    "n_blocks": 1,
+                })
+                i += 1
+                continue
+
+            pm = b.get("phrase_match")
+            if pm and pm.get("position_in_phrase") == 0:
+                plen = pm.get("phrase_len", 1)
+                span_b = blocks[i : i + plen]
+                final_b = span_b[-1]
+                en_base = self._short_gloss(pm.get("en"), b["stem_refined"])
+                pl_base = self._short_gloss(pm.get("pl"), b["stem_refined"])
+                mtags = list(final_b.get("morph_tags") or [])
+                ch = {
+                    "is_gap": False,
+                    "surface": " ".join(x["morph_segmentation"] for x in span_b),
+                    "en": self._format_chunk_with_case(en_base, mtags, "en", False),
+                    "pl": self._format_chunk_with_case(pl_base, mtags, "pl", False),
+                    "tier": b["confidence_tier"],
+                    "morph_tags": mtags,
+                    "phrase_category": pm.get("category"),
+                    "gloss_source": pm.get("source"),
+                    "concept_tags": list(pm.get("tags") or []),
+                    "pos": final_b.get("pos"),
+                    "is_unknown": False,
+                    "is_assert_307": False,
+                    "is_clause_final_verb": bool(set(mtags) & self._FINITE_VERBAL_TAGS),
+                    "n_blocks": plen,
+                }
+                ch["slot"] = self._classify_chunk_slot(ch)
+                chunks.append(ch)
+                i += plen
+                continue
+
+            # Single block chunk
+            is_307 = "18BB4" in (b.get("codepoints") or [])
+            is_unk = b["confidence_tier"] in (TIER_C, TIER_D) or b.get("gloss_source") in ("PHONO_MORPH_ONLY", PROV_UNRES)
+            if is_unk:
+                stem_lbl = b["stem_refined"] if not b["has_unresolved"] else b["kane_reading"]
+                en_base = f"[{stem_lbl}?]"
+                pl_base = f"[{stem_lbl}?]"
+            elif is_307:
+                en_base = "[assert.#307]"
+                pl_base = "[stwierdz.#307]"
+            else:
+                en_base = self._short_gloss(b.get("gloss_en"), b["stem_refined"])
+                pl_base = self._short_gloss(b.get("gloss_pl"), b["stem_refined"])
+
+            mtags = list(b.get("morph_tags") or [])
+            is_fin_v = (
+                bool(set(mtags) & self._FINITE_VERBAL_TAGS)
+                or (b.get("stem_kane") in ("a.ai", "o.oi") and not mtags)
+            )
+            ch = {
+                "is_gap": False,
+                "surface": b["morph_segmentation"],
+                "en": self._format_chunk_with_case(en_base, mtags, "en", is_unk),
+                "pl": self._format_chunk_with_case(pl_base, mtags, "pl", is_unk),
+                "tier": b["confidence_tier"],
+                "morph_tags": mtags,
+                "phrase_category": None,
+                "gloss_source": b.get("gloss_source"),
+                "concept_tags": list(b.get("concept_tags") or []),
+                "pos": b.get("pos"),
+                "is_unknown": is_unk,
+                "is_assert_307": is_307,
+                "is_clause_final_verb": is_fin_v,
+                "n_blocks": 1,
+            }
+            ch["slot"] = self._classify_chunk_slot(ch)
+            chunks.append(ch)
+            i += 1
+
+        # Step 2: Segment chunks into clauses at □ lacunae, #307 assertions, or finite verbs
+        raw_clauses: list[list[dict[str, Any]]] = []
+        cur: list[dict[str, Any]] = []
+        for idx, ch in enumerate(chunks):
+            if ch["is_gap"]:
+                if cur:
+                    raw_clauses.append(cur)
+                    cur = []
+                raw_clauses.append([ch])
+                continue
+            cur.append(ch)
+            nxt = chunks[idx + 1] if idx + 1 < len(chunks) else None
+            if ch["is_assert_307"]:
+                raw_clauses.append(cur)
+                cur = []
+            elif ch["is_clause_final_verb"] and nxt is not None and not nxt["is_gap"]:
+                # Do not split immediately before #307 assertion or another verb in serial chain
+                if not nxt["is_assert_307"] and nxt.get("slot") != "[VERB]":
+                    raw_clauses.append(cur)
+                    cur = []
+        if cur:
+            raw_clauses.append(cur)
+
+        # Step 3: Render each clause in honest SOV -> SVO English & Polish
+        clauses_out: list[dict[str, Any]] = []
+        slot_counts: Counter = Counter()
+        en_parts: list[str] = []
+        pl_parts: list[str] = []
+
+        for cidx, cl in enumerate(raw_clauses, start=1):
+            if len(cl) == 1 and cl[0]["is_gap"]:
+                clauses_out.append({
+                    "clause_id": cidx,
+                    "is_gap": True,
+                    "slots": [{"slot": "[LACUNA]", "surface": "□", "en": "[LACUNA]", "pl": "[LUKA]", "tier": TIER_D}],
+                    "en": "[LACUNA]",
+                    "pl": "[LUKA]",
+                    "known_ratio": 0.0,
+                })
+                en_parts.append("[LACUNA]")
+                pl_parts.append("[LUKA]")
+                continue
+
+            for ch in cl:
+                slot_counts[ch["slot"]] += 1
+
+            # Reorder SOV -> readable SVO when clause ends with a clear verbal predicate
+            # Preserve: [DATE/ERA] frame first -> [TITLE/CLAN] subject -> [NEG]+[VERB] -> [NOUN/OBJ]
+            has_verb = any(ch["slot"] == "[VERB]" for ch in cl)
+            has_non_verb = any(ch["slot"] in ("[TITLE/CLAN]", "[NOUN/OBJ]", "[DATE/ERA]") for ch in cl)
+
+            def _render_lang(lang: str) -> str:
+                if not (has_verb and has_non_verb):
+                    toks = [ch[lang] for ch in cl if not ch["is_assert_307"]]
+                    if any(ch["is_assert_307"] for ch in cl):
+                        toks.append("." if toks else "[assert.#307]")
+                    return " ".join(toks).replace(" .", ".")
+
+                frames = []
+                subj_titles = []
+                objs = []
+                verbs = []
+                particles = []
+                has_neg = False
+                for ch in cl:
+                    if ch["is_assert_307"]:
+                        continue
+                    sl = ch["slot"]
+                    txt = ch[lang]
+                    if ch.get("pos") == "NEG" or "negation" in (ch.get("concept_tags") or []):
+                        has_neg = True
+                        continue
+                    if sl == "[DATE/ERA]" or "DAT.LOC" in ch["morph_tags"]:
+                        frames.append(txt)
+                    elif sl == "[VERB]":
+                        verbs.append(txt)
+                    elif sl == "[TITLE/CLAN]" and not verbs:
+                        subj_titles.append(txt)
+                    elif sl == "[PARTICLE]":
+                        particles.append(txt)
+                    else:
+                        objs.append(txt)
+
+                neg_word = ("not " if lang == "en" else "nie ") if has_neg else ""
+                ordered: list[str] = []
+                if frames:
+                    ordered.append(", ".join(frames) + ":")
+                if subj_titles:
+                    ordered.append(" ".join(subj_titles))
+                if particles:
+                    ordered.append(" ".join(particles))
+                if verbs:
+                    ordered.append(neg_word + " / ".join(verbs) if len(verbs) > 1 else neg_word + verbs[0])
+                if objs:
+                    ordered.append(" ".join(objs))
+                return " ".join(ordered).strip()
+
+            en_str = _render_lang("en")
+            pl_str = _render_lang("pl")
+            n_blk_cl = sum(ch["n_blocks"] for ch in cl)
+            n_kn_cl = sum(ch["n_blocks"] for ch in cl if not ch["is_unknown"])
+            clauses_out.append({
+                "clause_id": cidx,
+                "is_gap": False,
+                "slots": [
+                    {
+                        "slot": ch["slot"],
+                        "surface": ch["surface"],
+                        "en": ch["en"],
+                        "pl": ch["pl"],
+                        "tier": ch["tier"],
+                    }
+                    for ch in cl
+                ],
+                "en": en_str,
+                "pl": pl_str,
+                "known_ratio": round(n_kn_cl / n_blk_cl, 4) if n_blk_cl else 0.0,
+            })
+            en_parts.append(en_str)
+            pl_parts.append(pl_str)
+
+        return {
+            "line_no": line_result.get("line_no", 1),
+            "n_clauses": sum(1 for c in clauses_out if not c["is_gap"]),
+            "clauses": clauses_out,
+            "translation_en": " ; ".join(en_parts),
+            "translation_pl": " ; ".join(pl_parts),
+            "slot_counts": dict(slot_counts),
+        }
+
+    def translate_document_sov(self, doc_result: dict[str, Any]) -> dict[str, Any]:
+        """Run SOV clause chunking & EN+PL translation across every line of a document result."""
+        translated_lines = [self.translate_line_sov(ln) for ln in doc_result.get("lines", [])]
+        total_slots: Counter = Counter()
+        total_clauses = 0
+        for tl in translated_lines:
+            total_clauses += tl["n_clauses"]
+            total_slots.update(tl["slot_counts"])
+        return {
+            "doc_id": doc_result.get("doc_id"),
+            "n_lines": len(translated_lines),
+            "n_clauses": total_clauses,
+            "slot_counts": dict(total_slots),
+            "lines": translated_lines,
+        }
+
+    # -----------------------------------------------------------------------
     # Human-Readable Interlinear Markdown Formatter
     # -----------------------------------------------------------------------
     def format_interlinear_markdown(
@@ -2008,8 +3125,10 @@ class KhitanReader:
         parallel_by_line: dict[int, str] | None = None,
         max_lines: int | None = None,
         subtitle: str | None = None,
+        include_translation: bool = False,
+        line_numbers: set[int] | None = None,
     ) -> str:
-        """Render a clean, scholarly interlinear Markdown edition."""
+        """Render a clean, scholarly interlinear Markdown edition (with optional SOV EN+PL translation)."""
         s = doc_result["summary"]
         out: list[str] = []
         out.append(f"# Interlinear Edition: {doc_result['title']}")
@@ -2017,6 +3136,10 @@ class KhitanReader:
             out.append(f"*{subtitle}*")
         out.append("")
         out.append("## Readability & Provenance Summary")
+        out.append(
+            f"- **Reader Mode:** `{self.mode}`"
+            + (f" (excluded sigla: `{', '.join(sorted(self.exclude_doc_sigla))}`)" if self.exclude_doc_sigla else "")
+        )
         out.append(
             f"- **Lines:** {s['n_lines']} | **Legible Blocks:** {s['n_legible_blocks']} "
             f"| **Lacuna Slots:** {s['n_gap_slots']} | **Grapheme Tokens:** {s['n_legible_tokens']}"
@@ -2030,7 +3153,8 @@ class KhitanReader:
             f"Tier A (Confirmed): **{s['block_tier_counts'].get(TIER_A, 0)}** ({s['block_tier_pcts'][TIER_A]:.1f}%) · "
             f"Tier B (Lit./Cognate): **{s['block_tier_counts'].get(TIER_B, 0)}** ({s['block_tier_pcts'][TIER_B]:.1f}%) · "
             f"Tier C (Phono/Morph): **{s['block_tier_counts'].get(TIER_C, 0)}** ({s['block_tier_pcts'][TIER_C]:.1f}%) · "
-            f"Tier D (Unresolved/Gap): **{s['block_tier_counts'].get(TIER_D, 0)}** ({s['block_tier_pcts'][TIER_D]:.1f}%)"
+            f"Tier D (Unresolved/Gap): **{s['block_tier_counts'].get(TIER_D, 0)}** ({s['block_tier_pcts'][TIER_D]:.1f}%) · "
+            f"**Semantic A+B: {s['semantic_coverage_ab_pct']:.1f}%**"
         )
         out.append(
             f"- **Multi-block Phrases Detected:** {s['n_phrases_detected']} "
@@ -2046,7 +3170,11 @@ class KhitanReader:
             TIER_D: "D:Unres/Gap",
         }
 
-        lines_to_show = doc_result["lines"][:max_lines] if max_lines else doc_result["lines"]
+        if line_numbers is not None:
+            lines_to_show = [ln for ln in doc_result["lines"] if ln["line_no"] in line_numbers]
+        else:
+            lines_to_show = doc_result["lines"][:max_lines] if max_lines else doc_result["lines"]
+
         for ln in lines_to_show:
             lno = ln["line_no"]
             dup_note = " *(duplicate_line_candidate)*" if ln.get("duplicate_line_candidate") else ""
@@ -2058,6 +3186,15 @@ class KhitanReader:
                     f"`{p['zh']}` ({p['en']})" for p in ln["phrases"]
                 )
                 out.append(f"> **Detected Phrases / Anchors:** {p_list}")
+            if include_translation:
+                tr = self.translate_line_sov(ln)
+                out.append(f"> **SOV Translation (EN):** {tr['translation_en']}")
+                out.append(f"> **Tłumaczenie SOV (PL):** {tr['translation_pl']}")
+                clause_tags = " | ".join(
+                    f"C{c['clause_id']}: " + " ".join(sl["slot"] for sl in c["slots"])
+                    for c in tr["clauses"]
+                )
+                out.append(f"> **SOV Clause Structure:** `{clause_tags}`")
             out.append("")
             out.append("| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |")
             out.append("|---:|:---:|:---|:---|:---|:---|:---|")
@@ -2100,25 +3237,63 @@ def _find_document(corpus: dict[str, Any], query: str) -> dict[str, Any]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Khitan Small Script Interlinear Reader & Morphological Glossing Engine"
+        description="Khitan Small Script Interlinear Reader v2 & SOV Clause Translator"
     )
     group = parser.add_mutually_exclusive_group(required=True)
-    group.add_argument("--doc", help="Document ID or short_id from corpus_v3_expanded.json")
+    group.add_argument("--doc", help="Document ID or short_id from corpus_v4_scaled.json / corpus_v3_expanded.json")
     group.add_argument("--text", help="Raw Khitan Small Script Unicode text (blocks space-separated)")
     group.add_argument("--list-docs", action="store_true", help="List available corpus documents")
     parser.add_argument("--format", choices=["markdown", "json"], default="markdown", help="Output format")
     parser.add_argument("--max-lines", type=int, default=None, help="Limit number of lines displayed")
     parser.add_argument("--no-cognates", action="store_true", help="Disable Dagur/WM cognate matcher")
+    parser.add_argument(
+        "--mode",
+        choices=[READER_MODE_V1, READER_MODE_STRICT_BLIND, READER_MODE_FULL_SCHOLARLY],
+        default=READER_MODE_FULL_SCHOLARLY,
+        help="Lexicon mode: v1_core, strict_blind (zero-leakage), or full_scholarly",
+    )
+    parser.add_argument(
+        "--exclude-sigla",
+        nargs="*",
+        default=None,
+        help="Document sigla/IDs to quarantine in strict_blind mode (e.g. Gao Dao Ren)",
+    )
+    parser.add_argument(
+        "--translate",
+        action="store_true",
+        help="Include Para-Mongolic SOV clause chunking and EN+PL translation",
+    )
+    parser.add_argument(
+        "--corpus",
+        type=str,
+        default=None,
+        help="Optional explicit corpus JSON path (defaults to corpus_v4_scaled.json if available)",
+    )
     args = parser.parse_args(argv)
 
-    corpus_path = PROCESSED / "corpus_v3_expanded.json"
+    if args.corpus:
+        corpus_path = pathlib.Path(args.corpus)
+    else:
+        v4_path = PROCESSED / "corpus_v4_scaled.json"
+        corpus_path = v4_path if v4_path.exists() else (PROCESSED / "corpus_v3_expanded.json")
+
     if args.list_docs:
         corpus = json.loads(corpus_path.read_text(encoding="utf-8"))
         for did, doc in corpus["documents"].items():
-            print(f"{did:44s} | {str(doc.get('short_id')):22s} | {doc.get('n_lines'):2d} lines | {doc.get('n_blocks'):4d} blocks")
+            n_ln = doc.get("n_lines") or len(doc.get("lines", []))
+            n_bk = doc.get("n_blocks") or sum(len(ln.get("blocks", [])) for ln in doc.get("lines", []))
+            print(f"{did:44s} | {str(doc.get('short_id')):22s} | {n_ln:2d} lines | {n_bk:4d} blocks")
         return 0
 
-    reader = KhitanReader(enable_cognate_matcher=not args.no_cognates)
+    exclude_sigla = list(args.exclude_sigla or [])
+    if args.mode == READER_MODE_STRICT_BLIND and args.doc and not exclude_sigla:
+        exclude_sigla = [args.doc]
+
+    reader = KhitanReader(
+        enable_cognate_matcher=not args.no_cognates,
+        mode=args.mode,
+        exclude_doc_sigla=exclude_sigla,
+    )
     if args.doc:
         corpus = json.loads(corpus_path.read_text(encoding="utf-8"))
         doc = _find_document(corpus, args.doc)
@@ -2127,9 +3302,11 @@ def main(argv: list[str] | None = None) -> int:
         res = reader.analyze_text(args.text)
 
     if args.format == "json":
+        if args.translate:
+            res["sov_translation"] = reader.translate_document_sov(res)
         print(json.dumps(res, ensure_ascii=False, indent=2))
     else:
-        print(reader.format_interlinear_markdown(res, max_lines=args.max_lines))
+        print(reader.format_interlinear_markdown(res, max_lines=args.max_lines, include_translation=args.translate))
     return 0
 
 
