@@ -1,0 +1,3957 @@
+{
+  "experiment": "exp22_visual_epigraphic_audit",
+  "seed": 20261213,
+  "audit_protocol": "100% manual visual verification of every non-vector scan witness against original printed PDF scans (Chinggeltei 1985 Concordance Index + Vertical Facsimile Text + neighbor concordance double-locks; Wu & Janhunen 2010 List of Blocks Index).",
+  "summary_counts": {
+    "conflict_total": 102,
+    "conflict_vector_exact": 34,
+    "conflict_scan_total": 68,
+    "conflict_confirmed_on_facsimile": 67,
+    "conflict_corrected_on_facsimile": 0,
+    "conflict_damaged_ambiguous": 0,
+    "conflict_ocr_artifact_rejected": 1,
+    "conflict_damaged_box_restored_in_ch85": 2,
+    "frontier_top5_scan_audited": 31,
+    "frontier_top5_ch85_blind_v3_confirmed": 5,
+    "frontier_top5_wj2010_confirmed": 26
+  },
+  "conflict_witnesses": [
+    {
+      "witness_id": "C318-W01",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 12,
+      "block_idx": 29,
+      "stone_slot": null,
+      "kss": "𘱄𘱤𘯄",
+      "reading": "l.i.?18BC4",
+      "expected_ids": [
+        "261",
+        "339",
+        "318"
+      ],
+      "verified_ids": [
+        "261",
+        "339",
+        "318"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C318-W02",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "XiaoHudujin_1091",
+      "fidelity_tier": "vector_exact",
+      "line": 14,
+      "block_idx": 30,
+      "stone_slot": null,
+      "kss": "𘯄𘬜",
+      "reading": "?18BC4.ei",
+      "expected_ids": [
+        "318",
+        "20"
+      ],
+      "verified_ids": [
+        "318",
+        "20"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (XiaoHudujin_1091); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C318-W03",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "XiaoHudujin_1091",
+      "fidelity_tier": "vector_exact",
+      "line": 37,
+      "block_idx": 21,
+      "stone_slot": null,
+      "kss": "𘯄𘱦",
+      "reading": "?18BC4.er",
+      "expected_ids": [
+        "318",
+        "341"
+      ],
+      "verified_ids": [
+        "318",
+        "341"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (XiaoHudujin_1091); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C318-W04",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 19,
+      "block_idx": 2,
+      "stone_slot": 2,
+      "kss": "𘯄𘱄𘭽𘱄𘱚",
+      "reading": "?18BC4.l.ge.l.g",
+      "expected_ids": [
+        318,
+        261,
+        112,
+        261,
+        334
+      ],
+      "verified_ids": [
+        318,
+        261,
+        112,
+        261,
+        334
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 356,
+      "book_page_index": 356,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.356 (D19-2, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match. Bonus: WJ2010 p.356 also attests D20-21 & D23-3 [318,261,112,020] (both front-harmonic, not in v4)."
+    },
+    {
+      "witness_id": "C318-W05",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 24,
+      "block_idx": 19,
+      "stone_slot": 21,
+      "kss": "𘯄𘭢𘱯𘬜",
+      "reading": "?18BC4.ii.ge.ei",
+      "expected_ids": [
+        318,
+        80,
+        349,
+        20
+      ],
+      "verified_ids": [
+        318,
+        80,
+        349,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 356,
+      "book_page_index": 356,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.356 (X24-21, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C318-W06",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 30,
+      "block_idx": 11,
+      "stone_slot": 13,
+      "kss": "𘯄𘬜",
+      "reading": "?18BC4.ei",
+      "expected_ids": [
+        318,
+        20
+      ],
+      "verified_ids": [
+        318,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 356,
+      "book_page_index": 356,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.356 (X30-13, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C318-W07",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "Xing",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 19,
+      "block_idx": 1,
+      "stone_slot": 3,
+      "kss": "𘯄𘱦",
+      "reading": "?18BC4.er",
+      "expected_ids": [
+        318,
+        341
+      ],
+      "verified_ids": [
+        318,
+        341
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 777,
+      "book_page_index": 772,
+      "pdf_page_facsimile": 503,
+      "book_page_facsimile": 498,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.772 lists 兴19-3① under #318; facsimile p.498 L19 slot 3 shows crisp #318 (top) + #341 er (bottom)."
+    },
+    {
+      "witness_id": "C318-W08",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "Xu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 42,
+      "block_idx": 4,
+      "stone_slot": 9,
+      "kss": "𘯄𘱸",
+      "reading": "?18BC4.en",
+      "expected_ids": [
+        318,
+        361
+      ],
+      "verified_ids": [
+        318,
+        361
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 777,
+      "book_page_index": 772,
+      "pdf_page_facsimile": 580,
+      "book_page_facsimile": 575,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.772 lists 许42-9① under #318 & p.789 lists 许42-9② under #361; facsimile p.575 L42 slot 9 shows crisp #318 + #361 en."
+    },
+    {
+      "witness_id": "C318-W09",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 46,
+      "block_idx": 26,
+      "stone_slot": 40,
+      "kss": "𘯄𘱦",
+      "reading": "?18BC4.er",
+      "expected_ids": [
+        318,
+        341
+      ],
+      "verified_ids": [
+        318,
+        341
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 777,
+      "book_page_index": 772,
+      "pdf_page_facsimile": 621,
+      "book_page_facsimile": 616,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.772 lists 仲46-40① under #318; facsimile p.616 L46 col 3 bottom shows crisp #318 + #341 er."
+    },
+    {
+      "witness_id": "C318-W10",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "blind_test_v2_gaoshi",
+      "doc": "Gaoshi_1078",
+      "fidelity_tier": "vector_exact",
+      "line": 19,
+      "block_idx": 10,
+      "stone_slot": null,
+      "kss": "𘯄𘭢𘭽𘬜",
+      "reading": "?18BC4.ii.ge.ei",
+      "expected_ids": [
+        "318",
+        "80",
+        "112",
+        "20"
+      ],
+      "verified_ids": [
+        "318",
+        "80",
+        "112",
+        "20"
+      ],
+      "pdf_source": "Wu_Janhunen_vector_Gaoshi",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (Gaoshi_1078); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C318-W11",
+      "target_codepoint": "U+18BC4",
+      "kane_no": "318",
+      "rt2026_proposal": "na2",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 27,
+      "block_idx": 18,
+      "stone_slot": 24,
+      "kss": "𘯄𘱸",
+      "reading": "?18BC4.en",
+      "expected_ids": [
+        318,
+        361
+      ],
+      "verified_ids": [
+        318,
+        361
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 777,
+      "book_page_index": 772,
+      "pdf_page_facsimile": 514,
+      "book_page_facsimile": 509,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.772 lists 仁27-24① under #318 & p.788 lists 仁27-24② under #361; facsimile p.509 rightmost col bottom (L27 cont.) shows crisp #318 + #361 en."
+    },
+    {
+      "witness_id": "C141-W01",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 4,
+      "block_idx": 26,
+      "stone_slot": null,
+      "kss": "𘲧𘰭",
+      "reading": "?18CA7.n",
+      "expected_ids": [
+        "141",
+        "251"
+      ],
+      "verified_ids": [
+        "141",
+        "251"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W02",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 9,
+      "block_idx": 4,
+      "stone_slot": null,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        "141"
+      ],
+      "verified_ids": [
+        "141"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W03",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 11,
+      "block_idx": 25,
+      "stone_slot": null,
+      "kss": "𘲧𘱸",
+      "reading": "?18CA7.en",
+      "expected_ids": [
+        "141",
+        "361"
+      ],
+      "verified_ids": [
+        "141",
+        "361"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W04",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 11,
+      "block_idx": 41,
+      "stone_slot": null,
+      "kss": "𘲧𘱦",
+      "reading": "?18CA7.er",
+      "expected_ids": [
+        "141",
+        "341"
+      ],
+      "verified_ids": [
+        "141",
+        "341"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W05",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 26,
+      "block_idx": 33,
+      "stone_slot": null,
+      "kss": "𘲧𘰍",
+      "reading": "?18CA7.de",
+      "expected_ids": [
+        "141",
+        "205"
+      ],
+      "verified_ids": [
+        "141",
+        "205"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W06",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 41,
+      "block_idx": 9,
+      "stone_slot": null,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        "141"
+      ],
+      "verified_ids": [
+        "141"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W07",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "XiaoHudujin_1091",
+      "fidelity_tier": "vector_exact",
+      "line": 16,
+      "block_idx": 5,
+      "stone_slot": null,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        "141"
+      ],
+      "verified_ids": [
+        "141"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (XiaoHudujin_1091); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W08",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "XiaoHudujin_1091",
+      "fidelity_tier": "vector_exact",
+      "line": 29,
+      "block_idx": 25,
+      "stone_slot": null,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        "141"
+      ],
+      "verified_ids": [
+        "141"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (XiaoHudujin_1091); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W09",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "EmpressXuanyi_1101",
+      "fidelity_tier": "vector_exact",
+      "line": 23,
+      "block_idx": 3,
+      "stone_slot": null,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        "141"
+      ],
+      "verified_ids": [
+        "141"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (EmpressXuanyi_1101); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W10",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 45,
+      "block_idx": 10,
+      "stone_slot": 10,
+      "kss": "𘲧𘰕",
+      "reading": "?18CA7.n",
+      "expected_ids": [
+        141,
+        222
+      ],
+      "verified_ids": [
+        141,
+        222
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 300,
+      "book_page_index": 300,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.300 (D45-10, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C141-W11",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 2,
+      "block_idx": 1,
+      "stone_slot": 1,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 300,
+      "book_page_index": 300,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.300 (X2-1, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C141-W12",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 12,
+      "block_idx": 11,
+      "stone_slot": 15,
+      "kss": "𘲧𘰍",
+      "reading": "?18CA7.de",
+      "expected_ids": [
+        141,
+        205
+      ],
+      "verified_ids": [
+        141,
+        205
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 300,
+      "book_page_index": 300,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.300 (X12-15, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C141-W13",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 30,
+      "block_idx": 26,
+      "stone_slot": 30,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 300,
+      "book_page_index": 300,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.300 (X30-30, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C141-W14",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 44,
+      "block_idx": 22,
+      "stone_slot": 24,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 300,
+      "book_page_index": 300,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.300 (X44-24, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C141-W15",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 48,
+      "block_idx": 3,
+      "stone_slot": 3,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 300,
+      "book_page_index": 300,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.300 (X48-3, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C141-W16",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Xing",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 7,
+      "block_idx": 8,
+      "stone_slot": 14,
+      "kss": "𘲧𘰕",
+      "reading": "?18CA7.n",
+      "expected_ids": [
+        141,
+        222
+      ],
+      "verified_ids": [
+        141,
+        222
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 500,
+      "book_page_facsimile": 495,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 兴7-14① under #141; facsimile p.495 L7 col 1 bottom shows crisp #141 SEVEN (left) + #222 n (right)."
+    },
+    {
+      "witness_id": "C141-W17",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Xing",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 12,
+      "block_idx": 17,
+      "stone_slot": 24,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 502,
+      "book_page_facsimile": 497,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 兴12-24 standalone under #141; facsimile p.497 rightmost col (L12 cont.) shows standalone #141 glossed 七."
+    },
+    {
+      "witness_id": "C141-W18",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Xing",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 15,
+      "block_idx": 11,
+      "stone_slot": 20,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 502,
+      "book_page_facsimile": 497,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 兴15-20 standalone under #141; facsimile p.497 L15 col 2 shows standalone #141 glossed 七."
+    },
+    {
+      "witness_id": "C141-W19",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Xing",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 16,
+      "block_idx": 2,
+      "stone_slot": 2,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 503,
+      "book_page_facsimile": 498,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 兴16-2 standalone under #141; facsimile p.498 L16 slot 2 shows standalone #141 glossed 七."
+    },
+    {
+      "witness_id": "C141-W20",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Ling",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 25,
+      "block_idx": 8,
+      "stone_slot": 11,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 563,
+      "book_page_facsimile": 558,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 令25-11 standalone under #141; facsimile p.558 L25 shows standalone #141 glossed 七 (廿七日)."
+    },
+    {
+      "witness_id": "C141-W21",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Xu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 9,
+      "block_idx": 23,
+      "stone_slot": 28,
+      "kss": "𘲧𘰕𘲦",
+      "reading": "?18CA7.n.en",
+      "expected_ids": [
+        141,
+        222,
+        140
+      ],
+      "verified_ids": [
+        141,
+        222,
+        140
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 569,
+      "book_page_facsimile": 564,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": true,
+      "reviewer_note": "Ch85 Concordance p.717 explicitly indexes 许9-28① under #141; facsimile p.564 L9 col 2 shows #141 (partially dashed-boxed editorial restoration on rubbing) + #222 n + #140 en. Flagged damaged_box_restored=True for ultra-strict sensitivity test."
+    },
+    {
+      "witness_id": "C141-W22",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 8,
+      "block_idx": 9,
+      "stone_slot": 12,
+      "kss": "𘲧𘰍",
+      "reading": "?18CA7.de",
+      "expected_ids": [
+        141,
+        205
+      ],
+      "verified_ids": [
+        141,
+        205
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 603,
+      "book_page_facsimile": 598,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 仲8-12① under #141; facsimile p.598 L8 slot 12 shows crisp #141 (left) + #205 de (right) glossed 七."
+    },
+    {
+      "witness_id": "C141-W23",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 22,
+      "block_idx": 12,
+      "stone_slot": 16,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 609,
+      "book_page_facsimile": 604,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 仲22-16 standalone under #141; facsimile p.604 L22 bottom shows standalone #141 glossed 七 (皇统七)."
+    },
+    {
+      "witness_id": "C141-W24",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "explore_v3_full",
+      "doc": "Gu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 7,
+      "block_idx": 6,
+      "stone_slot": 6,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 591,
+      "book_page_facsimile": 586,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 故7-6 standalone under #141; facsimile p.586 L7 slot 6 shows standalone #141 glossed 七 (大康七年)."
+    },
+    {
+      "witness_id": "C141-W25",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "blind_test_v2_gaoshi",
+      "doc": "Gaoshi_1078",
+      "fidelity_tier": "vector_exact",
+      "line": 16,
+      "block_idx": 4,
+      "stone_slot": null,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        "141"
+      ],
+      "verified_ids": [
+        "141"
+      ],
+      "pdf_source": "Wu_Janhunen_vector_Gaoshi",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (Gaoshi_1078); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W26",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "blind_test_v2_gaoshi",
+      "doc": "Gaoshi_1078",
+      "fidelity_tier": "vector_exact",
+      "line": 24,
+      "block_idx": 30,
+      "stone_slot": null,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        "141"
+      ],
+      "verified_ids": [
+        "141"
+      ],
+      "pdf_source": "Wu_Janhunen_vector_Gaoshi",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (Gaoshi_1078); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C141-W27",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 4,
+      "block_idx": 3,
+      "stone_slot": 3,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 522,
+      "book_page_facsimile": 517,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 道4-3 standalone under #141; facsimile p.517 L4 slot 3 shows standalone #141 glossed 七 (大寿昌七年)."
+    },
+    {
+      "witness_id": "C141-W28",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 30,
+      "block_idx": 6,
+      "stone_slot": 14,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 530,
+      "book_page_facsimile": 525,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 道30-14 standalone under #141; facsimile p.525 L30 bottom shows standalone #141 glossed 七."
+    },
+    {
+      "witness_id": "C141-W29",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 32,
+      "block_idx": 3,
+      "stone_slot": 4,
+      "kss": "𘲧",
+      "reading": "?18CA7",
+      "expected_ids": [
+        141
+      ],
+      "verified_ids": [
+        141
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 531,
+      "book_page_facsimile": 526,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 道32-4 standalone under #141; facsimile p.526 L32 slot 4 shows standalone #141 glossed 七."
+    },
+    {
+      "witness_id": "C141-W30",
+      "target_codepoint": "U+18CA7",
+      "kane_no": "141",
+      "rt2026_proposal": "dalu (vs CWJ dol; SEVEN)",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 33,
+      "block_idx": 26,
+      "stone_slot": 34,
+      "kss": "𘲧𘰕",
+      "reading": "?18CA7.n",
+      "expected_ids": [
+        141,
+        222
+      ],
+      "verified_ids": [
+        141,
+        222
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 722,
+      "book_page_index": 717,
+      "pdf_page_facsimile": 532,
+      "book_page_facsimile": 527,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.717 lists 道33-34① under #141; facsimile p.527 L33 col 3 top shows crisp #141 (left) + #222 n (right)."
+    },
+    {
+      "witness_id": "C063-W01",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 25,
+      "block_idx": 7,
+      "stone_slot": null,
+      "kss": "𘮧𘭐",
+      "reading": "p.?18B50",
+      "expected_ids": [
+        "295",
+        "63"
+      ],
+      "verified_ids": [
+        "295",
+        "63"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W02",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 27,
+      "block_idx": 31,
+      "stone_slot": null,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        "63"
+      ],
+      "verified_ids": [
+        "63"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W03",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 29,
+      "block_idx": 43,
+      "stone_slot": null,
+      "kss": "𘭐𘮷𘭂𘮢",
+      "reading": "?18B50.?18BB7.ha.an",
+      "expected_ids": [
+        "63",
+        "310",
+        "51",
+        "290"
+      ],
+      "verified_ids": [
+        "63",
+        "310",
+        "51",
+        "290"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W04",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluDilie_1092",
+      "fidelity_tier": "vector_exact",
+      "line": 38,
+      "block_idx": 1,
+      "stone_slot": null,
+      "kss": "𘭐𘲽𘯠𘲑",
+      "reading": "?18B50.c.?18BE0.ar",
+      "expected_ids": [
+        "63",
+        "162",
+        "173",
+        "123"
+      ],
+      "verified_ids": [
+        "63",
+        "162",
+        "173",
+        "123"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (YeluDilie_1092); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W05",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "EmpressXuanyi_1101",
+      "fidelity_tier": "vector_exact",
+      "line": 6,
+      "block_idx": 27,
+      "stone_slot": null,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        "63"
+      ],
+      "verified_ids": [
+        "63"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (EmpressXuanyi_1101); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W06",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "EmpressXuanyi_1101",
+      "fidelity_tier": "vector_exact",
+      "line": 7,
+      "block_idx": 11,
+      "stone_slot": null,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        "63"
+      ],
+      "verified_ids": [
+        "63"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (EmpressXuanyi_1101); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W07",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "EmpressXuanyi_1101",
+      "fidelity_tier": "vector_exact",
+      "line": 11,
+      "block_idx": 6,
+      "stone_slot": null,
+      "kss": "𘭐𘰕",
+      "reading": "?18B50.n",
+      "expected_ids": [
+        "63",
+        "222"
+      ],
+      "verified_ids": [
+        "63",
+        "222"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (EmpressXuanyi_1101); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W08",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "EmpressXuanyi_1101",
+      "fidelity_tier": "vector_exact",
+      "line": 24,
+      "block_idx": 4,
+      "stone_slot": null,
+      "kss": "𘰭𘭐",
+      "reading": "n.?18B50",
+      "expected_ids": [
+        "251",
+        "63"
+      ],
+      "verified_ids": [
+        "251",
+        "63"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (EmpressXuanyi_1101); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W09",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "EmpressXuanyi_1101",
+      "fidelity_tier": "vector_exact",
+      "line": 26,
+      "block_idx": 16,
+      "stone_slot": null,
+      "kss": "𘰜𘭐𘬜𘮡",
+      "reading": "lo.?18B50.ei.iu",
+      "expected_ids": [
+        "228",
+        "63",
+        "20",
+        "289"
+      ],
+      "verified_ids": [
+        "228",
+        "63",
+        "20",
+        "289"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (EmpressXuanyi_1101); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W10",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "EmpressXuanyi_1101",
+      "fidelity_tier": "vector_exact",
+      "line": 28,
+      "block_idx": 17,
+      "stone_slot": null,
+      "kss": "𘰜𘭐",
+      "reading": "lo.?18B50",
+      "expected_ids": [
+        "228",
+        "63"
+      ],
+      "verified_ids": [
+        "228",
+        "63"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (EmpressXuanyi_1101); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W11",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Shilu_1100",
+      "fidelity_tier": "vector_exact",
+      "line": 12,
+      "block_idx": 2,
+      "stone_slot": null,
+      "kss": "𘲽𘱹𘮄𘭐",
+      "reading": "c.iau.qu.?18B50",
+      "expected_ids": [
+        "162",
+        "362",
+        "118",
+        "63"
+      ],
+      "verified_ids": [
+        "162",
+        "362",
+        "118",
+        "63"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (Shilu_1100); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W12",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "KaesongMirror",
+      "fidelity_tier": "vector_exact",
+      "line": 5,
+      "block_idx": 4,
+      "stone_slot": null,
+      "kss": "𘭐𘰱",
+      "reading": "?18B50.cen",
+      "expected_ids": [
+        "63",
+        "356"
+      ],
+      "verified_ids": [
+        "63",
+        "356"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (KaesongMirror); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W13",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 1,
+      "block_idx": 14,
+      "stone_slot": 17,
+      "kss": "𘭐𘮷𘭂𘯺𘲑",
+      "reading": "?18B50.?18BB7.ha.a.ar",
+      "expected_ids": [
+        63,
+        310,
+        51,
+        189,
+        123
+      ],
+      "verified_ids": [
+        63,
+        310,
+        51,
+        189,
+        123
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (D1-17, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W14",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 37,
+      "block_idx": 11,
+      "stone_slot": 12,
+      "kss": "𘭐𘮷𘭂𘯺𘲑",
+      "reading": "?18B50.?18BB7.ha.a.ar",
+      "expected_ids": [
+        63,
+        310,
+        51,
+        189,
+        123
+      ],
+      "verified_ids": [
+        63,
+        310,
+        51,
+        189,
+        123
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (D37-12, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W15",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 15,
+      "block_idx": 24,
+      "stone_slot": 27,
+      "kss": "𘮽𘭐𘱄𘭂𘮢",
+      "reading": "b.?18B50.l.ha.an",
+      "expected_ids": [
+        311,
+        63,
+        261,
+        51,
+        290
+      ],
+      "verified_ids": [
+        311,
+        63,
+        261,
+        51,
+        290
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 353,
+      "book_page_index": 353,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.353 (X15-27, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W16",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 20,
+      "block_idx": 18,
+      "stone_slot": 19,
+      "kss": "𘮽𘭐𘱄𘭂𘯺𘮢",
+      "reading": "b.?18B50.l.ha.a.an",
+      "expected_ids": [
+        311,
+        63,
+        261,
+        51,
+        189,
+        290
+      ],
+      "verified_ids": [
+        311,
+        63,
+        261,
+        51,
+        189,
+        290
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 353,
+      "book_page_index": 353,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.353 (X20-19, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W17",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 28,
+      "block_idx": 32,
+      "stone_slot": 37,
+      "kss": "𘭐𘱛𘬠𘱤",
+      "reading": "?18B50.ia.iu.i",
+      "expected_ids": [
+        63,
+        335,
+        23,
+        339
+      ],
+      "verified_ids": [
+        63,
+        335,
+        23,
+        339
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (X28-37, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W18",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 31,
+      "block_idx": 21,
+      "stone_slot": 25,
+      "kss": "𘭐𘬪",
+      "reading": "?18B50.[NINE]",
+      "expected_ids": [
+        63,
+        33
+      ],
+      "verified_ids": [
+        63,
+        33
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (X31-25, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W19",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 34,
+      "block_idx": 31,
+      "stone_slot": 43,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (X34-43, tier=cc_full_rom_lock); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W20",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 35,
+      "block_idx": 24,
+      "stone_slot": 26,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (X35-26, tier=cc_full_rom_lock); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W21",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 38,
+      "block_idx": 11,
+      "stone_slot": 11,
+      "kss": "𘭐𘰕",
+      "reading": "?18B50.n",
+      "expected_ids": [
+        63,
+        222
+      ],
+      "verified_ids": [
+        63,
+        222
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (X38-11, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W22",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 38,
+      "block_idx": 26,
+      "stone_slot": 28,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (X38-28, tier=cc_full_rom_lock); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W23",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 47,
+      "block_idx": 3,
+      "stone_slot": 3,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 286,
+      "book_page_index": 286,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.286 (X47-3, tier=cc_full_rom_lock); all printed 3-digit IDs and KSS block glyphs match."
+    },
+    {
+      "witness_id": "C063-W24",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Xing",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 32,
+      "block_idx": 19,
+      "stone_slot": 26,
+      "kss": "𘰴𘭐",
+      "reading": "d.?18B50",
+      "expected_ids": [
+        254,
+        63
+      ],
+      "verified_ids": [
+        254,
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 507,
+      "book_page_facsimile": 502,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Double-locked in Ch85 Concordance: #254 p.753 (兴32-26①) & #63 p.692 (兴32-26②); confirmed on facsimile p.502 L32 col 2 bottom."
+    },
+    {
+      "witness_id": "C063-W25",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Ling",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 10,
+      "block_idx": 11,
+      "stone_slot": 18,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 560,
+      "book_page_facsimile": 555,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 令10-18 standalone under #63; facsimile p.555 rightmost col (L10 cont.) shows crisp standalone #63 glossed 久 ('eternal/long')."
+    },
+    {
+      "witness_id": "C063-W26",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Xu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 31,
+      "block_idx": 10,
+      "stone_slot": 13,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 576,
+      "book_page_facsimile": 571,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 许31-13 standalone under #63; facsimile p.571 L31 slot 13 shows crisp standalone #63 glossed 久."
+    },
+    {
+      "witness_id": "C063-W27",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Xu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 48,
+      "block_idx": 13,
+      "stone_slot": 19,
+      "kss": "𘭂𘱄𘭐𘰂",
+      "reading": "ha.l.?18B50.bu",
+      "expected_ids": [
+        51,
+        261,
+        63,
+        196
+      ],
+      "verified_ids": [
+        51,
+        261,
+        63,
+        196
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 582,
+      "book_page_facsimile": 577,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": true,
+      "reviewer_note": "Ch85 Concordance p.692 explicitly indexes 许48-19③ under #63; facsimile p.577 L48 col 2 prints [51,261,63,196] inside a dashed partial-damage box (editorial reading from rubbing). Flagged damaged_box_restored=True for ultra-strict sensitivity test."
+    },
+    {
+      "witness_id": "C063-W28",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 39,
+      "block_idx": 21,
+      "stone_slot": 39,
+      "kss": "𘮽𘭐𘱄𘭂𘮅",
+      "reading": "b.?18B50.l.ha.al",
+      "expected_ids": [
+        311,
+        63,
+        261,
+        51,
+        98
+      ],
+      "verified_ids": [
+        311,
+        63,
+        261,
+        51,
+        98
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 618,
+      "book_page_facsimile": 613,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 仲39-39② under #63; facsimile p.613 L39 col 3 shows crisp 5-glyph block #311 b + #63 + #261 l + #51 ha + #98 al."
+    },
+    {
+      "witness_id": "C063-W29",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 44,
+      "block_idx": 5,
+      "stone_slot": 6,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 620,
+      "book_page_facsimile": 615,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 仲44-6 standalone under #63; facsimile p.615 L44 slot 6 shows crisp standalone #63."
+    },
+    {
+      "witness_id": "C063-W30",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 48,
+      "block_idx": 2,
+      "stone_slot": 3,
+      "kss": "𘰳𘮄𘭐",
+      "reading": "[YOUNG].qu.?18B50",
+      "expected_ids": [
+        248,
+        118,
+        63
+      ],
+      "verified_ids": [
+        248,
+        118,
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 622,
+      "book_page_facsimile": 617,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "All 3 graphemes double-locked in Ch85 Concordance: #248 p.752 (仲48-3①), #118 p.706 (仲48-3②), #63 p.692 (仲48-3③); confirmed on facsimile p.617 L48 slot 3."
+    },
+    {
+      "witness_id": "C063-W31",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 49,
+      "block_idx": 20,
+      "stone_slot": 24,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 622,
+      "book_page_facsimile": 617,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 仲49-24 standalone under #63; facsimile p.617 L49 col 2 bottom shows crisp standalone #63."
+    },
+    {
+      "witness_id": "C063-W32",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Gu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 19,
+      "block_idx": 22,
+      "stone_slot": 31,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 594,
+      "book_page_facsimile": 589,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 故19-31 standalone under #63; facsimile p.589 L19 col 2 shows crisp standalone #63."
+    },
+    {
+      "witness_id": "C063-W33",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "explore_v3_full",
+      "doc": "Gu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 20,
+      "block_idx": 14,
+      "stone_slot": 20,
+      "kss": "𘮽𘭐𘱄𘭂𘲐",
+      "reading": "b.?18B50.l.ha.ai",
+      "expected_ids": [
+        311,
+        63,
+        261,
+        51,
+        122
+      ],
+      "verified_ids": [
+        311,
+        63,
+        261,
+        51,
+        122
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 595,
+      "book_page_facsimile": 590,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 故20-20② under #63; facsimile p.590 rightmost col (L20 cont.) shows crisp 5-glyph block #311 b + #63 + #261 l + #51 ha + #122 ai."
+    },
+    {
+      "witness_id": "C063-W34",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "blind_test_v2_gaoshi",
+      "doc": "Gaoshi_1078",
+      "fidelity_tier": "vector_exact",
+      "line": 9,
+      "block_idx": 4,
+      "stone_slot": null,
+      "kss": "𘭐𘮷𘭂𘯺𘲑",
+      "reading": "?18B50.?18BB7.ha.a.ar",
+      "expected_ids": [
+        "63",
+        "310",
+        "51",
+        "189",
+        "123"
+      ],
+      "verified_ids": [
+        "63",
+        "310",
+        "51",
+        "189",
+        "123"
+      ],
+      "pdf_source": "Wu_Janhunen_vector_Gaoshi",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (Gaoshi_1078); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C063-W35",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 26,
+      "block_idx": 16,
+      "stone_slot": 25,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        243
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 529,
+      "book_page_facsimile": 524,
+      "verdict": "OCR_ARTIFACT_REJECTED",
+      "damaged_box_restored": false,
+      "reviewer_note": "CAUGHT OCR ARTIFACT — EXCLUDED! Ch85 Concordance p.692 has NO '道26-25' under #63 (it lists 道20-25, misread by ch85_template_verified digit matcher '0'->'6' as 26-25). On actual Daozong facsimile p.524 L26 col 2 slot 25, the stone prints #243 (U+18C2B, glossed 礼 'rite'), NOT #063!"
+    },
+    {
+      "witness_id": "C063-W36",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 33,
+      "block_idx": 17,
+      "stone_slot": 22,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 532,
+      "book_page_facsimile": 527,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 道33-22 standalone under #63; facsimile p.527 rightmost col (L33 cont.) shows crisp standalone #63."
+    },
+    {
+      "witness_id": "C063-W37",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 36,
+      "block_idx": 14,
+      "stone_slot": 18,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 533,
+      "book_page_facsimile": 528,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 道36-18 standalone under #63; facsimile p.528 L36 col 2 shows crisp standalone #63."
+    },
+    {
+      "witness_id": "C063-W38",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 36,
+      "block_idx": 21,
+      "stone_slot": 26,
+      "kss": "𘬜𘭐",
+      "reading": "ei.?18B50",
+      "expected_ids": [
+        20,
+        63
+      ],
+      "verified_ids": [
+        20,
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 533,
+      "book_page_facsimile": 528,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Double-locked in Ch85 Concordance: #20 p.682 (道36-26①) & #63 p.692 (道36-26②); confirmed on facsimile p.528 L36 col 2."
+    },
+    {
+      "witness_id": "C063-W39",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 37,
+      "block_idx": 12,
+      "stone_slot": 14,
+      "kss": "𘭐",
+      "reading": "?18B50",
+      "expected_ids": [
+        63
+      ],
+      "verified_ids": [
+        63
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 533,
+      "book_page_facsimile": 528,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.692 lists 道37-14 standalone under #63; facsimile p.528 L37 slot 14 shows crisp standalone #63 glossed 久 (in phrase 天长地久)."
+    },
+    {
+      "witness_id": "C063-W40",
+      "target_codepoint": "U+18B50",
+      "kane_no": "063",
+      "rt2026_proposal": "ETERNAL",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 18,
+      "block_idx": 17,
+      "stone_slot": 21,
+      "kss": "𘭐𘲽",
+      "reading": "?18B50.c",
+      "expected_ids": [
+        63,
+        162
+      ],
+      "verified_ids": [
+        63,
+        162
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 697,
+      "book_page_index": 692,
+      "pdf_page_facsimile": 511,
+      "book_page_facsimile": 506,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Double-locked in Ch85 Concordance: #63 p.692 (仁18-21①) & #162 p.725 (仁18-21②); confirmed on facsimile p.506 L18 col 2."
+    },
+    {
+      "witness_id": "C204-W01",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "XiaoHudujin_1091",
+      "fidelity_tier": "vector_exact",
+      "line": 20,
+      "block_idx": 44,
+      "stone_slot": null,
+      "kss": "𘲲𘰌𘬪𘭲𘱆",
+      "reading": "hu.?18C0C.[NINE].o.ui",
+      "expected_ids": [
+        "151",
+        "204",
+        "33",
+        "90",
+        "262"
+      ],
+      "verified_ids": [
+        "151",
+        "204",
+        "33",
+        "90",
+        "262"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (XiaoHudujin_1091); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C204-W02",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "XiaoHudujin_1091",
+      "fidelity_tier": "vector_exact",
+      "line": 22,
+      "block_idx": 22,
+      "stone_slot": null,
+      "kss": "𘰌𘮀𘭲𘯶𘯹",
+      "reading": "?18C0C.da.o.o.zo",
+      "expected_ids": [
+        "204",
+        "115",
+        "90",
+        "186",
+        "188"
+      ],
+      "verified_ids": [
+        "204",
+        "115",
+        "90",
+        "186",
+        "188"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (XiaoHudujin_1091); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C204-W03",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "EmpressXuanyi_1101",
+      "fidelity_tier": "vector_exact",
+      "line": 28,
+      "block_idx": 25,
+      "stone_slot": null,
+      "kss": "𘰌𘮀𘭲𘯶𘭞",
+      "reading": "?18C0C.da.o.o.ho",
+      "expected_ids": [
+        "204",
+        "115",
+        "90",
+        "186",
+        "76"
+      ],
+      "verified_ids": [
+        "204",
+        "115",
+        "90",
+        "186",
+        "76"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (EmpressXuanyi_1101); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C204-W04",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 37,
+      "block_idx": 10,
+      "stone_slot": 11,
+      "kss": "𘰌𘮀𘭲𘯶𘯎𘰍",
+      "reading": "?18C0C.da.o.o.on.de",
+      "expected_ids": [
+        204,
+        115,
+        90,
+        186,
+        322,
+        205
+      ],
+      "verified_ids": [
+        204,
+        115,
+        90,
+        186,
+        322,
+        205
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 318,
+      "book_page_index": 318,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.318 (D37-11, tier=exact_id_rom); all printed 3-digit IDs and KSS block glyphs match. Note: WJ2010 glosses #115 as 'SOME' (our lexicon uses 'da'); grapheme sequence [204,115,090,186,322,205] is 100% exact."
+    },
+    {
+      "witness_id": "C204-W05",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "Xing",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 7,
+      "block_idx": 4,
+      "stone_slot": 6,
+      "kss": "𘲲𘰌",
+      "reading": "hu.?18C0C",
+      "expected_ids": [
+        151,
+        204
+      ],
+      "verified_ids": [
+        151,
+        204
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 743,
+      "book_page_index": 738,
+      "pdf_page_facsimile": 500,
+      "book_page_facsimile": 495,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.738 lists 兴7-6② under #204; facsimile p.495 L7 slot 6 shows crisp #151 hu (left) + #204 (right)."
+    },
+    {
+      "witness_id": "C204-W06",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "Ling",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 10,
+      "block_idx": 10,
+      "stone_slot": 17,
+      "kss": "𘲲𘰌",
+      "reading": "hu.?18C0C",
+      "expected_ids": [
+        151,
+        204
+      ],
+      "verified_ids": [
+        151,
+        204
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 743,
+      "book_page_index": 738,
+      "pdf_page_facsimile": 560,
+      "book_page_facsimile": 555,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.738 lists 令10-17② under #204; facsimile p.555 rightmost col (L10 cont., immediately before slot 18 #63 久) shows crisp #151 hu (left) + #204 (right)."
+    },
+    {
+      "witness_id": "C204-W07",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "Ling",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 15,
+      "block_idx": 8,
+      "stone_slot": 9,
+      "kss": "𘰌𘱤",
+      "reading": "?18C0C.i",
+      "expected_ids": [
+        204,
+        339
+      ],
+      "verified_ids": [
+        204,
+        339
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 743,
+      "book_page_index": 738,
+      "pdf_page_facsimile": 561,
+      "book_page_facsimile": 556,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.738 lists 令15-9① under #204 & p.779 lists 令15-9② under #339; facsimile p.556 L15 confirms #204 + #339 i."
+    },
+    {
+      "witness_id": "C204-W08",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "Xu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 4,
+      "block_idx": 5,
+      "stone_slot": 10,
+      "kss": "𘰌𘱤",
+      "reading": "?18C0C.i",
+      "expected_ids": [
+        204,
+        339
+      ],
+      "verified_ids": [
+        204,
+        339
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 743,
+      "book_page_index": 738,
+      "pdf_page_facsimile": 567,
+      "book_page_facsimile": 562,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.738 lists 许4-10① under #204 & p.779 lists 许4-10② under #339; facsimile p.562 L4 slot 10 shows crisp #204 (left) + #339 i (right)."
+    },
+    {
+      "witness_id": "C204-W09",
+      "target_codepoint": "U+18C0C",
+      "kane_no": "204",
+      "rt2026_proposal": "de2",
+      "split": "explore_v3_full",
+      "doc": "Xu",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 20,
+      "block_idx": 28,
+      "stone_slot": 42,
+      "kss": "𘰌𘰴𘲆𘱆",
+      "reading": "?18C0C.d.u.ui",
+      "expected_ids": [
+        204,
+        254,
+        372,
+        262
+      ],
+      "verified_ids": [
+        204,
+        254,
+        372,
+        262
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 743,
+      "book_page_index": 738,
+      "pdf_page_facsimile": 573,
+      "book_page_facsimile": 568,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "All 4 graphemes independently double-locked in Ch85 Concordance: #204 p.738 (许20-42①), #254 p.754 (许20-42②), #372 p.792 (许20-42③), #262 p.760 (许20-42④); confirmed on facsimile p.568 L20 col 3 bottom."
+    },
+    {
+      "witness_id": "C363-W01",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "explore_v3_full",
+      "doc": "XiaoHudujin_1091",
+      "fidelity_tier": "vector_exact",
+      "line": 5,
+      "block_idx": 23,
+      "stone_slot": null,
+      "kss": "𘱽𘯺𘲑",
+      "reading": "?18C7D.a.ar",
+      "expected_ids": [
+        "363",
+        "189",
+        "123"
+      ],
+      "verified_ids": [
+        "363",
+        "189",
+        "123"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (XiaoHudujin_1091); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C363-W02",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "explore_v3_full",
+      "doc": "Shilu_1100",
+      "fidelity_tier": "vector_exact",
+      "line": 4,
+      "block_idx": 1,
+      "stone_slot": null,
+      "kss": "𘱽𘭂𘭗𘱦",
+      "reading": "?18C7D.ha.ri.er",
+      "expected_ids": [
+        "363",
+        "51",
+        "69",
+        "341"
+      ],
+      "verified_ids": [
+        "363",
+        "51",
+        "69",
+        "341"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (Shilu_1100); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C363-W03",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "explore_v3_full",
+      "doc": "Shilu_1100",
+      "fidelity_tier": "vector_exact",
+      "line": 12,
+      "block_idx": 3,
+      "stone_slot": null,
+      "kss": "𘱽𘯺𘲑",
+      "reading": "?18C7D.a.ar",
+      "expected_ids": [
+        "363",
+        "189",
+        "123"
+      ],
+      "verified_ids": [
+        "363",
+        "189",
+        "123"
+      ],
+      "pdf_source": "Wikisource_BabelStone_vector",
+      "pdf_page_index": null,
+      "book_page_index": null,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "VECTOR_EXACT_VERIFIED",
+      "damaged_box_restored": false,
+      "reviewer_note": "Vector-encoded digital text (Shilu_1100); zero OCR/template uncertainty."
+    },
+    {
+      "witness_id": "C363-W04",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 17,
+      "block_idx": 25,
+      "stone_slot": 38,
+      "kss": "𘱽𘯺𘲑",
+      "reading": "?18C7D.a.ar",
+      "expected_ids": [
+        363,
+        189,
+        123
+      ],
+      "verified_ids": [
+        363,
+        189,
+        123
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 607,
+      "book_page_facsimile": 602,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仲17-38① under #363; facsimile p.602 L17 col 3 shows crisp #363 (TL) + #189 a (TR) + #123 ar (bottom)."
+    },
+    {
+      "witness_id": "C363-W05",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 17,
+      "block_idx": 34,
+      "stone_slot": 48,
+      "kss": "𘱽𘯺𘲑",
+      "reading": "?18C7D.a.ar",
+      "expected_ids": [
+        363,
+        189,
+        123
+      ],
+      "verified_ids": [
+        363,
+        189,
+        123
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 607,
+      "book_page_facsimile": 602,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仲17-48① under #363; facsimile p.602 L17 col 3 shows crisp #363 (TL) + #189 a (TR) + #123 ar (bottom)."
+    },
+    {
+      "witness_id": "C363-W06",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 19,
+      "block_idx": 35,
+      "stone_slot": 51,
+      "kss": "𘱽𘯺𘲑",
+      "reading": "?18C7D.a.ar",
+      "expected_ids": [
+        363,
+        189,
+        123
+      ],
+      "verified_ids": [
+        363,
+        189,
+        123
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 608,
+      "book_page_facsimile": 603,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仲19-51① under #363; facsimile p.603 L19 col 4 (below 国之) shows crisp #363 + #189 a + #123 ar."
+    },
+    {
+      "witness_id": "C363-W07",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 33,
+      "block_idx": 11,
+      "stone_slot": 19,
+      "kss": "𘱽𘯺𘭧",
+      "reading": "?18C7D.a.[MONTH]",
+      "expected_ids": [
+        363,
+        189,
+        81
+      ],
+      "verified_ids": [
+        363,
+        189,
+        81
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 615,
+      "book_page_facsimile": 610,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仲33-19① under #363; facsimile p.610 L33 col 2 shows crisp #363 (TL) + #189 a (TR) + #81 MONTH (bottom)."
+    },
+    {
+      "witness_id": "C363-W08",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "explore_v3_full",
+      "doc": "Zhong",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 42,
+      "block_idx": 9,
+      "stone_slot": 12,
+      "kss": "𘱽𘯺𘲑",
+      "reading": "?18C7D.a.ar",
+      "expected_ids": [
+        363,
+        189,
+        123
+      ],
+      "verified_ids": [
+        363,
+        189,
+        123
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 619,
+      "book_page_facsimile": 614,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仲42-12① under #363; facsimile p.614 L42 col 1 shows crisp #363 + #189 a + #123 ar."
+    },
+    {
+      "witness_id": "C363-W09",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 10,
+      "block_idx": 6,
+      "stone_slot": 7,
+      "kss": "𘱽𘯺𘭧",
+      "reading": "?18C7D.a.[MONTH]",
+      "expected_ids": [
+        363,
+        189,
+        81
+      ],
+      "verified_ids": [
+        363,
+        189,
+        81
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 510,
+      "book_page_facsimile": 505,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仁10-7① under #363; facsimile p.505 L10 slot 7 shows crisp #363 (TL) + #189 a (TR) + #81 MONTH (bottom)."
+    },
+    {
+      "witness_id": "C363-W10",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 16,
+      "block_idx": 21,
+      "stone_slot": 25,
+      "kss": "𘱽𘯺𘭧",
+      "reading": "?18C7D.a.[MONTH]",
+      "expected_ids": [
+        363,
+        189,
+        81
+      ],
+      "verified_ids": [
+        363,
+        189,
+        81
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 511,
+      "book_page_facsimile": 506,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仁16-25① under #363; facsimile p.506 L16 col 2 shows crisp #363 (TL) + #189 a (TR) + #81 MONTH (bottom)."
+    },
+    {
+      "witness_id": "C363-W11",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 23,
+      "block_idx": 18,
+      "stone_slot": 21,
+      "kss": "𘱽𘯺𘭧",
+      "reading": "?18C7D.a.[MONTH]",
+      "expected_ids": [
+        363,
+        189,
+        81
+      ],
+      "verified_ids": [
+        363,
+        189,
+        81
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 513,
+      "book_page_facsimile": 508,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仁23-21① under #363; facsimile p.508 rightmost col (L23 cont.) shows crisp #363 (TL) + #189 a (TR) + #81 MONTH (bottom)."
+    },
+    {
+      "witness_id": "C363-W12",
+      "target_codepoint": "U+18C7D",
+      "kane_no": "363",
+      "rt2026_proposal": "che",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 25,
+      "block_idx": 8,
+      "stone_slot": 12,
+      "kss": "𘱽𘲫",
+      "reading": "?18C7D.un",
+      "expected_ids": [
+        363,
+        144
+      ],
+      "verified_ids": [
+        363,
+        144
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 795,
+      "book_page_index": 790,
+      "pdf_page_facsimile": 513,
+      "book_page_facsimile": 508,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "damaged_box_restored": false,
+      "reviewer_note": "Ch85 Concordance p.790 lists 仁25-12① under #363; high-DPI zoom of facsimile p.508 L25 slot 12 proves crisp #363 (left) + #144 un (right), identical to #144 at bottom of slot 11 above (Ch85 Concordance p.718 prints a minor typesetter typo '25-11②' right below '25-11③')."
+    }
+  ],
+  "frontier_top5_scan_witnesses": [
+    {
+      "witness_id": "F227-CH85-01",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 22,
+      "stone_slot": 13,
+      "expected_ids": [
+        227
+      ],
+      "verified_ids": [
+        227
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 748,
+      "book_page_index": 743,
+      "pdf_page_facsimile": 512,
+      "book_page_facsimile": 507,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Ch85 Concordance p.743 lists 仁22-13 standalone under #227; facsimile p.507 L22 slot 13 shows crisp standalone #227."
+    },
+    {
+      "witness_id": "F326-CH85-02",
+      "target_codepoint": "U+18C52",
+      "kane_no": "326",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 13,
+      "stone_slot": 10,
+      "expected_ids": [
+        244,
+        326,
+        73,
+        205
+      ],
+      "verified_ids": [
+        244,
+        326,
+        73,
+        205
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 779,
+      "book_page_index": 774,
+      "pdf_page_facsimile": 510,
+      "book_page_facsimile": 505,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Ch85 Concordance p.774 lists 仁13-10② under #326; facsimile p.505 L13 bottom confirms [244,326,73,205]."
+    },
+    {
+      "witness_id": "F326-CH85-03",
+      "target_codepoint": "U+18C52",
+      "kane_no": "326",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 20,
+      "stone_slot": 16,
+      "expected_ids": [
+        326,
+        361
+      ],
+      "verified_ids": [
+        326,
+        361
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 779,
+      "book_page_index": 774,
+      "pdf_page_facsimile": 512,
+      "book_page_facsimile": 507,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Double-locked in Ch85 Concordance: #326 p.774 (仁20-16①) & #361 p.788 (仁20-16②); confirmed on facsimile p.507."
+    },
+    {
+      "witness_id": "F232-CH85-04",
+      "target_codepoint": "U+18C20",
+      "kane_no": "232",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Dao",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 27,
+      "stone_slot": 8,
+      "expected_ids": [
+        232
+      ],
+      "verified_ids": [
+        232
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 748,
+      "book_page_index": 743,
+      "pdf_page_facsimile": 529,
+      "book_page_facsimile": 524,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Ch85 Concordance p.743 lists 道27-8 standalone under #232; facsimile p.524 L27 slot 8 shows crisp standalone #232."
+    },
+    {
+      "witness_id": "F232-CH85-05",
+      "target_codepoint": "U+18C20",
+      "kane_no": "232",
+      "split": "blind_test_v3_daorenyi",
+      "doc": "Ren",
+      "fidelity_tier": "ch85_template_verified",
+      "line": 16,
+      "stone_slot": 18,
+      "expected_ids": [
+        232
+      ],
+      "verified_ids": [
+        232
+      ],
+      "pdf_source": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+      "pdf_page_index": 748,
+      "book_page_index": 743,
+      "pdf_page_facsimile": 511,
+      "book_page_facsimile": 506,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Ch85 Concordance p.743 lists 仁16-18 standalone under #232; facsimile p.506 L16 col 2 top shows crisp standalone #232."
+    },
+    {
+      "witness_id": "F227-WJ-01",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 5,
+      "stone_slot": 23,
+      "kss": "𘰛𘱚𘬖",
+      "expected_ids": [
+        227,
+        334,
+        454
+      ],
+      "verified_ids": [
+        227,
+        334,
+        454
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 321,
+      "book_page_index": 321,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.321 (D5-23, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F227-WJ-02",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 36,
+      "stone_slot": 9,
+      "kss": "𘰛",
+      "expected_ids": [
+        227
+      ],
+      "verified_ids": [
+        227
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 321,
+      "book_page_index": 321,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.321 (D36-9, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F227-WJ-03",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 38,
+      "stone_slot": 9,
+      "kss": "𘰛𘱚",
+      "expected_ids": [
+        227,
+        334
+      ],
+      "verified_ids": [
+        227,
+        334
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 321,
+      "book_page_index": 321,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.321 (D38-9, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F227-WJ-04",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 5,
+      "stone_slot": 11,
+      "kss": "𘰛",
+      "expected_ids": [
+        227
+      ],
+      "verified_ids": [
+        227
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 321,
+      "book_page_index": 321,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.321 (X5-11, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F227-WJ-05",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 7,
+      "stone_slot": 1,
+      "kss": "𘰛",
+      "expected_ids": [
+        227
+      ],
+      "verified_ids": [
+        227
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 321,
+      "book_page_index": 321,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.321 (X7-1, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F227-WJ-06",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 27,
+      "stone_slot": 1,
+      "kss": "𘰛",
+      "expected_ids": [
+        227
+      ],
+      "verified_ids": [
+        227
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 321,
+      "book_page_index": 321,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.321 (X27-1, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F227-WJ-07",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 39,
+      "stone_slot": 2,
+      "kss": "𘰛",
+      "expected_ids": [
+        227
+      ],
+      "verified_ids": [
+        227
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 321,
+      "book_page_index": 321,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.321 (X39-2, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F227-WJ-08",
+      "target_codepoint": "U+18C1B",
+      "kane_no": "227",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 39,
+      "stone_slot": 15,
+      "kss": "𘰛",
+      "expected_ids": [
+        227
+      ],
+      "verified_ids": [
+        227
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 321,
+      "book_page_index": 321,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.321 (X39-15, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F307-WJ-01",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 31,
+      "stone_slot": 16,
+      "kss": "𘮴𘱮",
+      "expected_ids": [
+        307,
+        348
+      ],
+      "verified_ids": [
+        307,
+        348
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (D31-16, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F307-WJ-02",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 33,
+      "stone_slot": 14,
+      "kss": "𘮴𘭺",
+      "expected_ids": [
+        307,
+        109
+      ],
+      "verified_ids": [
+        307,
+        109
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (D33-14, tier=cc_full_rom_lock)."
+    },
+    {
+      "witness_id": "F307-WJ-03",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 37,
+      "stone_slot": 21,
+      "kss": "𘮴𘰷𘭢",
+      "expected_ids": [
+        307,
+        244,
+        80
+      ],
+      "verified_ids": [
+        307,
+        244,
+        80
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (D37-21, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F307-WJ-04",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 2,
+      "stone_slot": 32,
+      "kss": "𘮴𘬜",
+      "expected_ids": [
+        307,
+        20
+      ],
+      "verified_ids": [
+        307,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (X2-32, tier=unique_rom_head_lock)."
+    },
+    {
+      "witness_id": "F307-WJ-05",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 6,
+      "stone_slot": 27,
+      "kss": "𘮴𘬜",
+      "expected_ids": [
+        307,
+        20
+      ],
+      "verified_ids": [
+        307,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (X6-27, tier=unique_rom_head_lock)."
+    },
+    {
+      "witness_id": "F307-WJ-06",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 25,
+      "stone_slot": 18,
+      "kss": "𘮴𘬜",
+      "expected_ids": [
+        307,
+        20
+      ],
+      "verified_ids": [
+        307,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (X25-18, tier=unique_rom_head_lock)."
+    },
+    {
+      "witness_id": "F307-WJ-07",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 26,
+      "stone_slot": 18,
+      "kss": "𘮴𘬜",
+      "expected_ids": [
+        307,
+        20
+      ],
+      "verified_ids": [
+        307,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (X26-18, tier=unique_rom_head_lock)."
+    },
+    {
+      "witness_id": "F307-WJ-08",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 32,
+      "stone_slot": 16,
+      "kss": "𘮴𘬜",
+      "expected_ids": [
+        307,
+        20
+      ],
+      "verified_ids": [
+        307,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (X32-16, tier=unique_rom_head_lock)."
+    },
+    {
+      "witness_id": "F307-WJ-09",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 36,
+      "stone_slot": 5,
+      "kss": "𘮴𘬜",
+      "expected_ids": [
+        307,
+        20
+      ],
+      "verified_ids": [
+        307,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (X36-5, tier=unique_rom_head_lock)."
+    },
+    {
+      "witness_id": "F307-WJ-10",
+      "target_codepoint": "U+18BB4",
+      "kane_no": "307",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 39,
+      "stone_slot": 18,
+      "kss": "𘮴𘬜",
+      "expected_ids": [
+        307,
+        20
+      ],
+      "verified_ids": [
+        307,
+        20
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 351,
+      "book_page_index": 351,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.351 (X39-18, tier=unique_rom_head_lock)."
+    },
+    {
+      "witness_id": "F326-WJ-01",
+      "target_codepoint": "U+18C52",
+      "kane_no": "326",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 4,
+      "stone_slot": 15,
+      "kss": "𘱒𘱄𘭂𘲑",
+      "expected_ids": [
+        326,
+        261,
+        51,
+        123
+      ],
+      "verified_ids": [
+        326,
+        261,
+        51,
+        123
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 357,
+      "book_page_index": 357,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.357 (D4-15, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F326-WJ-02",
+      "target_codepoint": "U+18C52",
+      "kane_no": "326",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 5,
+      "stone_slot": 3,
+      "kss": "𘱒𘱄𘭂𘲐",
+      "expected_ids": [
+        326,
+        261,
+        51,
+        122
+      ],
+      "verified_ids": [
+        326,
+        261,
+        51,
+        122
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 357,
+      "book_page_index": 357,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.357 (D5-3, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F326-WJ-03",
+      "target_codepoint": "U+18C52",
+      "kane_no": "326",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 31,
+      "stone_slot": 7,
+      "kss": "𘱒𘱤",
+      "expected_ids": [
+        326,
+        339
+      ],
+      "verified_ids": [
+        326,
+        339
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 357,
+      "book_page_index": 357,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.357 (D31-7, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F326-WJ-04",
+      "target_codepoint": "U+18C52",
+      "kane_no": "326",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 11,
+      "stone_slot": 29,
+      "kss": "𘱚𘱒𘱑𘰴",
+      "expected_ids": [
+        334,
+        326,
+        270,
+        254
+      ],
+      "verified_ids": [
+        334,
+        326,
+        270,
+        254
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 360,
+      "book_page_index": 360,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.360 (X11-29, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F326-WJ-05",
+      "target_codepoint": "U+18C52",
+      "kane_no": "326",
+      "split": "explore_v3_full",
+      "doc": "YeluXiangwen_1091",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 29,
+      "stone_slot": 22,
+      "kss": "𘱒𘱄𘲫",
+      "expected_ids": [
+        326,
+        261,
+        144
+      ],
+      "verified_ids": [
+        326,
+        261,
+        144
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 357,
+      "book_page_index": 357,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.357 (X29-22, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F232-WJ-01",
+      "target_codepoint": "U+18C20",
+      "kane_no": "232",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 7,
+      "stone_slot": 10,
+      "kss": "𘰠𘱤",
+      "expected_ids": [
+        232,
+        339
+      ],
+      "verified_ids": [
+        232,
+        339
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 322,
+      "book_page_index": 322,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.322 (D7-10, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F232-WJ-02",
+      "target_codepoint": "U+18C20",
+      "kane_no": "232",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 13,
+      "stone_slot": 23,
+      "kss": "𘰠𘱤",
+      "expected_ids": [
+        232,
+        339
+      ],
+      "verified_ids": [
+        232,
+        339
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 322,
+      "book_page_index": 322,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.322 (D13-23, tier=exact_id_rom)."
+    },
+    {
+      "witness_id": "F232-WJ-03",
+      "target_codepoint": "U+18C20",
+      "kane_no": "232",
+      "split": "explore_v3_full",
+      "doc": "XiaoDilu_1114",
+      "fidelity_tier": "ocr_index_verified_v3",
+      "line": 28,
+      "stone_slot": 3,
+      "kss": "𘰠𘱤",
+      "expected_ids": [
+        232,
+        339
+      ],
+      "verified_ids": [
+        232,
+        339
+      ],
+      "pdf_source": "Wu_Janhunen_2010_New_Materials_KSS.pdf",
+      "pdf_page_index": 322,
+      "book_page_index": 322,
+      "pdf_page_facsimile": null,
+      "book_page_facsimile": null,
+      "verdict": "CONFIRMED_ON_FACSIMILE",
+      "reviewer_note": "Visually verified 100% exact on WJ2010 List of Blocks p.322 (D28-3, tier=exact_id_rom)."
+    }
+  ]
+}

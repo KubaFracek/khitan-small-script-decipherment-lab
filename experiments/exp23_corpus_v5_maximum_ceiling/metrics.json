@@ -1,0 +1,599 @@
+{
+  "experiment": "exp23_corpus_v5_maximum_ceiling",
+  "seed": 20261213,
+  "mode": "verify_only_existing_v5",
+  "all_18_v4_docs_preserved_identically": true,
+  "corpus_v4_sha256": "d33c5a1f3aec12d17e899649d0f5aca9a7639a0c3db1a21d9adde26e8aba2b23",
+  "corpus_v5_ceiling_sha256": "f0749018b2c2235256f0cdae7bffa78a8b5ea82a20e0b761c967b577fb4c2333",
+  "daozong_renyi_parallels_sha256": "14d8f21a3287ce41d3501859c86a41fa789cc1aff73b6e329931aa19a0ff46fb",
+  "scale_progression": {
+    "ws8_docs": 8,
+    "ws8_blocks": 4148,
+    "ws8_graphemes": 10399,
+    "ws8_unique_graphemes": 335,
+    "v3_docs": 11,
+    "v3_blocks": 7108,
+    "v3_graphemes": 17663,
+    "v3_unique_graphemes": 366,
+    "v4_docs": 18,
+    "v4_blocks": 13168,
+    "v4_graphemes": 33114,
+    "v4_unique_graphemes": 402,
+    "v5_docs": 19,
+    "v5_blocks": 13252,
+    "v5_graphemes": 33318,
+    "v5_unique_graphemes": 402,
+    "v5_gain_vs_ws8_blocks_pct": 219.48,
+    "v5_gain_vs_v4_blocks": 84,
+    "v5_gain_vs_v4_blocks_pct": 0.64
+  },
+  "corpus_v4_tiers": {
+    "ch85_template_verified": {
+      "docs": 7,
+      "blocks": 5885,
+      "graphemes": 14975
+    },
+    "ocr_index_verified_v3": {
+      "docs": 2,
+      "blocks": 2391,
+      "graphemes": 6025
+    },
+    "vector_exact": {
+      "docs": 9,
+      "blocks": 4892,
+      "graphemes": 12114
+    }
+  },
+  "corpus_v5_summary": {
+    "n_documents": 19,
+    "total_legible_blocks": 13252,
+    "total_legible_graphemes": 33318,
+    "total_lacuna_slots": 2997,
+    "by_fidelity_tier": {
+      "ch85_template_verified": {
+        "docs": 7,
+        "blocks": 5885,
+        "graphemes": 14975
+      },
+      "ocr_index_verified_v3": {
+        "docs": 2,
+        "blocks": 2391,
+        "graphemes": 6025
+      },
+      "vector_exact": {
+        "docs": 10,
+        "blocks": 4976,
+        "graphemes": 12318
+      }
+    },
+    "documents": [
+      {
+        "doc_id": "Epitaph_for_Yelü_Dilie",
+        "short_id": "YeluDilie_1092",
+        "date_ce": 1092,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 41,
+        "n_blocks": 1659,
+        "n_graphemes": 4175,
+        "n_lacuna_slots": 86
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Hudujin",
+        "short_id": "XiaoHudujin_1091",
+        "date_ce": 1091,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 39,
+        "n_blocks": 1532,
+        "n_graphemes": 3760,
+        "n_lacuna_slots": 48
+      },
+      {
+        "doc_id": "Epitaph_for_Empress_Xuanyi",
+        "short_id": "EmpressXuanyi_1101",
+        "date_ce": 1101,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 31,
+        "n_blocks": 628,
+        "n_graphemes": 1699,
+        "n_lacuna_slots": 0
+      },
+      {
+        "doc_id": "Epitaph_for_Grand_Preceptor_Shilu",
+        "short_id": "Shilu_1100",
+        "date_ce": 1100,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 14,
+        "n_blocks": 144,
+        "n_graphemes": 345,
+        "n_lacuna_slots": 22
+      },
+      {
+        "doc_id": "大金皇弟都統經略郎君行記",
+        "short_id": "Langjun_1134",
+        "date_ce": 1134,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 6,
+        "n_blocks": 92,
+        "n_graphemes": 225,
+        "n_lacuna_slots": 0
+      },
+      {
+        "doc_id": "Kaesong_mirror_inscription",
+        "short_id": "KaesongMirror",
+        "date_ce": 1100,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 7,
+        "n_blocks": 28,
+        "n_graphemes": 77,
+        "n_lacuna_slots": 0
+      },
+      {
+        "doc_id": "Khitan_inscription_A_on_the_White_Pagoda",
+        "short_id": "WhitePagodaA",
+        "date_ce": 1100,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 4,
+        "n_blocks": 31,
+        "n_graphemes": 63,
+        "n_lacuna_slots": 1
+      },
+      {
+        "doc_id": "Khitan_inscription_B_on_the_White_Pagoda",
+        "short_id": "WhitePagodaB",
+        "date_ce": 1100,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 3,
+        "n_blocks": 34,
+        "n_graphemes": 55,
+        "n_lacuna_slots": 5
+      },
+      {
+        "doc_id": "Epitaph_for_Yelü_Han_Gaoshi",
+        "short_id": "Gaoshi_1078",
+        "date_ce": 1078,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": false,
+        "n_lines": 26,
+        "n_blocks": 744,
+        "n_graphemes": 1715,
+        "n_lacuna_slots": 5
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Dilu",
+        "short_id": "XiaoDilu_1114",
+        "date_ce": 1114,
+        "fidelity_tier": "ocr_index_verified_v3",
+        "has_parallel_chinese": false,
+        "n_lines": 51,
+        "n_blocks": 974,
+        "n_graphemes": 2516,
+        "n_lacuna_slots": 161
+      },
+      {
+        "doc_id": "Epitaph_for_Yelü_Xiangwen",
+        "short_id": "YeluXiangwen_1091",
+        "date_ce": 1091,
+        "fidelity_tier": "ocr_index_verified_v3",
+        "has_parallel_chinese": false,
+        "n_lines": 48,
+        "n_blocks": 1417,
+        "n_graphemes": 3509,
+        "n_lacuna_slots": 187
+      },
+      {
+        "doc_id": "Epitaph_for_Emperor_Daozong",
+        "short_id": "Dao",
+        "date_ce": 1101,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": true,
+        "n_lines": 37,
+        "n_blocks": 793,
+        "n_graphemes": 2162,
+        "n_lacuna_slots": 319
+      },
+      {
+        "doc_id": "Epitaph_for_Empress_Renyi",
+        "short_id": "Ren",
+        "date_ce": 1076,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": true,
+        "n_lines": 32,
+        "n_blocks": 443,
+        "n_graphemes": 1093,
+        "n_lacuna_slots": 122
+      },
+      {
+        "doc_id": "Epitaph_for_Emperor_Xingzong",
+        "short_id": "Xing",
+        "date_ce": 1055,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 36,
+        "n_blocks": 583,
+        "n_graphemes": 1524,
+        "n_lacuna_slots": 261
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Linggong",
+        "short_id": "Ling",
+        "date_ce": 1057,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 32,
+        "n_blocks": 413,
+        "n_graphemes": 968,
+        "n_lacuna_slots": 172
+      },
+      {
+        "doc_id": "Epitaph_for_Prince_of_Xu",
+        "short_id": "Xu",
+        "date_ce": 1105,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 64,
+        "n_blocks": 1459,
+        "n_graphemes": 3486,
+        "n_lacuna_slots": 678
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Zhonggong",
+        "short_id": "Zhong",
+        "date_ce": 1150,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 50,
+        "n_blocks": 1688,
+        "n_graphemes": 4441,
+        "n_lacuna_slots": 748
+      },
+      {
+        "doc_id": "Epitaph_for_Gu_Yelu",
+        "short_id": "Gu",
+        "date_ce": 1115,
+        "fidelity_tier": "ch85_template_verified",
+        "has_parallel_chinese": false,
+        "n_lines": 25,
+        "n_blocks": 506,
+        "n_graphemes": 1301,
+        "n_lacuna_slots": 182
+      },
+      {
+        "doc_id": "Epitaph_for_Xiao_Chala_Excerpt",
+        "short_id": "XiaoChala_1113_Excerpt",
+        "date_ce": 1113,
+        "fidelity_tier": "vector_exact",
+        "has_parallel_chinese": true,
+        "n_lines": 2,
+        "n_blocks": 84,
+        "n_graphemes": 204,
+        "n_lacuna_slots": 0
+      }
+    ]
+  },
+  "frontier_progression": {
+    "n_orig67": 67,
+    "n_unres31": 31,
+    "orig67_ge5": {
+      "ws8": 19,
+      "v3_total": 25,
+      "v4_explore": 40,
+      "v4_total": 45,
+      "v5_explore": 41,
+      "v5_total": 46
+    },
+    "orig67_ge10": {
+      "ws8": 5,
+      "v3_total": 13,
+      "v4_explore": 21,
+      "v4_total": 27,
+      "v5_explore": 21,
+      "v5_total": 27
+    },
+    "unres31_ge5": {
+      "ws8": 9,
+      "v3_total": 11,
+      "v4_explore": 17,
+      "v4_total": 19,
+      "v5_explore": 17,
+      "v5_total": 19
+    },
+    "unres31_ge10": {
+      "ws8": 2,
+      "v3_total": 5,
+      "v4_explore": 9,
+      "v4_total": 10,
+      "v5_explore": 9,
+      "v5_total": 10
+    },
+    "unres31_tokens": {
+      "ws8": 110,
+      "v3_total": 165,
+      "v4_total": 283,
+      "v5_explore": 249,
+      "v5_total": 283
+    }
+  },
+  "conflict_5_growth": [
+    {
+      "codepoint": "U+18BC4",
+      "glyph": "𘯄",
+      "rt_proposal": "na2",
+      "ws8": 3,
+      "v3_total": 7,
+      "v4_total": 11,
+      "v5_explore": 9,
+      "v5_blind_v2_gao": 1,
+      "v5_blind_v3_daorenyi": 1,
+      "v5_total": 11,
+      "delta_v5_vs_v4": 0
+    },
+    {
+      "codepoint": "U+18CA7",
+      "glyph": "𘲧",
+      "rt_proposal": "dalu",
+      "ws8": 9,
+      "v3_total": 17,
+      "v4_total": 30,
+      "v5_explore": 24,
+      "v5_blind_v2_gao": 2,
+      "v5_blind_v3_daorenyi": 4,
+      "v5_total": 30,
+      "delta_v5_vs_v4": 0
+    },
+    {
+      "codepoint": "U+18B50",
+      "glyph": "𘭐",
+      "rt_proposal": "ETERNAL",
+      "ws8": 12,
+      "v3_total": 24,
+      "v4_total": 40,
+      "v5_explore": 33,
+      "v5_blind_v2_gao": 1,
+      "v5_blind_v3_daorenyi": 6,
+      "v5_total": 40,
+      "delta_v5_vs_v4": 0
+    },
+    {
+      "codepoint": "U+18C0C",
+      "glyph": "𘰌",
+      "rt_proposal": "de2",
+      "ws8": 3,
+      "v3_total": 4,
+      "v4_total": 9,
+      "v5_explore": 9,
+      "v5_blind_v2_gao": 0,
+      "v5_blind_v3_daorenyi": 0,
+      "v5_total": 9,
+      "delta_v5_vs_v4": 0
+    },
+    {
+      "codepoint": "U+18C7D",
+      "glyph": "𘱽",
+      "rt_proposal": "che",
+      "ws8": 3,
+      "v3_total": 3,
+      "v4_total": 12,
+      "v5_explore": 8,
+      "v5_blind_v2_gao": 0,
+      "v5_blind_v3_daorenyi": 4,
+      "v5_total": 12,
+      "delta_v5_vs_v4": 0
+    }
+  ],
+  "blind_test_v3_parallels_summary": {
+    "Epitaph_for_Emperor_Daozong": {
+      "zh_title": "道宗仁聖大孝文皇帝哀冊",
+      "date_ce": 1101,
+      "chinese_n_lines": 36,
+      "chinese_char_count": 1140,
+      "n_thematic_sections": 5,
+      "n_benchmark_anchors": 32,
+      "source_citation": "Chinggeltei et al. (1985) pp. 532-538 (Chinese cover p. 532-533, text pp. 533-538, 36 lines)"
+    },
+    "Epitaph_for_Empress_Renyi": {
+      "zh_title": "仁懿皇后哀冊",
+      "date_ce": 1076,
+      "chinese_n_lines": 33,
+      "chinese_char_count": 757,
+      "n_thematic_sections": 5,
+      "n_benchmark_anchors": 24,
+      "source_citation": "Chinggeltei et al. (1985) pp. 510-515 (Chinese cover p. 510, text pp. 510-515, 33 lines)"
+    }
+  },
+  "open_source_ceiling_audit": {
+    "n_downloaded_pdfs_audited": 17,
+    "altaica_catalog_entries_screened": 352,
+    "altaica_kss_edition_candidates_screened": 111,
+    "wikisource_category_khitan_small_script_count": 8,
+    "classification_counts": {
+      "DIGITIZABLE_HIGH_FIDELITY": 1,
+      "EXHAUSTED_IN_V4_PLUS_CHINESE_PARALLELS": 1,
+      "ALREADY_IN_CORPUS_VECTOR_EXACT": 2,
+      "ALREADY_IN_CORPUS_CH85": 1,
+      "REFERENCE_AND_ALREADY_IN_CORPUS": 1,
+      "REFERENCE_GLOSSARY_ONLY": 1,
+      "INACCESSIBLE_OR_LOW_FIDELITY_CEILING": 10
+    },
+    "ceiling_diagnosis": "True open-access high-fidelity KSS ceiling reached at 19 documents (13,252 legible blocks / 33,318 graphemes). Unicode 13.0 only standardized Khitan Small Script (U+18B00-U+18CFF) in March 2020; virtually all pre-2020 Chinese epigraphic journal publications (10 audited PDFs + ~20 further Altaica journal articles) print KSS inscriptions solely as raster hand-drawn calligraphic facsimiles (摹本) or stone rubbings (拓本) without Ch85/WJ2010 numeric grids or vector encodings. Breaking past 13.25k blocks requires either (a) open-access Unicode/numeric transcriptions of copyrighted Chinese compendia (Liu Fengzhu 2014; Chinggeltei et al. 2017), or (b) a dedicated 2D calligraphic KSS block-layout vision-transformer trained on annotated rubbing/facsimile pairs.",
+    "pdf_audit_table": [
+      {
+        "filename": "Wu_2018_Xiao_Chala_Last_Words.pdf",
+        "inscription": "Epitaph of Xiao Chala Xianggong (蕭查剌相公墓誌, 1113 CE — Line 5 & Lines 11-13)",
+        "pages": 14,
+        "text_layer_chars": 19291,
+        "encoding_type": "Native vector TTF (DTMCXR+Menksoft-khitan-1, 559 PUA chars, 125 unique)",
+        "classification": "DIGITIZABLE_HIGH_FIDELITY",
+        "action": "Added to corpus_v5_ceiling.json as Epitaph_for_Xiao_Chala_Excerpt (84 canonical blocks, 204 graphemes, vector_exact; 100% TTF shape-verified + 17/18 [94.4%] blind benchmark on Wu 2018 p.388 Yelü Xiangwen L34-35).",
+        "reason": "Native vector font with exact closed-form Ch1985 offset (off+1 for <=220, off+2 for >=221, plus 0xE1FB->U+18B16 [NCC 0.986], 0xE212->U+18B66 [NCC 0.968]) and exact parallel Classical Chinese text."
+      },
+      {
+        "filename": "Chinggeltei_1985_Qidan_Xiaozi_Yanjiu.pdf",
+        "inscription": "Chinggeltei et al. (1985) Qidan Xiaozi Yanjiu (9 major inscriptions + minor artifacts + Chinese parallel eulogies)",
+        "pages": 872,
+        "text_layer_chars": 0,
+        "encoding_type": "Scanned monograph with structured numeric concordance grid (pp. 157-489) + Chinese eulogy plates (pp. 510-515, 532-538)",
+        "classification": "EXHAUSTED_IN_V4_PLUS_CHINESE_PARALLELS",
+        "action": "All 9 major inscriptions already in v4 (7 Ch85 + 2 WS-8 vector_exact). Remaining Sec. 10 minor texts (pp. 618-626) are tiny/damaged graffiti (Balahada Cave 洞1-3 ~74B with 32% subscript collision, Qingling Murals 画 I-XXVI mostly damaged, plus 4-20B mirror/coin/tally fragments — excluded to preserve >=90% fidelity). Extracted complete Classical Chinese parallel eulogies for Empress Renyi (33 lines) & Emperor Daozong (36 lines).",
+        "reason": "Complete Ch85 TOC audit confirms zero remaining major inscriptions; minor Sec. 10 fragments lack clean non-colliding numeric grids."
+      },
+      {
+        "filename": "Wu_2012_Hudujin.pdf",
+        "inscription": "Epitaph of Xiao Hudujin (蕭胡睹堇墓誌, 1091 CE)",
+        "pages": 35,
+        "text_layer_chars": 39046,
+        "encoding_type": "Native vector TTF (Menksoft--khitan-1, 1,038 PUA chars)",
+        "classification": "ALREADY_IN_CORPUS_VECTOR_EXACT",
+        "action": "Already in WS-8 / v4 as Epitaph_for_Xiao_Hudujin (1,532 blocks, 3,760 graphemes, vector_exact). Used as independent Menksoft-khitan-1 calibration reference.",
+        "reason": "Complete vector_exact Unicode transcription already present since WS-8."
+      },
+      {
+        "filename": "Shimunek_2017_Xuanyi.pdf",
+        "inscription": "Eulogy for Empress Xuanyi (宣懿皇后哀冊, 1101 CE)",
+        "pages": 20,
+        "text_layer_chars": 50635,
+        "encoding_type": "Native vector TTF (BabelStoneKhitanSmallGlyphs + Menksoftkhitan1, 880 PUA chars)",
+        "classification": "ALREADY_IN_CORPUS_VECTOR_EXACT",
+        "action": "Already in WS-8 / v4 as Epitaph_for_Empress_Xuanyi (628 blocks, 1,699 graphemes, vector_exact). Verified BabelStone PUA off+1 alignment.",
+        "reason": "Complete vector_exact Unicode transcription already present since WS-8."
+      },
+      {
+        "filename": "Liu_Yu_1981_Xiao_Zhonggong.pdf",
+        "inscription": "Epitaph of Xiao Zhonggong (蕭仲恭墓誌, 1150 CE)",
+        "pages": 3,
+        "text_layer_chars": 0,
+        "encoding_type": "Scanned 3-page Chinese research note (image-only)",
+        "classification": "ALREADY_IN_CORPUS_CH85",
+        "action": "Already digitized in v4 from Chinggeltei (1985) as Epitaph_for_Xiao_Zhonggong (1,688 blocks, 4,441 graphemes).",
+        "reason": "Full numeric concordance edition already digitized in EXP16."
+      },
+      {
+        "filename": "Kane_2009_Kitan_Language_and_Script.pdf",
+        "inscription": "Grammar, glossary & Ch.6 texts (Langjun 1134, Yelü Dilie 1092, Empress Xuanyi 1101)",
+        "pages": 320,
+        "text_layer_chars": 670525,
+        "encoding_type": "Native vector text (legacy QIDAN custom font + Latin transcription)",
+        "classification": "REFERENCE_AND_ALREADY_IN_CORPUS",
+        "action": "All 3 full Ch.6 texts (Langjun, Dilie, Xuanyi) are already in WS-8 vector_exact. Extracted Daozong & Renyi line citations as cross-validation notes in daozong_renyi_chinese_parallels.json.",
+        "reason": "No additional full KSS inscription beyond WS-8."
+      },
+      {
+        "filename": "Shimunek_2007_MA_Thesis.pdf",
+        "inscription": "Towards a Reconstruction of the Kitan Language (Indiana Univ. MA Thesis)",
+        "pages": 160,
+        "text_layer_chars": 273099,
+        "encoding_type": "Native vector text (phonological reconstruction & ~150-entry wordform glossary)",
+        "classification": "REFERENCE_GLOSSARY_ONLY",
+        "action": "Audited TOC & glossary; contains comparative phonological reconstructions and isolated wordforms, no continuous KSS inscription text.",
+        "reason": "Linguistic grammar/glossary rather than an epigraphic text edition."
+      },
+      {
+        "filename": "Liu_2010_Yelu_Zongjiao.pdf",
+        "inscription": "Epitaph of Yelü Zongjiao / Prince of Guangling (耶律宗教墓誌銘, 1053 CE)",
+        "pages": 17,
+        "text_layer_chars": 0,
+        "encoding_type": "Scanned journal (Wenshi 2010/4): hand-drawn calligraphic facsimile columns (摹本, pp. 219-226)",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded to preserve >=90% grapheme fidelity.",
+        "reason": "Image-only scan with zero vector KSS font and zero Ch85/WJ2010 numeric ID grid; automated 2D calligraphic block OCR over ~378+ grapheme classes falls far below 90% precision."
+      },
+      {
+        "filename": "Guo_Liu_2009_Xiao_Jushi.pdf",
+        "inscription": "Epitaph of Xiao Jushi (金代蕭居士墓誌銘, 1175 CE)",
+        "pages": 31,
+        "text_layer_chars": 0,
+        "encoding_type": "Scanned journal (Wenshi 2009/1): hand-drawn calligraphic facsimile columns (摹本, pp. 245-257)",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded to preserve >=90% grapheme fidelity.",
+        "reason": "Image-only scan of calligraphic facsimile with interlinear Chinese glosses; no numeric ID table or vector encoding."
+      },
+      {
+        "filename": "Gai_Liu_2008_Yelu_Fubushu.pdf",
+        "inscription": "Epitaph of Yelü Fubushu / Han Ning (耶律副部署墓誌銘, ~1070s CE)",
+        "pages": 31,
+        "text_layer_chars": 16956,
+        "encoding_type": "CNKI scan with Chinese-only OCR layer; KSS text is scanned hand-drawn facsimile (摹本, pp. 99-111, 0 PUA/KSS/3-digit codes)",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded to preserve >=90% grapheme fidelity.",
+        "reason": "Text layer covers only Chinese commentary; KSS inscription exists solely as raster calligraphic columns without numeric grids."
+      },
+      {
+        "filename": "Han_1991_Yelu_Renxian.pdf",
+        "inscription": "Epitaph of Yelü Renxian (耶律仁先墓誌, 1072 CE)",
+        "pages": 9,
+        "text_layer_chars": 13026,
+        "encoding_type": "CNKI scan with noisy Chinese OCR; commentary + 56-glyph phonetic table only",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded (no full inscription text in PDF).",
+        "reason": "Explicitly omits full KSS text ('原小字词句请见校录或附录'); only Chinese interpretive notes and a 56-sign lead-type phonetic table."
+      },
+      {
+        "filename": "Wu_2002_Yelu_Renxian.pdf",
+        "inscription": "Epitaph of Yelü Renxian (耶律仁先墓誌, 1072 CE — selective lexical notes)",
+        "pages": 6,
+        "text_layer_chars": 1836,
+        "encoding_type": "CNKI scan; selective word commentary with inline raster KSS words",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded (commentary only, no full text).",
+        "reason": "6-page commentary on selected lexical items and biographical dates; does not publish the full KSS inscription."
+      },
+      {
+        "filename": "Zhao_Bao_2001_Yelu_Zhixian.pdf",
+        "inscription": "Epitaph of Yelü Zhixian (耶律智先墓誌銘, 1094 CE)",
+        "pages": 4,
+        "text_layer_chars": 0,
+        "encoding_type": "CNKI scan (Minzu Yuwen 2001): 1-page tiny hand-drawn damaged facsimile (p. 40) + Chinese epitaph (p. 41)",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded to preserve >=90% grapheme fidelity.",
+        "reason": "Low-resolution 1-page calligraphic sketch of heavily damaged stone with interlinear Chinese notes and no numeric ID grid."
+      },
+      {
+        "filename": "Zheng_2002_Yelu_Yongning.pdf",
+        "inscription": "Epitaph of Yelü Yongning Langjun (耶律永寧郎君墓誌, 1088 CE)",
+        "pages": 5,
+        "text_layer_chars": 0,
+        "encoding_type": "CNKI scan (Minzu Yuwen 2002): 1-page low-contrast stone rubbing scan (拓本, p. 81)",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded to preserve >=90% grapheme fidelity.",
+        "reason": "Only a single noisy black-on-white stone rubbing photograph with a deep diagonal crack; no facsimile grid or numeric transcription."
+      },
+      {
+        "filename": "Han_Yoshimoto_2007_Liangguowang.pdf",
+        "inscription": "Epitaph of Prince of Liangguo / Xiao Shuzhe (梁國王墓誌銘, 1107 CE)",
+        "pages": 5,
+        "text_layer_chars": 0,
+        "encoding_type": "Scanned Chinese genealogical & chronological commentary only",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded (zero KSS inscription text in PDF).",
+        "reason": "Historical/genealogical summary in Chinese without any KSS facsimile or numeric transcription."
+      },
+      {
+        "filename": "Qinggele_Liu_2003_Taishuzu.pdf",
+        "inscription": "Eulogy for Imperial Grand-Uncle / Yelü Heluwo (皇太叔祖哀冊文, 1110 CE)",
+        "pages": 8,
+        "text_layer_chars": 0,
+        "encoding_type": "CNKI scan (Minzu Yuwen 2003/5): Chinese parallel eulogy (p. 16) + 3-page dense hand-drawn KSS facsimile (摹本, pp. 17-19)",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded to preserve >=90% grapheme fidelity.",
+        "reason": "Dense raster hand-drawn calligraphic columns with overlapping interlinear glosses and CNKI watermark; zero numeric grid or vector font."
+      },
+      {
+        "filename": "Aisin_2010_Hudugu_Guangling.pdf",
+        "inscription": "Joint study of Hudugu & Prince of Guangling (控骨里太尉妻胡覩古娘子 / 廣陵郡王)",
+        "pages": 8,
+        "text_layer_chars": 0,
+        "encoding_type": "Scanned Japanese translation & historical commentary only",
+        "classification": "INACCESSIBLE_OR_LOW_FIDELITY_CEILING",
+        "action": "Excluded (zero KSS inscription text in PDF).",
+        "reason": "Japanese commentary and translation only; no KSS text or numeric transcription."
+      }
+    ]
+  }
+}

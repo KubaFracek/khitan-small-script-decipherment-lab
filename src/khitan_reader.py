@@ -1,4 +1,4 @@
-"""Khitan Small Script (KSS) Interlinear Reader v2 & SOV Clause Translator.
+"""Khitan Small Script (KSS) Interlinear Reader v3, Contextual WSD & SOV Clause Translator.
 
 Production-grade, deterministic, scientifically honest reader combining:
   1. Unified Multi-Layer Lexicon (Kane 2009 + Otake 2017 + EXP07 blind-validated /ö,ü/ split
@@ -10,11 +10,15 @@ Production-grade, deterministic, scientifically honest reader combining:
   3. High-Precision 3–4 Block Liao/Jin Historical Onomasticon (EXP17: official titles,
      prefectures, and reign eras with Liao Late Middle Chinese phonology) + Baxter-Sagart
      Liao Early Mandarin fallback + ILCAA Dagur / Written Mongolian cognate matcher.
-  4. Block-Level Para-Mongolic Morphological Analyzer (multi-suffix stacking, 4-class vowel
+  4. Deterministic 4-Signal Contextual Word-Sense Disambiguation (EXP24 Reader v3, ``disambiguate_sense``):
+     (1) Morphological POS compatibility, (2) ±2 clean non-gap block epitaph domain context window,
+     (3) consensus-tier priority + guaranteed EN–PL semantic parity + exotic/boilerplate filtering,
+     and (4) honest ``[ambiguous: ...]`` fallback for short high-homophony stems lacking evidence.
+  5. Block-Level Para-Mongolic Morphological Analyzer (multi-suffix stacking, 4-class vowel
      harmony & (C)V->VC vowel-overlapping consistency audit).
-  5. Para-Mongolic SOV Clause Chunker & Honest EN+PL Translator (``translate_line_sov``),
+  6. Para-Mongolic SOV Clause Chunker & Honest EN+PL Translator (``translate_line_sov``),
      explicitly marking unglossed Tier C stems as ``[stem?]`` with zero fabricated words.
-  6. Calibrated 4-Tier Confidence Model (TIER_A_CONFIRMED, TIER_B_LITERATURE_OR_COGNATE,
+  7. Calibrated 4-Tier Confidence Model (TIER_A_CONFIRMED, TIER_B_LITERATURE_OR_COGNATE,
      TIER_C_PHONO_MORPH_ONLY, TIER_D_UNRESOLVED_OR_GAP) with explicit conflict flagging.
 
 CLI usage:
@@ -127,6 +131,10 @@ DOC_SIGLUM_ALIASES: dict[str, str] = {
     "zhong": "Zhong",
     "epitaph_for_gu_yelu": "Gu",
     "gu": "Gu",
+    "epitaph_for_xiao_chala_excerpt": "Chala",
+    "xiaochala_1113_excerpt": "Chala",
+    "xiaochala": "Chala",
+    "chala": "Chala",
 }
 
 
@@ -431,8 +439,213 @@ _EN_TO_PL_FALLBACK: dict[str, str] = {
     "chinese": "chiński (Han)",
 }
 
+# Reader v3 expanded verified EN -> PL scholarly dictionary (used when enable_wsd=True)
+_WSD_EN_TO_PL_V3: dict[str, str] = {
+    **_EN_TO_PL_FALLBACK,
+    "live somewhere, reside; sit": "mieszkać / siedzieć / przebywać",
+    "grandson, grandchildren": "wnuk / wnuki",
+    "grandchildren": "wnuki",
+    "imperial court": "dwór cesarski",
+    "eulogy, memorial": "elegia żałobna / memoriał",
+    "coffin of an emperor": "trumna cesarska",
+    "(the emperor) daozong (1055–1101)": "cesarz Daozong (1055–1101)",
+    "longevity and prosperity": "era Shouchang (długowieczność i pomyślność)",
+    "black rat (year)": "czarny szczur (rok cykliczny)",
+    "early winter": "wczesna zima",
+    "the four lakes": "cztery jeziora / cztery morza",
+    "maternal uncles": "wujowie ze strony matki (klan Xiao)",
+    "imperial son-in-law": "cesarski zięć (fuma)",
+    "wives and their family, female family members": "żony i krewne rodu",
+    "south-west": "południowy zachód",
+    "north-west": "północny zachód",
+    "south capital": "Południowa Stolica (Nanjing)",
+    "left wing (of the army)": "lewe skrzydło (armii)",
+    "right wing (of the army)": "prawe skrzydło (armii)",
+    "to erect, set up, build": "wznieść / zbudować",
+    "to exceed, to surpass": "przewyższać / przekraczać",
+    "to unite, to govern, past perfect": "zjednoczyć / rządzić",
+    "to unite, to govern": "zjednoczyć / rządzić",
+    "to celebrate, congratulate": "świętować / składać gratulacje",
+    "to accumulate": "gromadzić / zbierać",
+    "earth, ground": "ziemia / grunt",
+    "night": "noc",
+    "spring": "wiosna",
+    "summer": "lato",
+    "princess": "księżniczka",
+    "tablet": "tablica / inskrypcja",
+    "goodness": "dobroć / cnota",
+    "horizontal": "poziomy (klan boczny)",
+    "ceremony, ritual": "ceremonia / obrzęd",
+    "ceremony, ritual, “the way as done”": "ceremonia / obrzęd",
+    "tomb, grave, mausoleum": "grobowiec / mogiła",
+    "second, genitive": "drugi (dopełniacz)",
+    "among, genitive": "pośród / między",
+    "mourn": "opłakiwać",
+    "imperial lineage": "ród cesarski / linia dynastyczna",
+    "to be in charge etc": "zarządzać / sprawować urząd",
+    "to be in charge": "zarządzać / sprawować urząd",
+    "guard": "straż / gwardia",
+    "monastery; temple, monastery": "klasztor / świątynia",
+    "monastery": "klasztor / świątynia",
+    "my; my, mine": "mój",
+    "my, mine": "mój",
+    "soon": "wkrótce / niebawem",
+    "that year; in the same year": "tego samego roku",
+    "that year": "tego roku",
+    "young age; young, infant age": "młody wiek / dzieciństwo",
+    "infant name, milk name": "imię dziecięce",
+    "by imperial grace": "z łaski cesarskiej",
+    "punitive officer": "komisarz ekspedycyjny (Zhaotao)",
+    "investigation commissioner": "komisarz inspekcyjny (Caifang)",
+    "emperor jingzong": "cesarz Jingzong",
+    "the heir, the succeeding khan": "następca tronu / kagan",
+    "as the inscription said": "jak głosi inskrypcja",
+    "early, premature death, to die early": "przedwczesna śmierć",
+    "official, minister; state man": "urzędnik / minister",
+    "official, minister": "urzędnik / minister",
+    "head of county, prefecture, county wang": "książę komanderii (Junwang)",
+    "prime minister": "pierwszy minister",
+    "commander-in-chief": "naczelny dowódca",
+    "khitan": "Kitanowie / kitański",
+    "simultaneous(ly), concurrent(ly)": "jednocześnie / równocześnie",
+    "central": "środkowy / centralny",
+    "time, occasion, while, interval": "czas / okazja / pora",
+    "was meeting up": "spotkał się / stawił się",
+    "reign title (tianqing, 1111–1120)": "era Tianqing (1111–1120)",
+    "a reign title(1111-1118), heaven": "era Tianqing (1111–1120)",
+    "a reign title (1085–1095)": "era Da'an (1085–1094)",
+    "(according to) the (imperial) edict received": "zgodnie z otrzymanym edyktem cesarskim",
+    "the son was in position to succeed": "syn objął następstwo",
+    "the great mourning ceremony; temple ceremony": "wielka ceremonia żałobna / świątynna",
+    "langjun of the bureau of seals and tallies": "dworzanin Urzędu Pieczęci i Znaków",
+    "those two of them": "ci dwaj spośród nich",
+    "second or midle ancestor, uncle": "drugi przodek / stryj",
+    "second or middle ancestor, uncle": "drugi przodek / stryj",
+    "birth father, own father": "rodzony ojciec",
+    "these offices, titles": "te urzędy / tytuły",
+    "the owner of the tombstone, genitive": "zmarły właściciel epitafium",
+    "should not marry, not given in marriage": "nie wydana za mąż",
+    "the district or prefecture shen": "prefektura Shen",
+    "south side of a hill": "południowe zbocze / południe",
+    "old, senior, chief, head": "starszy / naczelny / główny",
+    "vice, deputy": "zastępca / wice-",
+    "further, repeat(edly), again": "ponownie / wielokrotnie",
+    "not exist, die, 2. disappear": "nie istnieć / zniknąć / umrzeć",
+    "not exist, die": "nie istnieć / umrzeć",
+    "nephew": "bratanek / siostrzeniec",
+    "tatar": "Tatarzy (Zubu)",
+    "tatar; tatar": "Tatarzy (Zubu)",
+    "since his childhood, small": "od dzieciństwa / mały",
+    "young, from his childhood": "młody / od dzieciństwa",
+    "a reign year": "rok panowania",
+    "fifth, feminine": "piąta (ż.)",
+    "and, side by side, together": "razem / wspólnie / oraz",
+    "to move away, change the position": "przenieść (się) / zmienić miejsce",
+    "name of a prefecture, xian": "nazwa prefektury (Xian)",
+    "hill, mountain": "wzgórze / góra",
+    "during (?)": "podczas (?)",
+    "during": "podczas",
+    "copula, to be": "być / istnieć",
+    "to be alive, to exist": "żyć / istnieć",
+    "sadness, mourning": "smutek / żałoba",
+    "palace": "pałac",
+    "tomb": "grobowiec",
+    "tribe name": "nazwa plemienia",
+    "tribe name, genitive": "nazwa plemienia",
+    "again": "ponownie / znów",
+    "of the emperor": "cesarza / cesarski",
+    "title": "tytuł",
+    "title; title": "tytuł",
+    "ancestor": "przodek",
+    "ancestor; ancestor": "przodek",
+    "famous (?)": "sławny (?)",
+    "a person's name": "imię własne",
+    "a persons name": "imię własne",
+    "returning and arrived (official assessment)": "powrócił i przybył (ocena urzędowa)",
+    "officers of the army": "oficerowie armii",
+    "eldest son": "najstarszy syn",
+    "son heir": "syn dziedzic",
+    "daughter": "córka",
+    "morning moon": "poranny księżyc",
+    "morning dew": "poranna rosa",
+    "blue stone": "błękitny kamień",
+    "blood, blood relative, clansman, filial": "krewny krwi / współplemieniec",
+    "the day of closing the tomb": "dzień zamknięcia grobowca",
+    "cover up, close, burial ceremony": "zamknięcie grobowca / ceremonia pogrzebowa",
+    "the closing ceremony (of the tomb)": "ceremonia zamknięcia grobowca",
+    "envoy in palace, plural": "wysłannicy pałacowi",
+    "the emperor taizong (926-947)": "cesarz Taizong (926–947)",
+    "the emperor tianzuo (1101-1111)": "cesarz Tianzuo (1101–1125)",
+    "chengtian empress dowager, genitive": "cesarzowa wdowa Chengtian",
+    "a female title": "tytuł kobiecy",
+    "duke of qin": "książę Qin (Qinguo Gong)",
+    "duke of bin country": "książę Bin (Binguo Gong)",
+    "(local) king of state chu": "król państwa Chu",
+    "grand general; general-in-chief": "wielki generał",
+    "prime/ great minister": "wielki pierwszy minister",
+    "holy, sacred": "święty / sakralny",
+    "to grant, to award": "nadać / obdarzyć",
+    "granted, awarded": "nadany / obdarzony",
+    "separate, discrete, detachment": "oddzielny / wydzielony oddział",
+    "multiplication, reproduction": "rozmnożenie / liczne potomstwo",
+    "an administrative unit, village": "jednostka administracyjna / wieś",
+    "jurchen / gold": "Dżurdżeni / złoto",
+    "soldiers, army, military": "żołnierze / armia / wojsko",
+    "to meet with, call on": "spotkać się / odwiedzić",
+    "autumn, fall": "jesień",
+    "autumn, fall; autumn, fall": "jesień",
+    "died": "zmarł",
+    "to become ill, past tense": "zachorował",
+    "to become ill": "zachorować",
+    "holy, genitive": "święty / dostojny",
+    "level, grade, rank": "stopień / ranga",
+    "ordo-palace": "pałac / orda",
+    "to exist; to be, to exist": "istnieć / być",
+    "to exist": "istnieć / być",
+    "spring, vernal": "wiosna",
+    "summer, estival": "lato",
+    "winter, hibernal": "zima",
+}
 
-def _clean_scholarly_gloss_en(raw_en: str) -> str:
+# Known broken EXP18 auto-PL mismatches (PL string -> required EN keyword substrings to be valid)
+_BROKEN_PL_GUARD: dict[str, tuple[str, ...]] = {
+    "i, oraz": ("and", "together", "also", "plus"),
+    "czerwony": ("red", "crimson", "scarlet", "bing"),
+    "czarny": ("black", "dark", "ren/gui"),
+    "niebieski": ("blue", "green", "azure", "cyan"),
+    "syn": ("son", "child", "boy", "heir"),
+    "być, istnieć": ("be", "exist", "copula", "was", "alive"),
+    "wszystek, razem / północny": ("all", "together", "north"),
+    "siedzieć, przebywać (sa'u-)": ("sit", "reside", "live"),
+    "straż, oddział, zarządzać": ("guard", "charge", "office", "administer", "unit"),
+    "czynić, budować / zima": ("make", "build", "do", "winter"),
+    "uczyć się, pytać (sur-)": ("learn", "study", "ask", "inquire"),
+    "oddzielić, rozdzielić (sal-)": ("separate", "divide", "split"),
+    "łaska, rozkaz, zasługa": ("grace", "favor", "order", "merit", "edict"),
+    "zachód / radość / tytuł": ("west", "joy", "title"),
+    "zabić / złożyć, przyjąć": ("kill", "slay", "receive", "submit"),
+    "żałoba, smutek / żałobny": ("mourn", "sad", "grief", "lament"),
+    "zatrzymać, ustanowić / xianyong": ("stop", "hold", "establish", "xianyong"),
+    "połączyć, zjednoczyć, poślubić (qolbo-)": ("unite", "join", "marry", "ally"),
+    "niebieski, błękitny / klan": ("blue", "clan", "azure"),
+    "mówić, czynić / jak": ("speak", "say", "do", "how"),
+    "czynić, mówić / jasny": ("do", "say", "speak", "bright"),
+    "wewnątrz, wewnętrzny (dotora)": ("inside", "inner", "interior"),
+    "kraj / państwo": ("country", "state", "kingdom", "realm"),
+    "państwo, kraj (guo) / biegnąć": ("country", "state", "run"),
+    "rok; czarny": ("black", "rat", "year"),
+}
+
+# Raw dictionary boilerplate / exotic patterns to clean or penalize in WSD v3
+_WSD_EXOTIC_REGEX = re.compile(
+    r"dendrobium|orchidea|orchid|red-throated eagle|\bfalcon\b|to knead|"
+    r"en exclamation|adopted to the ao-yan|adopted by the paternal uncle|"
+    r"the som and the t-qó|\?\?+",
+    re.I,
+)
+
+
+def _clean_scholarly_gloss_en(raw_en: str, wsd_clean: bool = False) -> str:
     """Clean raw EXP18 scholarly English gloss for concise interlinear & translation display."""
     s = (raw_en or "").strip()
     if not s:
@@ -443,6 +656,19 @@ def _clean_scholarly_gloss_en(raw_en: str) -> str:
     # Strip trailing bibliographic citation tails (e.g., ', K91, beng 崩 C449, ?to Mo...')
     s = re.split(r",\s*(?:K\d+|C\d+|\d+x\b|\?to\s+Mo|cf\.\s+Mo)", s, maxsplit=1)[0]
     s = re.split(r"\s+(?:K\d+|C\d+)\b", s, maxsplit=1)[0]
+    if wsd_clean:
+        # Clean noisy raw dictionary boilerplate, double question marks, and typos
+        s = re.sub(r"^en exclamation,\s*a cry,\s*", "", s, flags=re.I)
+        s = re.sub(r"\s*,\s*see above.*$", "", s, flags=re.I)
+        s = re.sub(r"\s*\?\?+", " (?)", s)
+        s = re.sub(r"^\?\s*([A-Za-z])", r"\1 (?)", s)
+        s = re.sub(r";\s*to supress\b", "", s, flags=re.I)
+        s = re.sub(r",\s*dative-locative\b", "", s, flags=re.I)
+        s = re.sub(r"\ba reign title\(1111-1118\),\s*Heaven\b", "reign title (Tianqing, 1111–1120)", s, flags=re.I)
+        s = re.sub(r"\b“was returning and arrived” a general assessment.*$", "returning and arrived (official assessment)", s, flags=re.I)
+        s = re.sub(r"\bthe offical dip.*$", "", s, flags=re.I)
+        s = re.sub(r"\s*\(\s*$", "", s)
+        s = re.sub(r"\s{2,}", " ", s)
     # Keep first primary sense if semicolon list is overly long
     if len(s) > 58 and ";" in s:
         s = s.split(";")[0].strip()
@@ -452,16 +678,49 @@ def _clean_scholarly_gloss_en(raw_en: str) -> str:
     return s
 
 
-def _select_scholarly_gloss_pl(clean_en: str, raw_pl: str) -> str:
+def _pl_matches_en_semantic_guard(en_low: str, pl_low: str) -> bool:
+    """Return False if raw EXP18 Polish gloss is a known homophone/keyword mismatch for clean_en."""
+    # Exact verified v3 EN -> PL dictionary match is always valid
+    v3_exact = _WSD_EN_TO_PL_V3.get(en_low)
+    if v3_exact and v3_exact.lower() == pl_low:
+        return True
+    # Never allow 'i, oraz' unless EN is actually a conjunction
+    if pl_low == "i, oraz" or pl_low.endswith("; i, oraz"):
+        if not (en_low.startswith("and") or en_low in ("and, also", "and, side by side, together")):
+            return False
+    # Never allow 'syn' for 'son-in-law'
+    if pl_low == "syn" and "son-in-law" in en_low:
+        return False
+    # Never allow bare 'cesarz' for 'coffin of an emperor' or named emperors
+    if pl_low == "cesarz" and ("coffin" in en_low or "daozong" in en_low or "jingzong" in en_low or "taizong" in en_low or "tianzuo" in en_low):
+        return False
+    # Check explicit broken-PL map
+    if pl_low in _BROKEN_PL_GUARD:
+        req_words = _BROKEN_PL_GUARD[pl_low]
+        if not any(w in en_low for w in req_words):
+            return False
+    # Guard against multi-homophone PL strings (e.g. 'a / b / c') when EN is a single simple word
+    if " / " in pl_low and len(pl_low.split(" / ")) >= 3 and ";" not in en_low and "/" not in en_low and "," not in en_low:
+        return False
+    return True
+
+
+def _select_scholarly_gloss_pl(clean_en: str, raw_pl: str, strict_parity: bool = False) -> str:
     """Return a clean, consistent Polish gloss matching clean_en without fabricating."""
     en_low = clean_en.lower().strip()
-    if en_low in _EN_TO_PL_FALLBACK:
-        return _EN_TO_PL_FALLBACK[en_low]
-    first_clause = en_low.split(";")[0].split(",")[0].strip()
-    if first_clause in _EN_TO_PL_FALLBACK:
-        return _EN_TO_PL_FALLBACK[first_clause]
+    lut = _WSD_EN_TO_PL_V3 if strict_parity else _EN_TO_PL_FALLBACK
+    if en_low in lut:
+        return lut[en_low]
+    semi_first = en_low.split(";")[0].strip()
+    if semi_first in lut:
+        return lut[semi_first]
+    first_clause = semi_first.split(",")[0].strip()
+    if first_clause in lut:
+        return lut[first_clause]
     pl = (raw_pl or "").strip()
     if pl and "[EN]" not in pl and len(pl) <= 55:
+        if strict_parity and not _pl_matches_en_semantic_guard(en_low, pl.lower()):
+            return f"{clean_en} [EN]"
         # Guard against mismatched homophone Polish glosses where EN is clear simple noun
         if en_low == "water" and "woda" not in pl.lower():
             return "woda"
@@ -471,6 +730,1339 @@ def _select_scholarly_gloss_pl(clean_en: str, raw_pl: str) -> str:
             return "południe / południowy"
         return pl.split("/")[0].strip() if len(pl) > 42 else pl
     return f"{clean_en} [EN]"
+
+
+# ---------------------------------------------------------------------------
+# Reader v3 Deterministic 4-Signal Contextual WSD Tables (EXP24)
+# ---------------------------------------------------------------------------
+WSD_VERBAL_MORPH_TAGS: frozenset[str] = frozenset({
+    "PST/CVB", "CAUS-PST", "PROG-CAUS-PST", "CAUS.FUT", "PASS",
+    "CVB", "PTCP", "CAUS", "CAUS/PTCP", "CAUS-PTCP", "CAUS-PTCP-GEN", "CAUS-PTCP.GEN",
+})
+WSD_STRONG_VERBAL_TAGS: frozenset[str] = frozenset({
+    "PST/CVB", "CAUS-PST", "PROG-CAUS-PST", "CAUS.FUT", "PASS", "CVB",
+})
+WSD_NOMINAL_MORPH_TAGS: frozenset[str] = frozenset({
+    "GEN", "DAT.LOC", "INS", "ACC/GEN", "PL", "POSS/ADJ",
+})
+
+WSD_DOMAIN_KEYWORDS: dict[str, frozenset[str]] = {
+    "COURT_TITLE": frozenset({
+        "title", "emperor", "empress", "prince", "duke", "minister", "shangshu", "zhongshu",
+        "shizhong", "taishi", "situ", "shari", "courtier", "official", "imperial", "palace",
+        "ordu", "hall", "court", "edict", "order", "seal", "bureau", "governor", "prefect",
+        "director", "commissioner", "chancellor", "councillor", "wang", "gong", "office",
+        "state", "country", "dynasty", "reign", "rule", "writing", "record", "compose",
+    }),
+    "MILITARY": frozenset({
+        "military", "army", "general", "marshal", "commander", "dutong", "shumi", "jiedushi",
+        "zhaotao", "punitive", "infantry", "division", "wing", "left", "right", "guard",
+        "war", "troops", "dragon", "tiger", "camp", "subdue", "borderland",
+    }),
+    "CALENDAR_DATE": frozenset({
+        "calendar", "era", "year", "month", "day", "sexagenary", "zodiac", "numeral",
+        "winter", "spring", "summer", "autumn", "season", "time", "first", "middle",
+        "half", "date", "age", "color", "rat", "ox", "tiger", "hare", "dragon", "snake",
+        "horse", "sheep", "monkey", "rooster", "dog", "pig",
+    }),
+    "OBITUARY_MOURNING": frozenset({
+        "die", "died", "death", "mourn", "grief", "lament", "tomb", "mausoleum", "burial",
+        "bury", "coffin", "eulogy", "elegy", "epitaph", "age", "life", "longevity",
+        "pass_away", "eternal", "blessing", "temple", "ancestor",
+    }),
+    "KINSHIP_GENEALOGY": frozenset({
+        "son", "child", "daughter", "wife", "lady", "mother", "father", "brother", "sister",
+        "uncle", "maternal_uncles", "grandson", "descendant", "spouse", "husband", "clan",
+        "yelu", "xiao", "family", "household", "lineage", "heir", "marry", "born", "nephew",
+        "son-in-law", "princess", "tent", "house",
+    }),
+    "GEOGRAPHY_TRAVEL": frozenset({
+        "region", "borderland", "mountain", "river", "water", "capital", "prefecture",
+        "place", "east", "south", "west", "north", "path", "way", "travel", "move",
+        "arrive", "return", "hunt", "corridor", "hall", "qianling", "liangshan", "tang",
+        "peace", "affair", "forest", "lake",
+    }),
+    "EULOGY_POETRY": frozenset({
+        "heaven", "earth", "sun", "moon", "bright", "harmony", "good", "great", "sacred",
+        "holy", "ritual", "ceremony", "virtue", "blessing", "eternal", "history", "script",
+        "write", "inscribe", "compose", "know", "praise",
+    }),
+}
+
+# Curated Multi-Sense Inventory for Recurring Polysemous / Homophonic Khitan Stems.
+# Every sense carries verified EN + PL parity, POS, domains, concept tags, prior, and consensus tier.
+# Zero document-specific leakage: strictly general published Khitan philology (Kane 2009 / WJ 2010 / CWJ 2017 / RT 2026).
+POLYSEMOUS_SENSE_INVENTORY: dict[str, dict[str, Any]] = {
+    "hur.u": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "guard_office",
+                "en": "guard / office / be in charge",
+                "pl": "straż / urząd / zarządzać",
+                "pos": "NOUN_OR_VERB",
+                "domains": {"COURT_TITLE", "MILITARY", "EULOGY_POETRY", "GEOGRAPHY_TRAVEL"},
+                "tags": ["guard", "office", "military", "administer"],
+                "priority": 1.3,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "orchid_exotic",
+                "en": "dendrobium (orchid)",
+                "pl": "dendrobium (storczyk)",
+                "pos": "NOUN",
+                "domains": set(),
+                "tags": ["plant"],
+                "priority": -2.5,
+                "is_exotic": True,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "hur.u.ur.bun": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "in_charge",
+                "en": "be in charge / administer",
+                "pl": "zarządzać / sprawować urząd",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "MILITARY", "EULOGY_POETRY"},
+                "tags": ["administer", "office", "charge"],
+                "priority": 1.3,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "eu": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "age_eu_ur",
+                "en": "age / years of life",
+                "pl": "wiek / lata życia",
+                "pos": "NOUN",
+                "domains": {"CALENDAR_DATE", "OBITUARY_MOURNING"},
+                "tags": ["age", "year", "life"],
+                "priority": 0.7,
+                "morph_boost": {"INS": 3.4},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "die_obituary",
+                "en": "to die / pass away",
+                "pl": "umrzeć / odejść",
+                "pos": "VERB",
+                "domains": {"OBITUARY_MOURNING"},
+                "tags": ["die", "death"],
+                "priority": 0.9,
+                "morph_boost": {"PST/CVB": 2.4, "CAUS-PST": 2.2, "CVB": 1.8, "PASS": 1.5},
+                "is_exotic": False,
+                "consensus_tier": "CONFIRMED_BILINGUAL",
+            },
+            {
+                "id": "without_none",
+                "en": "without / none / non-existent",
+                "pl": "brak / bez / nieobecny",
+                "pos": "PARTICLE",
+                "domains": {"GEOGRAPHY_TRAVEL", "COURT_TITLE", "EULOGY_POETRY"},
+                "tags": ["negation", "none"],
+                "priority": 0.75,
+                "morph_boost": {"GEN": 2.2},
+                "neighbor_boost_tags": {"peace", "affair", "region", "borderland"},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "so": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "sit_reside",
+                "en": "sit / reside / hold seat (sa'u-)",
+                "pl": "siedzieć / przebywać / zasiadać (sa'u-)",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "GEOGRAPHY_TRAVEL", "EULOGY_POETRY", "OBITUARY_MOURNING"},
+                "tags": ["sit", "reside"],
+                "priority": 1.2,
+                "morph_boost": {"PTCP": 2.5, "PST/CVB": 2.5, "CVB": 2.0, "CAUS": 2.0, "GEN": 0.6},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "great_so",
+                "en": "great / eminent",
+                "pl": "wielki / znakomity",
+                "pos": "ADJ",
+                "domains": {"EULOGY_POETRY", "COURT_TITLE"},
+                "tags": ["great"],
+                "priority": 0.45,
+                "is_exotic": False,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "ho": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "unite_caus",
+                "en": "unite / gather / join together",
+                "pl": "zjednoczyć / zgromadzić / połączyć",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "MILITARY", "EULOGY_POETRY", "GEOGRAPHY_TRAVEL"},
+                "tags": ["unite", "gather", "together"],
+                "priority": 1.1,
+                "morph_boost": {"CAUS": 2.6, "PTCP": 2.0, "CAUS-PTCP": 2.6, "PST/CVB": 2.4},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "body_oneself",
+                "en": "body / oneself / in person",
+                "pl": "ciało / sam / osobiście",
+                "pos": "NOUN",
+                "domains": {"EULOGY_POETRY", "KINSHIP_GENEALOGY", "OBITUARY_MOURNING", "COURT_TITLE"},
+                "tags": ["body", "person", "self"],
+                "priority": 0.95,
+                "morph_boost": {"INS": 1.5, "DAT.LOC": 1.2, "GEN": 0.8},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "all_north",
+                "en": "all / together / north",
+                "pl": "wszyscy / razem / północ",
+                "pos": "ADV",
+                "domains": {"MILITARY", "GEOGRAPHY_TRAVEL"},
+                "tags": ["all", "together", "north"],
+                "priority": 0.75,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "au": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "take_marry",
+                "en": "take / marry / receive (ab-)",
+                "pl": "wziąć / poślubić / otrzymać (ab-)",
+                "pos": "VERB",
+                "domains": {"KINSHIP_GENEALOGY", "COURT_TITLE", "MILITARY", "EULOGY_POETRY"},
+                "tags": ["take", "marry", "receive"],
+                "priority": 1.1,
+                "morph_boost": {"PST/CVB": 3.0, "CAUS": 2.2, "CAUS-PST": 2.5, "CVB": 2.2, "PTCP": 2.0},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "elder_sister",
+                "en": "elder sister (hon.)",
+                "pl": "starsza siostra (hon.)",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY"},
+                "tags": ["sister", "kinship"],
+                "priority": 0.9,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "eu.ul": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "make_build",
+                "en": "make / build / perform (üile-)",
+                "pl": "czynić / budować / wykonywać (üile-)",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY", "OBITUARY_MOURNING", "GEOGRAPHY_TRAVEL"},
+                "tags": ["make", "build", "do"],
+                "priority": 1.15,
+                "morph_boost": {"PST/CVB": 3.0, "CAUS": 2.5, "CAUS/PTCP": 2.5, "PTCP": 2.2, "CVB": 2.2},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "cloud_winter",
+                "en": "cloud / winter",
+                "pl": "chmura / zima",
+                "pos": "NOUN",
+                "domains": {"CALENDAR_DATE", "GEOGRAPHY_TRAVEL", "EULOGY_POETRY"},
+                "tags": ["cloud", "winter"],
+                "priority": 0.75,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "x.iu": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: x.iu (younger sister / xiu-homophone)]",
+        "ambig_pl": "[niejednoznaczne: x.iu (młodsza siostra / homonim xiu)]",
+        "senses": [
+            {
+                "id": "younger_sister",
+                "en": "younger sister",
+                "pl": "młodsza siostra",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY"},
+                "tags": ["sister", "kinship"],
+                "priority": 0.6,
+                "forbid_morph": {"AGT/ATTR"},
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "s.en": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "life_longevity",
+                "en": "life / age / longevity",
+                "pl": "życie / długowieczność",
+                "pos": "NOUN",
+                "domains": {"OBITUARY_MOURNING", "CALENDAR_DATE", "EULOGY_POETRY", "KINSHIP_GENEALOGY"},
+                "tags": ["life", "longevity", "age"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "good_noble",
+                "en": "good / noble / virtuous",
+                "pl": "dobry / szlachetny",
+                "pos": "ADJ",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY"},
+                "tags": ["good", "noble"],
+                "priority": 0.85,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "g.ui": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "state_guo",
+                "en": "state / country (guo)",
+                "pl": "państwo / kraj (guo)",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE", "MILITARY", "GEOGRAPHY_TRAVEL"},
+                "tags": ["state", "country"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "personal_name",
+                "en": "personal name (Gui)",
+                "pl": "imię własne (Gui)",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY"},
+                "tags": ["name", "person"],
+                "priority": 0.8,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "po": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "time_era",
+                "en": "time / era / season",
+                "pl": "czas / okres",
+                "pos": "NOUN",
+                "domains": {"CALENDAR_DATE", "EULOGY_POETRY", "COURT_TITLE", "OBITUARY_MOURNING"},
+                "tags": ["time", "era"],
+                "priority": 1.2,
+                "is_exotic": False,
+                "consensus_tier": "CONFIRMED_BILINGUAL",
+            },
+            {
+                "id": "verbal_po",
+                "en": "occur / pass / become (po-)",
+                "pl": "wydarzyć się / przeminąć (po-)",
+                "pos": "VERB",
+                "domains": {"EULOGY_POETRY", "GEOGRAPHY_TRAVEL", "OBITUARY_MOURNING"},
+                "tags": ["occur", "become"],
+                "priority": 0.8,
+                "morph_boost": {"PST/CVB": 2.8, "PTCP": 2.6, "CAUS": 2.2, "CVB": 2.2},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "p.o": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "time_era",
+                "en": "time / era / season",
+                "pl": "czas / okres",
+                "pos": "NOUN",
+                "domains": {"CALENDAR_DATE", "EULOGY_POETRY", "COURT_TITLE", "OBITUARY_MOURNING"},
+                "tags": ["time", "era"],
+                "priority": 1.2,
+                "is_exotic": False,
+                "consensus_tier": "CONFIRMED_BILINGUAL",
+            },
+            {
+                "id": "verbal_po",
+                "en": "occur / pass / become (po-)",
+                "pl": "wydarzyć się / przeminąć (po-)",
+                "pos": "VERB",
+                "domains": {"EULOGY_POETRY", "GEOGRAPHY_TRAVEL", "OBITUARY_MOURNING"},
+                "tags": ["occur", "become"],
+                "priority": 0.8,
+                "morph_boost": {"PST/CVB": 2.8, "PTCP": 2.6, "CAUS": 2.2, "CVB": 2.2},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "t.bu": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "establish_appoint",
+                "en": "establish / appoint / submit",
+                "pl": "ustanowić / powołać / złożyć",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY", "MILITARY"},
+                "tags": ["establish", "appoint"],
+                "priority": 1.15,
+                "morph_boost": {"PST/CVB": 2.8, "CAUS": 2.4, "CVB": 2.2, "PTCP": 2.0},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "person_tabuye",
+                "en": "person / Tabuye",
+                "pl": "osoba / Tabuye",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY"},
+                "tags": ["person"],
+                "priority": 0.7,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "t.ge": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "pass_away_speak",
+                "en": "pass away / speak / say",
+                "pl": "zmarł / powiedzieć / rzec",
+                "pos": "VERB",
+                "domains": {"OBITUARY_MOURNING", "EULOGY_POETRY", "COURT_TITLE"},
+                "tags": ["die", "speak"],
+                "priority": 1.05,
+                "morph_boost": {"PST/CVB": 2.5, "CVB": 2.2, "CAUS": 2.0, "PTCP": 1.8},
+                "is_exotic": False,
+                "consensus_tier": "CONFIRMED_BILINGUAL",
+            },
+            {
+                "id": "south",
+                "en": "south / southern",
+                "pl": "południe / południowy",
+                "pos": "ADJ",
+                "domains": {"GEOGRAPHY_TRAVEL", "MILITARY"},
+                "tags": ["south"],
+                "priority": 0.85,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "t.ud": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "army_commander",
+                "en": "army commander / provincial governor",
+                "pl": "dowódca wojskowy / namiestnik",
+                "pos": "TITLE",
+                "domains": {"MILITARY", "COURT_TITLE"},
+                "tags": ["commander", "military", "title"],
+                "priority": 1.15,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "hold_establish",
+                "en": "hold / establish / restrain",
+                "pl": "zatrzymać / ustanowić",
+                "pos": "VERB",
+                "domains": {"EULOGY_POETRY", "COURT_TITLE"},
+                "tags": ["hold", "establish"],
+                "priority": 0.85,
+                "morph_boost": {"PST/CVB": 2.4, "CAUS": 2.2, "CVB": 2.0, "PTCP": 1.8},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "ho.l.b": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "imperial_lineage",
+                "en": "imperial lineage / allied clan",
+                "pl": "ród cesarski / koligacja",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY", "COURT_TITLE"},
+                "tags": ["lineage", "clan", "imperial"],
+                "priority": 1.15,
+                "morph_boost": {"GEN": 1.4},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "unite_marry",
+                "en": "unite / join / marry (qolbo-)",
+                "pl": "połączyć / zjednoczyć / poślubić (qolbo-)",
+                "pos": "VERB",
+                "domains": {"KINSHIP_GENEALOGY", "COURT_TITLE", "EULOGY_POETRY"},
+                "tags": ["unite", "marry"],
+                "priority": 0.95,
+                "morph_boost": {"PST/CVB": 2.5, "CAUS": 2.2, "CVB": 2.0, "PTCP": 1.8},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "g.en": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "mourn_grief",
+                "en": "mourn / grief / mourning",
+                "pl": "żałoba / opłakiwać",
+                "pos": "VERB",
+                "domains": {"OBITUARY_MOURNING", "EULOGY_POETRY"},
+                "tags": ["mourn", "grief"],
+                "priority": 1.15,
+                "morph_boost": {"CAUS-PTCP.GEN": 2.2, "CAUS": 1.8, "PST/CVB": 2.0},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "record_gen",
+                "en": "record / inscribe",
+                "pl": "zapisać / odnotować",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE"},
+                "tags": ["record"],
+                "priority": 0.6,
+                "is_exotic": False,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "s.al": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "mountain_range",
+                "en": "mountain range / ridge",
+                "pl": "pasmo górskie",
+                "pos": "NOUN",
+                "domains": {"GEOGRAPHY_TRAVEL", "EULOGY_POETRY"},
+                "tags": ["mountain"],
+                "priority": 1.0,
+                "morph_boost": {"PL": 1.4, "GEN": 1.0, "DAT.LOC": 1.0},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "divide_separate",
+                "en": "separate / divide (sal-)",
+                "pl": "oddzielić / rozdzielić (sal-)",
+                "pos": "VERB",
+                "domains": {"MILITARY", "EULOGY_POETRY"},
+                "tags": ["divide", "separate"],
+                "priority": 0.95,
+                "morph_boost": {"PST/CVB": 2.6, "CAUS": 2.2, "CVB": 2.0, "PTCP": 1.8},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "x.s.ge": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "region_area",
+                "en": "region / area / section",
+                "pl": "kraina / obszar",
+                "pos": "NOUN",
+                "domains": {"GEOGRAPHY_TRAVEL", "MILITARY", "EULOGY_POETRY"},
+                "tags": ["region", "area"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "imperial_grace",
+                "en": "imperial grace / favor (kesig)",
+                "pl": "łaska cesarska / przychylność (kesig)",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE", "OBITUARY_MOURNING"},
+                "tags": ["grace", "favor", "imperial"],
+                "priority": 0.95,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "x.s": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "side_region",
+                "en": "side / region / area",
+                "pl": "strona / obszar",
+                "pos": "NOUN",
+                "domains": {"GEOGRAPHY_TRAVEL", "EULOGY_POETRY"},
+                "tags": ["region", "area"],
+                "priority": 1.0,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "grace_merit",
+                "en": "imperial grace / merit",
+                "pl": "łaska / zasługa",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE"},
+                "tags": ["grace", "merit"],
+                "priority": 0.85,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "s.ur": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "learn_study",
+                "en": "learn / study / inquire (sur-)",
+                "pl": "uczyć się / pytać (sur-)",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY"},
+                "tags": ["learn", "study"],
+                "priority": 1.05,
+                "morph_boost": {"PST/CVB": 2.4, "CAUS": 2.0, "CVB": 2.0, "PTCP": 1.8},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "provisional",
+                "en": "provisional / temporary",
+                "pl": "tymczasowy / przejściowy",
+                "pos": "ADV",
+                "domains": {"CALENDAR_DATE", "GEOGRAPHY_TRAVEL"},
+                "tags": ["temporary"],
+                "priority": 0.75,
+                "is_exotic": False,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "al": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "comprehend_know",
+                "en": "know well / comprehend",
+                "pl": "dobrze znać / rozumieć",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY"},
+                "tags": ["know", "wise"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "slay_subdue",
+                "en": "subdue / slay (al-)",
+                "pl": "pokonać / zabić (al-)",
+                "pos": "VERB",
+                "domains": {"MILITARY", "OBITUARY_MOURNING"},
+                "tags": ["kill", "subdue", "military"],
+                "priority": 0.9,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "s.ung": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "zong_person",
+                "en": "temple-name (-zong) / person",
+                "pl": "imię świątynne (-zong) / osoba",
+                "pos": "TITLE",
+                "domains": {"COURT_TITLE", "KINSHIP_GENEALOGY", "EULOGY_POETRY"},
+                "tags": ["temple_name", "person", "title"],
+                "priority": 1.2,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "falcon_exotic",
+                "en": "falcon",
+                "pl": "sokół",
+                "pos": "NOUN",
+                "domains": set(),
+                "tags": ["bird"],
+                "priority": -2.5,
+                "is_exotic": True,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "x.eu": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "hou_rear_empress",
+                "en": "empress / rear / afterward (hou)",
+                "pl": "cesarzowa / potem / tylny (hou)",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY", "OBITUARY_MOURNING", "KINSHIP_GENEALOGY"},
+                "tags": ["empress", "after"],
+                "priority": 1.0,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "eagle_exotic",
+                "en": "throat / red-throated eagle",
+                "pl": "gardło / orzeł",
+                "pos": "NOUN",
+                "domains": set(),
+                "tags": ["bird"],
+                "priority": -2.5,
+                "is_exotic": True,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "l.iang.u": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "ceremony_lament",
+                "en": "ceremony / ritual lament",
+                "pl": "ceremonia / obrzęd żałobny",
+                "pos": "NOUN",
+                "domains": {"OBITUARY_MOURNING", "EULOGY_POETRY", "COURT_TITLE"},
+                "tags": ["ceremony", "ritual", "lament"],
+                "priority": 1.25,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "cu": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "accumulate_gather",
+                "en": "accumulate / gather",
+                "pl": "gromadzić / zbierać",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY", "OBITUARY_MOURNING"},
+                "tags": ["accumulate", "gather"],
+                "priority": 1.0,
+                "is_exotic": False,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "xi": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "chief_west",
+                "en": "primary / chief / west",
+                "pl": "główny / naczelny / zachód",
+                "pos": "ADJ",
+                "domains": {"COURT_TITLE", "GEOGRAPHY_TRAVEL", "EULOGY_POETRY", "KINSHIP_GENEALOGY"},
+                "tags": ["chief", "west", "primary"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "adopted_exotic",
+                "en": "adopted by paternal uncle",
+                "pl": "adoptowany przez stryja",
+                "pos": "VERB",
+                "domains": set(),
+                "tags": ["adopt"],
+                "priority": -2.5,
+                "is_exotic": True,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "nen": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: nen (name / verbal stem)]",
+        "ambig_pl": "[niejednoznaczne: nen (imię / rdzeń czas.)]",
+        "senses": [
+            {
+                "id": "aoyan_exotic",
+                "en": "adopted to the Ao-yan family?",
+                "pl": "adoptowany do rodu Ao-yan?",
+                "pos": "NOUN",
+                "domains": set(),
+                "tags": ["adopt"],
+                "priority": -2.5,
+                "is_exotic": True,
+                "require_domain": True,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "t.qo": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "governor_jiedu",
+                "en": "military governor / official (jiedu-)",
+                "pl": "komisarz wojskowy / urzędnik",
+                "pos": "TITLE",
+                "domains": {"COURT_TITLE", "MILITARY"},
+                "tags": ["governor", "title", "official"],
+                "priority": 1.1,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "ku.ka": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "guard_escort",
+                "en": "guard / escort",
+                "pl": "straż / gwardia",
+                "pos": "NOUN",
+                "domains": {"MILITARY", "COURT_TITLE"},
+                "tags": ["guard", "military"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+            {
+                "id": "blue_clan",
+                "en": "blue / clan name",
+                "pl": "niebieski / nazwa klanu",
+                "pos": "ADJ",
+                "domains": {"CALENDAR_DATE", "KINSHIP_GENEALOGY"},
+                "tags": ["blue", "clan"],
+                "priority": 0.8,
+                "is_exotic": False,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "ke": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "erect_build",
+                "en": "erect / build / speak",
+                "pl": "wznieść / zbudować / rzec",
+                "pos": "VERB",
+                "domains": {"GEOGRAPHY_TRAVEL", "COURT_TITLE", "EULOGY_POETRY"},
+                "tags": ["build", "speak"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "g.e": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "mourn_ge",
+                "en": "mourn / lament",
+                "pl": "opłakiwać / smucić się",
+                "pos": "VERB",
+                "domains": {"OBITUARY_MOURNING", "EULOGY_POETRY"},
+                "tags": ["mourn"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "say_do",
+                "en": "say / do (ge-)",
+                "pl": "mówić / czynić (ge-)",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "KINSHIP_GENEALOGY"},
+                "tags": ["speak", "do"],
+                "priority": 0.9,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "n.ai.c": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "harmony_concord",
+                "en": "harmony / concord / amicable",
+                "pl": "harmonia / zgoda / przyjazny",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY", "KINSHIP_GENEALOGY"},
+                "tags": ["harmony", "concord"],
+                "priority": 1.15,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "t.od": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "die_end",
+                "en": "pass away / end",
+                "pl": "zmarł / zakończyć",
+                "pos": "VERB",
+                "domains": {"OBITUARY_MOURNING"},
+                "tags": ["die", "death"],
+                "priority": 1.0,
+                "morph_boost": {"PST/CVB": 2.4, "CAUS/PTCP": 1.8},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "inside_inner",
+                "en": "inside / inner (dotora)",
+                "pl": "wewnątrz / wewnętrzny",
+                "pos": "ADV",
+                "domains": {"COURT_TITLE", "GEOGRAPHY_TRAVEL", "EULOGY_POETRY"},
+                "tags": ["inner"],
+                "priority": 0.85,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "x.zu": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "cross_proceed",
+                "en": "cross / pass through / proceed",
+                "pl": "przekroczyć / przejść / postępować",
+                "pos": "VERB",
+                "domains": {"GEOGRAPHY_TRAVEL", "MILITARY", "EULOGY_POETRY"},
+                "tags": ["cross", "move"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "s.a.ri": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "shari_courtier",
+                "en": "court attendant / Langjun (shari)",
+                "pl": "dworzanin / dostojnik (shari)",
+                "pos": "TITLE",
+                "domains": {"COURT_TITLE", "MILITARY", "KINSHIP_GENEALOGY"},
+                "tags": ["shari", "courtier", "minister", "title"],
+                "priority": 1.25,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "n.ad": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "imperial_court",
+                "en": "imperial court / audience",
+                "pl": "dwór cesarski / audiencja",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY"},
+                "tags": ["court", "palace", "imperial"],
+                "priority": 1.0,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "attend_court",
+                "en": "hold audience / attend court",
+                "pl": "odbyć audiencję / służyć na dworze",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY", "OBITUARY_MOURNING"},
+                "tags": ["court", "attend"],
+                "priority": 0.9,
+                "morph_boost": {"PASS": 2.8, "PST/CVB": 2.5, "CAUS": 2.0, "CVB": 2.0},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "p.u": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "was_copula",
+                "en": "was / existed",
+                "pl": "był / istniał",
+                "pos": "VERB",
+                "domains": {"EULOGY_POETRY", "OBITUARY_MOURNING"},
+                "tags": ["copula", "be"],
+                "priority": 0.95,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "deputy_office",
+                "en": "deputy / office / father (fu)",
+                "pl": "zastępca / urząd / ojciec (fu)",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE", "KINSHIP_GENEALOGY"},
+                "tags": ["deputy", "office"],
+                "priority": 0.9,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "ei": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "bright_shine",
+                "en": "bright / shine / moonlight",
+                "pl": "jasny / świecić / blask",
+                "pos": "NOUN_OR_VERB",
+                "domains": {"EULOGY_POETRY", "CALENDAR_DATE"},
+                "tags": ["bright", "shine", "moon"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "n.u": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "servant_nu",
+                "en": "servant / bondsman / Nu",
+                "pl": "sługa / poddany / Nu",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY", "COURT_TITLE"},
+                "tags": ["servant", "person"],
+                "priority": 0.95,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "and_also",
+                "en": "and / also",
+                "pl": "i / także",
+                "pos": "PARTICLE",
+                "domains": {"EULOGY_POETRY", "OBITUARY_MOURNING"},
+                "tags": ["and", "also"],
+                "priority": 0.8,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "ren": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "household_family",
+                "en": "household / family / person",
+                "pl": "dom / rodzina / człowiek",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY", "COURT_TITLE"},
+                "tags": ["family", "household", "person"],
+                "priority": 1.0,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "govern_serve",
+                "en": "govern / manage / serve",
+                "pl": "rządzić / zarządzać / służyć",
+                "pos": "VERB",
+                "domains": {"COURT_TITLE", "EULOGY_POETRY", "MILITARY"},
+                "tags": ["rule", "govern"],
+                "priority": 0.95,
+                "morph_boost": {"PST/CVB": 2.6, "CAUS": 2.2, "CAUS-PTCP.GEN": 2.2, "CVB": 2.0},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "s.yu": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "admin_unit",
+                "en": "administrative unit / arrow / office",
+                "pl": "jednostka administracyjna / strzała / urząd",
+                "pos": "NOUN",
+                "domains": {"MILITARY", "COURT_TITLE"},
+                "tags": ["office", "unit", "military"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "da": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "great_da",
+                "en": "great (da)",
+                "pl": "wielki (da)",
+                "pos": "ADJ",
+                "domains": {"COURT_TITLE", "MILITARY", "EULOGY_POETRY", "KINSHIP_GENEALOGY"},
+                "tags": ["great"],
+                "priority": 1.25,
+                "is_exotic": False,
+                "consensus_tier": "CONFIRMED_BILINGUAL",
+            },
+            {
+                "id": "cover_follow_da",
+                "en": "cover / close / follow (da-ha-)",
+                "pl": "okryć / zamknąć / podążać",
+                "pos": "VERB",
+                "domains": {"OBITUARY_MOURNING", "EULOGY_POETRY"},
+                "tags": ["cover", "close"],
+                "priority": 0.7,
+                "morph_boost": {"CAUS/PTCP": 2.8, "PST/CVB": 2.8, "CAUS": 2.5, "PTCP": 2.2},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "mo": {
+        "high_homophony": False,
+        "senses": [
+            {
+                "id": "great_mo",
+                "en": "great / grand",
+                "pl": "wielki",
+                "pos": "ADJ",
+                "domains": {"COURT_TITLE", "MILITARY", "EULOGY_POETRY"},
+                "tags": ["great"],
+                "priority": 1.05,
+                "is_exotic": False,
+                "consensus_tier": "CONFIRMED_BILINGUAL",
+            },
+            {
+                "id": "mother_mo",
+                "en": "mother / lady",
+                "pl": "matka / pani",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY", "OBITUARY_MOURNING"},
+                "tags": ["mother", "woman"],
+                "priority": 0.9,
+                "neighbor_boost_tags": {"father", "son", "daughter", "empress", "wife", "child"},
+                "is_exotic": False,
+                "consensus_tier": "CONFIRMED_BILINGUAL",
+            },
+        ],
+    },
+    # Ultra-short high-homophony 1-syllable stems (Signal 4 honest fallback when unsupported!)
+    "u": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: u (water / verbal or particle homophone)]",
+        "ambig_pl": "[niejednoznaczne: u (woda / homonim czas. lub part.)]",
+        "senses": [
+            {
+                "id": "water_u",
+                "en": "water",
+                "pl": "woda",
+                "pos": "NOUN",
+                "domains": {"GEOGRAPHY_TRAVEL"},
+                "tags": ["water"],
+                "priority": 0.8,
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "CONFIRMED_BILINGUAL",
+            },
+        ],
+    },
+    "ri": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: ri (descendant / homophone)]",
+        "ambig_pl": "[niejednoznaczne: ri (potomek / homonim)]",
+        "senses": [
+            {
+                "id": "great_grandchild",
+                "en": "great-grandchild / descendant",
+                "pl": "prawnuk / potomek",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY"},
+                "tags": ["descendant", "grandchild", "kinship"],
+                "priority": 0.85,
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "s.i": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: s.i (wife / office / west)]",
+        "ambig_pl": "[niejednoznaczne: s.i (żona / urząd / zachód)]",
+        "senses": [
+            {
+                "id": "wife_si",
+                "en": "wife",
+                "pl": "żona",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY"},
+                "tags": ["wife", "woman"],
+                "priority": 0.85,
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "office_west_si",
+                "en": "office / commissioner / west (shi/xi)",
+                "pl": "urząd / komisarz / zachód",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE", "GEOGRAPHY_TRAVEL"},
+                "tags": ["office", "west"],
+                "priority": 0.8,
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "l.i": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: l.i (prefecture Li / homophone)]",
+        "ambig_pl": "[niejednoznaczne: l.i (prefektura Li / homonim)]",
+        "senses": [
+            {
+                "id": "prefecture_li",
+                "en": "prefecture Li (Liyang)",
+                "pl": "prefektura Li (Liyang)",
+                "pos": "NOUN",
+                "domains": {"GEOGRAPHY_TRAVEL", "COURT_TITLE"},
+                "tags": ["prefecture", "place"],
+                "priority": 0.9,
+                "neighbor_boost_tags": {"prefecture", "place", "mountain", "capital", "chief"},
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "li": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: li (envoy / verbal stem)]",
+        "ambig_pl": "[niejednoznaczne: li (poseł / rdzeń czas.)]",
+        "senses": [
+            {
+                "id": "envoy_li",
+                "en": "envoy / return",
+                "pl": "poseł / powrót",
+                "pos": "NOUN",
+                "domains": {"COURT_TITLE", "GEOGRAPHY_TRAVEL"},
+                "tags": ["envoy"],
+                "priority": 0.7,
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "SINGLE_AUTHOR_PROPOSAL",
+            },
+        ],
+    },
+    "c.e": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: c.e (nephew / homophone)]",
+        "ambig_pl": "[niejednoznaczne: c.e (bratanek / homonim)]",
+        "senses": [
+            {
+                "id": "nephew_ce",
+                "en": "nephew",
+                "pl": "bratanek / siostrzeniec",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY"},
+                "tags": ["nephew", "kinship"],
+                "priority": 0.8,
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+    "ji": {
+        "high_homophony": True,
+        "ambig_en": "[ambiguous: ji (among / heir)]",
+        "ambig_pl": "[niejednoznaczne: ji (pośród / dziedzic)]",
+        "senses": [
+            {
+                "id": "among_ji",
+                "en": "among / within",
+                "pl": "pośród / wewnątrz",
+                "pos": "PARTICLE",
+                "domains": {"GEOGRAPHY_TRAVEL", "EULOGY_POETRY", "COURT_TITLE"},
+                "tags": ["among"],
+                "priority": 0.9,
+                "morph_boost": {"GEN": 1.6},
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+            {
+                "id": "heir_ji",
+                "en": "heir (?)",
+                "pl": "dziedzic (?)",
+                "pos": "NOUN",
+                "domains": {"KINSHIP_GENEALOGY"},
+                "tags": ["heir", "son"],
+                "priority": 0.8,
+                "require_domain": True,
+                "is_exotic": False,
+                "consensus_tier": "CROSS_AUTHOR_CONSENSUS",
+            },
+        ],
+    },
+}
 
 
 def _format_onomasticon_gloss(entry: dict[str, Any]) -> tuple[str, str]:
@@ -1387,7 +2979,7 @@ def load_unified_lexicon(
 # 6. KhitanReader Engine
 # ---------------------------------------------------------------------------
 class KhitanReader:
-    """Production Khitan Small Script Interlinear Reader v2 & SOV Clause Translator."""
+    """Production Khitan Small Script Interlinear Reader v3, Contextual WSD & SOV Clause Translator."""
 
     def __init__(
         self,
@@ -1396,6 +2988,7 @@ class KhitanReader:
         mode: str = READER_MODE_FULL_SCHOLARLY,
         exclude_doc_sigla: Iterable[str] | None = None,
         enable_onomasticon: bool = True,
+        enable_wsd: bool = True,
         root_lexicon_path: pathlib.Path | None = None,
         onomasticon_path: pathlib.Path | None = None,
     ) -> None:
@@ -1407,6 +3000,7 @@ class KhitanReader:
         self.enable_cognate_matcher = enable_cognate_matcher
         self.enable_baxter_sagart = enable_baxter_sagart
         self.enable_onomasticon = enable_onomasticon and (mode != READER_MODE_V1)
+        self.enable_wsd = enable_wsd and (mode != READER_MODE_V1)
 
         # Precompute Chinese Liao Early Mandarin syllable patterns from Baxter-Sagart TSV
         self._mc_by_zi = load_middle_chinese_lexicon() if enable_baxter_sagart else {}
@@ -1528,9 +3122,10 @@ class KhitanReader:
                 self._onomasticon_34_by_len_onset[(plen, oc)].append(e)
 
     def get_lexicon_audit(self) -> dict[str, Any]:
-        """Return a zero-leakage audit summary of active v2 lexical resources."""
+        """Return a zero-leakage audit summary of active v2/v3 lexical resources."""
         return {
             "mode": self.mode,
+            "enable_wsd": self.enable_wsd,
             "exclude_doc_sigla": sorted(self.exclude_doc_sigla),
             "n_scholarly_roots_loaded": len(self._scholarly_roots),
             "n_scholarly_roots_excluded": self._n_roots_excluded,
@@ -2101,10 +3696,12 @@ class KhitanReader:
                     or self._scholarly_roots_refined.get(clean_stem_ref)
                 )
                 if s_hit:
-                    clean_en = _clean_scholarly_gloss_en(s_hit.get("gloss_en", ""))
+                    clean_en = _clean_scholarly_gloss_en(s_hit.get("gloss_en", ""), wsd_clean=self.enable_wsd)
                     if clean_en:
                         gloss_en = clean_en
-                        gloss_pl = _select_scholarly_gloss_pl(clean_en, s_hit.get("gloss_pl", ""))
+                        gloss_pl = _select_scholarly_gloss_pl(
+                            clean_en, s_hit.get("gloss_pl", ""), strict_parity=self.enable_wsd
+                        )
                         c_tier = s_hit.get("consensus_tier", "SINGLE_AUTHOR_PROPOSAL")
                         pos_tag = s_hit.get("pos_scholarly") or "NOUN_COMMON"
                         stem_provs = {u.provenance_tier for u in morph["stem_units"]}
@@ -2181,7 +3778,7 @@ class KhitanReader:
         if has_unresolved and confidence_tier not in (TIER_D,):
             confidence_tier = TIER_D
 
-        return {
+        blk_out = {
             "raw": raw_token,
             "unicode_clean": "".join(u.glyphs for u in units),
             "codepoints": [cp for u in units for cp in u.codepoints],
@@ -2212,8 +3809,10 @@ class KhitanReader:
             "competing_notes": competing_notes,
             "has_ligature": any(u.is_ligature for u in units),
             "phrase_match": None,
+            "wsd": None,
             "units": [asdict(u) for u in units],
         }
+        return blk_out
 
     # -----------------------------------------------------------------------
     # Gap-Aware Multi-Block Phrase, Calendar, Numeral & Title Recognition
@@ -2425,10 +4024,12 @@ class KhitanReader:
                             # Skip single-author native phrase without Chinese gloss if all blocks are already TIER_A
                             if c_tier == "SINGLE_AUTHOR_PROPOSAL" and not zh_val and all(b["confidence_tier"] == TIER_A for b in win):
                                 continue
-                            en_p = _clean_scholarly_gloss_en(ph.get("gloss_en", ""))
+                            en_p = _clean_scholarly_gloss_en(ph.get("gloss_en", ""), wsd_clean=self.enable_wsd)
                             if not en_p:
                                 continue
-                            pl_p = _select_scholarly_gloss_pl(en_p, ph.get("gloss_pl", ""))
+                            pl_p = _select_scholarly_gloss_pl(
+                                en_p, ph.get("gloss_pl", ""), strict_parity=self.enable_wsd
+                            )
                             all_conf = all(
                                 set(b["provenance_tiers"]) <= {PROV_KANE, PROV_CALENDAR, PROV_LIGATURE}
                                 for b in win
@@ -2445,6 +4046,18 @@ class KhitanReader:
                                 w.lower() for w in re.findall(r"[A-Za-z]{2,}", en_p)
                                 if w.lower() not in {"to", "the", "of", "in", "an", "or", "by", "on", "at", "be"}
                             ]
+                            if self.enable_wsd and zh_val in ("壽昌", "寿昌"):
+                                en_p = "Shouchang reign era (longevity and prosperity)"
+                                pl_p = "era Shouchang (długowieczność i pomyślność)"
+                                cat_s = "ERA"
+                                if "shouchang" not in p_tags:
+                                    p_tags.extend(["shouchang", "era"])
+                            elif self.enable_wsd and zh_val in ("天慶", "天庆"):
+                                en_p = "Tianqing reign era (1111–1120)"
+                                pl_p = "era Tianqing (1111–1120)"
+                                cat_s = "ERA"
+                                if "tianqing" not in p_tags:
+                                    p_tags.extend(["tianqing", "era"])
                             claim_span(i, i + plen, {
                                 "zh": zh_val or ph.get("rt_headword", ""),
                                 "pinyin": ph.get("rt_headword", ""),
@@ -2606,6 +4219,342 @@ class KhitanReader:
         return matches
 
     # -----------------------------------------------------------------------
+    # Reader v3 Deterministic 4-Signal Contextual WSD (EXP24)
+    # -----------------------------------------------------------------------
+    def _detect_context_domains(
+        self, blocks: list[dict[str, Any]], idx: int, window: int = 2
+    ) -> tuple[dict[str, float], set[str]]:
+        """Detect local epitaph domains & neighbor concept tags in a ±window of clean non-gap blocks.
+
+        Strictly stops at □ gap barriers so context never bleeds across lacunae.
+        """
+        domain_scores: dict[str, float] = defaultdict(float)
+        neighbor_tags: set[str] = set()
+        n = len(blocks)
+
+        for direction in (-1, 1):
+            collected = 0
+            pos = idx + direction
+            while 0 <= pos < n and collected < window:
+                nb = blocks[pos]
+                if nb.get("is_gap"):
+                    break
+                collected += 1
+                weight = 1.0 if collected == 1 else 0.65
+                tok_bag: set[str] = set()
+                for tg in nb.get("concept_tags") or []:
+                    t_low = str(tg).lower()
+                    tok_bag.add(t_low)
+                    neighbor_tags.add(t_low)
+                pm = nb.get("phrase_match")
+                if pm:
+                    cat = (pm.get("category") or "").upper()
+                    if cat in ("TITLE", "DYNASTY", "CLAN"):
+                        domain_scores["COURT_TITLE"] += 1.4 * weight
+                    elif cat in ("ERA", "CALENDAR"):
+                        domain_scores["CALENDAR_DATE"] += 1.5 * weight
+                    elif cat in ("CAPITAL", "PLACE"):
+                        domain_scores["GEOGRAPHY_TRAVEL"] += 1.3 * weight
+                    for tg in pm.get("tags") or []:
+                        t_low = str(tg).lower()
+                        tok_bag.add(t_low)
+                        neighbor_tags.add(t_low)
+                if nb.get("confidence_tier") in (TIER_A, TIER_B) and nb.get("gloss_en"):
+                    for w in re.findall(r"[a-z]{3,}", nb["gloss_en"].lower()):
+                        tok_bag.add(w)
+                for dom, kw_set in WSD_DOMAIN_KEYWORDS.items():
+                    overlap = len(tok_bag & kw_set)
+                    if overlap:
+                        domain_scores[dom] += min(2.0, 0.7 * overlap) * weight
+                pos += direction
+
+        return dict(domain_scores), neighbor_tags
+
+    @staticmethod
+    def _infer_morph_pos_profile(blk: dict[str, Any]) -> dict[str, bool]:
+        mtags = set(blk.get("morph_tags") or [])
+        return {
+            "has_strong_verbal": bool(mtags & WSD_STRONG_VERBAL_TAGS),
+            "has_verbal": bool(mtags & WSD_VERBAL_MORPH_TAGS),
+            "has_nominal": bool(mtags & WSD_NOMINAL_MORPH_TAGS),
+            "has_agt_attr": "AGT/ATTR" in mtags,
+            "has_ins": "INS" in mtags,
+            "has_gen": "GEN" in mtags,
+            "is_bare": len(mtags) == 0,
+        }
+
+    def disambiguate_sense(self, blocks: list[dict[str, Any]], idx: int) -> dict[str, Any]:
+        """Deterministic 4-signal contextual Word-Sense Disambiguation for blocks[idx].
+
+        Signals:
+          1. Morphological POS compatibility (verbal suffixes vs nominal case/plural vs bare).
+          2. Local ±2 clean non-gap block epitaph domain & collocational context window.
+          3. Consensus-tier & bilingual priority + exotic/botanical penalty + guaranteed EN-PL parity.
+          4. Honest fallback ``[ambiguous: ...]`` for short high-homophony stems lacking support.
+
+        Guarantees zero data leakage: never upgrades quarantined Tier C/D blocks and never
+        inflates SINGLE_AUTHOR_PROPOSAL blocks into TIER_A.
+        """
+        blk = blocks[idx]
+        if (
+            blk.get("is_gap")
+            or blk.get("has_unresolved")
+            or blk.get("phrase_match") is not None
+            or blk.get("confidence_tier") not in (TIER_A, TIER_B)
+        ):
+            return blk
+
+        clean_stem = ".".join(
+            (p[1:] if p.startswith("?") and not p.startswith("?(") else p).rstrip("!")
+            for p in (blk.get("stem_kane") or "").split(".")
+        )
+        mtags = set(blk.get("morph_tags") or [])
+        mprof = self._infer_morph_pos_profile(blk)
+        domain_scores, neighbor_tags = self._detect_context_domains(blocks, idx, window=2)
+        top_domain = max(domain_scores, key=domain_scores.get) if domain_scores else "GENERAL"
+
+        orig_en = blk.get("gloss_en") or ""
+        orig_pl = blk.get("gloss_pl") or ""
+        orig_pos = blk.get("pos") or ""
+        signals_fired: list[str] = []
+
+        # --- Branch A: Stem is in curated POLYSEMOUS_SENSE_INVENTORY ---
+        inv = POLYSEMOUS_SENSE_INVENTORY.get(clean_stem)
+        if inv is not None:
+            tier_prior = {
+                "CONFIRMED_BILINGUAL": 0.50,
+                "CROSS_AUTHOR_CONSENSUS": 0.25,
+                "SINGLE_AUTHOR_PROPOSAL": 0.0,
+            }
+            best_sense: dict[str, Any] | None = None
+            best_score = -1e9
+            best_dom_ev = 0.0
+            best_pos_ev = 0.0
+
+            for s in inv["senses"]:
+                forbid_m = s.get("forbid_morph") or set()
+                if forbid_m and (mtags & forbid_m):
+                    continue
+                score = float(s.get("priority", 0.0)) + tier_prior.get(s.get("consensus_tier", ""), 0.0)
+                pos_ev = 0.0
+                dom_ev = 0.0
+
+                # Signal 1: Morphological POS compatibility
+                s_pos = s["pos"]
+                if s_pos == "VERB":
+                    if mprof["has_strong_verbal"]:
+                        pos_ev += 2.6
+                    elif mprof["has_verbal"]:
+                        pos_ev += 2.0
+                    elif mprof["has_nominal"] and not mprof["has_verbal"]:
+                        pos_ev -= 0.7
+                elif s_pos in ("NOUN", "TITLE", "ADJ"):
+                    if mprof["has_strong_verbal"]:
+                        pos_ev -= 3.0
+                    elif mprof["has_verbal"]:
+                        pos_ev -= 2.2
+                    elif mprof["has_nominal"] or mprof["is_bare"]:
+                        pos_ev += 0.8
+                elif s_pos == "NOUN_OR_VERB":
+                    if mprof["has_verbal"] or mprof["has_nominal"] or mprof["is_bare"]:
+                        pos_ev += 1.0
+                elif s_pos in ("PARTICLE", "ADV"):
+                    if mprof["has_strong_verbal"]:
+                        pos_ev -= 2.5
+                    elif mprof["is_bare"] or mprof["has_gen"]:
+                        pos_ev += 0.9
+
+                for m_k, boost in (s.get("morph_boost") or {}).items():
+                    if m_k in mtags:
+                        pos_ev += boost
+
+                # Signal 2: Context window domain & neighbor collocation boost
+                for dom in s.get("domains") or ():
+                    if dom in domain_scores:
+                        dom_ev += min(2.4, domain_scores[dom] * 0.9)
+                nb_boost_tags = s.get("neighbor_boost_tags") or set()
+                if nb_boost_tags and (neighbor_tags & nb_boost_tags):
+                    dom_ev += 2.2
+
+                # Exotic / botanical / single-epitaph penalty
+                if s.get("is_exotic"):
+                    score -= 3.5
+
+                total_score = score + pos_ev + dom_ev
+                if s.get("require_domain") and dom_ev <= 0.0 and not (s.get("morph_boost") and pos_ev >= 1.5):
+                    # Signal 4 guard: do not commit to a domain-gated short stem without evidence
+                    continue
+                if total_score > best_score:
+                    best_score = total_score
+                    best_sense = s
+                    best_dom_ev = dom_ev
+                    best_pos_ev = pos_ev
+
+            # Signal 1 guard on inventory: never assign a strictly nominal/title/adj sense to strong finite verbal morphology!
+            if best_sense is not None and mprof["has_strong_verbal"] and best_sense["pos"] in ("NOUN", "TITLE", "ADJ"):
+                amb_en = f"[ambiguous-verb: {clean_stem} (nominal: {best_sense['en'].split('/')[0].strip()})]"
+                amb_pl = f"[niejednoznaczne-czas.: {clean_stem} (rzecz.: {best_sense['pl'].split('/')[0].strip()})]"
+                signals_fired.extend(["S1_POS_CONFLICT_BLOCKED", "S4_AMBIGUOUS_FALLBACK"])
+                blk["gloss_en"] = amb_en
+                blk["gloss_pl"] = amb_pl
+                blk["pos"] = "VERB_INFERRED"
+                blk["concept_tags"] = []
+                blk["confidence_tier"] = TIER_B
+                blk["morph_gloss"] = amb_en + ("-" + "-".join(blk["morph_tags"]) if blk["morph_tags"] else "")
+                blk["wsd"] = {
+                    "applied": True,
+                    "stem": clean_stem,
+                    "selected_sense_id": "pos_conflict_ambiguous_fallback",
+                    "context_domain": top_domain,
+                    "signals": signals_fired,
+                    "is_ambiguous_fallback": True,
+                    "original_gloss_en": orig_en,
+                    "original_gloss_pl": orig_pl,
+                    "changed": True,
+                }
+                return blk
+
+            # Signal 4: Honest fallback when a high-homophony stem has no supported sense
+            if best_sense is None and inv.get("high_homophony"):
+                amb_en = inv.get("ambig_en") or f"[ambiguous: {clean_stem}]"
+                amb_pl = inv.get("ambig_pl") or f"[niejednoznaczne: {clean_stem}]"
+                signals_fired.append("S4_AMBIGUOUS_FALLBACK")
+                if mprof["has_verbal"]:
+                    signals_fired.append("S1_POS_CONFLICT_BLOCKED")
+                blk["gloss_en"] = amb_en
+                blk["gloss_pl"] = amb_pl
+                blk["pos"] = "VERB_INFERRED" if mprof["has_verbal"] else "AMBIGUOUS"
+                blk["concept_tags"] = []
+                blk["confidence_tier"] = TIER_B
+                blk["morph_gloss"] = amb_en + ("-" + "-".join(blk["morph_tags"]) if blk["morph_tags"] else "")
+                blk["wsd"] = {
+                    "applied": True,
+                    "stem": clean_stem,
+                    "selected_sense_id": "ambiguous_fallback",
+                    "context_domain": top_domain,
+                    "signals": signals_fired,
+                    "is_ambiguous_fallback": True,
+                    "original_gloss_en": orig_en,
+                    "original_gloss_pl": orig_pl,
+                    "changed": (amb_en != orig_en or amb_pl != orig_pl),
+                }
+                return blk
+
+            if best_sense is not None:
+                if best_pos_ev > 0.5:
+                    signals_fired.append("S1_MORPH_POS_MATCH")
+                if best_dom_ev > 0.0:
+                    signals_fired.append(f"S2_DOMAIN_{top_domain}")
+                signals_fired.append(f"S3_CONSENSUS_{best_sense.get('consensus_tier', 'STANDARD')}")
+
+                new_en = best_sense["en"]
+                new_pl = best_sense["pl"]
+                s_pos = best_sense["pos"]
+                if s_pos == "NOUN_OR_VERB":
+                    new_pos = "VERB" if mprof["has_verbal"] else "NOUN_COMMON"
+                elif s_pos == "VERB":
+                    new_pos = "V"
+                elif s_pos == "NOUN":
+                    new_pos = "N"
+                elif s_pos == "TITLE":
+                    new_pos = "TITLE_PROPER"
+                else:
+                    new_pos = s_pos
+
+                changed = (new_en != orig_en) or (new_pl != orig_pl) or (new_pos != orig_pos)
+                blk["gloss_en"] = new_en
+                blk["gloss_pl"] = new_pl
+                blk["pos"] = new_pos
+                blk["concept_tags"] = list(best_sense.get("tags") or [])
+                if blk["morph_tags"]:
+                    short_root = new_en.split("/")[0].split("(")[0].strip()
+                    blk["morph_gloss"] = short_root + "-" + "-".join(blk["morph_tags"])
+                else:
+                    blk["morph_gloss"] = new_en
+                blk["wsd"] = {
+                    "applied": True,
+                    "stem": clean_stem,
+                    "selected_sense_id": best_sense["id"],
+                    "context_domain": top_domain,
+                    "signals": signals_fired,
+                    "is_ambiguous_fallback": False,
+                    "original_gloss_en": orig_en,
+                    "original_gloss_pl": orig_pl,
+                    "changed": changed,
+                }
+                return blk
+
+        # --- Branch B: General Tier A/B Block Hygiene (POS-Conflict Guard + Exotic/EN-PL Guard) ---
+        new_en = orig_en
+        new_pl = orig_pl
+        new_pos = orig_pos
+        is_ambig = False
+
+        # B1. Catch general exotic / boilerplate leaks not in inventory
+        if _WSD_EXOTIC_REGEX.search(new_en):
+            cleaned = _clean_scholarly_gloss_en(new_en, wsd_clean=True)
+            if cleaned and not _WSD_EXOTIC_REGEX.search(cleaned):
+                new_en = cleaned
+                new_pl = _select_scholarly_gloss_pl(new_en, orig_pl, strict_parity=True)
+                signals_fired.append("S3_BOILERPLATE_CLEANED")
+
+        # B2. General Signal 1 POS-compatibility guard for non-verb scholarly nouns carrying strong finite verbal morphology
+        src = blk.get("gloss_source") or ""
+        if (
+            src.startswith("SCHOLARLY_ROOT")
+            and mprof["has_strong_verbal"]
+            and orig_pos in ("NOUN_COMMON", "TITLE_PROPER", "MODIFIER_PARTICLE")
+            and not re.match(r"^(?:to\s+|was\s+|were\s+|had\s+|be\s+|being\s+|live\b|travel\b|mourn\b|call\b)", new_en.lower())
+        ):
+            # A nominal/title dictionary gloss collided with unmistakable verbal inflection (e.g. PST/CVB, CAUS-PST, PASS)
+            new_en = f"[ambiguous-verb: {clean_stem} (nominal gloss: {new_en.split(';')[0][:24]})]"
+            new_pl = f"[niejednoznaczne-czas.: {clean_stem} (glosa rzecz.: {orig_pl.split(';')[0][:24]})]"
+            new_pos = "VERB_INFERRED"
+            is_ambig = True
+            signals_fired.extend(["S1_POS_CONFLICT_GUARD", "S4_AMBIGUOUS_FALLBACK"])
+
+        # B3. Guaranteed EN-PL semantic parity check on every remaining block
+        if not is_ambig and new_pl and "[EN]" not in new_pl and new_en != new_pl:
+            if not _pl_matches_en_semantic_guard(new_en.lower(), new_pl.lower()):
+                new_pl = _select_scholarly_gloss_pl(new_en, "", strict_parity=True)
+                signals_fired.append("S3_EN_PL_PARITY_REPAIRED")
+
+        if signals_fired:
+            blk["gloss_en"] = new_en
+            blk["gloss_pl"] = new_pl
+            blk["pos"] = new_pos
+            if is_ambig:
+                blk["concept_tags"] = []
+                blk["confidence_tier"] = TIER_B
+            if blk["morph_tags"]:
+                short_root = new_en.split("/")[0].split("(")[0].strip()
+                blk["morph_gloss"] = short_root + "-" + "-".join(blk["morph_tags"])
+            else:
+                blk["morph_gloss"] = new_en
+            blk["wsd"] = {
+                "applied": True,
+                "stem": clean_stem,
+                "selected_sense_id": "general_hygiene_guard",
+                "context_domain": top_domain,
+                "signals": signals_fired,
+                "is_ambiguous_fallback": is_ambig,
+                "original_gloss_en": orig_en,
+                "original_gloss_pl": orig_pl,
+                "changed": (new_en != orig_en or new_pl != orig_pl or new_pos != orig_pos),
+            }
+        return blk
+
+    def disambiguate_line_senses(self, blocks: list[dict[str, Any]]) -> int:
+        """Apply contextual 4-signal WSD across all eligible blocks in an analyzed line."""
+        n_changed = 0
+        for idx in range(len(blocks)):
+            self.disambiguate_sense(blocks, idx)
+            w = blocks[idx].get("wsd")
+            if w and w.get("changed"):
+                n_changed += 1
+        return n_changed
+
+    # -----------------------------------------------------------------------
     # Line, Document, and Raw Text Analysis APIs
     # -----------------------------------------------------------------------
     def analyze_line(
@@ -2637,6 +4586,11 @@ class KhitanReader:
                 })
             span_start = span_end
 
+        # Reader v3 Contextual Word-Sense Disambiguation (strictly after multi-block phrases, gap-aware!)
+        n_wsd_adjusted = 0
+        if self.enable_wsd:
+            n_wsd_adjusted = self.disambiguate_line_senses(blocks)
+
         # Compute line-level tier counts (legible blocks vs total slots)
         tier_counts = Counter(b["confidence_tier"] for b in blocks if not b["is_gap"])
         n_gap_slots = sum(1 for b in blocks if b["is_gap"])
@@ -2657,6 +4611,7 @@ class KhitanReader:
             "phrases": line_phrases,
             "tier_counts": dict(tier_counts),
             "concepts": sorted(concepts),
+            "n_wsd_adjusted": n_wsd_adjusted,
             "parallel_text": parallel_text,
         }
 
@@ -2715,6 +4670,8 @@ class KhitanReader:
         n_conflicts = 0
         n_ligatures = 0
         n_phrases = 0
+        n_wsd_adjusted = 0
+        n_wsd_ambiguous = 0
         cv_vc_pairs = 0
         cv_vc_exact = 0
         cv_vc_harm = 0
@@ -2731,6 +4688,11 @@ class KhitanReader:
                     n_conflicts += 1
                 if b["has_ligature"]:
                     n_ligatures += 1
+                w = b.get("wsd")
+                if w and w.get("changed"):
+                    n_wsd_adjusted += 1
+                if w and w.get("is_ambiguous_fallback"):
+                    n_wsd_ambiguous += 1
                 harmony_counts[b["harmony_status"]] += 1
                 cv_vc_pairs += b["cv_vc_pairs"]
                 cv_vc_exact += b["cv_vc_exact_matches"]
@@ -2776,6 +4738,9 @@ class KhitanReader:
                 "n_phrases_detected": n_phrases,
                 "n_ligatures_qudug": n_ligatures,
                 "n_blocks_with_exp12_conflict": n_conflicts,
+                "wsd_enabled": self.enable_wsd,
+                "n_blocks_wsd_adjusted": n_wsd_adjusted,
+                "n_blocks_wsd_ambiguous_fallback": n_wsd_ambiguous,
                 "suffix_tag_counts": dict(suffix_tags),
                 "harmony_counts": dict(harmony_counts),
                 "cv_vc_pairs": cv_vc_pairs,
@@ -2799,8 +4764,10 @@ class KhitanReader:
         if not raw:
             return f"[{fallback_stem}?]"
         s = raw.strip()
-        if s.startswith("[") and s.endswith("]") and not s.startswith("[sentence-final"):
+        if s.startswith("[") and s.endswith("]") and not s.startswith(("[sentence-final", "[ambiguous", "[niejednoznaczne")):
             return f"[{fallback_stem}?]"
+        if s.startswith(("[ambiguous", "[niejednoznaczne")):
+            return s
         # Trim parenthetical disambiguators for fluent clause text, keeping concise core meaning
         s = re.sub(r"\s*\[Liao-(?:EM|LMC)~[\d.]+\]", "", s)
         s = re.sub(r"\s*\[EN\]$", "", s)
@@ -3139,6 +5106,12 @@ class KhitanReader:
         out.append(
             f"- **Reader Mode:** `{self.mode}`"
             + (f" (excluded sigla: `{', '.join(sorted(self.exclude_doc_sigla))}`)" if self.exclude_doc_sigla else "")
+            + (
+                f" | **Contextual WSD v3:** `enabled` ({s.get('n_blocks_wsd_adjusted', 0)} blocks disambiguated, "
+                f"{s.get('n_blocks_wsd_ambiguous_fallback', 0)} honest ambiguous tags)"
+                if s.get("wsd_enabled")
+                else " | **Contextual WSD:** `disabled`"
+            )
         )
         out.append(
             f"- **Lines:** {s['n_lines']} | **Legible Blocks:** {s['n_legible_blocks']} "
@@ -3237,15 +5210,16 @@ def _find_document(corpus: dict[str, Any], query: str) -> dict[str, Any]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Khitan Small Script Interlinear Reader v2 & SOV Clause Translator"
+        description="Khitan Small Script Interlinear Reader v3, Contextual WSD & SOV Clause Translator"
     )
     group = parser.add_mutually_exclusive_group(required=True)
-    group.add_argument("--doc", help="Document ID or short_id from corpus_v4_scaled.json / corpus_v3_expanded.json")
+    group.add_argument("--doc", help="Document ID or short_id from corpus_v5_ceiling.json / corpus_v4_scaled.json")
     group.add_argument("--text", help="Raw Khitan Small Script Unicode text (blocks space-separated)")
     group.add_argument("--list-docs", action="store_true", help="List available corpus documents")
     parser.add_argument("--format", choices=["markdown", "json"], default="markdown", help="Output format")
     parser.add_argument("--max-lines", type=int, default=None, help="Limit number of lines displayed")
     parser.add_argument("--no-cognates", action="store_true", help="Disable Dagur/WM cognate matcher")
+    parser.add_argument("--no-wsd", action="store_true", help="Disable Reader v3 contextual WSD (reproduces v2 baseline)")
     parser.add_argument(
         "--mode",
         choices=[READER_MODE_V1, READER_MODE_STRICT_BLIND, READER_MODE_FULL_SCHOLARLY],
@@ -3267,15 +5241,16 @@ def main(argv: list[str] | None = None) -> int:
         "--corpus",
         type=str,
         default=None,
-        help="Optional explicit corpus JSON path (defaults to corpus_v4_scaled.json if available)",
+        help="Optional explicit corpus JSON path (defaults to corpus_v5_ceiling.json if available)",
     )
     args = parser.parse_args(argv)
 
     if args.corpus:
         corpus_path = pathlib.Path(args.corpus)
     else:
+        v5_path = PROCESSED / "corpus_v5_ceiling.json"
         v4_path = PROCESSED / "corpus_v4_scaled.json"
-        corpus_path = v4_path if v4_path.exists() else (PROCESSED / "corpus_v3_expanded.json")
+        corpus_path = v5_path if v5_path.exists() else (v4_path if v4_path.exists() else (PROCESSED / "corpus_v3_expanded.json"))
 
     if args.list_docs:
         corpus = json.loads(corpus_path.read_text(encoding="utf-8"))
@@ -3293,6 +5268,7 @@ def main(argv: list[str] | None = None) -> int:
         enable_cognate_matcher=not args.no_cognates,
         mode=args.mode,
         exclude_doc_sigla=exclude_sigla,
+        enable_wsd=not args.no_wsd,
     )
     if args.doc:
         corpus = json.loads(corpus_path.read_text(encoding="utf-8"))

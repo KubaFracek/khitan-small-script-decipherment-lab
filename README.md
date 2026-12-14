@@ -1,154 +1,104 @@
-[Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)  /  **Khitan Small Script**
+[Ancient Scripts Hub](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)  /  **Khitan Small Script**
 
-# Khitan Small Script
+# Khitan Small Script Decipherment Lab
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Reproducible Seed](https://img.shields.io/badge/seed-20261213-brightgreen.svg)](data/processed/splits.json)
-[![Experiments](https://img.shields.io/badge/experiments-exp00--exp07-orange.svg)](experiments/)
+[![Corpus](https://img.shields.io/badge/corpus-19%20inscriptions%20%C2%B7%2013%2C252%20blocks-1b5e20.svg)](data/processed/corpus_v5_ceiling.json)
+[![Readability](https://img.shields.io/badge/strict--blind%20reading-70.4%25%20semantic%20%C2%B7%2099.0%25%20signs-0b7285.svg)](experiments/exp24_wsd_and_reader_v3/notes.md)
+[![Tests](https://img.shields.io/badge/unit%20tests-31%2F31%20passing-brightgreen.svg)](tests/)
+[![Experiments](https://img.shields.io/badge/experiments-exp00--exp26-orange.svg)](experiments/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
-[![CI](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/actions/workflows/ci.yml)
-[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
-[![Agent setup](https://img.shields.io/badge/Agent-setup-087F73.svg)](#work-with-an-agent)
+[![Cite](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
 
-**Can vowel patterns predict how a sign behaves in an unseen epitaph?**
+**By [Jakub Frąckiewicz](https://github.com/KubaFracek)**
 
-The experiments compare word blocks in Khitan epitaphs with published readings and Chinese parallels. Three epitaphs are reserved for testing. A consistent vowel pattern can narrow the possible readings of a sign, but several sounds may fit the same pattern.
+> **What is this project?**  
+> The **Khitan Small Script** (created 925 CE in the Liao Dynasty) stacks 1 to 7 ancient signs into vertical word blocks encoding an extinct Para-Mongolic language. This open-source laboratory combines **19 gap-aware inscriptions (13,252 blocks / 33,318 signs)**, **three independent blind holdouts**, **100% manual PDF facsimile verification**, and a **Contextual WSD Interlinear Reader (`src/khitan_reader.py`)** to measure what can be rigorously read — and where mathematics stops and archaeology begins.
 
-[Research report](REPORT.md) · [Vowel harmony](experiments/exp07_vowel_overlapping_bilingual/) · [All experiments](experiments/) · [Data split](data/processed/splits.json) · [Cite](CITATION.cff)
-
-## Reading the signs
-
-![Khitan Small Script inscriptions and annotated sign sequences](assets/khitan_script_primer_blocks.png)
-
-<details>
-<summary>Explore the glyph atlas</summary>
-
-![Khitan Small Script sign groups and candidate correspondences](assets/khitan_glyph_atlas_discoveries.png)
-
-</details>
-
-## Experimental results (`exp00`–`exp07`, `seed = 20261213`)
-
-| Stage | Investigation | Headline Quantitative Result | Calibration / Blind Control |
-|---|---|---|---|
-| **`exp00`** | Lossless Unicode Corpus & Splits | **8 inscriptions, 4,148 word blocks, 10,399 graphemes**, 335 observed types (**67 unread types, 240 tokens**). Fixed `U+16FE4` filler splits (30 blocks), NFD combining-diacritic bugs, and **Kane `#380` ZWJ-ligature overwrite** (`𘱛‍𘳑 = qudug` vs `#335 𘱛 = ia`). | Frozen **79.8% / 20.2%** epitaph-level blind split (*Empress Xuanyi 1101*, *Shilu 1100*, *White Pagoda B*) + LOO splits. |
-| **`exp01`** | Two-Condition Separation | Purely structural (zero-frequency) **Logogram vs. Phonogram LOO ROC-AUC = `0.8616`**, **Blind ROC-AUC = `0.8578`**. **10/10 (100%)** unsupervised Top-10 suffixes are authentic Para-Mongolic case/plural markers (`-er, -en, -de, -i, -un, -ii, -ud, -n`). Positional grammar: $\chi^2 = 3{,}121.6$ ($p < 10^{-300}$). | 500-perm null AUC = `0.501` (**$p = 0.0020$**). **11/23 (47.8%)** frequent unread signs are logograms, not CV syllables. |
-| **`exp02`** | Unsupervised Vowel Harmony | Unlabeled spectral embedding of within-block PPMI recovers Kane Front/Back harmony at **ROC-AUC = `0.8223`** ($p = 0.001$). Blind LOO (`freq >= 10`): **3-way Acc = `69.9%`** (**`75.3%`** at $P \ge 0.50$), **Front/Back AUC = `0.8300`**, **V/VC Shape AUC = `0.7856`**. | 300-perm null 3-way Acc = `42.9%` (**$p = 0.0033$**). Sharp `a` vs `e` exclusion (`PMI = -0.777`) exposes Kane's `o/u` conflation. |
-| **`exp03`** | Liao Chinese External Anchors | 1-block Chinese matching is **noise** ($p = 0.482$). **2-block phrase alignment** recovers real Liao titles (`留守 l.iu s.eu`, `太師 tai sh`, `尚書 c.ang sh`, `節度 z.ie du`) at **$11.7\times$ enrichment ($p = 0.0066$)** — proving 1 Chinese character = 1 Khitan block. | 300-perm null on 44 Baxter–Sagart Early Mandarin anchors + 3 unread slots localized in bilingual *Langjun* (1134 CE). |
-| **`exp04–05`** | Hybrid Solver & Prior-Work Audit | Full Hybrid LOO (`freq >= 5`, $N=173$): **Primary Vowel = `47.7%`**, **Syllable Shape = `47.1%`**, **Coda Class = `24.0%`** ($5.5\times$ null). **Honest negative:** distributional onset class is uncalibrated ($p = 0.258$). **Audit of `Frostbyrne (2026)`: 8/8 proposals rejected.** | Size-matched ~3,500-form controls: **Middle Mongolian + Dagur** beats **Basque** ($p = 0.0245$) and **harmonic Finnish** ($p = 0.0080$). |
-| **`exp06`** | Blind Validation & Frontier | **8/9 (88.9%)** pre-registered unread logograms pass blind validation (`p_init = 1.000`, incl. `U+18CA7 = SEVEN`, *Langjun* `U+18C5D`, human-status root `U+18BB4`, causative root `U+18C52`, calendar compound `U+18B9C`). Blind phonogram features: **2-way VH = `4/4` (100%)**, **Shape = `4/5` (80%)**. | **Information-Theoretic Wall:** **38/67 (56.7%)** of unread types occur only **1–2 times** in public Unicode, where known Kane phonograms collapse to chance (`23.5%` 3-way VH). |
-| **`exp07`** | **Vowel-Overlapping Law, Blind `/ö,ü/` Split & Epigraphy** | **Directional `(C)V → VC` Vowel-Overlapping Law:** Train exact vowel match **`54.7%`** ($z=+8.5, p=0.0010$, MI `0.464` bits — $6.7\times$ non-adj), **Blind `51.8%`** ($z=+6.2, p=0.0010$); lifts LOO 5-way vowel prediction to **`57.7%`**. **Blind `/ö,ü/` vs `/o,u/` Split inside Kane (2009):** replicates on 3 unseen epitaphs at **Spearman $\rho = 0.854$ ($p = 0.0010$, `19/21 = 90.5%` sign agreement)**, quadrupling blind 2-way harmony MI **$4.24\times$** (`0.0144 → 0.0610` bits)! **Definitive resolution of `U+18CD1` (`#277`):** `10/10` follow `U+18C5B` (`#335 ia`) as ZWJ-stripped Kane `#380` ligature **`qudug`** (confirmed by bilingual *Xiao Hudujin* `萧胡睹堇 = 𘱛𘳑𘰕`), explaining Frostbyrne (2026)'s false `ra` reading. | **External blind ground truth vs. Masami Ōtake (2017) Table 7 ($N=21$, zero training leakage):** **ROC-AUC = `0.8571` ($p = 0.0080$)** — cleanly separating Kane homographic `u` pairs (`#372 𘲆` = front `/ü/` vs `#245 𘰫` = back `/u, ʊ/`) and confirming `#021 mo` = `*mö` in *mör* ("path"). |
+[Final Monograph (`EXP22–26`)](REPORT_FINAL_CEILING_EXP22_26.md) · [Scholarly Brief for Peer Review](docs/outreach_2026/SCHOLARLY_BRIEF_RONA_TAS_2026.md) · [2-Minute Reviewer Guide](docs/outreach_2026/REPRODUCIBILITY_FOR_REVIEWERS.md) · [Readable Interlinear Editions](experiments/exp24_wsd_and_reader_v3/readable_editions/) · [Original Monograph (`EXP00–07`)](REPORT.md)
 
 ---
 
-## Key Highlight: Blind-Replicated `/ö, ü/` vs. `/o, u/` Split Inside Kane (2009) (`exp07`)
+## How to Read a Khitan Stone Inscription (Visual Step-by-Step)
 
-Trained strictly on `explore_train` front-`e` vs. back-`a` co-occurrence log-odds ($H_{\text{fb}}$, zero labels from Ōtake 2017) and validated blindly on 3 held-out epitaphs:
+Every Khitan glyph below is rendered from real Unicode 13.0 using Andrew West's BabelStone `KhitanSmallLinear.ttf`:
 
-| Grapheme | Unicode | Kane # & Reading | Train `(front_e, back_a)` | Train $H_{\text{fb}}$ | Blind $H_{\text{fb}}$ | Blind-Validated Vowel Class |
-|---|---|---|---:|---:|---:|---|
-| `𘭱` | `U+18B71` | `#089` `zu` | `(37, 0)` | **`+4.34`** | **`+2.96`** | **Front-Rounded (`*zü / *zö`)** |
-| `𘭔` | `U+18B54` | `#066` `tu` | `(14, 0)` | **`+3.38`** | **`+1.11`** | **Front-Rounded (`*tü / *tö`)** |
-| `𘬛` | `U+18B1B` | `#019` `iu` | `(11, 0)` | **`+3.15`** | **`+2.96`** | **Front-Rounded (`*yü / *iü`)** |
-| `𘬝` | `U+18B1D` | `#021` `mo` | `(27, 1)` | **`+2.94`** | **`+2.73`** | **Front-Rounded (`*mö`, cf. `mo.er` = *mör* "path")** |
-| `𘰗` | `U+18C17` | `#224` `mu` | `(8, 0)` | **`+2.85`** | **`+2.73`** | **Front-Rounded (`*mü`)** |
-| `𘯆` | `U+18BC6` | `#319` `go` | `(18, 1)` | **`+2.54`** | **`+1.11`** | **Front-Rounded (`*gö`, cf. `go.er` = *göer/ger*)** |
-| `𘲆` | `U+18C86` | `#372` `u` | `(28, 7)` | **`+1.37`** | **`+0.78`** | **Front-Rounded (`*ü`)** — *minimal pair vs. `#245` below* |
-| `𘰫` | `U+18C2B` | `#245` `u` | `(1, 8)` | **`-1.71`** | **`-2.18`** | **Confirmed Back-Rounded (`/u, ʊ/`, Ōtake `ʊʊ`)** |
-| `𘯶` | `U+18BF6` | `#186` `o` | `(9, 39)` | **`-1.39`** | **`-2.17`** | **Confirmed Back-Rounded (`/o/`, Ōtake `oo`)** |
-| `𘲰` | `U+18CB0` | `#149` `ju` | `(3, 30)` | **`-2.13`** | **`-2.55`** | **Confirmed Back-Rounded (`/ju/`)** |
-| `𘮄` | `U+18B84` | `#118` `qu` | `(0, 7)` | **`-2.69`** | **`-0.48`** | **Confirmed Back-Rounded (`/qu/`, uvular `q`)** |
+[![Plate IV — How to Read Khitan Small Script Step by Step](assets/khitan_how_to_read_step_by_step.png)](assets/khitan_how_to_read_step_by_step.png)
 
 ---
 
-## Visual Results Gallery
+## Latest Milestone (`EXP22`–`EXP26`): 100% Facsimile Audit, Reader v3 WSD & Cognitive Ceiling
 
-| Vowel-Overlapping Law & Blind `/ö,ü/` Split (`exp07`) | Blind Validation & Information Frontier (`exp06`) |
-|---|---|
-| ![exp07](experiments/exp07_vowel_overlapping_bilingual/exp07_vowel_overlapping_and_ou_split.png) | ![exp06](experiments/exp06_blind_epitaph_validation/exp06_blind_validation_frontier.png) |
+[![Plate VII — 100% Facsimile-Verified Audit, Reader v3 WSD & True Cognitive Ceiling](assets/khitan_plate7_conflict_epigraphic_audit.png)](assets/khitan_plate7_conflict_epigraphic_audit.png)
 
-| Two-Condition Structural Separation (`exp01`) | Unsupervised Spectral Harmony & Suffixes (`exp02`) |
-|---|---|
-| ![exp01](experiments/exp01_logo_phono_separation/exp01_logo_phono_separation.png) | ![exp02](experiments/exp02_vowel_harmony_morphology/exp02_vowel_harmony_morphology.png) |
+### Headline Verified Results Across All Three Waves (`exp00`–`exp26`)
 
-| Liao Chinese External Anchors (`exp03`) | Hybrid Solver Calibration & Basque/Finnish Controls (`exp04`) |
-|---|---|
-| ![exp03](experiments/exp03_external_anchors_chinese/exp03_external_anchors_chinese.png) | ![exp04](experiments/exp04_anchored_solver_calibration/exp04_anchored_solver_calibration.png) |
-
-| Corpus Audit & Frozen Splits (`exp00`) | Pre-Registered Unread Candidates & Audit (`exp05`) |
-|---|---|
-| ![exp00](experiments/exp00_corpus_audit/exp00_corpus_overview.png) | ![exp05](experiments/exp05_unread_candidates_and_bilingual_audit/exp05_unread_candidates.png) |
+| Wave & Experiments | Milestone | Headline Verified Metric | Strict Control / Audit |
+| :--- | :--- | :--- | :--- |
+| **Wave 1 (`exp00`–`exp07`)** | Foundation, Blind `/ö,ü/` Split & Vowel-Overlapping | **8 Wikisource texts (`4,148` blocks)** · Structural Logo/Phono **Blind AUC `0.858`** · Blind `/ö,ü/` vs `/o,u/` split (**$\rho=0.854$, `4.24×` MI**, vs **Ōtake 2017 Table 7 AUC `0.857`**, $p=0.008$) · `U+18CD1` proved `10/10` ZWJ-stripped `qudug` ligature · **8/8** Frostbyrne (2026) proposals falsified. | Frozen 3-epitaph `blind_test_v1` + Basque & Finnish controls (`seed=20261213`). |
+| **Wave 2 (`exp08`–`exp15`)** | Gap-Aware Audit, Blind RT2026 Cross-Test & Reader v1 | Removed **98** false gap-crossing pairs (`exp11`) · Blind cross-test of **Róna-Tas (2026) Sec. 19.1** on frozen Kane-only models: **Class AUC `0.889` (`q=0.019`), V-init AUC `0.952`**, **8 corroborated** (incl. `#350 d2` = *mod* 'tree') · Expanded to **11 docs (`7,108` blocks)** with fresh `blind_test_v2` (*Gao Shi*: `(C)V→VC` **`72.7%` non-`i`**, `/ö,ü/` **`91.7%`**). | Zero training leakage; *Langjun* `96%` anchors; *Gao Shi* `84.6%` Top-1 line retrieval. |
+| **Wave 3 (`exp16`–`exp26`)** | 19-Text Ceiling, 100% Facsimile Audit & Reader v3 WSD | **19 inscriptions (`13,252` blocks, `+219.5%` vs WS-8, `33,318` signs)** + fresh `blind_test_v3` (*Daozong* 1101 + *Renyi* 1076: **Logo AUC `0.903`, `/ö,ü/` `4.36×` MI**) · **98/99 (`98.99%`)** manual PDF facsimile audit (1 OCR artifact `Dao L26-25` caught & purged; **all 4 vocalic conflicts `#318 *ne`, `#363 *cha`, `#204 *do/*du`, `#141 *döl` 100% confirmed, `q < 0.003`**) · Reader v3 WSD: **50 → 0 errors**, **`70.4%`** strict-blind semantic reading (**`85.7%`** *Daozong*/*Renyi* Chinese parallels, **`100%`** *Langjun* anchors, **`100%`** *Gao Shi* Top-3!). | **31/31 unit tests passing**; zero-leakage LOO quarantine; honest **`0`** unverified novel readings (`BLIND_VALIDATED_READING = 0`). |
 
 ---
 
-## Quick Reproduction
+## Try the Khitan Interlinear Reader v3 Right Now
 
-All 8 experiments are 100% deterministic (`SEED = 20261213`) and run end-to-end from the repository root:
+Decode any of the 19 inscriptions (in strict zero-leakage blind mode or full scholarly mode) or any custom Unicode Khitan Small Script string directly from your terminal:
 
 ```bash
 pip install -r requirements.txt
-python run_all.py
-```
 
-Or run any individual stage directly:
+# Read Emperor Daozong's Imperial Eulogy (1101 CE) in strict zero-leakage blind mode with SOV clause translation:
+python -m src.khitan_reader --doc "Epitaph_for_Emperor_Daozong" --mode strict_blind --exclude-sigla Dao,Ren --translate --format markdown
 
-```bash
-python experiments/exp00_corpus_audit/run.py
-python experiments/exp01_logo_phono_separation/run.py
-python experiments/exp02_vowel_harmony_morphology/run.py
-python experiments/exp03_external_anchors_chinese/run.py
-python experiments/exp04_anchored_solver_calibration/run.py
-python experiments/exp05_unread_candidates_and_bilingual_audit/run.py
-python experiments/exp06_blind_epitaph_validation/run.py
-python experiments/exp07_vowel_overlapping_bilingual/run.py
-python src/render_visual_guides.py
+# Decode a custom Unicode Khitan Small Script phrase:
+python -m src.khitan_reader --text "𘲇 𘮝 𘱚𘮒𘲦 𘱛𘳑𘰕 𘬝𘱰𘲦" --translate --format markdown
+
+# Run the complete verification test suite (31 unit tests):
+python -m unittest discover -s tests -v
 ```
 
 ---
 
-## Repository Layout
+## Visual Plates Gallery (Typeset in BabelStone Khitan Small Linear)
 
-```text
-khitan-small-script-decipherment-lab/
-├── REPORT.md                                       # Complete publication-grade English monograph
-├── README.md                                       # Visual primer, glyph atlas & headline findings
-├── LICENSE                                         # MIT (code) + external corpus & font attribution
-├── requirements.txt                                # Minimal Python dependencies
-├── run_all.py                                      # Deterministic one-command pipeline runner
-├── MANIFEST.sha256                                 # Cryptographic SHA-256 manifest of all tracked files
-├── assets/
-│   ├── fonts/KhitanSmallLinear.ttf                 # BabelStone Khitan Small Linear TTF (Unicode U+18B00..U+18CFF)
-│   ├── khitan_script_primer_blocks.png             # Plate 1: Layperson visual primer & real inscription blocks
-│   └── khitan_glyph_atlas_discoveries.png          # Plate 2: Visual glyph atlas of exp01-exp07 discoveries
-├── src/
-│   ├── khitan_corpus.py                            # Lossless Wikisource KSS parser & Kane 2009 lexicon
-│   ├── comparanda.py                               # Secret History, ILCAA Dagur/Mongolic, Baxter-Sagart MC, UD controls
-│   └── render_visual_guides.py                     # Renders authentic KSS visual primer & discovery glyph atlas PNGs
-├── data/
-│   ├── external/                                   # Downloaded primary corpora (Khitan, Mongolic/Dagur, Middle Chinese)
-│   └── processed/                                  # Frozen corpus_blocks.json, kane2009_lexicon.json, splits.json
-└── experiments/
-    ├── exp00_corpus_audit/                         # Corpus audit, comparanda verification, frozen splits + PNG
-    ├── exp01_logo_phono_separation/                # Two-Condition separation, suffixes, positional grammar, alternations + PNG
-    ├── exp02_vowel_harmony_morphology/             # Unsupervised spectral VH, LOO VH/shape predictors, suffix paradigms + PNG
-    ├── exp03_external_anchors_chinese/             # 1- vs 2-block Liao Chinese title calibration, Langjun bilingual + PNG
-    ├── exp04_anchored_solver_calibration/          # Hybrid LOO solver, ablations, permutation/Basque/Finnish controls + PNG
-    ├── exp05_unread_candidates_and_bilingual_audit/# Pre-registered unread proposals & Frostbyrne (2026) audit + PNG
-    ├── exp06_blind_epitaph_validation/             # Strict blind holdout validation, Xuanyi readings, frontier curve + PNG
-    └── exp07_vowel_overlapping_bilingual/          # Vowel-Overlapping Law, blind /ö,ü/ split, Langjun & U+18CD1 + PNG
-```
+<details open>
+<summary><strong>Plate VI — Full-Sentence SOV Reading (Bilingual Langjun, Blind Daozong 1101 & Xiao Dilu Poetry)</strong></summary>
 
-## Work with an agent
+![Plate VI — Full-Sentence Khitan Reading](assets/khitan_plate6_full_sentence_reading.png)
 
-1. Give your agent read access to [this GitHub repository](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) or open a local clone in its workspace.
-2. Ask it to read [AGENTS.md](AGENTS.md). If your tool cannot open files, attach the instructions and the files needed for the task.
-3. Try this read-only prompt.
+</details>
 
-```text
-For KubaFracek/khitan-small-script-decipherment-lab, read AGENTS.md and limit this task to review only.
-Read the exp00 corpus audit notes and metrics. Explain how the epitaph split works using data/processed/splits.json. Cite file paths and flag any discrepancies. Make no changes.
-```
+<details>
+<summary><strong>Plate V — Cracking Tier C (38.3% → 70.4%), Liao Shi Onomasticon & 5-Conflict Trial</strong></summary>
+
+![Plate V — Cracking Tier C & 5-Conflict Trial](assets/khitan_plate5_tierC_and_liaoshi_breakthrough.png)
+
+</details>
+
+<details>
+<summary><strong>Plate III — Progression EXP00–EXP15 & Plate I–II Original Script Primer & Glyph Atlas</strong></summary>
+
+| Plate III (`EXP00–EXP15`) | Plate I (Script Primer) | Plate II (Discovery Glyph Atlas) |
+|---|---|---|
+| ![Plate III](assets/khitan_breakthrough_exp08_15_progress.png) | ![Plate I](assets/khitan_script_primer_blocks.png) | ![Plate II](assets/khitan_glyph_atlas_discoveries.png) |
+
+</details>
 
 ---
 
-[Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
+## Key Documents & Readable Editions
+
+- **Peer-Review Brief:** [docs/outreach_2026/SCHOLARLY_BRIEF_RONA_TAS_2026.md](docs/outreach_2026/SCHOLARLY_BRIEF_RONA_TAS_2026.md) (concise 3–4 page *Acta Orientalia Hungarica*-style technical note)
+- **2-Minute Reviewer Reproduction Guide:** [docs/outreach_2026/REPRODUCIBILITY_FOR_REVIEWERS.md](docs/outreach_2026/REPRODUCIBILITY_FOR_REVIEWERS.md)
+- **Complete Final Ceiling Report (`EXP22–26`, PL + EN):** [REPORT_FINAL_CEILING_EXP22_26.md](REPORT_FINAL_CEILING_EXP22_26.md)
+- **Clean WSD v3 Interlinear Editions:**
+  - [Langjun Xingji (1134 CE — Bilingual, 25/25 anchors)](experiments/exp24_wsd_and_reader_v3/readable_editions/langjun_1134_v3_clean.md)
+  - [Epitaph of Yelü Han Gaoshi (~1078 CE — Strict Blind, 100% Top-3)](experiments/exp24_wsd_and_reader_v3/readable_editions/gaoshi_1078_v3_strict_blind.md)
+  - [Emperor Daozong Imperial Eulogy (1101 CE — Blind v3 vs Chinese Parallel)](experiments/exp24_wsd_and_reader_v3/readable_editions/daozong_1101_v3_vs_chinese_parallel.md)
+  - [Empress Renyi Imperial Eulogy (1076 CE — Blind v3 vs Chinese Parallel)](experiments/exp24_wsd_and_reader_v3/readable_editions/renyi_1076_v3_vs_chinese_parallel.md)
+  - [Xiao Chala Last Words (1113 CE — New Vector-Exact v5, 88.1% A+B)](experiments/exp24_wsd_and_reader_v3/readable_editions/xiaochala_1113_v3_interlinear.md)
+
+---
+
+[Credits & Third-Party Notices](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare All Four Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)

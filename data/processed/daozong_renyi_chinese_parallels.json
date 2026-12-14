@@ -1,0 +1,1747 @@
+{
+  "schema_version": "daozong_renyi_chinese_parallels_v1",
+  "seed": 20261213,
+  "description": "Complete authentic Classical Chinese parallel imperial eulogy texts and structured historical/conceptual benchmark anchors for frozen blind_test_v3 (Emperor Daozong 1101 CE and Empress Renyi 1076 CE), designed for quantitative strict-blind evaluation of Khitan Reader v3 in EXP24 with 1,000-permutation null.",
+  "epigraphic_relationship_note": "As documented by Chinggeltei et al. (1985) and Kane (2009), Liao imperial Chinese and Khitan eulogies (哀冊) were independently composed by different court officials (Daozong: Chinese by Yelü Yan 耶律儼 vs Khitan by Yelü Gu 耶律固; Renyi: Chinese by Yelü Xiaojie 耶律孝傑 vs Khitan by Chen Fu 陳甫). They are complementary parallel compositions sharing identical historical dates, reign eras, sexagenary cycles, imperial titles, temple names, mausolea, biographical milestones, and 5-part ritual structure, rather than word-for-word literal translations. Therefore, EXP24 evaluates BOTH document-level anchor recall/precision (with random-corpus / permutation null) AND 5-section thematic alignment (with 1,000-permutation section-shuffle null).",
+  "primary_sources": [
+    "Chinggeltei, Liu Fengzhu, Chen Naixiong, Yu Baolin, Xing Fuli (1985), Qidan Xiaozi Yanjiu 《契丹小字研究》, Beijing: Zhongguo Shehui Kexue Chubanshe — Empress Renyi Chinese cover & eulogy pp. 510-515; Emperor Daozong Chinese cover & eulogy pp. 532-538.",
+    "Tuotuo et al. (1344), Liao Shi 《遼史》 — Vol. 21-26 (Daozong Benji 道宗本紀) and Vol. 71 (Houfei Zhuan 后妃傳: Xingzong Renyi Huanghou Xiao shi).",
+    "Kane, Daniel (2009), The Kitan Language and Script, Leiden: Brill — cross-validation citations pp. 21, 24, 49, 111, 118."
+  ],
+  "documents": {
+    "Epitaph_for_Emperor_Daozong": {
+      "doc_id": "Epitaph_for_Emperor_Daozong",
+      "short_id": "Dao",
+      "date_ce": 1101,
+      "dynasty": "Liao",
+      "genre": "imperial_eulogy",
+      "zh_title": "道宗仁聖大孝文皇帝哀冊",
+      "zh_cover": "仁聖大孝文皇帝哀冊",
+      "composer_chinese_eulogy": "耶律儼 (Yelü Yan, Duke of Zhao 趙國公)",
+      "composer_khitan_eulogy": "耶律固 (Yelü Gu)",
+      "death_date_ce": "1101-02-12 (Shouchang 7, xinsi [White Snake], month 1 day 13)",
+      "burial_date_ce": "1101-07-21 (Qiantong 1, month 6 day 23, Yongfuling at Qingling)",
+      "khitan_n_lines": 37,
+      "chinese_n_lines": 36,
+      "chinese_char_count": 1140,
+      "source_citation": "Chinggeltei et al. (1985) pp. 532-538 (Chinese cover p. 532-533, text pp. 533-538, 36 lines)",
+      "chinese_lines": [
+        {
+          "line_no": 1,
+          "section": "opening_title_and_composer",
+          "text_zh": "道宗仁聖大孝文皇帝哀冊"
+        },
+        {
+          "line_no": 2,
+          "section": "opening_title_and_composer",
+          "text_zh": "經邦守正翊贊功臣開府儀同三司行尚書左僕射兼門下侍郎同中書門下平章事監修國史知樞密院事上柱國趙國公食邑六千五百戶食實封陸佰伍拾戶 臣耶律儼撰"
+        },
+        {
+          "line_no": 3,
+          "section": "death_and_burial_dates",
+          "text_zh": "維壽昌七年歲次辛巳正月壬戌朔十三日甲戌"
+        },
+        {
+          "line_no": 4,
+          "section": "death_and_burial_dates",
+          "text_zh": "大行天佑皇帝崩于韶陽川行在所徙殯於僊遊殿之西階粵乾統元年六月庚寅朔二十三日"
+        },
+        {
+          "line_no": 5,
+          "section": "death_and_burial_dates",
+          "text_zh": "壬子將遷"
+        },
+        {
+          "line_no": 6,
+          "section": "death_and_burial_dates",
+          "text_zh": "座于永福陵禮也穆駿不歸軒龍已陟萬國悲聲兮猶喪考妣七月期近兮俄營陵域彫輅麟"
+        },
+        {
+          "line_no": 7,
+          "section": "death_and_burial_dates",
+          "text_zh": "麟襄儀翼翼三奠終撤百靈慘惻孝孫嗣皇帝延禧仰成威明承繼社稷感象物以號泣恨"
+        },
+        {
+          "line_no": 8,
+          "section": "death_and_burial_dates",
+          "text_zh": "僊遊之冥默追錄其功兮異世使望欲報之恩兮昊天罔極爰詔輔臣具銘"
+        },
+        {
+          "line_no": 9,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "聖德其辭曰猗歟"
+        },
+        {
+          "line_no": 10,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "聖元天帝之孫蕩海夷岳旋乾轉坤經營草昧掃滌妖昏宏圖善繼盛德益尊已卜萬祀方傳"
+        },
+        {
+          "line_no": 11,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "八葉宇宙惟清日月相接綱要修整聲文暐曄一統正朔六合臣妾清寧將末姦蘗潛生蜂蠆奮"
+        },
+        {
+          "line_no": 12,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "毒雷霆振驚幄騰瑞氣幕見神兵醜類既剿皇階益亨禮祠"
+        },
+        {
+          "line_no": 13,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "先廟神靈來格孝養"
+        },
+        {
+          "line_no": 14,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "長樂敬恭無斁朝陵幸邑建號加冊天旋雲被風施雨澤高穹乃眷景命惟諶天日奇表笙鏞"
+        },
+        {
+          "line_no": 15,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "德音務農重穀抵璧捐金洞判邪正詳觀古今輟寢夜分忘食日旰決柔象史發號占渙天人分"
+        },
+        {
+          "line_no": 16,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "際帝王條貫觸類鑑照乘權電斷一十三次選士懸科官材棫樸育善菁莪五辰協運九序興"
+        },
+        {
+          "line_no": 17,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "歌亟翔丹鳳迭變洪河睿思敏麗宸襟洞達沛筑高唱薰琴閒發刑憲三千惟務全活師徒"
+        },
+        {
+          "line_no": 18,
+          "section": "dynastic_lineage_and_reign",
+          "text_zh": "百萬不喜征伐敦睦親族駕馭英雄累開赦宥數賑貧窮人心自樂地利常豐聲獻普暨教令遐"
+        },
+        {
+          "line_no": 19,
+          "section": "military_culture_and_succession",
+          "text_zh": "通鯨海之東鯤溟之北若木西荒桂林南側遠近庶邦強弱諸國占風效款慕義述職頃以汴寇"
+        },
+        {
+          "line_no": 20,
+          "section": "military_culture_and_succession",
+          "text_zh": "侵予夏臺包藏貪噬勝敗往來垂二十載傷生蠹財詔命一至煙塵兩開蠢爾韃靼自取凶"
+        },
+        {
+          "line_no": 21,
+          "section": "military_culture_and_succession",
+          "text_zh": "滅擾我邊陲萃其巢穴上將既行奇兵用設即戮渠魁群黨埽悅奠枕於京垂衣而治七曜齊正"
+        },
+        {
+          "line_no": 22,
+          "section": "military_culture_and_succession",
+          "text_zh": "百嘉蕃遂嶽貢川珍地符天瑞赫奕難名紛綸畢至時遊江渚或獵雲峯威稜震疊逸豫從容"
+        },
+        {
+          "line_no": 23,
+          "section": "military_culture_and_succession",
+          "text_zh": "大聖射法"
+        },
+        {
+          "line_no": 24,
+          "section": "military_culture_and_succession",
+          "text_zh": "人皇書蹤妙該玄理博達空宗上性自然生知不學瞻形繪像調律修樂君臣宴會內外"
+        },
+        {
+          "line_no": 25,
+          "section": "military_culture_and_succession",
+          "text_zh": "恩渥禮文若古制度復朴訐邪屏逐朝列肅清冤憤咸雪昭懷正名臨朝四紀御世一平化流"
+        },
+        {
+          "line_no": 26,
+          "section": "military_culture_and_succession",
+          "text_zh": "廣夏福庇群氓憂勤茲乂勞倦興寢燕國英明決其傳付冀泰宇之不撓保長年而克固"
+        },
+        {
+          "line_no": 27,
+          "section": "military_culture_and_succession",
+          "text_zh": "元孫牢讓勉臨庶務難求堯聖之高蹈遽迫崦嵫之已暮俄撫几以有命遂遺弓而忽去徒云呼"
+        },
+        {
+          "line_no": 28,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "歲之祥虛紀夢齡之數嗚呼哀哉封人祝兮雲且至杞國憂兮天乃崩歔風號而景沴紛雨哭"
+        },
+        {
+          "line_no": 29,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "而愁興彤庭寂寞兮閟無象寶座深嚴兮空有憑鏘挽鐸以伸戀灼靈龜而告徵嗚呼哀哉先"
+        },
+        {
+          "line_no": 30,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "遠屬期同軌皆會隨蜃輅以殞涕仰龍輴而心碎淒肅肅之仙儀慘悠悠之神旆蒼山空兮晚籟"
+        },
+        {
+          "line_no": 31,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "吟白日澹而寒煙晦嗚呼哀哉駐春蒐兮尚邇變夏節以將闌行且暮兮慶陵下望如朝兮"
+        },
+        {
+          "line_no": 32,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "聖廟閒去華闕兮茲邈即泉宮兮不還戴笛收兮曲聲闋綠驥留兮轍迹閑霧幽凝兮漠漠溜哀"
+        },
+        {
+          "line_no": 33,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "瀉兮潺潺植重林兮露泫敞層殿兮苔斑觸物類兮黯天意想威容兮悲聖顏嗚呼哀哉維"
+        },
+        {
+          "line_no": 34,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "蒸民之所歸須大人之有作乘時而出也天曆爰在極數而終也神器是託大葬之制舊章"
+        },
+        {
+          "line_no": 35,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "用度鄙珠玉之華侈尚甄陶之儉約閟清暉兮幽默置洪業兮盤礴別垂理世之謨訓昭示"
+        },
+        {
+          "line_no": 36,
+          "section": "lament_funeral_and_eulogy_close",
+          "text_zh": "嗣君之矩鑊被雅頌兮洋洋煥簡編兮灼灼庶延亘於無窮自遐揚於景爍嗚呼哀哉"
+        }
+      ],
+      "thematic_sections": [
+        {
+          "section_id": "opening_title_and_composer",
+          "chinese_lines": [
+            1,
+            2
+          ],
+          "expected_khitan_lines": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "summary_en": "Imperial posthumous title of Emperor Daozong (Ren-Sheng Da-Xiao Wen Emperor) and full bureaucratic titulature of composer (Kaifu Yitong Sansi, Shangshu Zuo Puye, Menxia Shilang, Pingzhangshi, Shumi Yuan, Shangzhuguo, Duke of State).",
+          "key_entities": [
+            "Emperor Daozong (道宗 皇帝)",
+            "Ren-Sheng Da-Xiao Wen Emperor (仁聖大孝文皇帝)",
+            "Eulogy tablet (哀冊)",
+            "Great Central Khitan Liao State (大中央契丹國 / 皇遼)",
+            "Kaifu Yitong Sansi / Chonglu Dafu / Jianjiao / Shangshu / Zhongshu Menxia / Shumi Yuan",
+            "Yelü clan composer (耶律儼 Chinese / 耶律固 Khitan)",
+            "Duke of State (國公) / Shangzhuguo (上柱國)"
+          ]
+        },
+        {
+          "section_id": "death_and_burial_dates",
+          "chinese_lines": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "expected_khitan_lines": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "summary_en": "Death in Shouchang 7 (1101 CE, xinsi White Snake year), 1st month day 13 at Shaoyangchuan traveling palace; encoffined at west steps of Xianyou Hall; transferred in Qiantong 1 (1101 CE), 6th month day 23 to Yongfuling mausoleum; mourning grandson succeeding Emperor Yanxi (Tianzuo).",
+          "key_entities": [
+            "Shouchang year 7 (壽昌七年 = 1101 CE)",
+            "Sexagenary year xinsi / White Snake year (歲次辛巳)",
+            "Month 1 day 13 (正月十三日)",
+            "Great Departed Tianyou Emperor (大行天佑皇帝) died (崩)",
+            "Shaoyangchuan traveling palace (韶陽川行在所)",
+            "Encoffined at west steps of Xianyou Hall (徙殯於僊遊殿之西階)",
+            "Qiantong year 1 (乾統元年 = 1101 CE)",
+            "Month 6 day 23 (六月二十三日)",
+            "Burial at Yongfuling mausoleum (永福陵)",
+            "Filial grandson succeeding Emperor Yanxi / Tianzuo (孝孫嗣皇帝延禧)",
+            "Heaven (昊天) and ritual decree to court ministers (輔臣)"
+          ]
+        },
+        {
+          "section_id": "dynastic_lineage_and_reign",
+          "chinese_lines": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "expected_khitan_lines": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "summary_en": "Grandson of Emperor Shengzong (Shengyuan Tiandi), 8th imperial generation of Liao; suppression of late-Qingning (1063 CE) Zhongyuan rebellion; filial devotion to ancestral temple and Empress Dowager Renyi (Changle); Xianyong/Dakang/Daan governance, 13 civil examinations, benevolence, amnesties, and peace.",
+          "key_entities": [
+            "Grandson of Shengzong / Shengyuan Tiandi (聖元天帝之孫)",
+            "Son of Emperor Xingzong (興宗) and Empress Renyi (仁懿)",
+            "Eight generations (八葉) / ten thousand years (萬祀)",
+            "Late Qingning era (清寧將末 = 1063 CE) rebellion suppressed",
+            "Ancestral temple (先廟) and filial piety to Changle / Empress Dowager (孝養長樂)",
+            "Imperial titles & reign eras (Qingning 清寧, Xianyong 咸雍, Dakang 大康, Daan 大安, Shouchang 壽昌)",
+            "Thirteen civil examinations (一十三次選士)",
+            "Heaven and earth / sun and moon (日月 / 天人)",
+            "Three thousand laws / hundred myriad troops (三千 / 百萬)",
+            "Kinship harmony and benevolence (親族 / 赦宥)"
+          ]
+        },
+        {
+          "section_id": "military_culture_and_succession",
+          "chinese_lines": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "expected_khitan_lines": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "summary_en": "Tribute from east, north, west, south states; mediation of Song-Xia war (20 years); defeat of Zubu/Tatar frontier rebellion; archery, calligraphy, Buddhism, music, court rites; 46-year reign (four 12-year cycles, 四紀); designation of grandson Prince of Yan (Yanxi) as heir; passing at age 70 sui.",
+          "key_entities": [
+            "Four cardinal directions (東/北/西/南) and tributary states (諸國)",
+            "Twenty years (二十載) Xia/Song border conflict",
+            "Frontier Zubu / Tatar rebellion defeated by generals (韃靼 / 上將)",
+            "Capital (京) peace and imperial hunts (獵)",
+            "Great Sage archery (大聖射法) and Renhuang calligraphy (人皇書蹤)",
+            "Buddhist dharma (空宗 / 玄理) and music/rites (禮文 / 律樂)",
+            "Four 12-year cycles on throne (臨朝四紀 = 46-48 years)",
+            "Prince of Yan (燕國 / 元孫) designated imperial heir",
+            "Age seventy sui (年七十, Liao Shi) / passing away (遺弓忽去)"
+          ]
+        },
+        {
+          "section_id": "lament_funeral_and_eulogy_close",
+          "chinese_lines": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "expected_khitan_lines": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "summary_en": "Fivefold ritual lament ('Alas!' 嗚呼哀哉); spring hunt to late summer transition; imperial funeral cortege to Qingling mausoleum and sacred hall; frugal imperial burial; eternal transmission of imperial statutes to succeeding sovereign.",
+          "key_entities": [
+            "Ritual lament Alas (嗚呼哀哉)",
+            "Heaven collapse / wind and rain mourning (天乃崩 / 風號 / 雨哭)",
+            "Imperial carriage and funeral cortege (蜃輅 / 龍輴)",
+            "Spring (春) and summer (夏) seasonal transition",
+            "Qingling mausoleum (慶陵) and sacred temple (聖廟)",
+            "Mountain, forest, palace hall (蒼山 / 重林 / 層殿)",
+            "Great burial ceremony (大葬) and succeeding ruler (嗣君)",
+            "Eternal transmission / infinite generations (無窮)"
+          ]
+        }
+      ],
+      "benchmark_anchors": [
+        {
+          "id": "dao_liao_khitan",
+          "kind": "dynasty",
+          "zh": "大中央契丹國/皇遼",
+          "en": "Great Central Khitan / Liao State",
+          "section": "opening_title_and_composer",
+          "match_zh": [
+            "大中央",
+            "契丹",
+            "大遼",
+            "皇遼"
+          ],
+          "match_tags": [
+            "khitan",
+            "liao",
+            "central",
+            "state"
+          ]
+        },
+        {
+          "id": "dao_temple_name",
+          "kind": "temple_name",
+          "zh": "道宗",
+          "en": "Emperor Daozong",
+          "section": "opening_title_and_composer",
+          "match_zh": [
+            "道宗"
+          ],
+          "match_tags": [
+            "daozong"
+          ]
+        },
+        {
+          "id": "dao_emperor",
+          "kind": "title",
+          "zh": "皇帝",
+          "en": "Emperor / Khagan",
+          "section": "opening_title_and_composer",
+          "match_zh": [
+            "皇帝",
+            "可汗"
+          ],
+          "match_tags": [
+            "emperor",
+            "khagan"
+          ]
+        },
+        {
+          "id": "dao_aice",
+          "kind": "genre",
+          "zh": "哀冊",
+          "en": "Imperial Eulogy Tablet",
+          "section": "opening_title_and_composer",
+          "match_zh": [
+            "哀冊",
+            "哀册",
+            "冊文"
+          ],
+          "match_tags": [
+            "eulogy",
+            "record",
+            "writing",
+            "book"
+          ]
+        },
+        {
+          "id": "dao_ren_sheng_xiao_wen",
+          "kind": "title",
+          "zh": "仁聖大孝文",
+          "en": "Benevolent Sage Great Filial Literary",
+          "section": "opening_title_and_composer",
+          "match_zh": [
+            "仁聖",
+            "大孝",
+            "孝文",
+            "聖"
+          ],
+          "match_tags": [
+            "sage",
+            "great",
+            "filial",
+            "benevolent",
+            "holy"
+          ]
+        },
+        {
+          "id": "dao_yelu_clan",
+          "kind": "clan",
+          "zh": "耶律",
+          "en": "Yelü imperial clan",
+          "section": "opening_title_and_composer",
+          "match_zh": [
+            "耶律"
+          ],
+          "match_tags": [
+            "yelu",
+            "yelü"
+          ]
+        },
+        {
+          "id": "dao_high_office_shangshu_shumi",
+          "kind": "title",
+          "zh": "尚書/中書/樞密/崇祿/檢校",
+          "en": "Senior Court Ministry / Grand Secretariat / Military Affairs",
+          "section": "opening_title_and_composer",
+          "match_zh": [
+            "尚書",
+            "中書",
+            "樞密",
+            "崇祿大夫",
+            "檢校",
+            "開府儀同三司",
+            "平章事",
+            "宰相",
+            "太師",
+            "太傅"
+          ],
+          "match_tags": [
+            "shangshu",
+            "zhongshu",
+            "shumi",
+            "minister",
+            "taishi",
+            "chancellor",
+            "duke"
+          ]
+        },
+        {
+          "id": "dao_duke_state",
+          "kind": "title",
+          "zh": "國公/上柱國",
+          "en": "Duke of State / Pillar of State",
+          "section": "opening_title_and_composer",
+          "match_zh": [
+            "國公",
+            "趙國公",
+            "上柱國",
+            "公"
+          ],
+          "match_tags": [
+            "duke",
+            "gong",
+            "state"
+          ]
+        },
+        {
+          "id": "dao_era_shouchang",
+          "kind": "reign_era",
+          "zh": "壽昌",
+          "en": "Shouchang reign era (1095-1101)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "壽昌",
+            "寿昌",
+            "壽隆"
+          ],
+          "match_tags": [
+            "shouchang",
+            "shoulong"
+          ]
+        },
+        {
+          "id": "dao_year_7",
+          "kind": "calendar",
+          "zh": "七年",
+          "en": "Year 7 (1101 CE)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "七",
+            "7",
+            "年"
+          ],
+          "match_tags": [
+            "7",
+            "seven",
+            "year"
+          ]
+        },
+        {
+          "id": "dao_xinsi_snake",
+          "kind": "sexagenary",
+          "zh": "辛巳",
+          "en": "Xinsi / White Snake year (1101 CE)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "辛巳",
+            "干支",
+            "蛇"
+          ],
+          "match_tags": [
+            "snake",
+            "white",
+            "metal"
+          ]
+        },
+        {
+          "id": "dao_month_1",
+          "kind": "calendar",
+          "zh": "正月",
+          "en": "1st month",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "正月",
+            "一月",
+            "月"
+          ],
+          "match_tags": [
+            "month",
+            "first",
+            "1"
+          ]
+        },
+        {
+          "id": "dao_day_13",
+          "kind": "calendar",
+          "zh": "十三日",
+          "en": "Day 13",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "十三",
+            "13",
+            "日"
+          ],
+          "match_tags": [
+            "13",
+            "day"
+          ]
+        },
+        {
+          "id": "dao_death_die",
+          "kind": "event",
+          "zh": "崩/終",
+          "en": "Imperial passing / died",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "崩",
+            "薨",
+            "終",
+            "逝"
+          ],
+          "match_tags": [
+            "die",
+            "died",
+            "death",
+            "pass_away"
+          ]
+        },
+        {
+          "id": "dao_palace_hall",
+          "kind": "place",
+          "zh": "行在所/僊遊殿",
+          "en": "Traveling Palace / Xianyou Hall",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "殿",
+            "宮",
+            "行宮",
+            "斡魯朵"
+          ],
+          "match_tags": [
+            "palace",
+            "hall",
+            "ordu"
+          ]
+        },
+        {
+          "id": "dao_west_direction",
+          "kind": "direction",
+          "zh": "西階",
+          "en": "West steps",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "西"
+          ],
+          "match_tags": [
+            "west",
+            "western"
+          ]
+        },
+        {
+          "id": "dao_encoffin_burial",
+          "kind": "ritual",
+          "zh": "徙殯/遷座/大葬",
+          "en": "Transferred for encoffining / burial",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "殯",
+            "葬",
+            "陵"
+          ],
+          "match_tags": [
+            "burial",
+            "bury",
+            "tomb",
+            "mausoleum"
+          ]
+        },
+        {
+          "id": "dao_era_qiantong",
+          "kind": "reign_era",
+          "zh": "乾統",
+          "en": "Qiantong reign era (1101-1110)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "乾統",
+            "乾统"
+          ],
+          "match_tags": [
+            "qiantong"
+          ]
+        },
+        {
+          "id": "dao_month_6_day_23",
+          "kind": "calendar",
+          "zh": "六月二十三日",
+          "en": "Month 6 day 23",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "六月",
+            "二十三",
+            "23"
+          ],
+          "match_tags": [
+            "6",
+            "six",
+            "month",
+            "23",
+            "day"
+          ]
+        },
+        {
+          "id": "dao_yongfuling_qingling",
+          "kind": "place",
+          "zh": "永福陵/慶陵",
+          "en": "Yongfuling / Qingling imperial mausoleum",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "永福陵",
+            "慶陵",
+            "陵"
+          ],
+          "match_tags": [
+            "mausoleum",
+            "tomb",
+            "mountain",
+            "qingling"
+          ]
+        },
+        {
+          "id": "dao_heir_grandson_tianzuo",
+          "kind": "person",
+          "zh": "孝孫嗣皇帝延禧/燕國",
+          "en": "Grandson succeeding Emperor Yanxi (Prince of Yan / Tianzuo)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "孫",
+            "燕國",
+            "嗣皇帝",
+            "王"
+          ],
+          "match_tags": [
+            "grandson",
+            "son",
+            "prince",
+            "wang",
+            "yan"
+          ]
+        },
+        {
+          "id": "dao_heaven",
+          "kind": "concept",
+          "zh": "天/昊天/天佑",
+          "en": "Heaven",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "天",
+            "昊天"
+          ],
+          "match_tags": [
+            "heaven",
+            "sky"
+          ]
+        },
+        {
+          "id": "dao_era_qingning",
+          "kind": "reign_era",
+          "zh": "清寧",
+          "en": "Qingning reign era (1055-1064)",
+          "section": "dynastic_lineage_and_reign",
+          "match_zh": [
+            "清寧",
+            "清宁"
+          ],
+          "match_tags": [
+            "qingning"
+          ]
+        },
+        {
+          "id": "dao_ancestors_xingzong_shengzong",
+          "kind": "temple_name",
+          "zh": "聖元/先廟/興宗",
+          "en": "Ancestral Emperors (Shengzong / Xingzong)",
+          "section": "dynastic_lineage_and_reign",
+          "match_zh": [
+            "興宗",
+            "聖宗",
+            "先廟",
+            "祖"
+          ],
+          "match_tags": [
+            "xingzong",
+            "shengzong",
+            "ancestor",
+            "father",
+            "temple"
+          ]
+        },
+        {
+          "id": "dao_eight_generations",
+          "kind": "numeral",
+          "zh": "八葉",
+          "en": "Eight generations",
+          "section": "dynastic_lineage_and_reign",
+          "match_zh": [
+            "八",
+            "8"
+          ],
+          "match_tags": [
+            "8",
+            "eight"
+          ]
+        },
+        {
+          "id": "dao_sun_moon_earth",
+          "kind": "concept",
+          "zh": "日月/宇宙",
+          "en": "Sun and moon / cosmos",
+          "section": "dynastic_lineage_and_reign",
+          "match_zh": [
+            "日",
+            "月",
+            "地"
+          ],
+          "match_tags": [
+            "sun",
+            "moon",
+            "earth"
+          ]
+        },
+        {
+          "id": "dao_military_general",
+          "kind": "military",
+          "zh": "上將/神兵/師徒",
+          "en": "Generals and armies",
+          "section": "military_culture_and_succession",
+          "match_zh": [
+            "將軍",
+            "上將",
+            "軍",
+            "兵"
+          ],
+          "match_tags": [
+            "general",
+            "army",
+            "military",
+            "troops"
+          ]
+        },
+        {
+          "id": "dao_four_directions",
+          "kind": "direction",
+          "zh": "東/北/西/南",
+          "en": "East, North, West, South",
+          "section": "military_culture_and_succession",
+          "match_zh": [
+            "東",
+            "北",
+            "西",
+            "南"
+          ],
+          "match_tags": [
+            "east",
+            "north",
+            "west",
+            "south"
+          ]
+        },
+        {
+          "id": "dao_twenty_years",
+          "kind": "numeral",
+          "zh": "二十載",
+          "en": "Twenty years",
+          "section": "military_culture_and_succession",
+          "match_zh": [
+            "二十",
+            "20"
+          ],
+          "match_tags": [
+            "20",
+            "twenty"
+          ]
+        },
+        {
+          "id": "dao_spring_summer",
+          "kind": "season",
+          "zh": "春/夏",
+          "en": "Spring and summer",
+          "section": "lament_funeral_and_eulogy_close",
+          "match_zh": [
+            "春",
+            "夏"
+          ],
+          "match_tags": [
+            "spring",
+            "summer"
+          ]
+        },
+        {
+          "id": "dao_eternal_infinite",
+          "kind": "concept",
+          "zh": "無窮/萬祀/永",
+          "en": "Eternal / infinite generations",
+          "section": "lament_funeral_and_eulogy_close",
+          "match_zh": [
+            "無窮",
+            "永",
+            "萬"
+          ],
+          "match_tags": [
+            "eternal",
+            "ten_thousand",
+            "forever"
+          ]
+        },
+        {
+          "id": "dao_age_70_liaoshi",
+          "kind": "calendar",
+          "zh": "年七十",
+          "en": "Age 70 sui (Liao Shi Vol. 26)",
+          "section": "military_culture_and_succession",
+          "match_zh": [
+            "七十",
+            "70",
+            "歲"
+          ],
+          "match_tags": [
+            "70",
+            "seventy",
+            "age"
+          ]
+        }
+      ],
+      "liao_shi_historical_anchors": {
+        "source": "Liao Shi Vol. 21-26 (Daozong Benji)",
+        "personal_name": "耶律洪基 (Yelü Hongji; taboo/stone spelling 弘基), courtesy name 涅鄰 (Nielin), childhood name 查剌 (Chala)",
+        "parents": "Eldest son of Emperor Xingzong (興宗) and Empress Renyi (仁懿皇后蕭氏)",
+        "reign_span_ce": "1055-1101 (46 years)",
+        "reign_eras": [
+          {
+            "zh": "清寧",
+            "pinyin": "Qingning",
+            "years_ce": "1055-1064"
+          },
+          {
+            "zh": "咸雍",
+            "pinyin": "Xianyong",
+            "years_ce": "1065-1074"
+          },
+          {
+            "zh": "大康",
+            "pinyin": "Dakang",
+            "years_ce": "1075-1084"
+          },
+          {
+            "zh": "大安",
+            "pinyin": "Daan",
+            "years_ce": "1085-1094"
+          },
+          {
+            "zh": "壽昌",
+            "pinyin": "Shouchang",
+            "years_ce": "1095-1101"
+          }
+        ],
+        "death_age_sui": 70,
+        "death_date_annals": "Shouchang 7 (1101), 1st month jiaxu day (13th day) at traveling palace",
+        "successor": "Grandson Prince of Yan Yelü Yanxi (燕國王延禧 = Emperor Tianzuo 天祚帝), era Qiantong (乾統, 1101-1110)"
+      },
+      "kane2009_cross_validation_notes": [
+        "Kane (2009) p. 21 (PDF p. 35): Daozong Khitan text uses <x.ui.ri.ge.ei kẻ.d.ha.ai> corresponding to Chinese 徙殯 'transferred for encoffining' (L4 徙殯於僊遊殿之西階).",
+        "Kane (2009) p. 24 (PDF p. 38): Daozong L10 contains <HEAVEN GOLD♂ hoŋ di> (preceding 'emperor', parallel to Ling 4 and Xu 5).",
+        "Kane (2009) p. 49 (PDF p. 63): Daozong canopy/cover opens with <GREAT dau.úr.ún> ('Great Central [Khitan State]') and uses <dau.u s.úŋ hoŋ di> for 道宗皇帝 'Emperor Daozong'.",
+        "Wu (2018) p. 390: Notes carving corrections of negation particle ul -> es twice in Daozong L13 and L35.",
+        "Róna-Tas (2026) Vol. 1 & 2: Cites Daozong across 23 pages for comparative royal titulature and dating formulas (no separate full vector edition; v4 Ch85 digitization remains untouched)."
+      ]
+    },
+    "Epitaph_for_Empress_Renyi": {
+      "doc_id": "Epitaph_for_Empress_Renyi",
+      "short_id": "Ren",
+      "date_ce": 1076,
+      "dynasty": "Liao",
+      "genre": "imperial_eulogy",
+      "zh_title": "仁懿皇后哀冊",
+      "zh_cover": "仁懿皇后哀冊",
+      "composer_chinese_eulogy": "宰臣耶律孝傑 (Grand Councillor Yelü Xiaojie)",
+      "composer_khitan_eulogy": "陳甫 (Chen Fu, composed by imperial command 敕奉撰, Khitan L32)",
+      "death_date_ce": "1076-04-12 (Dakang 2, bingchen [Red Dragon], month 3 day 6)",
+      "burial_date_ce": "1076-07-14 (Dakang 2, summer month 6 day 10, jointly interred at Xingling / Yongxingling)",
+      "khitan_n_lines": 32,
+      "chinese_n_lines": 33,
+      "chinese_char_count": 757,
+      "source_citation": "Chinggeltei et al. (1985) pp. 510-515 (Chinese cover p. 510, text pp. 510-515, 33 lines)",
+      "chinese_lines": [
+        {
+          "line_no": 1,
+          "section": "death_and_burial_dates",
+          "text_zh": "維大康二年歲次丙辰三月丙辰朔六日辛酉"
+        },
+        {
+          "line_no": 2,
+          "section": "death_and_burial_dates",
+          "text_zh": "大行皇太后崩于韶陽川之行在所旋殯于慶州北別殿之西階夏六月乙酉"
+        },
+        {
+          "line_no": 3,
+          "section": "death_and_burial_dates",
+          "text_zh": "朔十日甲午將祔于興陵禮也殯殿宵殘祖庭燼滅翠翣飛霧素帷卷雪"
+        },
+        {
+          "line_no": 4,
+          "section": "death_and_burial_dates",
+          "text_zh": "嚴哀杖以前導悵"
+        },
+        {
+          "line_no": 5,
+          "section": "death_and_burial_dates",
+          "text_zh": "神輝之永訣風雲黯黯以凝愁水石潺潺而漱咽哀子皇帝弘基義感劬勞情"
+        },
+        {
+          "line_no": 6,
+          "section": "death_and_burial_dates",
+          "text_zh": "纏楚切顧轜輅以徐進痛犧尊之已撤"
+        },
+        {
+          "line_no": 7,
+          "section": "death_and_burial_dates",
+          "text_zh": "慈顏不見如初之愛戀空深"
+        },
+        {
+          "line_no": 8,
+          "section": "death_and_burial_dates",
+          "text_zh": "懿範追思終古之流傳慮絕爰命輔臣恭述徽烈辭曰"
+        },
+        {
+          "line_no": 9,
+          "section": "dynastic_lineage_and_clan",
+          "text_zh": "皇遼受命體元于天坤象配德含章自然感華宗之茂啟果慶系以丕延一門"
+        },
+        {
+          "line_no": 10,
+          "section": "dynastic_lineage_and_clan",
+          "text_zh": "多"
+        },
+        {
+          "line_no": 11,
+          "section": "dynastic_lineage_and_clan",
+          "text_zh": "后妃之貴四荒秉王侯之權家以孝篤國以忠全善積有後祥開必先"
+        },
+        {
+          "line_no": 12,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "大行皇太后軒芒育粹婺角鍾妍神光燭室翕赫卿靄襲帷而翩躚曾沙叶禎"
+        },
+        {
+          "line_no": 13,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "偃月標異玉衣早契於嘉兆金屋遂居於正位遵易爻在饋之戒守國風卷"
+        },
+        {
+          "line_no": 14,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "耳之志睦九族以誠著訓六宮而教被雖虞嬪媯汭之淑夏娶塗山之懿商亳"
+        },
+        {
+          "line_no": 15,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "熾於有娀周鎬隆於太姒如將接軌以儔較未可聯衡而擬議矧以"
+        },
+        {
+          "line_no": 16,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "慈懿純裕肅雍粹洋聰明淑睿貞靜矜莊澤雷雨兮母臨兆姓量江海兮子育"
+        },
+        {
+          "line_no": 17,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "羣方于祖陵有奉承之敬于"
+        },
+        {
+          "line_no": 18,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "先廟有翊助之良弘道惟濟好生不傷崇大雄之妙教通先哲之靈章精窮法"
+        },
+        {
+          "line_no": 19,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "要雅識朝綱建寶塔而創精藍百千處即中宮而居"
+        },
+        {
+          "line_no": 20,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "永樂迨五十霜靖閑之儀郁如蘭蕙溫潔之行皎若珪璋不忘喜以忘怒惟知"
+        },
+        {
+          "line_no": 21,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "柔而知剛仁惠兮不及信實兮中藏欲蕃衍於苗裔弭猜妬於嬪嬙修鄰邦之"
+        },
+        {
+          "line_no": 22,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "好兮優以恩禮誡戚里之驕兮順慈典常視人之衍纖而必掩聞人之善微"
+        },
+        {
+          "line_no": 23,
+          "section": "palace_virtues_and_reign",
+          "text_zh": "也能彰其于"
+        },
+        {
+          "line_no": 24,
+          "section": "lament_and_funeral",
+          "text_zh": "聖善安可紀量總盛德以采茂盍修齡之益康嗚呼哀哉高穹不祐"
+        },
+        {
+          "line_no": 25,
+          "section": "lament_and_funeral",
+          "text_zh": "慈廕蚤謝永懷罔極零涕以唶期長保於鴻休忽奄升於大夜闋璇闥之不"
+        },
+        {
+          "line_no": 26,
+          "section": "lament_and_funeral",
+          "text_zh": "御邈金界之攸舍服委翬翟奩閑翠麝望隴月之孤沉愴湘雲之潛化昔年偶"
+        },
+        {
+          "line_no": 27,
+          "section": "lament_and_funeral",
+          "text_zh": "聖仙軿從水以下流今日辭凡龍鸞拂霄而高駕嗚呼哀哉音塵漠兮悲人間"
+        },
+        {
+          "line_no": 28,
+          "section": "lament_and_funeral",
+          "text_zh": "星漢迢迢兮還不還銀鳧海冷兮愁空山玉鸞匣曉兮闢玄關松楸有恨兮煙"
+        },
+        {
+          "line_no": 29,
+          "section": "lament_and_funeral",
+          "text_zh": "色碧苔蘚無情兮雨點斑嗚呼哀哉總旌轉兮霜波卷虯漏長兮魚燭暖挽鐸"
+        },
+        {
+          "line_no": 30,
+          "section": "lament_and_funeral",
+          "text_zh": "鏘鏘兮替絲竹窀穸冥冥兮陳圭瓚當溽暑之夏半宛凄涼之"
+        },
+        {
+          "line_no": 31,
+          "section": "lament_and_funeral",
+          "text_zh": "秋滿泱塵宇以心摧極銅臺之日斷聊紀美於"
+        },
+        {
+          "line_no": 32,
+          "section": "colophon",
+          "text_zh": "寶冊庶增輝煒筦嗚呼哀哉謹言"
+        },
+        {
+          "line_no": 33,
+          "section": "colophon",
+          "text_zh": "宰臣耶律孝傑奉敕撰"
+        }
+      ],
+      "thematic_sections": [
+        {
+          "section_id": "death_and_burial_dates",
+          "chinese_lines": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "expected_khitan_lines": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "summary_en": "Death in Dakang 2 (1076 CE, bingchen Red Dragon year), 3rd month day 6 at Shaoyangchuan traveling palace; encoffined at west steps of Qingzhou north annex hall; summer 6th month day 10 jointly interred at Xingling (Yongxingling); mourning son Emperor Hongji (Daozong) commands court minister to compose eulogy.",
+          "key_entities": [
+            "Dakang year 2 (大康二年 = 1076 CE)",
+            "Sexagenary year bingchen / Red Dragon year (歲次丙辰)",
+            "Month 3 day 6 (三月六日)",
+            "Great Departed Empress Dowager (大行皇太后) died (崩)",
+            "Shaoyangchuan traveling palace (韶陽川之行在所)",
+            "Encoffined at west steps of Qingzhou north annex hall (殯于慶州北別殿之西階)",
+            "Summer month 6 day 10 (夏六月十日)",
+            "Joint burial at Xingling mausoleum (祔于興陵)",
+            "Mourning son Emperor Hongji / Daozong (哀子皇帝弘基)",
+            "Command to court minister (命輔臣)"
+          ]
+        },
+        {
+          "section_id": "dynastic_lineage_and_clan",
+          "chinese_lines": [
+            9,
+            10,
+            11
+          ],
+          "expected_khitan_lines": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "summary_en": "Imperial Liao receiving Heaven's Mandate; noble Empress Consort Xiao clan (Maternal Uncles) producing generations of empresses, princes, and marquises renowned for filial piety and loyalty; Khitan text also records Qingning Emperor (Daozong, L5) and death age 62 (L12).",
+          "key_entities": [
+            "Imperial Liao receiving Mandate of Heaven (皇遼受命體元于天)",
+            "Empress Consort Xiao clan (后妃之貴 / 國舅蕭氏)",
+            "Princes and marquises (王侯)",
+            "Family filial piety and state loyalty (家以孝篤 國以忠全)",
+            "Qingning Emperor (清寧皇帝, Khitan L5) and age 62 (六十二歲, Khitan L12)"
+          ]
+        },
+        {
+          "section_id": "palace_virtues_and_reign",
+          "chinese_lines": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "expected_khitan_lines": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "summary_en": "Auspicious birth and elevation to Empress; governance of the Six Palaces; maternal care for myriad subjects; reverence at Ancestral Mausoleum and Temple; devotion to Buddhism (building hundreds/thousands of pagodas and monasteries); 50 years of virtue in Central Palace / Yongle Palace; harmony with neighboring states and restraint of consort kin.",
+          "key_entities": [
+            "Great Departed Empress Dowager (大行皇太后)",
+            "Six Palaces (六宮) and Nine Kinship Grades (九族)",
+            "Mother of myriad people (母臨兆姓 / 子育羣方)",
+            "Ancestral Mausoleum (祖陵) and Ancestral Temple (先廟)",
+            "Buddhism, pagodas, monasteries (大雄妙教 / 建寶塔 / 百千處)",
+            "Central Palace (中宮) and Yongle Palace (永樂) for fifty years (五十霜)",
+            "Benevolence and faithfulness (仁惠 / 信實)",
+            "Neighboring states (鄰邦) and imperial consort kin (戚里)"
+          ]
+        },
+        {
+          "section_id": "lament_and_funeral",
+          "chinese_lines": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "expected_khitan_lines": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "summary_en": "Threefold ritual lament ('Alas!' 嗚呼哀哉); Heaven did not preserve her; ascending dragon-phoenix carriage to join late Emperor Xingzong; mountain, moon, clouds, pine-catalpa tomb imagery; mid-summer heat feeling like autumn chill.",
+          "key_entities": [
+            "Ritual lament Alas (嗚呼哀哉)",
+            "High Heaven (高穹)",
+            "Dragon-phoenix imperial ascension (龍鸞高駕)",
+            "Empty mountain and pine-catalpa mausoleum (空山 / 松楸 / 玄關)",
+            "Mid-summer (夏半) and autumn (秋) seasonal contrast",
+            "Rain and frost mourning imagery (雨點 / 霜波)"
+          ]
+        },
+        {
+          "section_id": "colophon",
+          "chinese_lines": [
+            32,
+            33
+          ],
+          "expected_khitan_lines": [
+            31,
+            32
+          ],
+          "summary_en": "Inscribing her virtue on the precious eulogy tablet (寶冊); final lament; composer colophon (Chinese: Grand Councillor Yelü Xiaojie; Khitan L32: Chen Fu composed by imperial command).",
+          "key_entities": [
+            "Precious eulogy tablet (寶冊 / 哀冊)",
+            "Final lament Alas (嗚呼哀哉)",
+            "Grand Councillor / Minister (宰臣 / 上將軍)",
+            "Yelü Xiaojie (Chinese) / Chen Fu (Khitan L32) composed by imperial command (奉敕撰)"
+          ]
+        }
+      ],
+      "benchmark_anchors": [
+        {
+          "id": "ren_liao_state",
+          "kind": "dynasty",
+          "zh": "皇遼/大中央契丹國",
+          "en": "Imperial Liao / Khitan State",
+          "section": "dynastic_lineage_and_clan",
+          "match_zh": [
+            "大中央",
+            "契丹",
+            "大遼",
+            "皇遼"
+          ],
+          "match_tags": [
+            "khitan",
+            "liao",
+            "central",
+            "state"
+          ]
+        },
+        {
+          "id": "ren_temple_name",
+          "kind": "temple_name",
+          "zh": "仁懿",
+          "en": "Empress Renyi",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "仁懿"
+          ],
+          "match_tags": [
+            "renyi",
+            "benevolent"
+          ]
+        },
+        {
+          "id": "ren_empress_dowager",
+          "kind": "title",
+          "zh": "皇太后/皇后",
+          "en": "Empress Dowager / Empress",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "皇太后",
+            "皇后",
+            "太后",
+            "后"
+          ],
+          "match_tags": [
+            "empress",
+            "empress_dowager",
+            "queen",
+            "mother"
+          ]
+        },
+        {
+          "id": "ren_emperor_daozong",
+          "kind": "title",
+          "zh": "皇帝",
+          "en": "Emperor (son Daozong / Hongji)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "皇帝",
+            "可汗"
+          ],
+          "match_tags": [
+            "emperor",
+            "khagan"
+          ]
+        },
+        {
+          "id": "ren_aice",
+          "kind": "genre",
+          "zh": "哀冊/寶冊",
+          "en": "Imperial Eulogy Tablet",
+          "section": "colophon",
+          "match_zh": [
+            "哀冊",
+            "哀册",
+            "寶冊",
+            "冊文"
+          ],
+          "match_tags": [
+            "eulogy",
+            "record",
+            "writing",
+            "book"
+          ]
+        },
+        {
+          "id": "ren_era_dakang",
+          "kind": "reign_era",
+          "zh": "大康",
+          "en": "Dakang reign era (1075-1084)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "大康"
+          ],
+          "match_tags": [
+            "dakang"
+          ]
+        },
+        {
+          "id": "ren_year_2",
+          "kind": "calendar",
+          "zh": "二年",
+          "en": "Year 2 (1076 CE)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "二",
+            "2",
+            "年"
+          ],
+          "match_tags": [
+            "2",
+            "two",
+            "year"
+          ]
+        },
+        {
+          "id": "ren_bingchen_dragon",
+          "kind": "sexagenary",
+          "zh": "丙辰",
+          "en": "Bingchen / Red Dragon year (1076 CE)",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "丙辰",
+            "干支",
+            "龍"
+          ],
+          "match_tags": [
+            "dragon",
+            "red",
+            "fire"
+          ]
+        },
+        {
+          "id": "ren_month_3_day_6",
+          "kind": "calendar",
+          "zh": "三月六日",
+          "en": "Month 3 day 6",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "三月",
+            "六日",
+            "三",
+            "六"
+          ],
+          "match_tags": [
+            "3",
+            "three",
+            "6",
+            "six",
+            "month",
+            "day"
+          ]
+        },
+        {
+          "id": "ren_death_die",
+          "kind": "event",
+          "zh": "崩",
+          "en": "Imperial passing / died",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "崩",
+            "薨",
+            "終"
+          ],
+          "match_tags": [
+            "die",
+            "died",
+            "death",
+            "pass_away"
+          ]
+        },
+        {
+          "id": "ren_qingzhou_north_west",
+          "kind": "place",
+          "zh": "慶州/北別殿/西階",
+          "en": "Qingzhou / North Annex Hall / West Steps",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "慶州",
+            "殿",
+            "北",
+            "西"
+          ],
+          "match_tags": [
+            "north",
+            "west",
+            "palace",
+            "hall",
+            "prefecture"
+          ]
+        },
+        {
+          "id": "ren_summer_month_6_day_10",
+          "kind": "calendar",
+          "zh": "夏六月十日",
+          "en": "Summer month 6 day 10",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "夏",
+            "六月",
+            "十日",
+            "十"
+          ],
+          "match_tags": [
+            "summer",
+            "6",
+            "six",
+            "10",
+            "ten",
+            "month",
+            "day"
+          ]
+        },
+        {
+          "id": "ren_xingling_mausoleum",
+          "kind": "place",
+          "zh": "興陵/祖陵",
+          "en": "Xingling / Ancestral Mausoleum",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "興陵",
+            "祖陵",
+            "慶陵",
+            "陵"
+          ],
+          "match_tags": [
+            "mausoleum",
+            "tomb",
+            "mountain",
+            "burial"
+          ]
+        },
+        {
+          "id": "ren_son_child",
+          "kind": "kinship",
+          "zh": "哀子/子育",
+          "en": "Mourning son / child",
+          "section": "death_and_burial_dates",
+          "match_zh": [
+            "子",
+            "哀子"
+          ],
+          "match_tags": [
+            "son",
+            "child"
+          ]
+        },
+        {
+          "id": "ren_era_qingning",
+          "kind": "reign_era",
+          "zh": "清寧",
+          "en": "Qingning reign era (1055-1064, Kane Renyi L5)",
+          "section": "dynastic_lineage_and_clan",
+          "match_zh": [
+            "清寧",
+            "清宁"
+          ],
+          "match_tags": [
+            "qingning"
+          ]
+        },
+        {
+          "id": "ren_heaven",
+          "kind": "concept",
+          "zh": "天/高穹",
+          "en": "Heaven",
+          "section": "dynastic_lineage_and_clan",
+          "match_zh": [
+            "天"
+          ],
+          "match_tags": [
+            "heaven",
+            "sky"
+          ]
+        },
+        {
+          "id": "ren_xiao_maternal_uncles",
+          "kind": "clan",
+          "zh": "后妃/戚里/蕭氏",
+          "en": "Empress Consort Xiao clan (Maternal Uncles)",
+          "section": "dynastic_lineage_and_clan",
+          "match_zh": [
+            "蕭",
+            "國舅",
+            "后妃",
+            "戚里"
+          ],
+          "match_tags": [
+            "xiao",
+            "maternal_uncles",
+            "wife",
+            "woman",
+            "clan"
+          ]
+        },
+        {
+          "id": "ren_prince_wang",
+          "kind": "title",
+          "zh": "王侯",
+          "en": "Princes and marquises",
+          "section": "dynastic_lineage_and_clan",
+          "match_zh": [
+            "王",
+            "侯"
+          ],
+          "match_tags": [
+            "prince",
+            "wang"
+          ]
+        },
+        {
+          "id": "ren_age_62_khitan",
+          "kind": "calendar",
+          "zh": "六十二歲",
+          "en": "Age 62 (Khitan Renyi L12, Kane p. 118)",
+          "section": "dynastic_lineage_and_clan",
+          "match_zh": [
+            "六十",
+            "二",
+            "歲"
+          ],
+          "match_tags": [
+            "60",
+            "sixty",
+            "2",
+            "two",
+            "age"
+          ]
+        },
+        {
+          "id": "ren_six_palaces_central",
+          "kind": "place",
+          "zh": "六宮/中宮",
+          "en": "Six Palaces / Central Palace",
+          "section": "palace_virtues_and_reign",
+          "match_zh": [
+            "六宮",
+            "中宮",
+            "宮"
+          ],
+          "match_tags": [
+            "palace",
+            "ordu",
+            "central",
+            "6"
+          ]
+        },
+        {
+          "id": "ren_fifty_years",
+          "kind": "numeral",
+          "zh": "五十霜",
+          "en": "Fifty years",
+          "section": "palace_virtues_and_reign",
+          "match_zh": [
+            "五十",
+            "50"
+          ],
+          "match_tags": [
+            "50",
+            "fifty"
+          ]
+        },
+        {
+          "id": "ren_ancestral_temple",
+          "kind": "place",
+          "zh": "先廟",
+          "en": "Ancestral Temple",
+          "section": "palace_virtues_and_reign",
+          "match_zh": [
+            "先廟",
+            "廟",
+            "祖"
+          ],
+          "match_tags": [
+            "temple",
+            "ancestor"
+          ]
+        },
+        {
+          "id": "ren_autumn_season",
+          "kind": "season",
+          "zh": "秋",
+          "en": "Autumn",
+          "section": "lament_and_funeral",
+          "match_zh": [
+            "秋"
+          ],
+          "match_tags": [
+            "autumn"
+          ]
+        },
+        {
+          "id": "ren_composer_minister_edict",
+          "kind": "colophon",
+          "zh": "宰臣/奉敕撰",
+          "en": "Minister / composed by imperial command",
+          "section": "colophon",
+          "match_zh": [
+            "敕",
+            "奉敕撰",
+            "宰臣",
+            "上將軍",
+            "撰"
+          ],
+          "match_tags": [
+            "edict",
+            "compose",
+            "minister",
+            "general",
+            "order"
+          ]
+        }
+      ],
+      "liao_shi_historical_anchors": {
+        "source": "Liao Shi Vol. 71 (Houfei Zhuan: Xingzong Renyi Huanghou Xiao shi)",
+        "personal_name": "蕭撻里 (Xiao Tali), eldest daughter of Xiao Xiaomu (蕭孝穆, younger brother of Empress Qin'ai)",
+        "spouse": "Emperor Xingzong (興宗, r. 1031-1055)",
+        "son": "Emperor Daozong (道宗, Yelü Hongji 耶律洪基, r. 1055-1101)",
+        "milestones": [
+          "Zhongxi 4 (1035): Elevated to Empress (立為皇后)",
+          "Zhongxi 23 (1054): Granted honorific title Zhenyi Cihe Wenhui Xiaojing Guang'ai Chongsheng Empress",
+          "Qingning 1 (1055): Elevated to Empress Dowager upon Daozong's accession (尊為皇太后)",
+          "Qingning 2 (1056): Granted title Ciyi Renhe Wenhui Xiaojing Guang'ai Zongtian Empress Dowager",
+          "Qingning 9 (1063): Personally led imperial guards to crush the rebellion of Yelü Zhongyuan and Nielugu",
+          "Dakang 2 (1076): Died (3rd month 6th day), posthumous title Empress Renyi (仁懿皇后), age 62 (Khitan L12)"
+        ]
+      },
+      "kane2009_cross_validation_notes": [
+        "Kane (2009) p. 24 & 111 (PDF pp. 38, 125): Renyi L5 contains <mu.u.ji HEAVEN as.ar hoŋ di> 'the present Qingning Emperor' (referring to Daozong).",
+        "Kane (2009) p. 118 (PDF p. 132): Renyi L12 contains <eu.úr SIXTY TWO:de l.iu.rẻn.én> 'She died at the age of sixty-two'.",
+        "Kane (2009) p. 21 (PDF p. 35): Renyi L13 contains <kẻ.d.ha.ai> corresponding to Chinese 殯 'encoffined/buried' (L2 旋殯于慶州北別殿之西階).",
+        "Chinggeltei (1985) p. 510: Khitan L32 colophon names Chen Fu (陳甫) with title 上將軍 ... 敕奉撰, whereas the parallel Chinese eulogy L33 names Grand Councillor Yelü Xiaojie (宰臣耶律孝傑奉敕撰)."
+      ]
+    }
+  }
+}
