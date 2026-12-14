@@ -1,40 +1,39 @@
-# Khitan Small Script Decipherment — Final Wave (`EXP22`–`EXP26`): 100% Facsimile Audit, True Open-Source Ceiling, Contextual WSD & Peer-Review Outreach
+# Khitan Small Script Decipherment — Final Wave (`EXP22`–`EXP26`): 100% Facsimile Audit, True Open-Source Ceiling & Contextual WSD
 
-**Repository:** `d:\Dev\BYBLOS\Pismo Małe Kitanów` (`KubaFracek/khitan-small-script-decipherment-lab`, branch `research/khitan-ceiling-and-outreach-exp22-26`)  
+**Repository:** `KubaFracek/khitan-small-script-decipherment-lab` (`main`)  
+**Author:** Jakub Frąckiewicz  
 **Date:** 2026-12-14  
-**Verification Status:** `compileall` = 0 · **31/31 unit tests passing** · `git diff --check` = 0 · **0 copyrighted PDFs in git** · **0 legacy files (`exp00`–`exp20`) modified**.
+**Verification Status:** `compileall` = 0 · **31/31 unit tests passing** · `git diff --check` = 0 · **0 copyrighted PDFs in git** · **0 legacy experiments (`exp00`–`exp07`) modified**.
 
 ---
 
-## Ostateczny werdykt (PL): do jakiej ściany doszliśmy i co jest gotowe do wysłania profesorom?
+## Executive Verdict: Facsimile Audit, True Open-Source Ceiling & Honest Boundaries
 
-Trzecia i finałowa fala badań (`EXP22`–`EXP26`) zamknęła cały projekt na najwyższym rygorze filologiczno-obliczeniowym, dostarczając trzech twardych, ostatecznych odpowiedzi:
+The third and final research wave (`EXP22`–`EXP26`) closed the laboratory under maximum epigraphic and statistical rigor, establishing three definitive conclusions:
 
-### 1. Wynik 100%-wizualnego audytu na skanach PDF (`exp22`) — zero artefaktów OCR!
-Przejrzeliśmy wzrokowo bezpośrednio na oryginalnych skanach PDF *Chinggeltei et al. (1985)* i *Wu & Janhunen (2010)* **wszystkie 99 nie-wektorowych świadectw** (`68` z 5 konfliktów Róna-Tasa 2026 + `31` z top-5 znaków granicznych):
-* **Empiryczna precyzja naszych pipeline'ów skanowych:** WJ2010 = **47/47 (`100,00%`)**, Chinggeltei 1985 = **51/52 (`98,08%`)**, łącznie **98/99 (`98,99%`)**!
-* **Wyłapany i usunięty 1 realny artefakt OCR:** `Dao L26-slot25` dla `U+18B50 (#063)` (szablon cyfr pomylił `道 20—25` z `道 26—25`; na skanie faksymile Ch85 s. 524 kamień drukuje znak `#243 礼`). Po jego usunięciu pierwszoplanowa istotność nieinicjalna `U+18B50` wręcz **wzrosła** (`13/39 = 33,3%, p = 0.0335, q = 0.0435`), a przy dodatkowym wykluczeniu uszkodzonego w ramce bloku `Xu L48-19` wynosi `q = 0.0667` — uczciwie raportujemy go jako graniczny `DUAL_LOGO_PHONO`.
-* **WSZYSTKIE 4 konflikty wokaliczne z Róna-Tasem (2026, Sec. 19.1) przetrwały 100%-wizualny audyt bez ANI JEDNEGO artefaktu OCR (`BH-FDR q < 0.003` zarówno w zbiorze głównym, jak i ultrarestrykcyjnym!):**
-  1. **`#318` (`U+18BC4`, `na2` → `*ne`):** `11/11` potwierdzonych (`0/12` tylnej harmonii `q = 1.30e-06`, `0/7` `(C)V→VC` dla `a` `q = 2.78e-03`, plus 2 dodatkowe przednie świadectwa w WJ2010 s. 356!).
-  2. **`#363` (`U+18C7D`, `che` → `*cha`):** `12/12` potwierdzonych (`0/11` `(C)V→VC` dla `e`, `10× a`, `q = 1.18e-04`; `2/19` przedniej harmonii `q = 8.03e-06`; w tym ślepe *Renyi* `L25-12` potwierdzone w powiększeniu na Ch85 s. 508!).
-  3. **`#204` (`U+18C0C`, `de2` → `*do/*du`):** `9/9` potwierdzonych (`2/20` przedniej harmonii vs `18/20` tylnych, `q = 4.76e-06`; unikalne bloki `0/5`, `q = 0.0084`).
-  4. **`#141` (`U+18CA7`, `dalu` → zachować `SEVEN`, zrewidować wymowę na `*döl`):** `30/30` potwierdzonych (`30/30` inicjalne w 12 epitafiach, ale `0/6` tylnej harmonii = `6/6 front_e`, `q = 6.85e-04`; ultrarestrykcyjnie `0/5`, `q = 2.62e-03`).
+### 1. 100% Manual Visual Facsimile Audit on Original PDF Scans (`exp22`) — Zero OCR Artifacts Retained
+Every non-vector scan witness supporting the 5 Róna-Tas (2026) conflict signs (`68` witnesses) and top-5 frontier signs (`31` witnesses) was inspected directly on high-DPI PDF scans of *Chinggeltei et al. (1985)* and *Wu & Janhunen (2010)* (**99 scan witnesses total**):
+* **Empirical scan pipeline accuracy:** WJ2010 = **47/47 (`100.00%`)**, Chinggeltei 1985 = **51/52 (`98.08%`)**, combined = **98/99 (`98.99%`)**.
+* **1 real OCR artifact caught & purged:** `Dao L26-slot25` for `U+18B50 (#063)` (digit template confused `道 20—25` with `道 26—25`; the actual facsimile on Ch85 p. 524 prints `#243 礼`). After removing it, `#063` shows `13/39 (33.3%)` non-initial occurrences (`p = 0.0335, q = 0.0435`), and excluding damaged dashed-box `Xu L48-19` yields `q = 0.0667` — honestly classified as borderline `DUAL_LOGO_PHONO`.
+* **ALL 4 vocalic conflicts with Róna-Tas (2026, Sec. 19.1) survive 100% visual facsimile audit with ZERO OCR artifacts (`BH-FDR q < 0.003` in both primary and ultra-strict sets):**
+  1. **`#318` (`U+18BC4`, `na2` → `*ne`):** `11/11` confirmed (`0/12` back harmony `q = 1.30e-06`, `0/7` `(C)V→VC` for `a` `q = 2.78e-03`, plus 2 additional front-harmonic witnesses on WJ2010 p. 356).
+  2. **`#363` (`U+18C7D`, `che` → `*cha`):** `12/12` confirmed (`0/11` `(C)V→VC` for `e`, `10× a`, `q = 1.18e-04`; `2/19` front harmony `q = 8.03e-06`; including blind *Renyi* `L25-12` zoom-confirmed on Ch85 p. 508).
+  3. **`#204` (`U+18C0C`, `de2` → `*do/*du`):** `9/9` confirmed (`2/20` front harmony vs `18/20` back, `q = 4.76e-06`; unique blocks `0/5`, `q = 0.0084`).
+  4. **`#141` (`U+18CA7`, `dalu` → retain `SEVEN`, revise pronunciation toward `*döl`):** `30/30` confirmed (`30/30` block-initial across 12 epitaphs, yet `0/6` back harmony = `6/6 front_e`, `q = 6.85e-04`; ultra-strict `0/5`, `q = 2.62e-03`).
 
-### 2. Fizyczna ściana korpusu `v5` (`exp23`), czystość Czytnika v3 po WSD (`exp24`) i formalna granica poznawcza (`exp25`)
-* **Maksymalna otwarta ściana korpusu (`corpus_v5_ceiling.json`):** **19 inskrypcji, 13 252 czytelnych bloków (+219,5% vs WS-8), 33 318 grafemów, 402 unikalne znaki** — w tym nowa wektorowa inskrypcja ***Xiao Chala* (1113 r., 84 bloki / 204 grafemy z chińską paralelą)** odkodowana przez zamknięte mapowanie fontu `Menksoft-khitan-1` w Wu (2018). Pozostałe 10/17 pobranych przed-2020 PDF-ów to wyłącznie rastrowe odciski bez siatek numerycznych, co wyznacza realną granicę otwartej cyfryzacji.
-* **Kontekstowe WSD w Czytniku v3 (`exp24`):** na 200-blokowym audycie stratyfikowanym błędy homofonii/egzotycznych glos/niezgodności EN-PL/POS spadły z **`50/200 (25,0%)` → `0/200 (0,0%)`** (50 naprawionych, 0 regresji, **31/31 testów OK**!). Usunięto kolizje w rodzaju `hur.u = "dendrobium"` i `eu.n = "to die"` w pokojowej formule *Langjun* L01!
-* **Pierwszy ilościowy benchmark `blind_test_v3` przeciwko kompletnym chińskim paralelom mów żałobnych (`daozong_renyi_chinese_parallels.json`):** w ścisłym trybie `strict_blind -Dao -Ren` Czytnik v3 odzyskuje **`48/56 (85,7%)`** chińskich kotwic paralelnych (**Daozong 29/32 = `90,6%`**, lokalizacja sekcyjna **$p = 0.0110$**; **Renyi 19/24 = `79,2%`**), a na nowym *Xiao Chala* osiąga **`88,1%` semantycznego pokrycia A+B** (`99,51%` tokenów)!
-* **Formalne prawa Heapsa (`exp25` — „gdzie kończy się matematyka, a zaczyna archeologia”):**
-  - Inwentarz grafemów mocno się wysyca: **$\beta_g = 0.1704$ ($R^2 = 0.9838$)** (`402/470` znaków Unicode już w korpusie!).
-  - Leksykon bloków wyrazowych jest otwarty: **$\beta_b = 0.7687$ ($R^2 = 0.9997$)**, a **`24,31%` wszystkich bieżących bloków (`3 222 / 13 252`) to korpusowe *hapax legomena* (`f = 1`)** (`34,14%` ma `f ≤ 2`)!
-  - To niemal 1:1 odpowiada pozostałym **`27,17%`** bloków `Tier C` w ślepym `v5` (`70,40%` rozumienia semantycznego A+B). Cyfryzacja pozostałych ~25 drukowanych epitafiów Liao/Jin (~65 tys. grafemów) podbiłaby `unres31` o `f ≥ 10` z `10` do `~18,8/31` i semantykę ku **~78–82%**, ale **ostatnie ~18–22% (imiona własne, rzadkie czasowniki, reduplikacje poetyckie, spółgłoski nagłosowe bez bilingw) leży już po stronie archeologii**.
+### 2. Physical Corpus Ceiling `v5` (`exp23`), Reader v3 WSD Purity (`exp24`) & Formal Cognitive Boundary (`exp25`)
+* **Maximum Open-Access Corpus Ceiling (`corpus_v5_ceiling.json`):** **19 inscriptions, 13,252 legible blocks (+219.5% vs WS-8), 33,318 graphemes, 402 unique signs** — adding the vector-exact ***Xiao Chala* (1113 CE, 84 blocks / 204 graphemes with Chinese parallel)** decoded via exact `Menksoft-khitan-1` font mapping in Wu (2018). The remaining 10/17 pre-2020 PDFs contain raster rubbings without numerical concordances, defining the physical open-access digitization boundary.
+* **Contextual WSD in Reader v3 (`exp24`):** On a deterministic stratified 200-block quality audit, exotic/out-of-domain, homophony, and POS-incompatible gloss errors dropped from **`50/200 (25.0%)` → `0/200 (0.0%)`** (50 fixed, 0 regressions, **31/31 unit tests passing**), eliminating collisions such as `hur.u = "dendrobium"` and `eu.n = "to die"` in *Langjun* L01.
+* **First Quantitative `blind_test_v3` Benchmark Against Complete Chinese Parallel Eulogies (`daozong_renyi_chinese_parallels.json`):** Under strict zero-leakage quarantine (`strict_blind -Dao -Ren`), Reader v3 recovers **`48/56 (85.7%)`** Classical Chinese parallel anchors (**Daozong 29/32 = `90.6%`**, section-localized **$p = 0.0110$**; **Renyi 19/24 = `79.2%`**), and achieves **`88.1%` semantic A+B coverage** (`99.51%` token readability) on newly added *Xiao Chala* (1113).
+* **Formal Heaps' Law Ceiling (`exp25` — "Where Math Stops and Archaeology Begins"):**
+  - The grapheme inventory is strongly saturated: **$\beta_g = 0.1704$ ($R^2 = 0.9838$)** (`402/470` Unicode KSS signs already attested).
+  - The word-block lexicon stays open: **$\beta_b = 0.7687$ ($R^2 = 0.9997$)**, with **`24.31%` corpus hapax legomena (`3,222 / 13,252` blocks at `f = 1`)** (`34.14%` at `f ≤ 2`).
+  - This maps nearly 1:1 onto the remaining **`27.17%`** `Tier C` blocks in strict-blind `v5` (`70.40%` semantic A+B coverage). Digitizing the remaining ~25 print-only Liao/Jin epitaphs (~65k tokens) is projected to lift `unres31` signs at `f ≥ 10` from `10` to `~18.8/31` and semantic A+B toward **~78–82%**, while the **final ~18–22% (rare personal names, hapax verbs, poetic reduplications, unattested onset consonants)** requires new bilingual archaeological discoveries.
 
-### 3. Pakiet gotowy do wysłania do profesorów (`docs/outreach_2026/`)
-Wszystkie pliki są gotowe do wysłania po angielsku (bez sensacji, z pełnym szacunkiem, z 100%-zweryfikowanymi faksymilami i jawną sekcją wyników zerowych):
-1. **[SCHOLARLY_BRIEF_RONA_TAS_2026.md](docs/outreach_2026/SCHOLARLY_BRIEF_RONA_TAS_2026.md)** — 3–4 stronicowa nota naukowa w stylu *Acta Orientalia Hungarica* (główny załącznik do maili).
-2. **[EMAIL_DRAFTS_SCHOLARS.md](docs/outreach_2026/EMAIL_DRAFTS_SCHOLARS.md)** — 4 gotowe, spersonalizowane szkice listów do: (1) **Prof. Andrása Róna-Tasa & dr Peng Daruhan**, (2) **dr. Masamiego Ōtake**, (3) **Andrew Westa (BabelStone)**, (4) **prof. Wu Yingzhe**.
-3. **[REPRODUCIBILITY_FOR_REVIEWERS.md](docs/outreach_2026/REPRODUCIBILITY_FOR_REVIEWERS.md)** — 1-stronicowa instrukcja 2-minutowej weryfikacji wszystkich liczb z terminala.
-4. **[Plate VII — Facsimile Audit, Reader v3 WSD & True Ceiling](assets/khitan_plate7_conflict_epigraphic_audit.png)** — wizualne podsumowanie na jednej planszy do załączenia razem z briefem.
+### 3. Technical Notes & Reproducibility Documentation (`docs/technical_notes/`)
+1. **[TECHNICAL_NOTE_RONA_TAS_2026.md](docs/technical_notes/TECHNICAL_NOTE_RONA_TAS_2026.md)** — Concise 3–4 page technical summary of blind validations, 100% facsimile-verified vocalic conflicts, Unicode errata, and explicit zero results.
+2. **[REPRODUCIBILITY.md](docs/technical_notes/REPRODUCIBILITY.md)** — 1-page terminal verification guide to reproduce every metric in ~2 minutes.
+3. **[Plate VII — Facsimile Audit, Reader v3 WSD & True Ceiling](assets/khitan_plate7_conflict_epigraphic_audit.png)** — Single-page visual summary rendered in BabelStone `KhitanSmallLinear.ttf`.
 
 ---
 

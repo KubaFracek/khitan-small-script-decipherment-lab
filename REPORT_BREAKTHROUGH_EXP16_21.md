@@ -7,31 +7,30 @@
 
 ---
 
-## Brutalnie uczciwe podsumowanie (PL): ile pisma Kitanów już realnie rozumiemy, co zostało złamane na stałe, a gdzie jest twarda ściana?
+## Executive Summary: What Was Cracked, What Replicated Blindly, and Where the Hard Wall Lies
 
-Po zakończeniu pierwszej fali (`EXP08`–`EXP15`) zidentyfikowaliśmy 4 główne bariery dzielące nas od faktycznego rozumienia całych zdań: (1) **`Tier C = 55,4%` bloków** bez znaczenia rdzenia, (2) **skalę korpusu** (tylko 11 inskrypcji), (3) **spółgłoski nagłosowe** niekalibrowalne dystrybucyjnie oraz (4) **5 otwartych konfliktów** w monografii Róna-Tasa (2026). Druga fala (`EXP16`–`EXP21`) uderzyła w każdą z nich:
+Following Wave 1 (`EXP08`–`EXP15`), four concrete bottlenecks separated token-level phonology from full-sentence semantic reading: (1) **`Tier C = 55.4%`** of word blocks lacking root glosses, (2) **corpus scale** (11 inscriptions), (3) **onset consonants** uncalibrated without bilingual anchors, and (4) **5 open conflicts** in Róna-Tas (2026). Wave 2 (`EXP16`–`EXP21`) tackled each systematically:
 
-1. **Korpus urósł ponad 3-krotnie względem publicznego Unicode (`exp16`):** z 8 tekstów z Wikisource (`4 148` bloków / `10 399` grafemów) do **18 inskrypcji, `13 168` czytelnych bloków (+217,5%!) i `33 114` grafemów** (`corpus_v4_scaled.json`) — poprzez domknięcie *Xiao Dilu* (87,8%) i *Yelü Xiangwen* (88,0%, `98,98%` precyzji na holdoucie) oraz digitalizację **7 wielkich epitafiów z Chinggeltei (1985)** (`93,6%–95,5%` precyzji grafemowej vs Wikisource-8). Dwie cesarskie mowy żałobne z chińskimi paralelami (**Cesarz Daozong 1101** + **Cesarzowa Renyi 1076**, `1 236` bloków) zostały zamrożone PRZED modelowaniem jako czysty holdout **`blind_test_v3`**.
-2. **Przełamaliśmy barierę semantyczną `Tier C` BEZ wycieku danych (`exp18` + `exp20`):**
-   - Na całym 18-tekstowym korpusie `v4` (`13 168` bloków) semantyczne pokrycie (`Tier A + B`) w ścisłym, pozbawionym wycieku trybie **Leave-One-Document-Out (`strict_blind`)** skoczyło z **`38,29%` → `70,28%` (`+31,99 pkt proc.`)** (`71,60%` w trybie pełnym), rozbijając ponad połowę dotychczasowego `Tier C` (`59,26% → 27,27%`, tj. `4 213 / 7 804 = 54,0%` bloków uratowanych bez nadmuchiwania `Tier A`!).
-   - **Dwujęzyczny *Langjun Xingji* (1134 r., `strict_blind -Lang`):** pokrycie semantyczne **`67,4% → 84,8%`**, kotwice paralelne **`25/25 (100,0%)`**, precyzja fraz **`100,0%` (`15/15`, `F1 = 100,0%`)**!
-   - **Niewidziane *Gao Shi* (~1078 r., `strict_blind` — 162 rdzenie i 169 fraz *Gao*-only pod ścisłą kwarantanną!):** pokrycie semantyczne **`55,6% → 82,9%` (`+27,3 pp`)**, **Top-1 retrieval `84,6% → 92,3%` (`24/26` linii)**, **Top-3 retrieval `92,3% → 100,0%` (`26/26` — każda pojedyncza linia w Top-3!)**, MRR **`0.9615`** ($z=+21.78, p=0.001$), a najtrudniejsze linie z imionami własnymi (`L05` ranga `17 → 2`, `L12` ranga `7 → 1`) zostały rozbite!
-   - **Zupełnie nowy `blind_test_v3` (*Daozong* 1101 + *Renyi* 1076, `strict_blind -Dao -Ren`):** `98,71%` czytelności tokenów, skok semantyki **`33,09% → 63,43%` (`+30,34 pp`)**, z automatycznym odczytaniem tytułu mowy żałobnej Cesarza Daozonga (`皇帝 哀册`), urzędów (`崇祿大夫`, `檢校`, `左院`) i **dokładnej daty śmierci Daozonga (`寿昌` rok 7, biały wąż *xinsi* = 1101 r.)**!
-3. **Wszystkie 3 prawa języka kitańskiego przeszły trzecią z rzędu ślepą replikację (`blind_test_v3`, `exp19`, $p = 0.0010, q = 0.0010$):**
-   - Klasyfikator logogram/fonogram: **ROC-AUC = `0.9027`** (`f ≥ 3`, $n=167$).
-   - Podział `/ö,ü/` vs `/o,u/`: **$\rho = 0.7978$, `31/35` (88,6%) zgodności znaku, skok 2-klasowego MI `4.36×` (`0.0341 → 0.1487` bita)**!
-   - Prawo nakładania `(C)V → VC`: **`54,95%`** (`60,04%` bez neutralnego `i`, MI `0.4212` bita, $z_{\text{MI}} = +9.04$)!
-4. **4 z 5 konfliktów w monografii Róna-Tasa (2026) zostały statystycznie sfalsyfikowane po korekcie BH-FDR (`exp19`):**
-   - `U+18BC4` (`na2` → rewizja na **`*ne`**): `0/12` tylnej harmonii (`q = 1.30e-06`), `0/7` `(C)V→VC` (`q = 2.78e-03`, w tym ślepe *Renyi*).
-   - `U+18C7D` (`che` → rewizja na **`*cha`**): `0/11` `(C)V→VC` dla `e` (`10× a`, `0/4` w ślepym *Renyi*, `q = 1.18e-04`), `2/19` przedniej harmonii (`q = 8.03e-06`).
-   - `U+18C0C` (`de2` → rewizja na **`*do/*du`**): `2/20` przedniej harmonii (`q = 4.76e-06`, unikalne bloki `0/5`, `q = 8.35e-03`).
-   - `U+18CA7` (`dalu` → zachować `SEVEN`, zrewidować wymowę na przednio-zaokrąglone **`*döl`**): `30/30` inicjalne w 12 epitafiach, lecz `0/6` tylnej harmonii (`6/6 front_e`, `q = 6.85e-04`).
-   - `U+18B50` (`ETERNAL`, 40 tok.): `16/40` samodzielne vs `13/40` niepoczątkowe (`q = 0.0531`) — uczciwie oznaczone jako `REQUIRES_EPIGRAPHIC_REVIEW` (prawdopodobny znak dwufunkcyjny `DUAL_LOGO_PHONO`).
-5. **Co NADAL NIE zostało złamane (twarda, uczciwa granica nauki):**
-   - **~27,3% bloków (`Tier C`)** to wciąż fonetyczne imiona własne, rzadkie czasowniki rodzime i reduplikacje poetyckie (w poezji wykryliśmy **`7,69×`** wzbogacenie reduplikacji, $p=0.001$, np. `g.e.ung g.e.ung` i `xi.ri xi.ri` w *Xiao Dilu* L44, ale ich dokładny sens bez bilingwy jest otwarty).
-   - **Indywidualne dopasowania kognatowe bez kontekstu (`exp18`) i zupełnie nowe odczyty fonetyczne (`exp19`):** zbiorowo rdzenie `Tier C` biją baskijski i fiński przy $p = 0.001$, ale **`0 / 141`** pojedynczych rdzeni i **`0`** nierozwiązanych grafemów przeszło rygorystyczną bramkę BH-FDR na dokładny odczyt bez bilingwy (`BLIND_VALIDATED_READING = 0`, przy **15** ślepo potwierdzonych profilach strukturalno-fonologicznych!).
-   - **Wieloznaczność krótkich rdzeni (homofonia):** w automatycznych klauzulach SOV zdarzają się jeszcze wieloznaczności leksykalne (np. `hur.u` jako „straż/zarządzać” vs botaniczne hasło ze słownika Róna-Tasa), które wymagają przyszłego ujednoznaczniania kontekstowego (*word-sense disambiguation*).
-   - **Wniosek końcowy:** Przesunęliśmy realne, ślepo zweryfikowane rozumienie tekstów KSS z **~38–42% do ~70,3% na korpusie 18 epitafiów (i 83–85% na najlepiej udokumentowanych tekstach)** przy **99,0% czytelności znaków**. Resztka (~25–30% słownictwa poetyckiego, rzadkich czasowników i ~100 rzadkich grafemów bez bilingw) wymaga już nie lepszego kodu, lecz **nowych wykopalisk dwujęzycznych** oraz cyfryzacji pozostałych ~25 opublikowanych epitafiów Liao/Jin.
+1. **Corpus Tripled Relative to Public Unicode (`exp16`):** Expanded from 8 Wikisource inscriptions (`4,148` blocks / `10,399` graphemes) to **18 inscriptions, `13,168` legible blocks (+217.5%) and `33,114` graphemes** (`corpus_v4_scaled.json`) by completing *Xiao Dilu* (87.8%) and *Yelü Xiangwen* (88.0%, `98.98%` held-out precision) and digitizing **7 major epitaphs from Chinggeltei (1985)** (`93.6%–95.5%` grapheme precision vs Wikisource-8). Two imperial eulogies with Chinese parallels (**Emperor Daozong 1101** + **Empress Renyi 1076**, `1,236` blocks) were frozen *before* modeling as **`blind_test_v3`**.
+2. **Cracking the `Tier C` Semantic Barrier With Zero Data Leakage (`exp18` + `exp20`):**
+   - Across all 18 `v4` inscriptions (`13,168` blocks), strict Leave-One-Document-Out (`strict_blind`) semantic coverage (`Tier A + B`) jumped from **`38.29%` → `70.28%` (`+31.99 pp`)** (`71.60%` in full scholarly mode), cutting `Tier C` in half (`59.26% → 27.27%`, rescuing `4,213 / 7,804 = 54.0%` of previously unglossed blocks without inflating `Tier A`).
+   - **Bilingual *Langjun Xingji* (1134 CE, `strict_blind -Lang`):** Semantic coverage **`67.4% → 84.8%`**, parallel anchors **`25/25 (100.0%)`**, multi-block phrase precision **`100.0%` (`15/15`, `F1 = 100.0%`)**.
+   - **Unseen *Gao Shi* (~1078 CE, `strict_blind` — 162 *Gao*-only roots & 169 phrases quarantined):** Semantic coverage **`55.6% → 82.9%` (`+27.3 pp`)**, **Top-1 retrieval `84.6% → 92.3%` (`24/26` lines)**, **Top-3 retrieval `92.3% → 100.0%` (`26/26`)**, MRR **`0.9615`** ($z=+21.78, p=0.001$).
+   - **Fresh `blind_test_v3` (*Daozong* 1101 + *Renyi* 1076, `strict_blind -Dao -Ren`):** `98.71%` token readability, semantic jump **`33.09% → 63.43%` (`+30.34 pp`)**, automatically recovering the imperial eulogy title (`皇帝 哀册`), court offices (`崇祿大夫`, `檢校`, `左院`), and Daozong's exact death year (**Shouchang Year 7, White Snake *xinsi* = 1101 CE**).
+3. **All Three Structural & Phonological Laws Passed Their Third Consecutive Blind Replication (`blind_test_v3`, `exp19`, $p = 0.0010, q = 0.0010$):**
+   - Logogram vs. phonogram classifier: **ROC-AUC = `0.9027`** (`f ≥ 3`, $n=167$).
+   - `/ö,ü/` vs. `/o,u/` vowel split: **$\rho = 0.7978$, `31/35` (`88.6%`) sign agreement, 2-way harmony MI gain `4.36×` (`0.0341 → 0.1487` bits)**.
+   - Directional `(C)V → VC` vowel-overlapping law: **`54.95%`** (`60.04%` excluding neutral `i`, MI `0.4212` bits, $z_{\text{MI}} = +9.04$).
+4. **4 of 5 Conflicts in Róna-Tas (2026) Statistically Falsified Past BH-FDR (`exp19`):**
+   - `U+18BC4` (`na2` → **`*ne`**): `0/12` back harmony (`q = 1.30e-06`), `0/7` `(C)V→VC` (`q = 2.78e-03`, including blind *Renyi*).
+   - `U+18C7D` (`che` → **`*cha`**): `0/11` `(C)V→VC` for `e` (`10× a`, `0/4` in blind *Renyi*, `q = 1.18e-04`), `2/19` front harmony (`q = 8.03e-06`).
+   - `U+18C0C` (`de2` → **`*do/*du`**): `2/20` front harmony (`q = 4.76e-06`, unique blocks `0/5`, `q = 8.35e-03`).
+   - `U+18CA7` (`dalu` → retain `SEVEN`, revise vowel to front-rounded **`*döl`**): `30/30` initial across 12 epitaphs, yet `0/6` back harmony (`6/6 front_e`, `q = 6.85e-04`).
+   - `U+18B50` (`ETERNAL`, 40 tok.): `16/40` standalone vs `13/40` non-initial (`q = 0.0531`) — graded `REQUIRES_EPIGRAPHIC_REVIEW` (probable dual logogram/phonogram).
+5. **What Remains Open (Honest Scientific Boundaries):**
+   - **~27.3% of blocks (`Tier C`)** remain phonetic personal names, rare native verbs, and poetic reduplications (elegiac poetry exhibits **`7.69×`** reduplication enrichment, $p=0.001$, e.g., `g.e.ung g.e.ung` and `xi.ri xi.ri` in *Xiao Dilu* L44).
+   - **Single unglossed cognates (`exp18`) and novel phonetic readings (`exp19`):** `Tier C` stems collectively beat Basque and Finnish ($p = 0.001$), yet **`0 / 141`** single stems and **`0`** unread signs pass BH-FDR for an exact unattested reading (`BLIND_VALIDATED_READING = 0`, alongside **15** blind-validated structural/vocalic profiles).
+   - **Short-stem homophony** (subsequently resolved in `exp24` Reader v3 Contextual WSD).
 
 ---
 

@@ -15,7 +15,7 @@
 > **What is this project?**  
 > The **Khitan Small Script** (created 925 CE in the Liao Dynasty) stacks 1 to 7 ancient signs into vertical word blocks encoding an extinct Para-Mongolic language. This open-source laboratory combines **19 gap-aware inscriptions (13,252 blocks / 33,318 signs)**, **three independent blind holdouts**, **100% manual PDF facsimile verification**, and a **Contextual WSD Interlinear Reader (`src/khitan_reader.py`)** to measure what can be rigorously read — and where mathematics stops and archaeology begins.
 
-[Final Monograph (`EXP22–26`)](REPORT_FINAL_CEILING_EXP22_26.md) · [Scholarly Brief for Peer Review](docs/outreach_2026/SCHOLARLY_BRIEF_RONA_TAS_2026.md) · [2-Minute Reviewer Guide](docs/outreach_2026/REPRODUCIBILITY_FOR_REVIEWERS.md) · [Readable Interlinear Editions](experiments/exp24_wsd_and_reader_v3/readable_editions/) · [Original Monograph (`EXP00–07`)](REPORT.md)
+[Final Monograph (`EXP22–26`)](REPORT_FINAL_CEILING_EXP22_26.md) · [Technical Note (Róna-Tas 2026 Audit)](docs/technical_notes/TECHNICAL_NOTE_RONA_TAS_2026.md) · [2-Minute Reproducibility Guide](docs/technical_notes/REPRODUCIBILITY.md) · [Readable Interlinear Editions](experiments/exp24_wsd_and_reader_v3/readable_editions/) · [Original Monograph (`EXP00–07`)](REPORT.md)
 
 ---
 
@@ -89,9 +89,9 @@ python -m unittest discover -s tests -v
 
 ## Key Documents & Readable Editions
 
-- **Peer-Review Brief:** [docs/outreach_2026/SCHOLARLY_BRIEF_RONA_TAS_2026.md](docs/outreach_2026/SCHOLARLY_BRIEF_RONA_TAS_2026.md) (concise 3–4 page *Acta Orientalia Hungarica*-style technical note)
-- **2-Minute Reviewer Reproduction Guide:** [docs/outreach_2026/REPRODUCIBILITY_FOR_REVIEWERS.md](docs/outreach_2026/REPRODUCIBILITY_FOR_REVIEWERS.md)
-- **Complete Final Ceiling Report (`EXP22–26`, PL + EN):** [REPORT_FINAL_CEILING_EXP22_26.md](REPORT_FINAL_CEILING_EXP22_26.md)
+- **Technical Note (Róna-Tas 2026 Audit):** [docs/technical_notes/TECHNICAL_NOTE_RONA_TAS_2026.md](docs/technical_notes/TECHNICAL_NOTE_RONA_TAS_2026.md) (concise 3–4 page summary of blind validations & facsimile-verified phonological conflicts)
+- **2-Minute Reproducibility Guide:** [docs/technical_notes/REPRODUCIBILITY.md](docs/technical_notes/REPRODUCIBILITY.md)
+- **Complete Final Ceiling Report (`EXP22–26`):** [REPORT_FINAL_CEILING_EXP22_26.md](REPORT_FINAL_CEILING_EXP22_26.md)
 - **Clean WSD v3 Interlinear Editions:**
   - [Langjun Xingji (1134 CE — Bilingual, 25/25 anchors)](experiments/exp24_wsd_and_reader_v3/readable_editions/langjun_1134_v3_clean.md)
   - [Epitaph of Yelü Han Gaoshi (~1078 CE — Strict Blind, 100% Top-3)](experiments/exp24_wsd_and_reader_v3/readable_editions/gaoshi_1078_v3_strict_blind.md)

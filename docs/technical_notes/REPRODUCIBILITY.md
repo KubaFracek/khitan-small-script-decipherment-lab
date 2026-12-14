@@ -1,6 +1,6 @@
-# Reviewer's 2-Minute Reproducibility Guide
+# 2-Minute Reproducibility Guide
 
-Every quantitative claim in `SCHOLARLY_BRIEF_RONA_TAS_2026.md` is 100% deterministic (`SEED = 20261213` / `20261214`) and reproducible from a clean checkout without any external copyrighted PDFs.
+Every quantitative claim in `TECHNICAL_NOTE_RONA_TAS_2026.md` is 100% deterministic (`SEED = 20261213` / `20261214`) and reproducible from a clean checkout without any external copyrighted PDFs.
 
 ## 1. Setup (Python 3.10+)
 ```bash

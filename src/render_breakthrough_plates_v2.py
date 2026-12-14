@@ -326,29 +326,26 @@ def build_plate6() -> None:
         brackets: list[tuple[int, int, str, str]],
     ):
         draw_section_rule(draw, W, start_y, title, subtitle)
-        # SOV Translation banner (2 lines: EN + PL)
+        # SOV Translation banner (1 clean English line)
         ban_y = start_y + 76
-        draw.rectangle((64, ban_y, W - 64, ban_y + 68), fill=TINT, outline=HAIR, width=1)
-        draw.text((80, ban_y + 10), "SOV Clause (EN): ", font=f_ser(15, bold=True), fill=ACCENT)
-        draw.text((220, ban_y + 10), sov_en, font=f_ser(15, italic=True), fill=INK)
-        draw.text((80, ban_y + 38), "Klauzula SOV (PL): ", font=f_ser(15, bold=True), fill=TEAL)
-        draw.text((232, ban_y + 38), sov_pl, font=f_ser(15, italic=True), fill=MUTED)
+        draw.rectangle((64, ban_y, W - 64, ban_y + 44), fill=TINT, outline=HAIR, width=1)
+        draw.text((80, ban_y + 11), "SOV Clause (EN): ", font=f_ser(15, bold=True), fill=ACCENT)
+        draw.text((222, ban_y + 11), sov_en, font=f_ser(15, italic=True), fill=INK)
 
         n = len(blocks_spec)
         left_margin = 215
         avail_w = W - 64 - left_margin
         slot_w = avail_w // n
         box_w = min(140, slot_w - 14)
-        box_h = 108
-        by = ban_y + 84
+        box_h = 112
+        by = ban_y + 62
 
         for ry, rlbl in [
-            (by + 40, "1. KSS Block"),
-            (by + box_h + 12, "2. Revised /ö,ü/"),
-            (by + box_h + 40, "3. Morphology"),
-            (by + box_h + 68, "4. Gloss (EN)"),
-            (by + box_h + 94, "   Glosa (PL)"),
-            (by + box_h + 122, "5. Confidence"),
+            (by + 42, "1. KSS Block"),
+            (by + box_h + 16, "2. Revised /ö,ü/"),
+            (by + box_h + 48, "3. Morphology"),
+            (by + box_h + 80, "4. Gloss (EN)"),
+            (by + box_h + 114, "5. Confidence"),
         ]:
             draw.text((64, ry), rlbl, font=f_ser(14, bold=True), fill=MUTED)
 
@@ -359,16 +356,15 @@ def build_plate6() -> None:
             bx = int(cx - box_w / 2)
             tc = tcols.get(tier, INK)
             draw_stacked_block(draw, bx, by, box_w, box_h, chars, fill="#FFFFFF", outline=tc)
-            center_text(draw, cx, by + box_h + 10, rev, f_ser(15, bold=True), INK)
-            center_text(draw, cx, by + box_h + 38, morph, f_ser(13, italic=True), ACCENT)
-            center_text(draw, cx, by + box_h + 66, en_g, f_ser(13, bold=True), INK)
-            center_text(draw, cx, by + box_h + 92, pl_g, f_ser(13, italic=True), MUTED)
+            center_text(draw, cx, by + box_h + 14, rev, f_ser(15, bold=True), INK)
+            center_text(draw, cx, by + box_h + 46, morph, f_ser(13, italic=True), ACCENT)
+            center_text(draw, cx, by + box_h + 78, en_g, f_ser(14, bold=True), INK)
             pw = min(slot_w - 12, 124)
-            py1, py2 = by + box_h + 118, by + box_h + 142
+            py1, py2 = by + box_h + 110, by + box_h + 134
             draw.rectangle((int(cx - pw / 2), py1, int(cx + pw / 2), py2), fill=tc)
             center_text(draw, cx, py1 + 4, tier, f_ser(11, bold=True), "#FFFFFF")
 
-        br_y = by + box_h + 158
+        br_y = by + box_h + 150
         for i0, i1, lbl, col in brackets:
             x0 = left_margin + i0 * slot_w + 14
             x1 = left_margin + (i1 + 1) * slot_w - 14

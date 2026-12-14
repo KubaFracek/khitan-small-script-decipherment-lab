@@ -94,7 +94,7 @@ def build_plate7() -> None:
     # ---- 4 Headline KPI Cards ----
     cards = [
         ("FACSIMILE AUDIT (EXP22)", "98 / 99 (99.0%)", "WJ2010: 47/47 (100%) | Ch85: 51/52 (98.1%)\n1 OCR artifact (Dao L26-25) purged!", GREEN),
-        ("WSD AUDIT 200 BLK (EXP24)", "50 → 0 Errors", "Exotic/EN-PL/POS errors: 25.0% → 0.0%\n0 regressions across 31/31 unit tests", TEAL),
+        ("WSD AUDIT 200 BLK (EXP24)", "50 → 0 Errors", "Exotic/homophony/POS errors: 25.0% → 0.0%\n0 regressions across 31/31 unit tests", TEAL),
         ("CHINESE PARALLELS (EXP24)", "48 / 56 (85.7%)", "Blind Daozong 29/32 (p=0.011) & Renyi 19/24\nNew Xiao Chala (1113): 88.1% A+B", ACCENT),
         ("COGNITIVE CEILING (EXP25)", "β_g=0.17 | β_b=0.77", "402/470 signs saturated | 24.3% hapax blocks\n70.4% strict-blind A+B vs ~20% arch. wall", RUBRIC),
     ]
@@ -184,9 +184,9 @@ def build_plate7() -> None:
         draw.text((rx + 225, yy), v, font=f_ser(14), fill=INK)
 
     draw.line((rx + 20, s2_y + 302, W - 84, s2_y + 302), fill=HAIR, width=1)
-    draw.text((rx + 20, s2_y + 312), "Peer-Review Outreach Package Ready (docs/outreach_2026/)", font=f_ser(16, bold=True), fill=GREEN)
-    draw.text((rx + 22, s2_y + 338), "• SCHOLARLY_BRIEF_RONA_TAS_2026.md (3-4 pp. Acta Orient. Hung. style)", font=f_ser(14), fill=MUTED)
-    draw.text((rx + 22, s2_y + 362), "• EMAIL_DRAFTS_SCHOLARS.md (Róna-Tas/Peng, Ōtake, West, Wu Yingzhe)", font=f_ser(14), fill=MUTED)
+    draw.text((rx + 20, s2_y + 312), "Technical Notes & Reproducibility (docs/technical_notes/)", font=f_ser(16, bold=True), fill=GREEN)
+    draw.text((rx + 22, s2_y + 338), "• TECHNICAL_NOTE_RONA_TAS_2026.md (3-4 pp. facsimile audit & laws)", font=f_ser(14), fill=MUTED)
+    draw.text((rx + 22, s2_y + 362), "• REPRODUCIBILITY.md (2-minute terminal verification & 31 unit tests)", font=f_ser(14), fill=MUTED)
 
     # ---- SECTION 3: Bottom Honest Zero-Result & Integrity Box ----
     s3_y = 1126
@@ -205,7 +205,7 @@ def build_plate7() -> None:
     draw.line((64, H - 56, W - 64, H - 56), fill=RULE, width=1)
     center_text(
         draw, W / 2, H - 40,
-        "Khitan Small Script Decipherment Lab  ·  Branch research/khitan-ceiling-and-outreach-exp22-26  ·  31/31 Unit Tests Passing  ·  BabelStone Khitan Small Linear (SIL OFL 1.1)",
+        "Khitan Small Script Decipherment Lab  ·  Jakub Frąckiewicz (KubaFracek)  ·  31/31 Unit Tests Passing  ·  BabelStone Khitan Small Linear (SIL OFL 1.1)",
         f_ser(14, italic=True), MUTED,
     )
 

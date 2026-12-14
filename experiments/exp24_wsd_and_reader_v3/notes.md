@@ -14,7 +14,7 @@ In EXP20, Reader v2 lifted strict-blind semantic coverage across 18 inscriptions
 1. **Exotic / botanical / zoological / single-epitaph gloss misfires:** e.g., `hur.u` glossed `"dendrobium, an orchidea"` in court/military prose (*Daozong* L02, *Xiao Dilu* L45, *Gao Shi* L16) instead of `"guard / office / be in charge"`; `s.ung` glossed `"a person; falcon"` inside *Xiao Chala* L05 (`世宗皇帝` Emperor Shizong); `x.eu` glossed `"throat; red-throated eagle"` in *Daozong* L07 & *Renyi* L16; `nen` glossed `"adopted to the Ao-yan family?"` inside Jin-dynasty *Langjun* L04; `l.iang.u` displaying raw typo `"en exclamation, a cry, ceremony"`.
 2. **Contextual & morphological sense collisions:** `eu-n` glossed `"to die"` inside *Langjun* L01's peaceful borderland opening (`am.s [REGION].a-an ui eu-n` = 疆場無事 "borderland without affairs"); `eu-ur` (43× corpus-wide!) glossed `"by/with to die"` instead of Kane (2009)'s attested `"age / years of life"` (`eu.ur [SIXTY] [ONE]` = "age 61" in *Xiao Chala* L11; `eu.ur [SIXTY] [TWO]-de` = "age 62" in *Renyi* L12); `x.iu-cen` glossed `"younger sister"` in *Langjun* L02's Tang Qianling hall inspection.
 3. **Morphological POS-incompatible glossing:** noun/adjective dictionary glosses attached to finite/causative/participle verbal suffix chains — e.g., `au-ui [PST/CVB]` glossed `"elder sister [pst]"` instead of verbal `"take / marry / receive (ab-)"` (*Gao Shi* L05); `so-ho [PTCP]` glossed `"great"` instead of verbal `"sit / reside (sa'u-)"` (*Daozong* L06); `eu.ul-ge.ei [PST/CVB]` glossed `"cloud [pst]"` instead of verbal `"make / build / perform (üile-)"` (*Daozong* L07); `ho-l-hu-er [CAUS,PTCP,INS]` glossed `"body, oneself..."` instead of verbal `"unite / gather"` (*Langjun* L03); `p.o-ui-i [PST/CVB]` glossed `"time / era"` (*Langjun* L02); `n.ad-bu [PASS]` glossed `"was imperial court [pass]"` (*Daozong* L05).
-4. **EN–PL semantic drift:** EXP18's automatic Polish keyword matcher paired unrelated homophones or stray conjunctions (`"i, oraz"` on `壽昌` "longevity and prosperity", `"wszystek, razem / północny"` on `"body, oneself"`, `"siedzieć, przebywać (sa'u-)"` on `"great"`, `"straż, oddział"` on `"dendrobium, an orchidea"`, `"syn"` on `"Imperial son-in-law"`).
+4. **Secondary-language gloss drift:** EXP18's automatic secondary-gloss keyword matcher paired unrelated homophones or stray conjunctions with English glosses (e.g., a bare conjunction attached to `壽昌` "longevity and prosperity", a verbal 'sit/reside' gloss attached to `"great"`, a military 'guard' gloss attached to `"dendrobium, an orchidea"`).
 
 ---
 
@@ -44,14 +44,14 @@ Stratified across **6 inscriptions** (*Langjun* 30, *Gao Shi* `-Gao` 35, *Daozon
 | General Random Stratum (n = 109) | 2 / 109 (1.8%) | **0 / 109 (0.0%)** | −100.0% |
 
 ### Representative Disambiguation Corrections (Logged in `wsd_200block_audit.json`)
-- **Langjun L01#15 `eu.n [GEN]`:** v2 `"to die / umrzeć"` → v3 **`"without / none / non-existent"` / `"brak / bez / nieobecny"`** (restores exact 疆場無事 opening!)
+- **Langjun L01#15 `eu.n [GEN]`:** v2 `"to die"` → v3 **`"without / none / non-existent"`** (restores exact 疆場無事 opening!)
 - **Langjun L02#11 `x.iu.cen [AGT/ATTR]`:** v2 `"younger sister"` → v3 **`"[ambiguous: x.iu (younger sister / xiu-homophone)]"`** (honest fallback in Tang Qianling hall inspection)
-- **Langjun L03#1 `ho.l.hu.er [CAUS,PTCP,INS]`:** v2 `"body, oneself..." / "wszystek, razem"` → v3 **`"unite / gather / join together"` / `"zjednoczyć / zgromadzić / połączyć"`**
+- **Langjun L03#1 `ho.l.hu.er [CAUS,PTCP,INS]`:** v2 `"body, oneself..."` → v3 **`"unite / gather / join together"`**
 - **Langjun L04#5 `nen.un [GEN]`:** v2 `"adopted to the Ao-yan family?"` → v3 **`"[ambiguous: nen (name / verbal stem)]"`**
-- **Gao Shi L05#22 `au.ui [PST/CVB]`:** v2 `"elder sister, honorific"` → v3 **`"take / marry / receive (ab-)"` / `"wziąć / poślubić / otrzymać (ab-)"`**
-- **Gao Shi L16#21 & Daozong L02#20 `hur.u`:** v2 `"dendrobium, an orchidea" / "straż..."` → v3 **`"guard / office / be in charge"` / `"straż / urząd / zarządzać"`**
-- **Daozong L06#11 `so.ho [PTCP]`:** v2 `"great" / "siedzieć, przebywać (sa'u-)"` → v3 **`"sit / reside / hold seat (sa'u-)"` / `"siedzieć / przebywać / zasiadać (sa'u-)"`**
-- **Daozong L07#35 `eu.ul.ge.ei [PST/CVB]`:** v2 `"cloud" / "czynić, budować / zima"` → v3 **`"make / build / perform (üile-)"` / `"czynić / budować / wykonywać (üile-)"`**
+- **Gao Shi L05#22 `au.ui [PST/CVB]`:** v2 `"elder sister, honorific"` → v3 **`"take / marry / receive (ab-)"`**
+- **Gao Shi L16#21 & Daozong L02#20 `hur.u`:** v2 `"dendrobium, an orchidea"` → v3 **`"guard / office / be in charge"`**
+- **Daozong L06#11 `so.ho [PTCP]`:** v2 `"great"` → v3 **`"sit / reside / hold seat (sa'u-)"`**
+- **Daozong L07#35 `eu.ul.ge.ei [PST/CVB]`:** v2 `"cloud"` → v3 **`"make / build / perform (üile-)"`**
 - **Xiao Chala L05 `s.ung` & L11 `eu.ur`:** v2 `"a person; falcon"` & `"to die"` → v3 **`"temple-name (-zong) / person"`** (`世宗皇帝`) & **`"age / years of life"`** (`時年六十有一`, age 61)
 
 ---

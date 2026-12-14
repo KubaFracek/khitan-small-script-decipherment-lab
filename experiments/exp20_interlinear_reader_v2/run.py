@@ -948,7 +948,7 @@ def main() -> int:
         r_lj_full.format_interlinear_markdown(
             lj_fu_res,
             parallel_by_line=langjun_parallel_lines,
-            subtitle="Bilingual Jin Dynasty Stele (1134 CE, 92 blocks) — Reader v2 Interlinear + SOV Clause Translations (EN & PL)",
+            subtitle="Bilingual Jin Dynasty Stele (1134 CE, 92 blocks) — Reader v2 Interlinear + SOV Clause Translations",
             include_translation=True,
         ),
         encoding="utf-8",
@@ -970,7 +970,7 @@ def main() -> int:
         r_gs_blind.format_interlinear_markdown(
             gs_bl_res,
             parallel_by_line=gaoshi_parallel_diag,
-            subtitle="Unseen Epitaph of Yelü (Han) Gaoshi (~1078 CE, 26 lines / 744 blocks) — Strict Zero-Leakage Blind Mode (162 Gao-only roots quarantined) + SOV EN/PL Translations",
+            subtitle="Unseen Epitaph of Yelü (Han) Gaoshi (~1078 CE, 26 lines / 744 blocks) — Strict Zero-Leakage Blind Mode (162 Gao-only roots quarantined) + SOV Translations",
             include_translation=True,
         ),
         encoding="utf-8",
@@ -981,7 +981,7 @@ def main() -> int:
         r_b3_blind.format_interlinear_markdown(
             dao_bl_res,
             max_lines=10,
-            subtitle="Fresh blind_test_v3: Imperial Elegy for Emperor Daozong (1101 CE, 793 blocks) — Opening & Eulogy Lines 1–10 (Strict Blind, -Dao/-Ren quarantined) + SOV EN/PL Translations",
+            subtitle="Fresh blind_test_v3: Imperial Elegy for Emperor Daozong (1101 CE, 793 blocks) — Opening & Eulogy Lines 1–10 (Strict Blind, -Dao/-Ren quarantined) + SOV Translations",
             include_translation=True,
         ),
         encoding="utf-8",
@@ -992,7 +992,7 @@ def main() -> int:
         r_b3_blind.format_interlinear_markdown(
             ren_bl_res,
             max_lines=11,
-            subtitle="Fresh blind_test_v3: Imperial Elegy for Empress Renyi (1076 CE, 443 blocks) — Opening & Eulogy Lines 1–11 (Strict Blind, -Dao/-Ren quarantined) + SOV EN/PL Translations",
+            subtitle="Fresh blind_test_v3: Imperial Elegy for Empress Renyi (1076 CE, 443 blocks) — Opening & Eulogy Lines 1–11 (Strict Blind, -Dao/-Ren quarantined) + SOV Translations",
             include_translation=True,
         ),
         encoding="utf-8",
@@ -1005,7 +1005,7 @@ def main() -> int:
         r_xd.format_interlinear_markdown(
             xd_res,
             line_numbers=set(range(44, 52)),
-            subtitle="Epitaph of Xiao Dilu (1114 CE) — The 8-Line Khitan Elegiac Poem (Base Lines 44–51) with SOV EN/PL Clause Translations",
+            subtitle="Epitaph of Xiao Dilu (1114 CE) — The 8-Line Khitan Elegiac Poem (Base Lines 44–51) with SOV Clause Translations",
             include_translation=True,
         ),
         encoding="utf-8",

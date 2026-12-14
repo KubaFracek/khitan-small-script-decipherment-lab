@@ -5134,6 +5134,11 @@ class KhitanReader:
             f"| **`qudug` Ligatures:** {s['n_ligatures_qudug']} "
             f"| **EXP12 Conflict Flags (`!`):** {s['n_blocks_with_exp12_conflict']}"
         )
+        out.append(
+            "- **Unicode Display Note:** Khitan Small Script characters (`U+18B00–U+18CFF`, Unicode 13.0) "
+            "require a local KSS font (e.g., `assets/fonts/KhitanSmallLinear.ttf` or *Noto Sans Khitan Small Script*) "
+            "to render visually in web browsers; exact Unicode codepoints are listed inline alongside each block."
+        )
         out.append("")
 
         tier_short = {
@@ -5161,30 +5166,32 @@ class KhitanReader:
                 out.append(f"> **Detected Phrases / Anchors:** {p_list}")
             if include_translation:
                 tr = self.translate_line_sov(ln)
-                out.append(f"> **SOV Translation (EN):** {tr['translation_en']}")
-                out.append(f"> **Tłumaczenie SOV (PL):** {tr['translation_pl']}")
+                out.append(f"> **SOV Clause Translation:** {tr['translation_en']}")
                 clause_tags = " | ".join(
                     f"C{c['clause_id']}: " + " ".join(sl["slot"] for sl in c["slots"])
                     for c in tr["clauses"]
                 )
                 out.append(f"> **SOV Clause Structure:** `{clause_tags}`")
             out.append("")
-            out.append("| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |")
+            out.append("| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |")
             out.append("|---:|:---:|:---|:---|:---|:---|:---|")
             for idx, b in enumerate(ln["blocks"], start=1):
                 u_str = b["unicode_clean"]
+                if u_str == "□":
+                    u_col = "`[LACUNA □]`"
+                else:
+                    cps = " ".join(f"{ord(ch):05X}" for ch in u_str)
+                    u_col = f"{u_str} `{cps}`"
                 kane_s = b["kane_reading"].replace("|", "/")
                 ref_s = b["refined_reading"].replace("|", "/")
                 morph_s = f"`{b['morph_segmentation'].replace('|', '/')}`"
                 if b["morph_tags"]:
                     morph_s += f" `[{','.join(b['morph_tags'])}]`"
-                en_s = (b["gloss_en"] or "").replace("|", "/")
-                pl_s = (b["gloss_pl"] or "").replace("|", "/")
-                gloss_col = en_s if en_s == pl_s else f"{en_s} / *{pl_s}*"
+                gloss_col = (b["gloss_en"] or "").replace("|", "/")
                 if b["has_conflict"]:
                     gloss_col += " `[EXP12-CONFLICT]`"
                 t_col = tier_short.get(b["confidence_tier"], b["confidence_tier"])
-                out.append(f"| {idx} | {u_str} | `{kane_s}` | `{ref_s}` | {morph_s} | {gloss_col} | {t_col} |")
+                out.append(f"| {idx} | {u_col} | `{kane_s}` | `{ref_s}` | {morph_s} | {gloss_col} | {t_col} |")
             out.append("")
 
         return "\n".join(out)

@@ -51,222 +51,213 @@
 - **Token-Level Readability:** 1071/1093 (**97.99%**)
 - **Block Confidence Tiers:** Tier A (Confirmed): **145** (32.7%) · Tier B (Lit./Cognate): **123** (27.8%) · Tier C (Phono/Morph): **153** (34.5%) · Tier D (Unresolved/Gap): **22** (5.0%) · **Semantic A+B: 60.5%**
 - **Multi-block Phrases Detected:** 20 | **`qudug` Ligatures:** 3 | **EXP12 Conflict Flags (`!`):** 6
+- **Unicode Display Note:** Khitan Small Script characters (`U+18B00–U+18CFF`, Unicode 13.0) require a local KSS font (e.g., `assets/fonts/KhitanSmallLinear.ttf` or *Noto Sans Khitan Small Script*) to render visually in web browsers; exact Unicode codepoints are listed inline alongside each block.
 
 ### Line 01
-> **SOV Translation (EN):** [LACUNA] ; [LACUNA] ; [hong?]
-> **Tłumaczenie SOV (PL):** [LUKA] ; [LUKA] ; [hong?]
+> **SOV Clause Translation:** [LACUNA] ; [LACUNA] ; [hong?]
 > **SOV Clause Structure:** `C1: [LACUNA] | C2: [LACUNA] | C3: [NOUN/OBJ]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 2 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 3 | 𘭝 | `hong` | `hong` | `hong` | [hong] | C:PhonoMorph |
+| 1 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 2 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 3 | 𘭝 `18B5D` | `hong` | `hong` | `hong` | [hong] | C:PhonoMorph |
 
 ### Line 02
-> **SOV Translation (EN):** [LACUNA] ; sadness, mourning text / document
-> **Tłumaczenie SOV (PL):** [LUKA] ; smutek / żałoba tekst / dokument
+> **SOV Clause Translation:** [LACUNA] ; sadness, mourning text / document
 > **SOV Clause Structure:** `C1: [LACUNA] | C2: [NOUN/OBJ] [NOUN/OBJ]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 2 | 𘱚𘲦𘲫 | `g.en.un` | `g.en.un` | `g.en.un` | sadness, mourning / *smutek / żałoba* | B:Lit/Cog |
-| 3 | 𘯃𘰫 | `[TEXT].u` | `[TEXT].u` | `[TEXT].u` | text / document / *tekst / dokument* | A:Confirmed |
+| 1 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 2 | 𘱚𘲦𘲫 `18C5A 18CA6 18CAB` | `g.en.un` | `g.en.un` | `g.en.un` | sadness, mourning | B:Lit/Cog |
+| 3 | 𘯃𘰫 `18BC3 18C2B` | `[TEXT].u` | `[TEXT].u` | `[TEXT].u` | text / document | A:Confirmed |
 
 ### Line 03
 > **Detected Phrases / Anchors:** `皇帝` (Emperor)
-> **SOV Translation (EN):** [x.i.ing?] temple-name (-zong) of Emperor ; [LACUNA] ; [LACUNA] ; [hong?] ; [LACUNA] ; of mountain / tomb [g.yü?-PL-PL] ; [LACUNA] ; [LACUNA] ; the title of the taishi of Chalaán (pl.) of record / chronicle text / document ; [LACUNA] ; temple-name (-zong)
-> **Tłumaczenie SOV (PL):** [x.i.ing?] imię świątynne (-zong) Cesarz [GEN] ; [LUKA] ; [LUKA] ; [hong?] ; [LUKA] ; góra / grobowiec [GEN] [g.yü?-PL-PL] ; [LUKA] ; [LUKA] ; tytuł (lm.) zapis / kronika [GEN] tekst / dokument ; [LUKA] ; imię świątynne (-zong)
+> **SOV Clause Translation:** [x.i.ing?] temple-name (-zong) of Emperor ; [LACUNA] ; [LACUNA] ; [hong?] ; [LACUNA] ; of mountain / tomb [g.yü?-PL-PL] ; [LACUNA] ; [LACUNA] ; the title of the taishi of Chalaán (pl.) of record / chronicle text / document ; [LACUNA] ; temple-name (-zong)
 > **SOV Clause Structure:** `C1: [NOUN/OBJ] [TITLE/CLAN] [TITLE/CLAN] | C2: [LACUNA] | C3: [LACUNA] | C4: [NOUN/OBJ] | C5: [LACUNA] | C6: [NOUN/OBJ] [NOUN/OBJ] | C7: [LACUNA] | C8: [LACUNA] | C9: [TITLE/CLAN] [NOUN/OBJ] [NOUN/OBJ] | C10: [LACUNA] | C11: [TITLE/CLAN]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | 𘱥𘱤𘮰 | `x.i.ing` | `x.i.ing` | `x.i.ing` | [x.i.ing] | C:PhonoMorph |
-| 2 | 𘰷𘱶 | `s.ung` | `s.ung` | `s.ung` | temple-name (-zong) / person / *imię świątynne (-zong) / osoba* | B:Lit/Cog |
-| 3 | 𘭝 | `hong` | `hong` | `hong` | Emperor / *Cesarz* | A:Confirmed |
-| 4 | 𘬮𘲦 | `di.en` | `di.en` | `di-en` `[GEN]` | ↳ (Emperor) / *↳ (Cesarz)* | A:Confirmed |
-| 5 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 6 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 7 | 𘭝 | `hong` | `hong` | `hong` | [hong] | C:PhonoMorph |
-| 8 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 9 | 𘬊𘲦 | `[MOUNTAIN/TOMB].en` | `[MOUNTAIN/TOMB].en` | `[MOUNTAIN/TOMB]-en` `[GEN]` | mountain / tomb / *góra / grobowiec* | A:Confirmed |
-| 10 | 𘱚𘬛𘱪𘯨 | `g.iu.ud.ud` | `g.yü.üd.ud` | `g.yü-üd-ud` `[PL,PL]` | [g.yü] | C:PhonoMorph |
-| 11 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 12 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 13 | 𘯲𘯺𘱪 | `car.a.ud` | `car.a.üd` | `car.a-üd` `[PL]` | the title of the taishi of Chalaán / *tytuł* | B:Lit/Cog |
-| 14 | 𘭃𘱚𘱸 | `[RECORD].g.en` | `[RECORD].g.en` | `[RECORD].g-en` `[GEN]` | record / chronicle / *zapis / kronika* | A:Confirmed |
-| 15 | 𘯃𘰫 | `[TEXT].u` | `[TEXT].u` | `[TEXT].u` | text / document / *tekst / dokument* | A:Confirmed |
-| 16 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 17 | 𘰷𘱶 | `s.ung` | `s.ung` | `s.ung` | temple-name (-zong) / person / *imię świątynne (-zong) / osoba* | B:Lit/Cog |
+| 1 | 𘱥𘱤𘮰 `18C65 18C64 18BB0` | `x.i.ing` | `x.i.ing` | `x.i.ing` | [x.i.ing] | C:PhonoMorph |
+| 2 | 𘰷𘱶 `18C37 18C76` | `s.ung` | `s.ung` | `s.ung` | temple-name (-zong) / person | B:Lit/Cog |
+| 3 | 𘭝 `18B5D` | `hong` | `hong` | `hong` | Emperor | A:Confirmed |
+| 4 | 𘬮𘲦 `18B2E 18CA6` | `di.en` | `di.en` | `di-en` `[GEN]` | ↳ (Emperor) | A:Confirmed |
+| 5 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 6 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 7 | 𘭝 `18B5D` | `hong` | `hong` | `hong` | [hong] | C:PhonoMorph |
+| 8 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 9 | 𘬊𘲦 `18B0A 18CA6` | `[MOUNTAIN/TOMB].en` | `[MOUNTAIN/TOMB].en` | `[MOUNTAIN/TOMB]-en` `[GEN]` | mountain / tomb | A:Confirmed |
+| 10 | 𘱚𘬛𘱪𘯨 `18C5A 18B1B 18C6A 18BE8` | `g.iu.ud.ud` | `g.yü.üd.ud` | `g.yü-üd-ud` `[PL,PL]` | [g.yü] | C:PhonoMorph |
+| 11 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 12 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 13 | 𘯲𘯺𘱪 `18BF2 18BFA 18C6A` | `car.a.ud` | `car.a.üd` | `car.a-üd` `[PL]` | the title of the taishi of Chalaán | B:Lit/Cog |
+| 14 | 𘭃𘱚𘱸 `18B43 18C5A 18C78` | `[RECORD].g.en` | `[RECORD].g.en` | `[RECORD].g-en` `[GEN]` | record / chronicle | A:Confirmed |
+| 15 | 𘯃𘰫 `18BC3 18C2B` | `[TEXT].u` | `[TEXT].u` | `[TEXT].u` | text / document | A:Confirmed |
+| 16 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 17 | 𘰷𘱶 `18C37 18C76` | `s.ung` | `s.ung` | `s.ung` | temple-name (-zong) / person | B:Lit/Cog |
 
 ### Line 04
 > **Detected Phrases / Anchors:** `皇太后` (Empress Dowager)
-> **SOV Translation (EN):** [LACUNA] ; [LACUNA] ; Empress Dowager Yelü (imperial clan) [ACC/GEN] of hold audience [hong?] ; [?(18C07).ka.i?-ACC/GEN]
-> **Tłumaczenie SOV (PL):** [LUKA] ; [LUKA] ; Cesarzowa Wdowa Yelü (klan cesarski) [ACC/GEN] odbyć audiencję [GEN] [hong?] ; [?(18C07).ka.i?-ACC/GEN]
+> **SOV Clause Translation:** [LACUNA] ; [LACUNA] ; Empress Dowager Yelü (imperial clan) [ACC/GEN] of hold audience [hong?] ; [?(18C07).ka.i?-ACC/GEN]
 > **SOV Clause Structure:** `C1: [LACUNA] | C2: [LACUNA] | C3: [NOUN/OBJ] [TITLE/CLAN] [TITLE/CLAN] [VERB] | C4: [NOUN/OBJ]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 2 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 3 | 𘭝 | `hong` | `hong` | `hong` | [hong] | C:PhonoMorph |
-| 4 | 𘲈 | `tai` | `tai` | `tai` | Empress Dowager / *Cesarzowa Wdowa* | A:Confirmed |
-| 5 | 𘰬 | `heu` | `heu` | `heu` | ↳ (Empress Dowager) / *↳ (Cesarzowa Wdowa)* | A:Confirmed |
-| 6 | 𘬜𘭪𘲚𘱪𘱤 | `ei.ra.u.ud.i` | `ei.ra.ü.üd.i` | `ei.ra.ü.üd-i` `[ACC/GEN]` | Yelü (imperial clan) / *Yelü (klan cesarski)* | A:Confirmed |
-| 7 | 𘰭𘮇𘯣𘲦 | `n.ad.bu.en` | `n.ad.bu.en` | `n.ad-bu-en` `[PASS,GEN]` | hold audience / attend court / *odbyć audiencję / służyć na dworze* | B:Lit/Cog |
-| 8 | 𘰇𘬷𘱤 | `?(18C07).ka.i` | `?(18C07).ka.i` | `?(18C07).ka-i` `[ACC/GEN]` | [UNRESOLVED] / *[NIEROZPOZNANY]* | D:Unres/Gap |
+| 1 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 2 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 3 | 𘭝 `18B5D` | `hong` | `hong` | `hong` | [hong] | C:PhonoMorph |
+| 4 | 𘲈 `18C88` | `tai` | `tai` | `tai` | Empress Dowager | A:Confirmed |
+| 5 | 𘰬 `18C2C` | `heu` | `heu` | `heu` | ↳ (Empress Dowager) | A:Confirmed |
+| 6 | 𘬜𘭪𘲚𘱪𘱤 `18B1C 18B6A 18C9A 18C6A 18C64` | `ei.ra.u.ud.i` | `ei.ra.ü.üd.i` | `ei.ra.ü.üd-i` `[ACC/GEN]` | Yelü (imperial clan) | A:Confirmed |
+| 7 | 𘰭𘮇𘯣𘲦 `18C2D 18B87 18BE3 18CA6` | `n.ad.bu.en` | `n.ad.bu.en` | `n.ad-bu-en` `[PASS,GEN]` | hold audience / attend court | B:Lit/Cog |
+| 8 | 𘰇𘬷𘱤 `18C07 18B37 18C64` | `?(18C07).ka.i` | `?(18C07).ka.i` | `?(18C07).ka-i` `[ACC/GEN]` | [UNRESOLVED] | D:Unres/Gap |
 
 ### Line 05
 > **Detected Phrases / Anchors:** `皇帝` (Emperor), `皇帝` (Emperor)
-> **SOV Translation (EN):** [LACUNA] ; [LACUNA] ; temple-name (-zong) by/with title; title heaven / imperial of Emperor empress / khatun of people; people ; [LACUNA] ; [LACUNA] ; of month / moon: of Emperor [s.ge?-CAUS-PTCP] a person [a.ha.an?-INS] [zo.bai?] [?(18B0E)?] of vice, deputy [ja.ri?-PL] of army / commandery (jun) [s.nai?] [m.ren?] ; [LACUNA] ; [LACUNA] ; [c.l.uh?] separate, discrete, detachment [ia.qudug.n.[ABOVE, NORTH]?]
-> **Tłumaczenie SOV (PL):** [LUKA] ; [LUKA] ; imię świątynne (-zong) przez/z tytuł niebo / cesarski Cesarz [GEN] cesarzowa lud / ludzie [GEN] ; [LUKA] ; [LUKA] ; miesiąc / księżyc [GEN]: Cesarz [GEN] [s.ge?-CAUS-PTCP] osoba [a.ha.an?-INS] [zo.bai?] [?(18B0E)?] zastępca / wice- [GEN] [ja.ri?-PL] armia / komanderia (jun) [GEN] [s.nai?] [m.ren?] ; [LUKA] ; [LUKA] ; [c.l.uh?] oddzielny [ia.qudug.n.[ABOVE, NORTH]?]
+> **SOV Clause Translation:** [LACUNA] ; [LACUNA] ; temple-name (-zong) by/with title; title heaven / imperial of Emperor empress / khatun of people; people ; [LACUNA] ; [LACUNA] ; of month / moon: of Emperor [s.ge?-CAUS-PTCP] a person [a.ha.an?-INS] [zo.bai?] [?(18B0E)?] of vice, deputy [ja.ri?-PL] of army / commandery (jun) [s.nai?] [m.ren?] ; [LACUNA] ; [LACUNA] ; [c.l.uh?] separate, discrete, detachment [ia.qudug.n.[ABOVE, NORTH]?]
 > **SOV Clause Structure:** `C1: [LACUNA] | C2: [LACUNA] | C3: [TITLE/CLAN] [NOUN/OBJ] [VERB] [TITLE/CLAN] [TITLE/CLAN] [NOUN/OBJ] | C4: [LACUNA] | C5: [LACUNA] | C6: [NOUN/OBJ] [TITLE/CLAN] [VERB] [NOUN/OBJ] [NOUN/OBJ] [DATE/ERA] [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ] | C7: [LACUNA] | C8: [LACUNA] | C9: [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 2 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 3 | 𘰷𘱶 | `s.ung` | `s.ung` | `s.ung` | temple-name (-zong) / person / *imię świątynne (-zong) / osoba* | B:Lit/Cog |
-| 4 | 𘰲 | `[HEAVEN]` | `[HEAVEN]` | `[HEAVEN]` | heaven / imperial / *niebo / cesarski* | A:Confirmed |
-| 5 | 𘰫𘱮𘱄𘭂𘯺𘲑 | `u.e.l.ha.a.ar` | `u.e.l.ha.a.ar` | `u.e-l.ha-a.ar` `[CAUS,INS]` | title; title / *tytuł* | B:Lit/Cog |
-| 6 | 𘭝 | `hong` | `hong` | `hong` | Emperor / *Cesarz* | A:Confirmed |
-| 7 | 𘬮𘲦 | `di.en` | `di.en` | `di-en` `[GEN]` | ↳ (Emperor) / *↳ (Cesarz)* | A:Confirmed |
-| 8 | 𘱙 | `qatun` | `qatun` | `qatun` | empress / khatun / *cesarzowa* | A:Confirmed |
-| 9 | 𘲫𘰭 | `un.n` | `un.n` | `un-n` `[GEN]` | people; people / *lud / ludzie* | B:Lit/Cog |
-| 10 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 11 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 12 | 𘯢𘲑 | `as.ar` | `as.ar` | `as.ar` | a person / *osoba* | A:Confirmed |
-| 13 | 𘭝 | `hong` | `hong` | `hong` | Emperor / *Cesarz* | A:Confirmed |
-| 14 | 𘬮𘲦 | `di.en` | `di.en` | `di-en` `[GEN]` | ↳ (Emperor) / *↳ (Cesarz)* | A:Confirmed |
-| 15 | 𘰷𘱯𘱄𘭂𘯺𘮢 | `s.ge.l.ha.a.an` | `s.ge.l.ha.a.an` | `s.ge-l.ha.a.an` `[CAUS-PTCP]` | [s.ge] | C:PhonoMorph |
-| 16 | 𘯺𘭂𘮢𘱦 | `a.ha.an.er` | `a.ha.an.er` | `a.ha.an-er` `[INS]` | [a.ha.an] | C:PhonoMorph |
-| 17 | 𘯹𘯝 | `zo.bai` | `zo.bai` | `zo.bai` | [zo.bai] | C:PhonoMorph |
-| 18 | 𘭧𘲦 | `[MONTH].en` | `[MONTH].en` | `[MONTH]-en` `[GEN]` | month / moon / *miesiąc / księżyc* | A:Confirmed |
-| 19 | 𘬎 | `?(18B0E)` | `?(18B0E)` | `?(18B0E)` | [UNRESOLVED] / *[NIEROZPOZNANY]* | D:Unres/Gap |
-| 20 | 𘰩𘳕 | `pu.un` | `pu.un` | `pu-un` `[GEN]` | vice, deputy / *zastępca / wice-* | B:Lit/Cog |
-| 21 | 𘲱𘰣𘱪 | `ja.ri.ud` | `ja.ri.üd` | `ja.ri-üd` `[PL]` | [ja.ri] | C:PhonoMorph |
-| 22 | 𘱚𘳕𘲦 | `g.un.en` | `g.un.en` | `g.un-en` `[GEN]` | army / commandery (jun) / *armia / komanderia (jun)* | A:Confirmed |
-| 23 | 𘬥𘱘 | `s.nai` | `s.nai` | `s.nai` | [s.nai] | C:PhonoMorph |
-| 24 | 𘲜𘲢 | `m.ren` | `m.ren` | `m.ren` | [m.ren] | C:PhonoMorph |
-| 25 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 26 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 27 | 𘲽𘱄𘯟 | `c.l.uh` | `c.l.uh` | `c.l.uh` | [c.l.uh] | C:PhonoMorph |
-| 28 | 𘰷𘮾 | `s.[TEN THOUSAND]` | `s.[TEN THOUSAND]` | `s.[TEN THOUSAND]` | separate, discrete, detachment / *oddzielny / wydzielony oddział* | B:Lit/Cog |
-| 29 | 𘱛𘳒𘰕𘬁 | `ia.qudug.n.[ABOVE, NORTH]` | `ia.qudug.n.[ABOVE, NORTH]` | `ia.qudug.n.[ABOVE, NORTH]` | [ia.qudug.n.[ABOVE, NORTH]] | C:PhonoMorph |
+| 1 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 2 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 3 | 𘰷𘱶 `18C37 18C76` | `s.ung` | `s.ung` | `s.ung` | temple-name (-zong) / person | B:Lit/Cog |
+| 4 | 𘰲 `18C32` | `[HEAVEN]` | `[HEAVEN]` | `[HEAVEN]` | heaven / imperial | A:Confirmed |
+| 5 | 𘰫𘱮𘱄𘭂𘯺𘲑 `18C2B 18C6E 18C44 18B42 18BFA 18C91` | `u.e.l.ha.a.ar` | `u.e.l.ha.a.ar` | `u.e-l.ha-a.ar` `[CAUS,INS]` | title; title | B:Lit/Cog |
+| 6 | 𘭝 `18B5D` | `hong` | `hong` | `hong` | Emperor | A:Confirmed |
+| 7 | 𘬮𘲦 `18B2E 18CA6` | `di.en` | `di.en` | `di-en` `[GEN]` | ↳ (Emperor) | A:Confirmed |
+| 8 | 𘱙 `18C59` | `qatun` | `qatun` | `qatun` | empress / khatun | A:Confirmed |
+| 9 | 𘲫𘰭 `18CAB 18C2D` | `un.n` | `un.n` | `un-n` `[GEN]` | people; people | B:Lit/Cog |
+| 10 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 11 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 12 | 𘯢𘲑 `18BE2 18C91` | `as.ar` | `as.ar` | `as.ar` | a person | A:Confirmed |
+| 13 | 𘭝 `18B5D` | `hong` | `hong` | `hong` | Emperor | A:Confirmed |
+| 14 | 𘬮𘲦 `18B2E 18CA6` | `di.en` | `di.en` | `di-en` `[GEN]` | ↳ (Emperor) | A:Confirmed |
+| 15 | 𘰷𘱯𘱄𘭂𘯺𘮢 `18C37 18C6F 18C44 18B42 18BFA 18BA2` | `s.ge.l.ha.a.an` | `s.ge.l.ha.a.an` | `s.ge-l.ha.a.an` `[CAUS-PTCP]` | [s.ge] | C:PhonoMorph |
+| 16 | 𘯺𘭂𘮢𘱦 `18BFA 18B42 18BA2 18C66` | `a.ha.an.er` | `a.ha.an.er` | `a.ha.an-er` `[INS]` | [a.ha.an] | C:PhonoMorph |
+| 17 | 𘯹𘯝 `18BF9 18BDD` | `zo.bai` | `zo.bai` | `zo.bai` | [zo.bai] | C:PhonoMorph |
+| 18 | 𘭧𘲦 `18B67 18CA6` | `[MONTH].en` | `[MONTH].en` | `[MONTH]-en` `[GEN]` | month / moon | A:Confirmed |
+| 19 | 𘬎 `18B0E` | `?(18B0E)` | `?(18B0E)` | `?(18B0E)` | [UNRESOLVED] | D:Unres/Gap |
+| 20 | 𘰩𘳕 `18C29 18CD5` | `pu.un` | `pu.un` | `pu-un` `[GEN]` | vice, deputy | B:Lit/Cog |
+| 21 | 𘲱𘰣𘱪 `18CB1 18C23 18C6A` | `ja.ri.ud` | `ja.ri.üd` | `ja.ri-üd` `[PL]` | [ja.ri] | C:PhonoMorph |
+| 22 | 𘱚𘳕𘲦 `18C5A 18CD5 18CA6` | `g.un.en` | `g.un.en` | `g.un-en` `[GEN]` | army / commandery (jun) | A:Confirmed |
+| 23 | 𘬥𘱘 `18B25 18C58` | `s.nai` | `s.nai` | `s.nai` | [s.nai] | C:PhonoMorph |
+| 24 | 𘲜𘲢 `18C9C 18CA2` | `m.ren` | `m.ren` | `m.ren` | [m.ren] | C:PhonoMorph |
+| 25 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 26 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 27 | 𘲽𘱄𘯟 `18CBD 18C44 18BDF` | `c.l.uh` | `c.l.uh` | `c.l.uh` | [c.l.uh] | C:PhonoMorph |
+| 28 | 𘰷𘮾 `18C37 18BBE` | `s.[TEN THOUSAND]` | `s.[TEN THOUSAND]` | `s.[TEN THOUSAND]` | separate, discrete, detachment | B:Lit/Cog |
+| 29 | 𘱛𘳒𘰕𘬁 `18C5B 18CD2 18C15 18B01` | `ia.qudug.n.[ABOVE, NORTH]` | `ia.qudug.n.[ABOVE, NORTH]` | `ia.qudug.n.[ABOVE, NORTH]` | [ia.qudug.n.[ABOVE, NORTH]] | C:PhonoMorph |
 
 ### Line 11
 > **Detected Phrases / Anchors:** `皇太后` (Empress Dowager (皇太后) [Liao-LMC~0.94]), `3` (month 3), `干支` (white rooster [sexagenary]), `春捺钵` (spring camp, spring nabo)
-> **SOV Translation (EN):** Empress Dowager (皇太后) ; [LACUNA] ; [t.?(18B90).ri.de?-DAT.LOC] ; [LACUNA] ; [c.?(18C9B).ul.u.ji?-CVB] [p.o.ju.ha.al?-GEN] ; [LACUNA] ; reign / rule / govern two (2) ; [LACUNA] ; [?(18C11)?] year month 3 [l.ung.y?] dragon (chen 辰) half / mid-month six (6) ; [LACUNA] ; white rooster [sexagenary]: was spring camp, spring nabo [pass] ordo-palace ; [g.eu?] [m.uh?-PL]
-> **Tłumaczenie SOV (PL):** tytuł cesarski/era Liao/Jin (皇太后) ; [LUKA] ; [t.?(18B90).ri.de?-DAT.LOC] ; [LUKA] ; [c.?(18C9B).ul.u.ji?-CVB] [p.o.ju.ha.al?-GEN] ; [LUKA] ; panowanie / rządy dwa (2) ; [LUKA] ; [?(18C11)?] rok miesiąc 3 [l.ung.y?] smok (chen 辰) połowa / środek miesiąca sześć (6) ; [LUKA] ; biały kogut [cykl 60-letni]: został spring camp, spring nabo [bier.] pałac / orda ; [g.eu?] [m.uh?-PL]
+> **SOV Clause Translation:** Empress Dowager (皇太后) ; [LACUNA] ; [t.?(18B90).ri.de?-DAT.LOC] ; [LACUNA] ; [c.?(18C9B).ul.u.ji?-CVB] [p.o.ju.ha.al?-GEN] ; [LACUNA] ; reign / rule / govern two (2) ; [LACUNA] ; [?(18C11)?] year month 3 [l.ung.y?] dragon (chen 辰) half / mid-month six (6) ; [LACUNA] ; white rooster [sexagenary]: was spring camp, spring nabo [pass] ordo-palace ; [g.eu?] [m.uh?-PL]
 > **SOV Clause Structure:** `C1: [DATE/ERA] | C2: [LACUNA] | C3: [NOUN/OBJ] | C4: [LACUNA] | C5: [VERB] [NOUN/OBJ] | C6: [LACUNA] | C7: [VERB] [NOUN/OBJ] | C8: [LACUNA] | C9: [NOUN/OBJ] [DATE/ERA] [DATE/ERA] [NOUN/OBJ] [DATE/ERA] [DATE/ERA] [NOUN/OBJ] | C10: [LACUNA] | C11: [DATE/ERA] [NOUN/OBJ] [VERB] | C12: [NOUN/OBJ] [NOUN/OBJ]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | 𘭝 | `hong` | `hong` | `hong` | Empress Dowager (皇太后) [Liao-LMC~0.94] / *tytuł cesarski/era Liao/Jin (皇太后) [Liao-LMC~0.94]* | B:Lit/Cog |
-| 2 | 𘲈 | `tai` | `tai` | `tai` | ↳ (Empress Dowager (皇太后) [Liao-LMC~0.94]) / *↳ (tytuł cesarski/era Liao/Jin (皇太后) [Liao-LMC~0.94])* | A:Confirmed |
-| 3 | 𘱥𘳕 | `x.un` | `x.un` | `x.un` | ↳ (Empress Dowager (皇太后) [Liao-LMC~0.94]) / *↳ (tytuł cesarski/era Liao/Jin (皇太后) [Liao-LMC~0.94])* | B:Lit/Cog |
-| 4 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 5 | 𘰺𘮐𘭗𘰍 | `t.?(18B90).ri.de` | `t.?(18B90).ri.de` | `t.?(18B90).ri-de` `[DAT.LOC]` | [UNRESOLVED] / *[NIEROZPOZNANY]* | D:Unres/Gap |
-| 6 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 7 | 𘲽𘲛𘲀𘲆𘲳 | `c.?(18C9B).ul.u.ji` | `c.?(18C9B).ul.ü.ji` | `c.?(18C9B).ul.ü-ji` `[CVB]` | [UNRESOLVED] / *[NIEROZPOZNANY]* | D:Unres/Gap |
-| 8 | 𘮧𘯶𘲰𘭂𘮅𘲫 | `p.o.ju.ha.al.un` | `p.o.ju.ha.al.un` | `p.o.ju.ha.al-un` `[GEN]` | [p.o.ju.ha.al] | C:PhonoMorph |
-| 9 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 10 | 𘰺𘬛𘲢 | `t.iu.ren` | `t.yü.ren` | `t.yü.ren` | reign / rule / govern / *panowanie / rządy* | A:Confirmed |
-| 11 | 𘲝 | `[TWO]` | `[TWO]` | `[TWO]` | two (2) / *dwa (2)* | A:Confirmed |
-| 12 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 13 | 𘰑 | `?(18C11)` | `?(18C11)` | `?(18C11)` | [UNRESOLVED] / *[NIEROZPOZNANY]* | D:Unres/Gap |
-| 14 | 𘲐 | `ai` | `ai` | `ai` | year / *rok* | A:Confirmed |
-| 15 | 𘯙 | `[THREE]` | `[THREE]` | `[THREE]` | month 3 / *miesiąc 3* | A:Confirmed |
-| 16 | 𘭧 | `[MONTH]` | `[MONTH]` | `[MONTH]` | ↳ (month 3) / *↳ (miesiąc 3)* | A:Confirmed |
-| 17 | 𘱄𘱶𘭨 | `l.ung.y` | `l.ung.y` | `l.ung.y` | [l.ung.y] | C:PhonoMorph |
-| 18 | 𘰐 | `lu` | `lu` | `lu` | dragon (chen 辰) / *smok (chen 辰)* | A:Confirmed |
-| 19 | 𘭞𘱄𘮠 | `ho.l.bun` | `ho.l.bun` | `ho.l.bun` | half / mid-month / *połowa / środek miesiąca* | A:Confirmed |
-| 20 | 𘭬 | `[SIX]` | `[SIX]` | `[SIX]` | six (6) / *sześć (6)* | A:Confirmed |
-| 21 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 22 | 𘬈 | `[WHITE]` | `[WHITE]` | `[WHITE]` | white rooster [sexagenary] / *biały kogut [cykl 60-letni]* | A:Confirmed |
-| 23 | 𘰺𘯛𘯺 | `t.qo.a` | `t.qo.a` | `t.qo.a` | ↳ (white rooster [sexagenary]) / *↳ (biały kogut [cykl 60-letni])* | A:Confirmed |
-| 24 | 𘱵𘲚 | `ordu.u` | `ordu.ü` | `ordu.ü` | ordo-palace / *pałac / orda* | B:Lit/Cog |
-| 25 | 𘰬𘮒 | `heu.ur` | `heu.ür` | `heu-ür` `[INS]` | spring camp, spring nabo / *spring camp, spring nabo [EN]* | B:Lit/Cog |
-| 26 | 𘰭𘮇𘯣 | `n.ad.bu` | `n.ad.bu` | `n.ad-bu` `[PASS]` | ↳ (spring camp, spring nabo) / *↳ (spring camp, spring nabo [EN])* | B:Lit/Cog |
-| 27 | 𘱚𘭕 | `g.eu` | `g.eu` | `g.eu` | [g.eu] | C:PhonoMorph |
-| 28 | 𘲜𘯟𘱪 | `m.uh.ud` | `m.uh.üd` | `m.uh-üd` `[PL]` | [m.uh] | C:PhonoMorph |
+| 1 | 𘭝 `18B5D` | `hong` | `hong` | `hong` | Empress Dowager (皇太后) [Liao-LMC~0.94] | B:Lit/Cog |
+| 2 | 𘲈 `18C88` | `tai` | `tai` | `tai` | ↳ (Empress Dowager (皇太后) [Liao-LMC~0.94]) | A:Confirmed |
+| 3 | 𘱥𘳕 `18C65 18CD5` | `x.un` | `x.un` | `x.un` | ↳ (Empress Dowager (皇太后) [Liao-LMC~0.94]) | B:Lit/Cog |
+| 4 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 5 | 𘰺𘮐𘭗𘰍 `18C3A 18B90 18B57 18C0D` | `t.?(18B90).ri.de` | `t.?(18B90).ri.de` | `t.?(18B90).ri-de` `[DAT.LOC]` | [UNRESOLVED] | D:Unres/Gap |
+| 6 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 7 | 𘲽𘲛𘲀𘲆𘲳 `18CBD 18C9B 18C80 18C86 18CB3` | `c.?(18C9B).ul.u.ji` | `c.?(18C9B).ul.ü.ji` | `c.?(18C9B).ul.ü-ji` `[CVB]` | [UNRESOLVED] | D:Unres/Gap |
+| 8 | 𘮧𘯶𘲰𘭂𘮅𘲫 `18BA7 18BF6 18CB0 18B42 18B85 18CAB` | `p.o.ju.ha.al.un` | `p.o.ju.ha.al.un` | `p.o.ju.ha.al-un` `[GEN]` | [p.o.ju.ha.al] | C:PhonoMorph |
+| 9 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 10 | 𘰺𘬛𘲢 `18C3A 18B1B 18CA2` | `t.iu.ren` | `t.yü.ren` | `t.yü.ren` | reign / rule / govern | A:Confirmed |
+| 11 | 𘲝 `18C9D` | `[TWO]` | `[TWO]` | `[TWO]` | two (2) | A:Confirmed |
+| 12 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 13 | 𘰑 `18C11` | `?(18C11)` | `?(18C11)` | `?(18C11)` | [UNRESOLVED] | D:Unres/Gap |
+| 14 | 𘲐 `18C90` | `ai` | `ai` | `ai` | year | A:Confirmed |
+| 15 | 𘯙 `18BD9` | `[THREE]` | `[THREE]` | `[THREE]` | month 3 | A:Confirmed |
+| 16 | 𘭧 `18B67` | `[MONTH]` | `[MONTH]` | `[MONTH]` | ↳ (month 3) | A:Confirmed |
+| 17 | 𘱄𘱶𘭨 `18C44 18C76 18B68` | `l.ung.y` | `l.ung.y` | `l.ung.y` | [l.ung.y] | C:PhonoMorph |
+| 18 | 𘰐 `18C10` | `lu` | `lu` | `lu` | dragon (chen 辰) | A:Confirmed |
+| 19 | 𘭞𘱄𘮠 `18B5E 18C44 18BA0` | `ho.l.bun` | `ho.l.bun` | `ho.l.bun` | half / mid-month | A:Confirmed |
+| 20 | 𘭬 `18B6C` | `[SIX]` | `[SIX]` | `[SIX]` | six (6) | A:Confirmed |
+| 21 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 22 | 𘬈 `18B08` | `[WHITE]` | `[WHITE]` | `[WHITE]` | white rooster [sexagenary] | A:Confirmed |
+| 23 | 𘰺𘯛𘯺 `18C3A 18BDB 18BFA` | `t.qo.a` | `t.qo.a` | `t.qo.a` | ↳ (white rooster [sexagenary]) | A:Confirmed |
+| 24 | 𘱵𘲚 `18C75 18C9A` | `ordu.u` | `ordu.ü` | `ordu.ü` | ordo-palace | B:Lit/Cog |
+| 25 | 𘰬𘮒 `18C2C 18B92` | `heu.ur` | `heu.ür` | `heu-ür` `[INS]` | spring camp, spring nabo | B:Lit/Cog |
+| 26 | 𘰭𘮇𘯣 `18C2D 18B87 18BE3` | `n.ad.bu` | `n.ad.bu` | `n.ad-bu` `[PASS]` | ↳ (spring camp, spring nabo) | B:Lit/Cog |
+| 27 | 𘱚𘭕 `18C5A 18B55` | `g.eu` | `g.eu` | `g.eu` | [g.eu] | C:PhonoMorph |
+| 28 | 𘲜𘯟𘱪 `18C9C 18BDF 18C6A` | `m.uh.ud` | `m.uh.üd` | `m.uh-üd` `[PL]` | [m.uh] | C:PhonoMorph |
 
 ### Line 12
-> **SOV Translation (EN):** [LACUNA] ; [ad?-PASS] / was / existed [COP.PST] mountain (shan) ; by/with age / years of life sixty (60)
-> **Tłumaczenie SOV (PL):** [LUKA] ; [ad?-PASS] / był [COP.PST] góra (shan) ; przez/z wiek / lata życia sześćdziesiąt (60)
+> **SOV Clause Translation:** [LACUNA] ; [ad?-PASS] / was / existed [COP.PST] mountain (shan) ; by/with age / years of life sixty (60)
 > **SOV Clause Structure:** `C1: [LACUNA] | C2: [NOUN/OBJ] [VERB] [VERB] | C3: [DATE/ERA] [NOUN/OBJ]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 2 | 𘰷𘯺𘮢 | `s.a.an` | `s.a.an` | `s.a.an` | mountain (shan) / *góra (shan)* | A:Confirmed |
-| 3 | 𘮇𘳔 | `ad.bu` | `ad.bu` | `ad-bu` `[PASS]` | [ad] | C:PhonoMorph |
-| 4 | 𘯺𘲐 | `a.ai` | `a.ai` | `a.ai` | was / existed [COP.PST] / *był [COP.PST]* | A:Confirmed |
-| 5 | 𘭕𘮒 | `eu.ur` | `eu.ür` | `eu-ür` `[INS]` | age / years of life / *wiek / lata życia* | A:Confirmed |
-| 6 | 𘱌 | `[SIXTY]` | `[SIXTY]` | `[SIXTY]` | sixty (60) / *sześćdziesiąt (60)* | A:Confirmed |
+| 1 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 2 | 𘰷𘯺𘮢 `18C37 18BFA 18BA2` | `s.a.an` | `s.a.an` | `s.a.an` | mountain (shan) | A:Confirmed |
+| 3 | 𘮇𘳔 `18B87 18CD4` | `ad.bu` | `ad.bu` | `ad-bu` `[PASS]` | [ad] | C:PhonoMorph |
+| 4 | 𘯺𘲐 `18BFA 18C90` | `a.ai` | `a.ai` | `a.ai` | was / existed [COP.PST] | A:Confirmed |
+| 5 | 𘭕𘮒 `18B55 18B92` | `eu.ur` | `eu.ür` | `eu-ür` `[INS]` | age / years of life | A:Confirmed |
+| 6 | 𘱌 `18C4C` | `[SIXTY]` | `[SIXTY]` | `[SIXTY]` | sixty (60) | A:Confirmed |
 
 ### Line 13
 > **Detected Phrases / Anchors:** `北西` (North-West)
-> **SOV Translation (EN):** [LACUNA] ; to arrive to [pst] body / oneself / in person [x.i.ing?] [c.eu.g?-ACC/GEN] North-West ; [s.?(18C52).en.de?-DAT.LOC]: erect / build / speak (pl.) [pst] [en?-GEN] [du.ü?]
-> **Tłumaczenie SOV (PL):** [LUKA] ; przybyć do [przesz.] ciało / sam / osobiście [x.i.ing?] [c.eu.g?-ACC/GEN] północny zachód ; [s.?(18C52).en.de?-DAT.LOC]: wznieść / zbudować / rzec (lm.) [przesz.] [en?-GEN] [du.ü?]
+> **SOV Clause Translation:** [LACUNA] ; to arrive to [pst] body / oneself / in person [x.i.ing?] [c.eu.g?-ACC/GEN] North-West ; [s.?(18C52).en.de?-DAT.LOC]: erect / build / speak (pl.) [pst] [en?-GEN] [du.ü?]
 > **SOV Clause Structure:** `C1: [LACUNA] | C2: [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ] [VERB] | C3: [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ] [VERB]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 2 | 𘮶 | `ho` | `hö` | `hö` | body / oneself / in person / *ciało / sam / osobiście* | B:Lit/Cog |
-| 3 | 𘱥𘱤𘮰 | `x.i.ing` | `x.i.ing` | `x.i.ing` | [x.i.ing] | C:PhonoMorph |
-| 4 | 𘲽𘭕𘱚𘱤 | `c.eu.g.i` | `c.eu.g.i` | `c.eu.g-i` `[ACC/GEN]` | [c.eu.g] | C:PhonoMorph |
-| 5 | 𘬁 | `[ABOVE, NORTH]` | `[ABOVE, NORTH]` | `[ABOVE, NORTH]` | North-West / *północny zachód* | A:Confirmed |
-| 6 | 𘬶 | `[WEST]` | `[WEST]` | `[WEST]` | ↳ (North-West) / *↳ (północny zachód)* | A:Confirmed |
-| 7 | 𘱥𘱆𘰣𘱯𘬜 | `x.ui.ri.ge.ei` | `x.ui.ri.ge.ei` | `x.ui.ri-ge.ei` `[PST/CVB]` | to arrive to / *przybyć do* | B:Lit/Cog |
-| 8 | 𘱸𘲵 | `en.on` | `en.on` | `en-on` `[GEN]` | [en] | C:PhonoMorph |
-| 9 | 𘰻𘲚 | `du.u` | `du.ü` | `du.ü` | [du.ü] | C:PhonoMorph |
-| 10 | 𘰷𘱒𘭛𘰍 | `s.?(18C52).en.de` | `s.?(18C52).en.de` | `s.?(18C52).en-de` `[DAT.LOC]` | [UNRESOLVED] / *[NIEROZPOZNANY]* | D:Unres/Gap |
-| 11 | 𘭎𘰴𘭂𘲐 | `ke.d.ha.ai` | `ke.d.ha.ai` | `ke-d-ha.ai` `[PL,PST/CVB]` | erect / build / speak / *wznieść / zbudować / rzec* | B:Lit/Cog |
+| 1 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 2 | 𘮶 `18BB6` | `ho` | `hö` | `hö` | body / oneself / in person | B:Lit/Cog |
+| 3 | 𘱥𘱤𘮰 `18C65 18C64 18BB0` | `x.i.ing` | `x.i.ing` | `x.i.ing` | [x.i.ing] | C:PhonoMorph |
+| 4 | 𘲽𘭕𘱚𘱤 `18CBD 18B55 18C5A 18C64` | `c.eu.g.i` | `c.eu.g.i` | `c.eu.g-i` `[ACC/GEN]` | [c.eu.g] | C:PhonoMorph |
+| 5 | 𘬁 `18B01` | `[ABOVE, NORTH]` | `[ABOVE, NORTH]` | `[ABOVE, NORTH]` | North-West | A:Confirmed |
+| 6 | 𘬶 `18B36` | `[WEST]` | `[WEST]` | `[WEST]` | ↳ (North-West) | A:Confirmed |
+| 7 | 𘱥𘱆𘰣𘱯𘬜 `18C65 18C46 18C23 18C6F 18B1C` | `x.ui.ri.ge.ei` | `x.ui.ri.ge.ei` | `x.ui.ri-ge.ei` `[PST/CVB]` | to arrive to | B:Lit/Cog |
+| 8 | 𘱸𘲵 `18C78 18CB5` | `en.on` | `en.on` | `en-on` `[GEN]` | [en] | C:PhonoMorph |
+| 9 | 𘰻𘲚 `18C3B 18C9A` | `du.u` | `du.ü` | `du.ü` | [du.ü] | C:PhonoMorph |
+| 10 | 𘰷𘱒𘭛𘰍 `18C37 18C52 18B5B 18C0D` | `s.?(18C52).en.de` | `s.?(18C52).en.de` | `s.?(18C52).en-de` `[DAT.LOC]` | [UNRESOLVED] | D:Unres/Gap |
+| 11 | 𘭎𘰴𘭂𘲐 `18B4E 18C34 18B42 18C90` | `ke.d.ha.ai` | `ke.d.ha.ai` | `ke-d-ha.ai` `[PL,PST/CVB]` | erect / build / speak | B:Lit/Cog |
 
 ### Line 31
-> **SOV Translation (EN):** [LACUNA] ; also / then / aged [gio.o.ü?-CVB] heir of from this; from oneself image, portrait ; [LACUNA] ; [s.un?] ten thousand (10,000) [?(18C92)?] dynasty, 2. generation, age, era ; [LACUNA] ; [ke.[NINE]?] the title of the taishi of Chalaán imperial grace (pl.) people; people
-> **Tłumaczenie SOV (PL):** [LUKA] ; także / wówczas [gio.o.ü?-CVB] heir stąd / od tego [GEN] wizerunek / posąg ; [LUKA] ; [s.un?] dziesięć tysięcy (10 000) [?(18C92)?] dynastia / pokolenie ; [LUKA] ; [ke.[NINE]?] tytuł łaska cesarska (lm.) lud / ludzie
+> **SOV Clause Translation:** [LACUNA] ; also / then / aged [gio.o.ü?-CVB] heir of from this; from oneself image, portrait ; [LACUNA] ; [s.un?] ten thousand (10,000) [?(18C92)?] dynasty, 2. generation, age, era ; [LACUNA] ; [ke.[NINE]?] the title of the taishi of Chalaán imperial grace (pl.) people; people
 > **SOV Clause Structure:** `C1: [LACUNA] | C2: [NOUN/OBJ] [PARTICLE] [VERB] [NOUN/OBJ] [NOUN/OBJ] | C3: [LACUNA] | C4: [NOUN/OBJ] [NOUN/OBJ] [NOUN/OBJ] [DATE/ERA] | C5: [LACUNA] | C6: [NOUN/OBJ] [TITLE/CLAN] [NOUN/OBJ] [NOUN/OBJ]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 2 | 𘮒 | `ur` | `ür` | `ür` | heir / *heir [EN]* | B:Lit/Cog |
-| 3 | 𘲭 | `giu` | `giu` | `giu` | also / then / aged / *także / wówczas* | A:Confirmed |
-| 4 | 𘲻𘭲𘲚𘲳 | `gio.o.u.ji` | `gio.o.ü.ji` | `gio.o.ü-ji` `[CVB]` | [gio.o.ü] | C:PhonoMorph |
-| 5 | 𘱑𘱸 | `em.en` | `em.en` | `em-en` `[GEN]` | from this; from oneself / *stąd / od tego* | B:Lit/Cog |
-| 6 | 𘲫𘯌 | `un.yo` | `un.yö` | `un.yö` | image, portrait / *wizerunek / posąg* | B:Lit/Cog |
-| 7 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 8 | 𘰷𘲏 | `s.un` | `s.un` | `s.un` | [s.un] | C:PhonoMorph |
-| 9 | 𘯸 | `[TEN THOUSAND]` | `[TEN THOUSAND]` | `[TEN THOUSAND]` | ten thousand (10,000) / *dziesięć tysięcy (10 000)* | A:Confirmed |
-| 10 | 𘲒 | `?(18C92)` | `?(18C92)` | `?(18C92)` | [UNRESOLVED] / *[NIEROZPOZNANY]* | D:Unres/Gap |
-| 11 | 𘰭𘲵 | `n.on` | `n.on` | `n.on` | dynasty, 2. generation, age, era / *dynastia / pokolenie* | B:Lit/Cog |
-| 12 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 13 | 𘭎𘬪 | `ke.[NINE]` | `ke.[NINE]` | `ke.[NINE]` | [ke.[NINE]] | C:PhonoMorph |
-| 14 | 𘯲𘯺 | `car.a` | `car.a` | `car.a` | the title of the taishi of Chalaán / *tytuł* | B:Lit/Cog |
-| 15 | 𘱥𘰷𘱯𘱪 | `x.s.ge.ud` | `x.s.ge.üd` | `x.s.ge-üd` `[PL]` | imperial grace / favor (kesig) / *łaska cesarska / przychylność (kesig)* | B:Lit/Cog |
-| 16 | 𘲏 | `un` | `un` | `un` | people; people / *lud / ludzie* | B:Lit/Cog |
+| 1 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 2 | 𘮒 `18B92` | `ur` | `ür` | `ür` | heir | B:Lit/Cog |
+| 3 | 𘲭 `18CAD` | `giu` | `giu` | `giu` | also / then / aged | A:Confirmed |
+| 4 | 𘲻𘭲𘲚𘲳 `18CBB 18B72 18C9A 18CB3` | `gio.o.u.ji` | `gio.o.ü.ji` | `gio.o.ü-ji` `[CVB]` | [gio.o.ü] | C:PhonoMorph |
+| 5 | 𘱑𘱸 `18C51 18C78` | `em.en` | `em.en` | `em-en` `[GEN]` | from this; from oneself | B:Lit/Cog |
+| 6 | 𘲫𘯌 `18CAB 18BCC` | `un.yo` | `un.yö` | `un.yö` | image, portrait | B:Lit/Cog |
+| 7 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 8 | 𘰷𘲏 `18C37 18C8F` | `s.un` | `s.un` | `s.un` | [s.un] | C:PhonoMorph |
+| 9 | 𘯸 `18BF8` | `[TEN THOUSAND]` | `[TEN THOUSAND]` | `[TEN THOUSAND]` | ten thousand (10,000) | A:Confirmed |
+| 10 | 𘲒 `18C92` | `?(18C92)` | `?(18C92)` | `?(18C92)` | [UNRESOLVED] | D:Unres/Gap |
+| 11 | 𘰭𘲵 `18C2D 18CB5` | `n.on` | `n.on` | `n.on` | dynasty, 2. generation, age, era | B:Lit/Cog |
+| 12 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 13 | 𘭎𘬪 `18B4E 18B2A` | `ke.[NINE]` | `ke.[NINE]` | `ke.[NINE]` | [ke.[NINE]] | C:PhonoMorph |
+| 14 | 𘯲𘯺 `18BF2 18BFA` | `car.a` | `car.a` | `car.a` | the title of the taishi of Chalaán | B:Lit/Cog |
+| 15 | 𘱥𘰷𘱯𘱪 `18C65 18C37 18C6F 18C6A` | `x.s.ge.ud` | `x.s.ge.üd` | `x.s.ge-üd` `[PL]` | imperial grace / favor (kesig) | B:Lit/Cog |
+| 16 | 𘲏 `18C8F` | `un` | `un` | `un` | people; people | B:Lit/Cog |
 
 ### Line 32
-> **SOV Translation (EN):** [s.ang?] ; [LACUNA] ; [s.un?] of script / letter / writing ; [LACUNA] ; guard ; [LACUNA] ; official, minister; state man to exist, to be somewhere, feminine vice, deputy edict / order / measure ; [LACUNA] ; by/with compose / author
-> **Tłumaczenie SOV (PL):** [s.ang?] ; [LUKA] ; [s.un?] pismo / znak / napis [GEN] ; [LUKA] ; straż / urząd / zarządzać ; [LUKA] ; urzędnik / minister istnieć / być zastępca / wice- edykt / rozkaz / miara ; [LUKA] ; przez/z ułożyć / skomponować
+> **SOV Clause Translation:** [s.ang?] ; [LACUNA] ; [s.un?] of script / letter / writing ; [LACUNA] ; guard ; [LACUNA] ; official, minister; state man to exist, to be somewhere, feminine vice, deputy edict / order / measure ; [LACUNA] ; by/with compose / author
 > **SOV Clause Structure:** `C1: [NOUN/OBJ] | C2: [LACUNA] | C3: [NOUN/OBJ] [NOUN/OBJ] | C4: [LACUNA] | C5: [NOUN/OBJ] | C6: [LACUNA] | C7: [TITLE/CLAN] [VERB] [NOUN/OBJ] [NOUN/OBJ] | C8: [LACUNA] | C9: [VERB]`
 
-| # | Unicode | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss (EN / PL) | Tier |
+| # | Unicode (Codepoints) | Kane (2009) | Revised (`/ö,ü/`) | Morphology | Gloss | Tier |
 |---:|:---:|:---|:---|:---|:---|:---|
-| 1 | 𘬥𘰆 | `s.ang` | `s.ang` | `s.ang` | [s.ang] | C:PhonoMorph |
-| 2 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 3 | 𘬥𘲏 | `s.un` | `s.un` | `s.un` | [s.un] | C:PhonoMorph |
-| 4 | 𘭖𘱚𘲦 | `us.g.en` | `us.g.en` | `us.g-en` `[GEN]` | script / letter / writing / *pismo / znak / napis* | A:Confirmed |
-| 5 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 6 | 𘬓𘰫 | `hur.u` | `hur.u` | `hur.u` | guard / office / be in charge / *straż / urząd / zarządzać* | B:Lit/Cog |
-| 7 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 8 | 𘮪𘲚𘯥 | `pu.u.ku` | `pu.ü.ku` | `pu.ü.ku` | official, minister; state man / *urzędnik / minister* | B:Lit/Cog |
-| 9 | 𘲽𘲦 | `c.en` | `c.en` | `c.en` | to exist, to be somewhere, feminine / *istnieć / być* | B:Lit/Cog |
-| 10 | 𘰩 | `pu` | `pu` | `pu` | vice, deputy / *zastępca / wice-* | B:Lit/Cog |
-| 11 | 𘮛𘱀 | `k.em` | `k.em` | `k.em` | edict / order / measure / *edykt / rozkaz / miara* | A:Confirmed |
-| 12 | □ | `□` | `□` | `□` | [LACUNA] / *[LUKA]* | D:Unres/Gap |
-| 13 | 𘮵𘯺𘲑 | `[COMPOSE].a.ar` | `[COMPOSE].a.ar` | `[COMPOSE]-a.ar` `[INS]` | compose / author / *ułożyć / skomponować* | A:Confirmed |
+| 1 | 𘬥𘰆 `18B25 18C06` | `s.ang` | `s.ang` | `s.ang` | [s.ang] | C:PhonoMorph |
+| 2 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 3 | 𘬥𘲏 `18B25 18C8F` | `s.un` | `s.un` | `s.un` | [s.un] | C:PhonoMorph |
+| 4 | 𘭖𘱚𘲦 `18B56 18C5A 18CA6` | `us.g.en` | `us.g.en` | `us.g-en` `[GEN]` | script / letter / writing | A:Confirmed |
+| 5 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 6 | 𘬓𘰫 `18B13 18C2B` | `hur.u` | `hur.u` | `hur.u` | guard / office / be in charge | B:Lit/Cog |
+| 7 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 8 | 𘮪𘲚𘯥 `18BAA 18C9A 18BE5` | `pu.u.ku` | `pu.ü.ku` | `pu.ü.ku` | official, minister; state man | B:Lit/Cog |
+| 9 | 𘲽𘲦 `18CBD 18CA6` | `c.en` | `c.en` | `c.en` | to exist, to be somewhere, feminine | B:Lit/Cog |
+| 10 | 𘰩 `18C29` | `pu` | `pu` | `pu` | vice, deputy | B:Lit/Cog |
+| 11 | 𘮛𘱀 `18B9B 18C40` | `k.em` | `k.em` | `k.em` | edict / order / measure | A:Confirmed |
+| 12 | `[LACUNA □]` | `□` | `□` | `□` | [LACUNA] | D:Unres/Gap |
+| 13 | 𘮵𘯺𘲑 `18BB5 18BFA 18C91` | `[COMPOSE].a.ar` | `[COMPOSE].a.ar` | `[COMPOSE]-a.ar` `[INS]` | compose / author | A:Confirmed |

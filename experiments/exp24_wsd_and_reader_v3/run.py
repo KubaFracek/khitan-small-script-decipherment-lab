@@ -1244,7 +1244,7 @@ def main() -> None:
         r_v3_full.format_interlinear_markdown(
             lj_res_v3,
             parallel_by_line=langjun_parallel,
-            subtitle="Bilingual Jin Dynasty Stele (1134 CE, 92 blocks) — Reader v3 Contextual WSD + Clean EN/PL SOV Translations",
+            subtitle="Bilingual Jin Dynasty Stele (1134 CE, 92 blocks) — Reader v3 Contextual WSD + Clean SOV Translations",
             include_translation=True,
         ),
         encoding="utf-8",
@@ -1304,7 +1304,7 @@ def main() -> None:
         r_v3_full.format_interlinear_markdown(
             xc_res_v3,
             parallel_by_line=xc_par,
-            subtitle="Vector-Exact Epitaph of Xiao Chala (1113 CE, 84 blocks / 204 graphemes, Wu 2018) — Reader v3 Contextual WSD + EN/PL SOV Translations",
+            subtitle="Vector-Exact Epitaph of Xiao Chala (1113 CE, 84 blocks / 204 graphemes, Wu 2018) — Reader v3 Contextual WSD + SOV Translations",
             include_translation=True,
         ),
         encoding="utf-8",

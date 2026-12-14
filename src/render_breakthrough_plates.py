@@ -307,7 +307,7 @@ def build_how_to_read_plate() -> None:
     )
     center_text(
         draw, W / 2, 92,
-        "Five-Layer Automated Decoding: Stacked KSS Blocks → Revised /ö,ü/ Phonology → Para-Mongolic Morphology → EN/PL Gloss → Confidence Tier",
+        "Five-Layer Automated Decoding: Stacked KSS Blocks → Revised /ö,ü/ Phonology → Para-Mongolic Morphology → English Gloss → Confidence Tier",
         f_ser(17, italic=True), MUTED,
     )
     draw.line((64, 124, W - 64, 124), fill=RULE, width=1)
@@ -343,11 +343,10 @@ def build_how_to_read_plate() -> None:
 
         row_labels = [
             (by + 42, "1. KSS Block"),
-            (by + box_h + 14, "2. Revised /ö,ü/"),
-            (by + box_h + 44, "3. Morphology"),
-            (by + box_h + 74, "4. Gloss (EN)"),
-            (by + box_h + 102, "   Glosa (PL)"),
-            (by + box_h + 132, "5. Confidence"),
+            (by + box_h + 16, "2. Revised /ö,ü/"),
+            (by + box_h + 48, "3. Morphology"),
+            (by + box_h + 80, "4. Gloss (EN)"),
+            (by + box_h + 114, "5. Confidence"),
         ]
         for ry, rlbl in row_labels:
             draw.text((64, ry), rlbl, font=f_ser(14, bold=True), fill=MUTED)
@@ -365,19 +364,18 @@ def build_how_to_read_plate() -> None:
             bx = int(cx - box_w / 2)
             tcol = tier_colors.get(tier, INK)
             draw_stacked_block(draw, bx, by, box_w, box_h, chars, fill="#FFFFFF", outline=tcol)
-            center_text(draw, cx, by + box_h + 12, rev, f_ser(16, bold=True), INK)
-            center_text(draw, cx, by + box_h + 42, morph, f_ser(14, italic=True), ACCENT)
-            center_text(draw, cx, by + box_h + 72, en_g, f_ser(14, bold=True), INK)
-            center_text(draw, cx, by + box_h + 100, pl_g, f_ser(14, italic=True), MUTED)
+            center_text(draw, cx, by + box_h + 14, rev, f_ser(16, bold=True), INK)
+            center_text(draw, cx, by + box_h + 46, morph, f_ser(14, italic=True), ACCENT)
+            center_text(draw, cx, by + box_h + 78, en_g, f_ser(15, bold=True), INK)
             # Confidence pill
             pill_w = min(slot_w - 12, 128)
             px1, px2 = int(cx - pill_w / 2), int(cx + pill_w / 2)
-            py1, py2 = by + box_h + 128, by + box_h + 152
+            py1, py2 = by + box_h + 110, by + box_h + 134
             draw.rectangle((px1, py1, px2, py2), fill=tcol)
             center_text(draw, cx, py1 + 4, tier, f_ser(12, bold=True), "#FFFFFF")
 
         # Multi-block phrase brackets underneath
-        br_y = by + box_h + 168
+        br_y = by + box_h + 152
         for i0, i1, lbl, col in bracket_spans:
             x0 = left_margin + i0 * slot_w + 14
             x1 = left_margin + (i1 + 1) * slot_w - 14
