@@ -1,0 +1,1379 @@
+{
+  "experiment": "exp13_corpus_expansion",
+  "mode": "cached_json_verification",
+  "seed": 20261213,
+  "corpus_summary": {
+    "n_documents": 11,
+    "n_vector_exact_docs": 9,
+    "n_ocr_index_verified_docs": 2,
+    "total_legible_blocks": 7108,
+    "total_legible_graphemes": 17663,
+    "vector_exact_blocks": 4892,
+    "vector_exact_graphemes": 12114
+  },
+  "splits_v2_summary": {
+    "blind_test_v2": {
+      "docs": [
+        "Epitaph_for_Yelü_Han_Gaoshi"
+      ],
+      "n_docs": 1,
+      "n_blocks": 744,
+      "n_graphemes": 1715,
+      "n_unique_graphemes": 205
+    },
+    "explore_v2_vector": {
+      "docs": [
+        "Epitaph_for_Yelü_Dilie",
+        "Epitaph_for_Xiao_Hudujin",
+        "Epitaph_for_Empress_Xuanyi",
+        "Epitaph_for_Grand_Preceptor_Shilu",
+        "大金皇弟都統經略郎君行記",
+        "Kaesong_mirror_inscription",
+        "Khitan_inscription_A_on_the_White_Pagoda",
+        "Khitan_inscription_B_on_the_White_Pagoda"
+      ],
+      "n_docs": 8,
+      "n_blocks": 4148,
+      "n_graphemes": 10399,
+      "n_unique_graphemes": 335
+    },
+    "explore_v2_full": {
+      "docs": [
+        "Epitaph_for_Yelü_Dilie",
+        "Epitaph_for_Xiao_Hudujin",
+        "Epitaph_for_Empress_Xuanyi",
+        "Epitaph_for_Grand_Preceptor_Shilu",
+        "大金皇弟都統經略郎君行記",
+        "Kaesong_mirror_inscription",
+        "Khitan_inscription_A_on_the_White_Pagoda",
+        "Khitan_inscription_B_on_the_White_Pagoda",
+        "Epitaph_for_Xiao_Dilu",
+        "Epitaph_for_Yelü_Xiangwen"
+      ],
+      "n_docs": 10,
+      "n_blocks": 6364,
+      "n_graphemes": 15948,
+      "n_unique_graphemes": 362
+    }
+  },
+  "extraction_audits": {
+    "gaoshi_ronatas_2026": {
+      "source": "Rona-Tas (2026), Materials for Deciphering Khitan, Vol. 1, Sec. 5 (pp. 281-284) cross-checked against Sec. 3 (pp. 13-114)",
+      "sec5_lines": 26,
+      "sec3_lines_checked": 26,
+      "exact_block_level_lines": 23,
+      "exact_grapheme_level_lines": 25,
+      "sec5_total_slots": 749,
+      "sec5_legible_blocks": 744,
+      "sec5_lacuna_blocks": 5,
+      "sec5_total_grapheme_slots": 1727,
+      "sec5_legible_graphemes": 1717,
+      "sec5_lacuna_graphemes": 10,
+      "sec5_vs_sec3_block_match": 747,
+      "sec5_vs_sec3_block_match_rate": 0.9973,
+      "sec5_vs_sec3_grapheme_match": 1727,
+      "sec5_vs_sec3_grapheme_match_rate": 1.0,
+      "decimal_variants_mapped": {
+        "082.1": {
+          "count": 4,
+          "unicode": "U+18B66",
+          "note": "aju / WJ2010 379 TENT (visually verified vs Rona-Tas Vol.2 p.804 & WJ2010 p.270)"
+        },
+        "141.1": {
+          "count": 1,
+          "unicode": "U+18CA8",
+          "note": "daluo / WJ2010 441 SEVEN° (verified vs BabelStone p.43 & WJ2010 p.272)"
+        },
+        "178.2": {
+          "count": 1,
+          "unicode": "U+18BEB",
+          "note": "178.2 / N4725R No.236 / Jishi 2012 (visually verified vs Rona-Tas Vol.2 p.806 & BabelStone p.24)"
+        }
+      },
+      "unmapped_hohhot_ids": {},
+      "discrepancies": [
+        {
+          "line_no": 1,
+          "sec5_blocks": 25,
+          "sec3_blocks": 26,
+          "graphemes_identical": true,
+          "note": "Sec 3 minor typesetting space split (identical graphemes)"
+        },
+        {
+          "line_no": 3,
+          "sec5_blocks": 28,
+          "sec3_blocks": 30,
+          "graphemes_identical": false,
+          "note": "Sec 3 echoed first 2 blocks of Line 4 at end of Line 3 (all 58/58 Sec 5 graphemes match)"
+        },
+        {
+          "line_no": 4,
+          "sec5_blocks": 25,
+          "sec3_blocks": 26,
+          "graphemes_identical": true,
+          "note": "Sec 3 minor typesetting space split (identical graphemes)"
+        }
+      ]
+    },
+    "wu_janhunen_2010": {
+      "total_index_rows": 1446,
+      "exact_id_rom_rows": 1097,
+      "rom_unique_locked_rows": 58,
+      "total_verified_rows": 1155,
+      "row_verification_rate": 0.7988,
+      "DiX": {
+        "source": "Wu Yingzhe & Juha Janhunen (2010), New Materials on the Khitan Small Script, Index pp. 273-372",
+        "verified_slots": 913,
+        "legible_complete_blocks": 910,
+        "published_blocks": 1109,
+        "slot_recovery_rate": 0.8233,
+        "legible_block_recovery_rate": 0.8206,
+        "collisions_removed_to_gap": 8,
+        "prose_romanization_cross_check": "693/855",
+        "prose_romanization_match_rate": 0.8105,
+        "gap_policy": "All unverified, colliding, or missing Index positions emitted as explicit '□' gap barriers; zero guessed blocks."
+      },
+      "Xiang": {
+        "source": "Wu Yingzhe & Juha Janhunen (2010), New Materials on the Khitan Small Script, Index pp. 273-372",
+        "verified_slots": 1329,
+        "legible_complete_blocks": 1306,
+        "published_blocks": 1611,
+        "slot_recovery_rate": 0.825,
+        "legible_block_recovery_rate": 0.8107,
+        "collisions_removed_to_gap": 11,
+        "prose_romanization_cross_check": "977/1193",
+        "prose_romanization_match_rate": 0.8189,
+        "gap_policy": "All unverified, colliding, or missing Index positions emitted as explicit '□' gap barriers; zero guessed blocks."
+      }
+    }
+  },
+  "scout_additions_summary": {
+    "newly_resolved_from_40_queue": 9,
+    "newly_resolved_tokens_wikisource8": 20,
+    "remaining_unresolved_of_40_queue": 31,
+    "parser_bugs_identified": 1,
+    "contextual_notes_remaining": 8,
+    "ronatas_sec19_1_total_entries": 454,
+    "ronatas_sec19_1_unicode_mapped": 390
+  },
+  "frontier_67_wall_stats": {
+    "n_signs": 67,
+    "ws8_ge5": 19,
+    "ws8_ge10": 5,
+    "explore_v2_full_ge5": 25,
+    "explore_v2_full_ge10": 10,
+    "total_v3_ge5": 25,
+    "total_v3_ge10": 13,
+    "blind_v2_attested": 15,
+    "tokens_ws8": 240,
+    "tokens_explore_v2_full": 361,
+    "tokens_blind_v2_gaoshi": 19,
+    "tokens_total_v3": 380,
+    "crossed_ge5_in_explore_v2_full": [
+      "U+18BA3",
+      "U+18BC4",
+      "U+18BD8",
+      "U+18BF3",
+      "U+18C96",
+      "U+18CB7"
+    ],
+    "crossed_ge10_in_explore_v2_full": [
+      "U+18C52",
+      "U+18C5D",
+      "U+18CA7",
+      "U+18CC1",
+      "U+18BB7"
+    ]
+  },
+  "still_unresolved_31_wall_stats": {
+    "n_signs": 31,
+    "ws8_ge5": 9,
+    "ws8_ge10": 2,
+    "explore_v2_full_ge5": 11,
+    "explore_v2_full_ge10": 3,
+    "total_v3_ge5": 11,
+    "total_v3_ge10": 5,
+    "blind_v2_attested": 5,
+    "tokens_ws8": 110,
+    "tokens_explore_v2_full": 158,
+    "tokens_blind_v2_gaoshi": 7,
+    "tokens_total_v3": 165,
+    "crossed_ge5_in_explore_v2_full": [
+      "U+18BA3",
+      "U+18CB7"
+    ],
+    "crossed_ge10_in_explore_v2_full": [
+      "U+18C52"
+    ]
+  },
+  "new_undeciphered_outside_ws8_count": 23,
+  "new_undeciphered_outside_ws8_top15": [
+    {
+      "codepoint": "U+18C4B",
+      "char": "𘱋",
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18CC2",
+      "char": "𘳂",
+      "tokens_explore_v2_full": 3,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 3
+    },
+    {
+      "codepoint": "U+18B33",
+      "char": "𘬳",
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18B91",
+      "char": "𘮑",
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18CD3",
+      "char": "𘳓",
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18CCC",
+      "char": "𘳌",
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18CA8",
+      "char": "𘲨",
+      "tokens_explore_v2_full": 0,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18BEB",
+      "char": "𘯫",
+      "tokens_explore_v2_full": 0,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18B11",
+      "char": "𘬑",
+      "tokens_explore_v2_full": 0,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18B1F",
+      "char": "𘬟",
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18C30",
+      "char": "𘰰",
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18BBF",
+      "char": "𘮿",
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18B16",
+      "char": "𘬖",
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18C4D",
+      "char": "𘱍",
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18C38",
+      "char": "𘰸",
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    }
+  ],
+  "frontier_67_sign_table": [
+    {
+      "codepoint": "U+18C1B",
+      "char": "𘰛",
+      "tier": "still_unresolved_31",
+      "kane_no": "227",
+      "ch1985": [
+        "227"
+      ],
+      "wj2010": [
+        "227"
+      ],
+      "tokens_ws8": 16,
+      "tokens_explore_v2_full": 24,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 25
+    },
+    {
+      "codepoint": "U+18B50",
+      "char": "𘭐",
+      "tier": "exp08_proposal",
+      "kane_no": "063",
+      "ch1985": [
+        "63"
+      ],
+      "wj2010": [
+        "063"
+      ],
+      "tokens_ws8": 12,
+      "tokens_explore_v2_full": 23,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 24
+    },
+    {
+      "codepoint": "U+18BB4",
+      "char": "𘮴",
+      "tier": "still_unresolved_31",
+      "kane_no": "306",
+      "ch1985": [
+        "307"
+      ],
+      "wj2010": [
+        "307"
+      ],
+      "tokens_ws8": 12,
+      "tokens_explore_v2_full": 22,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 23
+    },
+    {
+      "codepoint": "U+18BC2",
+      "char": "𘯂",
+      "tier": "exp08_proposal",
+      "kane_no": "316",
+      "ch1985": [
+        "316"
+      ],
+      "wj2010": [
+        "316"
+      ],
+      "tokens_ws8": 10,
+      "tokens_explore_v2_full": 11,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 11
+    },
+    {
+      "codepoint": "U+18CD1",
+      "char": "𘳑",
+      "tier": "ligature_component",
+      "kane_no": "277",
+      "ch1985": null,
+      "wj2010": null,
+      "tokens_ws8": 10,
+      "tokens_explore_v2_full": 15,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 15
+    },
+    {
+      "codepoint": "U+18C52",
+      "char": "𘱒",
+      "tier": "still_unresolved_31",
+      "kane_no": "326",
+      "ch1985": [
+        "1985",
+        "326"
+      ],
+      "wj2010": [
+        "2010",
+        "326"
+      ],
+      "tokens_ws8": 9,
+      "tokens_explore_v2_full": 14,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 14
+    },
+    {
+      "codepoint": "U+18C5D",
+      "char": "𘱝",
+      "tier": "exp08_proposal",
+      "kane_no": "336",
+      "ch1985": [
+        "336"
+      ],
+      "wj2010": [
+        "336"
+      ],
+      "tokens_ws8": 9,
+      "tokens_explore_v2_full": 20,
+      "tokens_blind_v2_gaoshi": 2,
+      "tokens_total_v3": 22
+    },
+    {
+      "codepoint": "U+18CA7",
+      "char": "𘲧",
+      "tier": "exp08_proposal",
+      "kane_no": "141",
+      "ch1985": [
+        "141"
+      ],
+      "wj2010": [
+        "141"
+      ],
+      "tokens_ws8": 9,
+      "tokens_explore_v2_full": 15,
+      "tokens_blind_v2_gaoshi": 2,
+      "tokens_total_v3": 17
+    },
+    {
+      "codepoint": "U+18BAC",
+      "char": "𘮬",
+      "tier": "still_unresolved_31",
+      "kane_no": "299",
+      "ch1985": [
+        "299"
+      ],
+      "wj2010": [
+        "299"
+      ],
+      "tokens_ws8": 8,
+      "tokens_explore_v2_full": 9,
+      "tokens_blind_v2_gaoshi": 2,
+      "tokens_total_v3": 11
+    },
+    {
+      "codepoint": "U+18CC1",
+      "char": "𘳁",
+      "tier": "exp08_proposal",
+      "kane_no": "212",
+      "ch1985": [
+        "212"
+      ],
+      "wj2010": [
+        "212"
+      ],
+      "tokens_ws8": 8,
+      "tokens_explore_v2_full": 10,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 10
+    },
+    {
+      "codepoint": "U+18B47",
+      "char": "𘭇",
+      "tier": "still_unresolved_31",
+      "kane_no": "055",
+      "ch1985": [
+        "55"
+      ],
+      "wj2010": [
+        "055"
+      ],
+      "tokens_ws8": 6,
+      "tokens_explore_v2_full": 6,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 6
+    },
+    {
+      "codepoint": "U+18B61",
+      "char": "𘭡",
+      "tier": "still_unresolved_31",
+      "kane_no": "079",
+      "ch1985": [
+        "79"
+      ],
+      "wj2010": [
+        "079"
+      ],
+      "tokens_ws8": 6,
+      "tokens_explore_v2_full": 8,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 8
+    },
+    {
+      "codepoint": "U+18B9C",
+      "char": "𘮜",
+      "tier": "still_unresolved_31",
+      "kane_no": "284",
+      "ch1985": [
+        "284"
+      ],
+      "wj2010": [
+        "284"
+      ],
+      "tokens_ws8": 6,
+      "tokens_explore_v2_full": 6,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 7
+    },
+    {
+      "codepoint": "U+18B9F",
+      "char": "𘮟",
+      "tier": "exp08_proposal",
+      "kane_no": "287",
+      "ch1985": [
+        "287"
+      ],
+      "wj2010": [
+        "287"
+      ],
+      "tokens_ws8": 6,
+      "tokens_explore_v2_full": 9,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 10
+    },
+    {
+      "codepoint": "U+18C20",
+      "char": "𘰠",
+      "tier": "still_unresolved_31",
+      "kane_no": "232",
+      "ch1985": [
+        "1985",
+        "232"
+      ],
+      "wj2010": [
+        "2010",
+        "232"
+      ],
+      "tokens_ws8": 6,
+      "tokens_explore_v2_full": 9,
+      "tokens_blind_v2_gaoshi": 2,
+      "tokens_total_v3": 11
+    },
+    {
+      "codepoint": "U+18B3C",
+      "char": "𘬼",
+      "tier": "still_unresolved_31",
+      "kane_no": "045",
+      "ch1985": [
+        "45"
+      ],
+      "wj2010": [
+        "045"
+      ],
+      "tokens_ws8": 5,
+      "tokens_explore_v2_full": 5,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 5
+    },
+    {
+      "codepoint": "U+18BB7",
+      "char": "𘮷",
+      "tier": "exp08_proposal",
+      "kane_no": "310",
+      "ch1985": [
+        "310"
+      ],
+      "wj2010": [
+        "310"
+      ],
+      "tokens_ws8": 5,
+      "tokens_explore_v2_full": 11,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 12
+    },
+    {
+      "codepoint": "U+18BBA",
+      "char": "𘮺",
+      "tier": "scout_phase3_resolved",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "406"
+      ],
+      "tokens_ws8": 5,
+      "tokens_explore_v2_full": 7,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 7
+    },
+    {
+      "codepoint": "U+18CB9",
+      "char": "𘲹",
+      "tier": "exp08_proposal",
+      "kane_no": "158",
+      "ch1985": [
+        "158"
+      ],
+      "wj2010": [
+        "158"
+      ],
+      "tokens_ws8": 5,
+      "tokens_explore_v2_full": 8,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 8
+    },
+    {
+      "codepoint": "U+18C69",
+      "char": "𘱩",
+      "tier": "scout_phase3_resolved",
+      "kane_no": "343",
+      "ch1985": [
+        "343"
+      ],
+      "wj2010": [
+        "343"
+      ],
+      "tokens_ws8": 4,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18C8F",
+      "char": "𘲏",
+      "tier": "exp08_proposal",
+      "kane_no": "121",
+      "ch1985": [
+        "121"
+      ],
+      "wj2010": [
+        "121"
+      ],
+      "tokens_ws8": 4,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18B52",
+      "char": "𘭒",
+      "tier": "still_unresolved_31",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "391"
+      ],
+      "tokens_ws8": 3,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18BA3",
+      "char": "𘮣",
+      "tier": "still_unresolved_31",
+      "kane_no": "291",
+      "ch1985": [
+        "291"
+      ],
+      "wj2010": [
+        "291"
+      ],
+      "tokens_ws8": 3,
+      "tokens_explore_v2_full": 7,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 7
+    },
+    {
+      "codepoint": "U+18BC4",
+      "char": "𘯄",
+      "tier": "exp08_proposal",
+      "kane_no": "318",
+      "ch1985": [
+        "318"
+      ],
+      "wj2010": [
+        "318"
+      ],
+      "tokens_ws8": 3,
+      "tokens_explore_v2_full": 6,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 7
+    },
+    {
+      "codepoint": "U+18BC7",
+      "char": "𘯇",
+      "tier": "still_unresolved_31",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "411"
+      ],
+      "tokens_ws8": 3,
+      "tokens_explore_v2_full": 3,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 3
+    },
+    {
+      "codepoint": "U+18C0C",
+      "char": "𘰌",
+      "tier": "exp08_proposal",
+      "kane_no": "204",
+      "ch1985": [
+        "1985",
+        "204"
+      ],
+      "wj2010": [
+        "2010",
+        "204"
+      ],
+      "tokens_ws8": 3,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18C70",
+      "char": "𘱰",
+      "tier": "exp08_proposal",
+      "kane_no": "350",
+      "ch1985": [
+        "1985",
+        "350"
+      ],
+      "wj2010": [
+        "2010",
+        "350"
+      ],
+      "tokens_ws8": 3,
+      "tokens_explore_v2_full": 3,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18C7D",
+      "char": "𘱽",
+      "tier": "exp08_proposal",
+      "kane_no": "363",
+      "ch1985": [
+        "363"
+      ],
+      "wj2010": [
+        "363"
+      ],
+      "tokens_ws8": 3,
+      "tokens_explore_v2_full": 3,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 3
+    },
+    {
+      "codepoint": "U+18C8E",
+      "char": "𘲎",
+      "tier": "exp08_proposal",
+      "kane_no": "120",
+      "ch1985": [
+        "1985",
+        "120"
+      ],
+      "wj2010": [
+        "2010",
+        "120"
+      ],
+      "tokens_ws8": 3,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18B0F",
+      "char": "𘬏",
+      "tier": "exp08_proposal",
+      "kane_no": "010",
+      "ch1985": [
+        "10"
+      ],
+      "wj2010": [
+        "010"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18B12",
+      "char": "𘬒",
+      "tier": "still_unresolved_31",
+      "kane_no": "013",
+      "ch1985": [
+        "1985",
+        "13"
+      ],
+      "wj2010": [
+        "2010",
+        "013"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18B2F",
+      "char": "𘬯",
+      "tier": "exp08_proposal",
+      "kane_no": "038",
+      "ch1985": [
+        "38"
+      ],
+      "wj2010": [
+        "038"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18B39",
+      "char": "𘬹",
+      "tier": "exp08_proposal",
+      "kane_no": "043",
+      "ch1985": [
+        "43"
+      ],
+      "wj2010": [
+        "043"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 3,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 3
+    },
+    {
+      "codepoint": "U+18B5F",
+      "char": "𘭟",
+      "tier": "still_unresolved_31",
+      "kane_no": "077",
+      "ch1985": [
+        "77"
+      ],
+      "wj2010": [
+        "077"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 3,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 3
+    },
+    {
+      "codepoint": "U+18B79",
+      "char": "𘭹",
+      "tier": "still_unresolved_31",
+      "kane_no": "108",
+      "ch1985": [
+        "108"
+      ],
+      "wj2010": [
+        "108"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18BB9",
+      "char": "𘮹",
+      "tier": "scout_phase3_resolved",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "405"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18BD8",
+      "char": "𘯘",
+      "tier": "scout_phase3_resolved",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "451"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 5,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 5
+    },
+    {
+      "codepoint": "U+18BF1",
+      "char": "𘯱",
+      "tier": "still_unresolved_31",
+      "kane_no": "182",
+      "ch1985": [
+        "182"
+      ],
+      "wj2010": [
+        "182"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18BF3",
+      "char": "𘯳",
+      "tier": "scout_phase3_resolved",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "431"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 7,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 7
+    },
+    {
+      "codepoint": "U+18BFF",
+      "char": "𘯿",
+      "tier": "exp08_proposal",
+      "kane_no": "193",
+      "ch1985": [
+        "193"
+      ],
+      "wj2010": [
+        "193"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 3
+    },
+    {
+      "codepoint": "U+18C00",
+      "char": "𘰀",
+      "tier": "still_unresolved_31",
+      "kane_no": "194",
+      "ch1985": [
+        "194"
+      ],
+      "wj2010": [
+        "194"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 4,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 4
+    },
+    {
+      "codepoint": "U+18C0B",
+      "char": "𘰋",
+      "tier": "still_unresolved_31",
+      "kane_no": "203",
+      "ch1985": [
+        "203"
+      ],
+      "wj2010": [
+        "203"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18C96",
+      "char": "𘲖",
+      "tier": "exp08_proposal",
+      "kane_no": "128",
+      "ch1985": [
+        "128"
+      ],
+      "wj2010": [
+        "128"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 5,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 5
+    },
+    {
+      "codepoint": "U+18C9B",
+      "char": "𘲛",
+      "tier": "still_unresolved_31",
+      "kane_no": "132",
+      "ch1985": [
+        "132"
+      ],
+      "wj2010": [
+        "132"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18CB7",
+      "char": "𘲷",
+      "tier": "still_unresolved_31",
+      "kane_no": "156",
+      "ch1985": [
+        "156"
+      ],
+      "wj2010": [
+        "156"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 8,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 8
+    },
+    {
+      "codepoint": "U+18CB8",
+      "char": "𘲸",
+      "tier": "scout_phase3_resolved",
+      "kane_no": "157",
+      "ch1985": [
+        "157"
+      ],
+      "wj2010": [
+        "157"
+      ],
+      "tokens_ws8": 2,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18B14",
+      "char": "𘬔",
+      "tier": "still_unresolved_31",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "459"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18B2C",
+      "char": "𘬬",
+      "tier": "still_unresolved_31",
+      "kane_no": "035",
+      "ch1985": [
+        "35"
+      ],
+      "wj2010": [
+        "035"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18B38",
+      "char": "𘬸",
+      "tier": "exp08_proposal",
+      "kane_no": "042",
+      "ch1985": [
+        "42"
+      ],
+      "wj2010": [
+        "042"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18B3D",
+      "char": "𘬽",
+      "tier": "still_unresolved_31",
+      "kane_no": "046",
+      "ch1985": [
+        "46"
+      ],
+      "wj2010": [
+        "046"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18B60",
+      "char": "𘭠",
+      "tier": "still_unresolved_31",
+      "kane_no": "078",
+      "ch1985": [
+        "78"
+      ],
+      "wj2010": [
+        "078"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18B73",
+      "char": "𘭳",
+      "tier": "exp08_proposal",
+      "kane_no": "091",
+      "ch1985": [
+        "91"
+      ],
+      "wj2010": [
+        "091"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18B82",
+      "char": "𘮂",
+      "tier": "still_unresolved_31",
+      "kane_no": "065",
+      "ch1985": [
+        "65"
+      ],
+      "wj2010": [
+        "065"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18B93",
+      "char": "𘮓",
+      "tier": "still_unresolved_31",
+      "kane_no": "044",
+      "ch1985": [
+        "44"
+      ],
+      "wj2010": [
+        "044"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18BE0",
+      "char": "𘯠",
+      "tier": "exp08_proposal",
+      "kane_no": "173",
+      "ch1985": [
+        "173"
+      ],
+      "wj2010": [
+        "173"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 1,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18BFC",
+      "char": "𘯼",
+      "tier": "still_unresolved_31",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "457"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18C05",
+      "char": "𘰅",
+      "tier": "exp08_proposal",
+      "kane_no": "198",
+      "ch1985": [
+        "198"
+      ],
+      "wj2010": [
+        "198"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18C14",
+      "char": "𘰔",
+      "tier": "scout_phase3_resolved",
+      "kane_no": "221",
+      "ch1985": [
+        "221"
+      ],
+      "wj2010": [
+        "221"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18C16",
+      "char": "𘰖",
+      "tier": "exp08_proposal",
+      "kane_no": "223",
+      "ch1985": [
+        "1985",
+        "223"
+      ],
+      "wj2010": [
+        "2010",
+        "223"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18C1F",
+      "char": "𘰟",
+      "tier": "still_unresolved_31",
+      "kane_no": "231",
+      "ch1985": [
+        "231"
+      ],
+      "wj2010": [
+        "231"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18C3F",
+      "char": "𘰿",
+      "tier": "still_unresolved_31",
+      "kane_no": "256",
+      "ch1985": [
+        "256"
+      ],
+      "wj2010": [
+        "256"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18C68",
+      "char": "𘱨",
+      "tier": "exp08_proposal",
+      "kane_no": "342",
+      "ch1985": [
+        "342"
+      ],
+      "wj2010": [
+        "342"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18C99",
+      "char": "𘲙",
+      "tier": "still_unresolved_31",
+      "kane_no": null,
+      "ch1985": [
+        "4"
+      ],
+      "wj2010": null,
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18CA5",
+      "char": "𘲥",
+      "tier": "still_unresolved_31",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "444"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18CC6",
+      "char": "𘳆",
+      "tier": "exp08_proposal",
+      "kane_no": "216",
+      "ch1985": [
+        "216"
+      ],
+      "wj2010": [
+        "216"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    },
+    {
+      "codepoint": "U+18CCB",
+      "char": "𘳋",
+      "tier": "scout_phase3_resolved",
+      "kane_no": null,
+      "ch1985": null,
+      "wj2010": [
+        "449"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 2,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 2
+    },
+    {
+      "codepoint": "U+18CD2",
+      "char": "𘳒",
+      "tier": "scout_phase3_resolved",
+      "kane_no": "278",
+      "ch1985": [
+        "278"
+      ],
+      "wj2010": [
+        "278"
+      ],
+      "tokens_ws8": 1,
+      "tokens_explore_v2_full": 1,
+      "tokens_blind_v2_gaoshi": 0,
+      "tokens_total_v3": 1
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "description": "Structured scholarly reference anchors for blind_test_v2 (Epitaph of Yelü Han Gaoshi, ~1078 CE) and related Chinese epitaph of Han Dechang (983 CE), strictly for Phase 5 Reader validation.",
+  "source_gaoshi": "Rona-Tas (2026) Vol. 1, Sec. 6 (pp. 291-295)",
+  "gaoshi_line_anchors": [
+    {
+      "line_no": 1,
+      "section": "opening_title",
+      "key_entities": [
+        "Great Liao Central Khitan State",
+        "Sin (Qin) wang Tent",
+        "Chief of Secretarial Council (zhong shu ling)",
+        "Country Duke of Hai (hai guo gong wang)"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 2,
+      "section": "author_colophon",
+      "key_entities": [
+        "P-ul-uh-ñ Grand Preceptor (taishi)",
+        "Imperial Horizontal Junior Tent",
+        "Bureau of Seals and Tallies (dor p-ai-sï)",
+        "Y-ar-ud G-u-uh",
+        "Imperial Daily Agenda (284-du3 när-i ui)"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 3,
+      "section": "genealogy_ancestors",
+      "key_entities": [
+        "Han Zhigu (T-ir-uh-úr Bu Jel Ling)",
+        "Han Kuangsi (Sin/Qin wang, 917-982)",
+        "wife Eu-uh-ñ-i Mo Sa",
+        "wife Eu-uh-ñ-i Nas-en-eñ"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 4,
+      "section": "genealogy_8_sons_1",
+      "key_entities": [
+        "eight children (8 sons of Han Kuangsi)",
+        "1st son Han Deyuan (Y-ie-ên-ñ S-ó-su-hu, s-iang g-ung, d.978)",
+        "three wives (Cau Ge, Eu-uh-ñ-i Oh-o, L-an-288 of Maternal Uncles)"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 5,
+      "section": "genealogy_8_sons_2_3_4",
+      "key_entities": [
+        "2nd son Han Deqing (Cu-ung-ung, si tu)",
+        "3rd son Han Dezhang (Pu-ie-ên, si tu)",
+        "4th son Han Derang/Dechang/Yelü Longyun (H-ing-iñ Yau Ge)"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 6,
+      "section": "genealogy_8_sons_4_5",
+      "key_entities": [
+        "Great Prime Minister (dai chengxiang) Great Wang (dai wang)",
+        "adopted heir Ar-l-o (sh-a-ri)",
+        "5th son Han Dewei (Pu-ul-ñ, zhao tao of Great Han clan, 942-996)"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 7,
+      "section": "genealogy_8_sons_5_6_7",
+      "key_entities": [
+        "6th son Han Dechong (Qa-a Hu-a, hu bu Minister of Revenues)",
+        "7th son Han Dening/Deyong (Sa-am-ñ D-ing G-e, s-iang g-ung)",
+        "wife Ar-l of Maternal Uncles"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 8,
+      "section": "genealogy_7_ancestors_summary",
+      "key_entities": [
+        "S-un-ñ T-il-uh Minister (ja-ri-qó) adopted heir",
+        "seven clan ancestors' deeds recorded (us-g p-a-ad ci-ci 307-y)"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 9,
+      "section": "genealogy_8th_son_dechang",
+      "key_entities": [
+        "8th son Han Dechang (Pu-G-e, si tu, d.983)",
+        "wife Eu-uh-ñ-i Iu-uh-ñ",
+        "1st son Guosan (Go S-a-am, l-iu-ñ Vicegerent, ja-ri-qó Minister)",
+        "two wives (Xe-l-ñ of Maternal Uncles Junior Father-in-law)"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 10,
+      "section": "genealogy_guosan_children_1_2",
+      "key_entities": [
+        "T-il-én imperial son-in-law (pu-ma)",
+        "four children",
+        "1st Pu-ung H-ia Nu (s-iang g-ung)",
+        "wife Ar-l (daughter of T-en2-un3 princess)",
+        "T-ang-ur2 Grand Preceptor",
+        "2nd Ci-am-qó general (s-iang g-ün)"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 11,
+      "section": "genealogy_guosan_children_2_3",
+      "key_entities": [
+        "wife 178.2-ol-qú lady",
+        "Maternal Uncles Ñ-ar-qó-ñ general",
+        "adopted heir Ong Hia N-u",
+        "3rd son T-ad-ar general",
+        "wife Ñ-mú-qó-ñ of Ilbici Tent"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 12,
+      "section": "genealogy_guosan_children_4_summary",
+      "key_entities": [
+        "S-299 Grand Preceptor",
+        "4th Eu-úr-bun (sh-a-rí)",
+        "2nd wife G-ui Ge p-üe-z-iú (daughter of Har-hu s-iang g-ung)",
+        "four women, two Ling princes"
+      ],
+      "date_ce": null
+    },
+    {
+      "line_no": 13,
+      "section": "gaoshi_birth_1015",
+      "key_entities": [
+        "Kaitai (HEAVEN ñ-l-û-er) year 4, Blue Hare year, month 6 day 2 (= 1015-06-02)",
+        "childhood name G-au Sh-ib (Gaoshi 高十)",
+        "Zhongxi (HEAVEN ú-dû-l-ha-a-ar) year 8 (1039), Yellow Hare year"
+      ],
+      "date_ce": 1015
+    },
+    {
+      "line_no": 14,
+      "section": "career_1039_1044",
+      "key_entities": [
+        "age 24 (1039)",
+        "Bureau of Seals and Tallies (dor p-ai-sï-en sh-a-rí)",
+        "Zhongxi year 10 (1041)",
+        "year 11 (1042) head of Night & Day guards + Junior General (s-iau s-iang g-ün)",
+        "year 13 (1044)"
+      ],
+      "date_ce": 1039
+    },
+    {
+      "line_no": 15,
+      "section": "career_1044",
+      "key_entities": [
+        "deputy Palace Commander (pu-u gongshi) of S-i-hing Ordu",
+        "L-i-in g-ui-ñ Ordu army",
+        "A-ha-al Ordu",
+        "Great General (da3-ai s-iang-g-ün)"
+      ],
+      "date_ce": 1044
+    },
+    {
+      "line_no": 16,
+      "section": "career_1049_1051",
+      "key_entities": [
+        "Zhongxi year 17 (1049) H-i-ing sh-ng Ordu commander",
+        "year 18 (1050) Commander (hu2-u) of townships (em2-s-en m-ri-g-s)",
+        "returned to Ku-ung-úr (1051)"
+      ],
+      "date_ce": 1049
+    },
+    {
+      "line_no": 17,
+      "section": "career_1051_uprising",
+      "key_entities": [
+        "Field Marshal (s-eng-un) of Four Tribal Groups",
+        "crushed uprising of western cities",
+        "Right Wing Marshal (b-ra-a-an u-ur)"
+      ],
+      "date_ce": 1051
+    },
+    {
+      "line_no": 18,
+      "section": "career_1054_1055",
+      "key_entities": [
+        "South Capital infantry commander",
+        "Zhongxi year 22 (1054) Governor General (t-qó sh-i) of Haibei (Xe-ri-pu2)",
+        "Qingning (HEAVEN as-ar) year 1 (1055)"
+      ],
+      "date_ce": 1054
+    },
+    {
+      "line_no": 19,
+      "section": "career_1055_1059",
+      "key_entities": [
+        "Emperor Xingzong burial (1055)",
+        "Qingning year 1 Blue Goat year (1055) Emperor Daozong enthronement",
+        "Haibei t-qó sh-i re-conferred",
+        "year 4 (1059)"
+      ],
+      "date_ce": 1055
+    },
+    {
+      "line_no": 20,
+      "section": "career_1059_1063",
+      "key_entities": [
+        "South Capital infantry (tele g-ing b-u g-ün)",
+        "Qingning year 6 (1061) Lu region t-qó-shi",
+        "year 7 (1062) U-g-ul T-il-t tribes s-eng-un",
+        "year 8 (1063) Grand General + SW Punitive Officer (jau tau shi)"
+      ],
+      "date_ce": 1061
+    },
+    {
+      "line_no": 21,
+      "section": "career_1063_1065",
+      "key_entities": [
+        "Five Divisions (tau-un u-ur)",
+        "Minister of Works (g-ung b-u ca-ang sh-iú)",
+        "U-hu-ul D-il-t tribes",
+        "year 10 (1065) Minggad (Ming-eu-ud) Ao-yan tribal union"
+      ],
+      "date_ce": 1065
+    },
+    {
+      "line_no": 22,
+      "section": "career_1065_1066",
+      "key_entities": [
+        "fought hostile T-ul û-én Ar-b",
+        "Minister of Revenue (xu-u b-u ca-ang sh-iú)",
+        "Xianyong (HEAVEN t-ud) year 1 Yellow Snake year (1066)",
+        "Shenzhou t-qó sh-i"
+      ],
+      "date_ce": 1066
+    },
+    {
+      "line_no": 23,
+      "section": "career_1066_1067",
+      "key_entities": [
+        "Secretarial Council commander",
+        "Ling t-qó sh-i",
+        "Xianyong year 2 (1067) Dragon-Tiger Army (l-iúng xu g-ün sh-ang s-iang g-ün)",
+        "East Capital Controller General (om-ur g-ing tu-ung p-a-an)",
+        "SW Punitive Officer"
+      ],
+      "date_ce": 1067
+    },
+    {
+      "line_no": 24,
+      "section": "career_1069_1072",
+      "key_entities": [
+        "Xianyong year 4 (1069) Bureau of Military Affairs + Grand Councillor (shi xiang)",
+        "South Capital Army Commander",
+        "year 5 (1070) joint office management",
+        "year 7 (1072)"
+      ],
+      "date_ce": 1069
+    },
+    {
+      "line_no": 25,
+      "section": "career_1072_1076",
+      "key_entities": [
+        "East Capital Controller General (om-ur g-ing-en tu-ung p-a-an)",
+        "Dakang year 1 Blue Hare year (1075) Minister (ja-ri-qó) of South Palace",
+        "double merit diplomas",
+        "Dakang year 2 (1076) winter"
+      ],
+      "date_ce": 1075
+    },
+    {
+      "line_no": 26,
+      "section": "career_1076_end",
+      "key_entities": [
+        "Imperial order (k-em2)",
+        "ministerial appointment (ja-ri-qó-on i-ri-de-i-hu)",
+        "Inner Chamberlain (shï ju-ung)",
+        "Prefecture of Fengsheng (p-ung sh-ng); text ends abruptly"
+      ],
+      "date_ce": 1076
+    }
+  ],
+  "han_dechang_chinese_genealogy": {
+    "source": "Peng Daruhan in Rona-Tas (2026) Vol. 2, Sec. 20 (pp. 831-850)",
+    "inscription_title": "Epitaph of Han Dechang (韓德昌墓誌銘)",
+    "date_ce": 983,
+    "length": "27 lines, ~645 Chinese characters (~62 damaged)",
+    "relationship_to_gaoshi": "Genealogically related Chinese epitaph of Han Dechang (Gaoshi's grandfather, 8th son of Han Kuangsi) — NOT a literal bilingual translation, but independent Chinese confirmation of Han clan lineage, names, and titles.",
+    "verified_person_anchors": [
+      {
+        "chinese_name": "韓知古 Han Zhigu",
+        "role": "Grandfather of Dechang / Great-great-grandfather of Gaoshi",
+        "khitan_gaoshi_ref": "T-ir-uh-úr Bu Jel Ling (L3)",
+        "titles_chinese": "Zhangwujun Jiedushi, Taishi, Zhengshiling"
+      },
+      {
+        "chinese_name": "韓匡嗣 Han Kuangsi",
+        "role": "Father of Dechang / Great-grandfather of Gaoshi (917-982)",
+        "khitan_gaoshi_ref": "Sin/Qin wang (L3)",
+        "titles_chinese": "Jinchangjun Jiedushi, Zhengshiling, Shangfu, Qinwang"
+      },
+      {
+        "chinese_name": "韓德源 Han Deyuan",
+        "role": "1st son of Kuangsi (d. 978)",
+        "khitan_gaoshi_ref": "Y-ie-ên-ñ S-ó-su-hu (L4)",
+        "titles_chinese": "Liaozhou Taiwei"
+      },
+      {
+        "chinese_name": "韓德讓 Han Derang (Yelü Longyun)",
+        "role": "4th son of Kuangsi (940-1011)",
+        "khitan_gaoshi_ref": "H-ing-iñ Yau Ge (L5-6)",
+        "titles_chinese": "Shumishi, Taishi, Shizhong"
+      },
+      {
+        "chinese_name": "韓德威 Han Dewei",
+        "role": "5th son of Kuangsi (942-996)",
+        "khitan_gaoshi_ref": "Pu-ul-ñ (L6)",
+        "titles_chinese": "Zhaotao Taishi"
+      },
+      {
+        "chinese_name": "韓德崇 Han Dechong",
+        "role": "6th son of Kuangsi",
+        "khitan_gaoshi_ref": "Qa-a Hu-a (L7)",
+        "titles_chinese": "Hubu Taiwei"
+      },
+      {
+        "chinese_name": "韓德昌 Han Dechang",
+        "role": "8th son of Kuangsi (d. 983 at age 29)",
+        "khitan_gaoshi_ref": "Pu-G-e si tu (L9)",
+        "titles_chinese": "Lulongjun Jieyuanshi, Sikong, Yushi Dafu"
+      },
+      {
+        "chinese_name": "郭三 Guo San",
+        "role": "1st son of Dechang / Father of Gaoshi",
+        "khitan_gaoshi_ref": "Go S-a-am l-iu-ñ ja-ri-qó (L9)",
+        "titles_chinese": "Son of Dechang & Lady Xiao of Lanling"
+      }
+    ]
+  }
+}

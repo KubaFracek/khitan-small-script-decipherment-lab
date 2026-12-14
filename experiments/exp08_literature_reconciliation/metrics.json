@@ -1,0 +1,1078 @@
+{
+  "method": "Read-only literature crosswalk; source-attested proposals, not validated readings",
+  "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+  "total_tokens": 10399,
+  "observed_types": 335,
+  "unknown_types": 67,
+  "unknown_tokens": 240,
+  "source_attested_types": 26,
+  "source_attested_tokens": 100,
+  "unmatched_types": 41,
+  "unmatched_tokens": 140,
+  "records": [
+    {
+      "unicode": "U+18B0F",
+      "glyph": "𘬏",
+      "hohhot_id": 10,
+      "kane_no": "010",
+      "reading_or_gloss": "hoii",
+      "norm_phonetic": "hoii",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "h",
+        "nucleus": "oii",
+        "coda": null,
+        "primary_vowel": "o",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 2,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 803,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18B2F",
+      "glyph": "𘬯",
+      "hohhot_id": 38,
+      "kane_no": "038",
+      "reading_or_gloss": "ri3",
+      "norm_phonetic": "ri",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "r",
+        "nucleus": "i",
+        "coda": null,
+        "primary_vowel": "i",
+        "harmony_3way": "neutral_i",
+        "harmony_2way": "neutral"
+      },
+      "kind": "published_transcription",
+      "occurrences": 2,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 804,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18B38",
+      "glyph": "𘬸",
+      "hohhot_id": 42,
+      "kane_no": "042",
+      "reading_or_gloss": "kus",
+      "norm_phonetic": "kus",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "k",
+        "nucleus": "u",
+        "coda": "s",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 1,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 804,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18B39",
+      "glyph": "𘬹",
+      "hohhot_id": 43,
+      "kane_no": "043",
+      "reading_or_gloss": "mod",
+      "norm_phonetic": "mod",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "m",
+        "nucleus": "o",
+        "coda": "d",
+        "primary_vowel": "o",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 2,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 804,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18B50",
+      "glyph": "𘭐",
+      "hohhot_id": 63,
+      "kane_no": "063",
+      "reading_or_gloss": "ETERNAL",
+      "norm_phonetic": null,
+      "phonology": null,
+      "kind": "semantic_gloss",
+      "occurrences": 12,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 804,
+      "notes": "Semantic gloss only. Do not assign phonetic value.",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18B73",
+      "glyph": "𘭳",
+      "hohhot_id": 91,
+      "kane_no": "091",
+      "reading_or_gloss": "do2",
+      "norm_phonetic": "do",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "d",
+        "nucleus": "o",
+        "coda": null,
+        "primary_vowel": "o",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 1,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 805,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18BE0",
+      "glyph": "𘯠",
+      "hohhot_id": 173,
+      "kane_no": "173",
+      "reading_or_gloss": "jel",
+      "norm_phonetic": "jel",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "j",
+        "nucleus": "e",
+        "coda": "l",
+        "primary_vowel": "e",
+        "harmony_3way": "front_e",
+        "harmony_2way": "front"
+      },
+      "kind": "published_transcription",
+      "occurrences": 1,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 806,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18BFF",
+      "glyph": "𘯿",
+      "hohhot_id": 193,
+      "kane_no": "193",
+      "reading_or_gloss": "nas",
+      "norm_phonetic": "nas",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "n",
+        "nucleus": "a",
+        "coda": "s",
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 2,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 806,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C05",
+      "glyph": "𘰅",
+      "hohhot_id": 198,
+      "kane_no": "198",
+      "reading_or_gloss": "hiu",
+      "norm_phonetic": "hiu",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "h",
+        "nucleus": "iu",
+        "coda": null,
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 1,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 806,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C0C",
+      "glyph": "𘰌",
+      "hohhot_id": 204,
+      "kane_no": "204",
+      "reading_or_gloss": "de2",
+      "norm_phonetic": "de",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "d",
+        "nucleus": "e",
+        "coda": null,
+        "primary_vowel": "e",
+        "harmony_3way": "front_e",
+        "harmony_2way": "front"
+      },
+      "kind": "published_transcription",
+      "occurrences": 3,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 807,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C16",
+      "glyph": "𘰖",
+      "hohhot_id": 223,
+      "kane_no": "223",
+      "reading_or_gloss": "mu2",
+      "norm_phonetic": "mu",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "m",
+        "nucleus": "u",
+        "coda": null,
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 1,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 807,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18CC1",
+      "glyph": "𘳁",
+      "hohhot_id": 212,
+      "kane_no": "212",
+      "reading_or_gloss": "od2",
+      "norm_phonetic": "od",
+      "phonology": {
+        "syllable_type": "VC",
+        "onset": null,
+        "nucleus": "o",
+        "coda": "d",
+        "primary_vowel": "o",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 8,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 807,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18CC6",
+      "glyph": "𘳆",
+      "hohhot_id": 216,
+      "kane_no": "216",
+      "reading_or_gloss": "hus",
+      "norm_phonetic": "hus",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "h",
+        "nucleus": "u",
+        "coda": "s",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 1,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 807,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18B9F",
+      "glyph": "𘮟",
+      "hohhot_id": 287,
+      "kane_no": "287",
+      "reading_or_gloss": "xar",
+      "norm_phonetic": "xar",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "x",
+        "nucleus": "a",
+        "coda": "r",
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 6,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 808,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18BB7",
+      "glyph": "𘮷",
+      "hohhot_id": 310,
+      "kane_no": "310",
+      "reading_or_gloss": "li4",
+      "norm_phonetic": "li",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "l",
+        "nucleus": "i",
+        "coda": null,
+        "primary_vowel": "i",
+        "harmony_3way": "neutral_i",
+        "harmony_2way": "neutral"
+      },
+      "kind": "published_transcription",
+      "occurrences": 5,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 808,
+      "notes": "BabelStone labels COMPOSE2; do not conflate transcription systems.",
+      "competing_readings": [
+        "COMPOSE2 (BabelStone label)"
+      ]
+    },
+    {
+      "unicode": "U+18BC2",
+      "glyph": "𘯂",
+      "hohhot_id": 316,
+      "kane_no": "316",
+      "reading_or_gloss": "zhul",
+      "norm_phonetic": "zhul",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "zh",
+        "nucleus": "u",
+        "coda": "l",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 10,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 809,
+      "notes": "Do not conflate with 316.1 or 316.2 (COMPOSE variants).",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18BC4",
+      "glyph": "𘯄",
+      "hohhot_id": 318,
+      "kane_no": "318",
+      "reading_or_gloss": "na2",
+      "norm_phonetic": "na",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "n",
+        "nucleus": "a",
+        "coda": null,
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 3,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 809,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C5D",
+      "glyph": "𘱝",
+      "hohhot_id": 336,
+      "kane_no": "336",
+      "reading_or_gloss": "ul2",
+      "norm_phonetic": "ul",
+      "phonology": {
+        "syllable_type": "VC",
+        "onset": null,
+        "nucleus": "u",
+        "coda": "l",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 9,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 809,
+      "notes": "Preverbal negation. Older gi reading; keep both hypotheses.",
+      "competing_readings": [
+        "gi (older proposal)"
+      ]
+    },
+    {
+      "unicode": "U+18C70",
+      "glyph": "𘱰",
+      "hohhot_id": 350,
+      "kane_no": "350",
+      "reading_or_gloss": "d2",
+      "norm_phonetic": "d",
+      "phonology": {
+        "syllable_type": "C",
+        "onset": "d",
+        "nucleus": null,
+        "coda": null,
+        "primary_vowel": null,
+        "harmony_3way": null,
+        "harmony_2way": null
+      },
+      "kind": "published_transcription",
+      "occurrences": 3,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 809,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C7D",
+      "glyph": "𘱽",
+      "hohhot_id": 363,
+      "kane_no": "363",
+      "reading_or_gloss": "che",
+      "norm_phonetic": "che",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "ch",
+        "nucleus": "e",
+        "coda": null,
+        "primary_vowel": "e",
+        "harmony_3way": "front_e",
+        "harmony_2way": "front"
+      },
+      "kind": "published_transcription",
+      "occurrences": 3,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 810,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C8E",
+      "glyph": "𘲎",
+      "hohhot_id": 120,
+      "kane_no": "120",
+      "reading_or_gloss": "shi",
+      "norm_phonetic": "shi",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "sh",
+        "nucleus": "i",
+        "coda": null,
+        "primary_vowel": "i",
+        "harmony_3way": "neutral_i",
+        "harmony_2way": "neutral"
+      },
+      "kind": "published_transcription",
+      "occurrences": 3,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 805,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C8F",
+      "glyph": "𘲏",
+      "hohhot_id": 121,
+      "kane_no": "121",
+      "reading_or_gloss": "un3",
+      "norm_phonetic": "un",
+      "phonology": {
+        "syllable_type": "VC",
+        "onset": null,
+        "nucleus": "u",
+        "coda": "n",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 4,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 805,
+      "notes": "Source marks n.i.; preserve this qualification.",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C96",
+      "glyph": "𘲖",
+      "hohhot_id": 128,
+      "kane_no": "128",
+      "reading_or_gloss": "ri2",
+      "norm_phonetic": "ri",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "r",
+        "nucleus": "i",
+        "coda": null,
+        "primary_vowel": "i",
+        "harmony_3way": "neutral_i",
+        "harmony_2way": "neutral"
+      },
+      "kind": "published_transcription",
+      "occurrences": 2,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 805,
+      "notes": "Source differs from alternative zhi2 transcription in BabelStone.",
+      "competing_readings": [
+        "zhi2 (BabelStone alternative)"
+      ]
+    },
+    {
+      "unicode": "U+18CA7",
+      "glyph": "𘲧",
+      "hohhot_id": 141,
+      "kane_no": "141",
+      "reading_or_gloss": "dalu",
+      "norm_phonetic": "dalu",
+      "phonology": {
+        "syllable_type": "POLY",
+        "onset": "d",
+        "nucleus": "a",
+        "coda": null,
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "kind": "published_transcription",
+      "occurrences": 9,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 805,
+      "notes": "Seven; source gives dalu and CWJ dol. Keep competing readings.",
+      "competing_readings": [
+        "dol (CWJ / Wu & Janhunen)",
+        "SEVEN (BabelStone calendar)"
+      ]
+    },
+    {
+      "unicode": "U+18CB9",
+      "glyph": "𘲹",
+      "hohhot_id": 158,
+      "kane_no": "158",
+      "reading_or_gloss": "l4",
+      "norm_phonetic": "l",
+      "phonology": {
+        "syllable_type": "C",
+        "onset": "l",
+        "nucleus": null,
+        "coda": null,
+        "primary_vowel": null,
+        "harmony_3way": null,
+        "harmony_2way": null
+      },
+      "kind": "published_transcription",
+      "occurrences": 5,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 806,
+      "notes": "",
+      "competing_readings": []
+    },
+    {
+      "unicode": "U+18C68",
+      "glyph": "𘱨",
+      "hohhot_id": 342,
+      "kane_no": "342",
+      "reading_or_gloss": "WINE",
+      "norm_phonetic": null,
+      "phonology": null,
+      "kind": "semantic_gloss",
+      "occurrences": 1,
+      "eligible_for_review": true,
+      "status": "published_proposal_not_validated",
+      "source": "https://altaica.c4.starlingdb.org/LIBRARY/khitan/Rona-Tas%20Materials%20for%20deciphering%20khitan%202026%20vol%202.pdf",
+      "page": 809,
+      "notes": "Semantic gloss only, not a phonetic value. Competing uid~ud proposal: https://journal.num.edu.mn/ms/article/view/10331",
+      "competing_readings": [
+        "uid~ud (Tamirilaga 2025, unconfirmed)"
+      ]
+    }
+  ],
+  "227_collocation_by_document": {
+    "YeluDilie_1092": {
+      "pairs": 1618,
+      "target": 8,
+      "kem": 15,
+      "joint": 3
+    },
+    "XiaoHudujin_1091": {
+      "pairs": 1493,
+      "target": 3,
+      "kem": 0,
+      "joint": 0
+    },
+    "EmpressXuanyi_1101": {
+      "pairs": 597,
+      "target": 0,
+      "kem": 0,
+      "joint": 0
+    },
+    "Shilu_1100": {
+      "pairs": 130,
+      "target": 0,
+      "kem": 0,
+      "joint": 0
+    },
+    "Langjun_1134": {
+      "pairs": 86,
+      "target": 1,
+      "kem": 0,
+      "joint": 0
+    },
+    "KaesongMirror": {
+      "pairs": 21,
+      "target": 0,
+      "kem": 0,
+      "joint": 0
+    },
+    "WhitePagodaA": {
+      "pairs": 27,
+      "target": 0,
+      "kem": 0,
+      "joint": 0
+    },
+    "WhitePagodaB": {
+      "pairs": 31,
+      "target": 0,
+      "kem": 0,
+      "joint": 0
+    }
+  },
+  "227_witnesses": [
+    {
+      "document": "YeluDilie_1092",
+      "line": 6,
+      "block_index": 37,
+      "block": "𘮉𘰛",
+      "context": [
+        "ABOVE, NORTH.d.n",
+        "ia",
+        "deu.?18C1B"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 9,
+      "block_index": 18,
+      "block": "𘰛",
+      "context": [
+        "c.m",
+        "p.o.ju.ha.ai",
+        "?18C1B",
+        "k.em",
+        "ja.al.ha.ai"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 22,
+      "block_index": 17,
+      "block": "𘰛",
+      "context": [
+        "am.ul.ha.ar",
+        "al.u.ji",
+        "?18C1B",
+        "k.em",
+        "ja.al.ha.ai"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 22,
+      "block_index": 42,
+      "block": "𘰛",
+      "context": [
+        "o.ji.en",
+        "nen.a",
+        "?18C1B",
+        "so.ju",
+        "s.ii"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 24,
+      "block_index": 7,
+      "block": "𘰛",
+      "context": [
+        "ku.ung",
+        "p.o.ju.ha.ar",
+        "?18C1B",
+        "ja.eng.ii",
+        "s.ia"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 25,
+      "block_index": 2,
+      "block": "𘰛",
+      "context": [
+        "ai",
+        "?18C1B",
+        "so.or",
+        "giu"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 25,
+      "block_index": 8,
+      "block": "𘰛",
+      "context": [
+        "a.am.n.er",
+        "p.?18B50",
+        "?18C1B",
+        "k.em",
+        "so.go.l.un"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 29,
+      "block_index": 15,
+      "block": "𘰛𘱚",
+      "context": [
+        "o.ji.en",
+        "k.ho.g",
+        "?18C1B.g",
+        "giu",
+        "a.an"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 34,
+      "block_index": 19,
+      "block": "𘰛",
+      "context": [
+        "g.ui.un",
+        "doro.a.an",
+        "?18C1B",
+        "s.ie.ra.tz",
+        "il.ie"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 35,
+      "block_index": 22,
+      "block": "𘰛",
+      "context": [
+        "RECORD.g.en",
+        "COMPOSE.l.a",
+        "?18C1B",
+        "a.an.p.en",
+        "xi.a.al"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 39,
+      "block_index": 32,
+      "block": "𘰛𘱚",
+      "context": [
+        "b.al.hu",
+        "ho",
+        "?18C1B.g",
+        "eu.ul",
+        "u.ji"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 11,
+      "block_index": 18,
+      "block": "𘰛",
+      "context": [
+        "?18C5D",
+        "al.u.ji",
+        "?18C1B",
+        "jau.ul.ha.al",
+        "?18C5D"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 15,
+      "block_index": 15,
+      "block": "𘰛",
+      "context": [
+        "ün.en.en",
+        "ku",
+        "?18C1B",
+        "ku.ul.i",
+        "p.eu.i"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 25,
+      "block_index": 34,
+      "block": "𘰛𘱚",
+      "context": [
+        "g.ei",
+        "t.bu.l.ha.ar",
+        "?18C1B.g",
+        "u.ji",
+        "a.ad.n"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 31,
+      "block_index": 15,
+      "block": "𘰛",
+      "context": [
+        "COMPOSE.l.o.ji.en",
+        "ai.a",
+        "?18C1B",
+        "?18C52.e",
+        "ss"
+      ]
+    },
+    {
+      "document": "Langjun_1134",
+      "line": 3,
+      "block_index": 7,
+      "block": "𘰛",
+      "context": [
+        "b.ang.hu.ai",
+        "s.de.u.j.d",
+        "?18C1B",
+        "s.qo.zo.l.ha.al.un",
+        "un.e"
+      ]
+    }
+  ],
+  "307_witnesses": [
+    {
+      "document": "YeluDilie_1092",
+      "line": 3,
+      "block_index": 17,
+      "block": "𘮴𘬜",
+      "context": [
+        "sio",
+        "o.ji.en",
+        "?18BB4.ei",
+        "qa.ha.en",
+        "x.s.ge.ud"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 28,
+      "block_index": 34,
+      "block": "𘮴𘰷𘭢",
+      "context": [
+        "au.ul.ha.al.n.de.i",
+        "iu.li",
+        "?18BB4.s.ii",
+        "yo.un",
+        "ku.u.un"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 29,
+      "block_index": 39,
+      "block": "𘮴𘭢",
+      "context": [
+        "m.ha.MONTH",
+        "s.mi.l.ge.ei",
+        "?18BB4.ii",
+        "t.eng.ho",
+        "RECORD.g.en"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 30,
+      "block_index": 9,
+      "block": "𘮴𘬜",
+      "context": [
+        "giu",
+        "ang.il.ia",
+        "?18BB4.ei",
+        "t.em.NINE.er",
+        "giu"
+      ]
+    },
+    {
+      "document": "YeluDilie_1092",
+      "line": 39,
+      "block_index": 15,
+      "block": "𘮴𘬜",
+      "context": [
+        "x.ui.ri.b.n",
+        "c.eu.ul.un",
+        "?18BB4.ei",
+        "dau.ui",
+        "il.ha.ar"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 12,
+      "block_index": 23,
+      "block": "𘮴𘬜",
+      "context": [
+        "ün.en",
+        "eu.ul.ge.ei",
+        "?18BB4.ei",
+        "hu.ang.d.e.b",
+        "ku.u.li"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 15,
+      "block_index": 1,
+      "block": "𘮴𘬜",
+      "context": [
+        "?18BB4.ei",
+        "dau.a.ai",
+        "a.al.hu"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 17,
+      "block_index": 7,
+      "block": "𘮴𘬜",
+      "context": [
+        "c.c",
+        "?18CB7",
+        "?18BB4.ei",
+        "au.ul.ha.ai",
+        "jau"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 17,
+      "block_index": 26,
+      "block": "𘮴𘰷𘭢",
+      "context": [
+        "GREAT",
+        "ho.en",
+        "?18BB4.s.ii",
+        "mu.u.ji",
+        "ku.u.un"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 21,
+      "block_index": 33,
+      "block": "𘮴𘰷𘭢",
+      "context": [
+        "?18BAC",
+        "x.i",
+        "?18BB4.s.ii",
+        "RECORD.e.c",
+        "ku.u.un"
+      ]
+    },
+    {
+      "document": "XiaoHudujin_1091",
+      "line": 32,
+      "block_index": 20,
+      "block": "𘮴𘬜",
+      "context": [
+        "ei.u",
+        "p.ul.u.ji",
+        "?18BB4.ei",
+        "n.iu.ur",
+        "bai.a.an"
+      ]
+    },
+    {
+      "document": "EmpressXuanyi_1101",
+      "line": 20,
+      "block_index": 4,
+      "block": "𘮴𘬜",
+      "context": [
+        "giu",
+        "x.in",
+        "?18BB4.ei",
+        "s.eu.ur.un",
+        "doro"
+      ]
+    }
+  ],
+  "limitations": [
+    "Source table is not consensus; retain disagreements and uncertainties.",
+    "No claim of a new exact reading. Do not relabel an already exposed holdout as blind.",
+    "Do not merge or split blocks without inspecting the original witness.",
+    "The 227-k.em association is exploratory and concentrated in a single document."
+  ]
+}

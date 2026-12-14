@@ -1,0 +1,500 @@
+{
+  "status": "exploratory_not_confirmatory",
+  "warnings": [
+    "Post hoc hypotheses; p-values are descriptive and uncorrected.",
+    "No cross-line or lacuna reconstruction; possible transcription errors.",
+    "No exact phonetic or semantic reading inferred."
+  ],
+  "graph227": {
+    "N": 1618,
+    "K": 15,
+    "n": 8,
+    "k": 3,
+    "enrichment": 40.45,
+    "nominal_p": 3.516275746223263e-05
+  },
+  "graph307": {
+    "cases": 3,
+    "hits": 3,
+    "controls": 39,
+    "control_hits": 0,
+    "baseline": 3031,
+    "baseline_hits": 14,
+    "strata": [
+      {
+        "doc": "XiaoHudujin_1091",
+        "N": 19,
+        "K": 2,
+        "n": 2,
+        "k": 2,
+        "nominal_p": 0.005847953216374269
+      },
+      {
+        "doc": "YeluDilie_1092",
+        "N": 23,
+        "K": 1,
+        "n": 1,
+        "k": 1,
+        "nominal_p": 0.043478260869565216
+      }
+    ],
+    "nominal_p_all_success": 0.0002542588354945334
+  },
+  "forms227": {
+    "𘮉𘰛": 1,
+    "𘰛": 12,
+    "𘰛𘱚": 3
+  },
+  "forms307": {
+    "𘮴𘬜": 8,
+    "𘮴𘰷𘭢": 3,
+    "𘮴𘭢": 1
+  },
+  "witnesses227": [
+    {
+      "doc": "YeluDilie_1092",
+      "line": 6,
+      "block": 37,
+      "g": "𘮉𘰛",
+      "r": "deu.#227",
+      "next": null,
+      "next2": null,
+      "context": [
+        "ABOVE, NORTH.d.n",
+        "ia",
+        "deu.#227"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 9,
+      "block": 18,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "k.em",
+      "next2": "𘲱𘮅𘭂𘲐",
+      "context": [
+        "c.m",
+        "p.o.ju.ha.ai",
+        "#227",
+        "k.em",
+        "ja.al.ha.ai"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 22,
+      "block": 17,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "k.em",
+      "next2": "𘲱𘮅𘭂𘲐",
+      "context": [
+        "am.ul.ha.ar",
+        "al.u.ji",
+        "#227",
+        "k.em",
+        "ja.al.ha.ai"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 22,
+      "block": 42,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "so.ju",
+      "next2": "𘰷𘭢",
+      "context": [
+        "o.ji.en",
+        "nen.a",
+        "#227",
+        "so.ju",
+        "s.ii"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 24,
+      "block": 7,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "ja.eng.ii",
+      "next2": "𘬥𘱛",
+      "context": [
+        "ku.ung",
+        "p.o.ju.ha.ar",
+        "#227",
+        "ja.eng.ii",
+        "s.ia"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 25,
+      "block": 2,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "so.or",
+      "next2": "𘲭",
+      "context": [
+        "ai",
+        "#227",
+        "so.or",
+        "giu"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 25,
+      "block": 8,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "k.em",
+      "next2": "𘬘𘮱𘱄𘲫",
+      "context": [
+        "a.am.n.er",
+        "p.#063",
+        "#227",
+        "k.em",
+        "so.go.l.un"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 29,
+      "block": 15,
+      "g": "𘰛𘱚",
+      "r": "#227.g",
+      "next": "giu",
+      "next2": "𘯻𘬐",
+      "context": [
+        "o.ji.en",
+        "k.ho.g",
+        "#227.g",
+        "giu",
+        "a.an"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 34,
+      "block": 19,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "s.ie.ra.tz",
+      "next2": "𘮯𘱓",
+      "context": [
+        "g.ui.un",
+        "doro.a.an",
+        "#227",
+        "s.ie.ra.tz",
+        "il.ie"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 35,
+      "block": 22,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "a.an.p.en",
+      "next2": "𘬢𘯺𘮅",
+      "context": [
+        "RECORD.g.en",
+        "COMPOSE.l.a",
+        "#227",
+        "a.an.p.en",
+        "xi.a.al"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 39,
+      "block": 32,
+      "g": "𘰛𘱚",
+      "r": "#227.g",
+      "next": "eu.ul",
+      "next2": "𘲚𘲳",
+      "context": [
+        "b.al.hu",
+        "ho",
+        "#227.g",
+        "eu.ul",
+        "u.ji"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 11,
+      "block": 18,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "jau.ul.ha.al",
+      "next2": "𘱝",
+      "context": [
+        "#336",
+        "al.u.ji",
+        "#227",
+        "jau.ul.ha.al",
+        "#336"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 15,
+      "block": 15,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "ku.ul.i",
+      "next2": "𘮧𘭕𘱤",
+      "context": [
+        "ün.en.en",
+        "ku",
+        "#227",
+        "ku.ul.i",
+        "p.eu.i"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 25,
+      "block": 34,
+      "g": "𘰛𘱚",
+      "r": "#227.g",
+      "next": "u.ji",
+      "next2": "𘯺𘮇𘰕",
+      "context": [
+        "g.ei",
+        "t.bu.l.ha.ar",
+        "#227.g",
+        "u.ji",
+        "a.ad.n"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 31,
+      "block": 15,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "#326.e",
+      "next2": "𘭩",
+      "context": [
+        "COMPOSE.l.o.ji.en",
+        "ai.a",
+        "#227",
+        "#326.e",
+        "ss"
+      ]
+    },
+    {
+      "doc": "Langjun_1134",
+      "line": 3,
+      "block": 7,
+      "g": "𘰛",
+      "r": "#227",
+      "next": "s.qo.zo.l.ha.al.un",
+      "next2": "𘲫𘱮",
+      "context": [
+        "b.ang.hu.ai",
+        "s.de.u.j.d",
+        "#227",
+        "s.qo.zo.l.ha.al.un",
+        "un.e"
+      ]
+    }
+  ],
+  "witnesses307": [
+    {
+      "doc": "YeluDilie_1092",
+      "line": 3,
+      "block": 17,
+      "g": "𘮴𘬜",
+      "r": "#306.ei",
+      "next": "qa.ha.en",
+      "next2": "𘱥𘰷𘱯𘱪",
+      "context": [
+        "sio",
+        "o.ji.en",
+        "#306.ei",
+        "qa.ha.en",
+        "x.s.ge.ud"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 28,
+      "block": 34,
+      "g": "𘮴𘰷𘭢",
+      "r": "#306.s.ii",
+      "next": "yo.un",
+      "next2": "𘯥𘲆𘳕",
+      "context": [
+        "au.ul.ha.al.n.de.i",
+        "iu.li",
+        "#306.s.ii",
+        "yo.un",
+        "ku.u.un"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 29,
+      "block": 39,
+      "g": "𘮴𘭢",
+      "r": "#306.ii",
+      "next": "t.eng.ho",
+      "next2": "𘭃𘱚𘱸",
+      "context": [
+        "m.ha.MONTH",
+        "s.mi.l.ge.ei",
+        "#306.ii",
+        "t.eng.ho",
+        "RECORD.g.en"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 30,
+      "block": 9,
+      "g": "𘮴𘬜",
+      "r": "#306.ei",
+      "next": "t.em.NINE.er",
+      "next2": "𘲭",
+      "context": [
+        "giu",
+        "ang.il.ia",
+        "#306.ei",
+        "t.em.NINE.er",
+        "giu"
+      ]
+    },
+    {
+      "doc": "YeluDilie_1092",
+      "line": 39,
+      "block": 15,
+      "g": "𘮴𘬜",
+      "r": "#306.ei",
+      "next": "dau.ui",
+      "next2": "𘮯𘭂𘲑",
+      "context": [
+        "x.ui.ri.b.n",
+        "c.eu.ul.un",
+        "#306.ei",
+        "dau.ui",
+        "il.ha.ar"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 12,
+      "block": 23,
+      "g": "𘮴𘬜",
+      "r": "#306.ei",
+      "next": "hu.ang.d.e.b",
+      "next2": "𘯥𘲆𘰎",
+      "context": [
+        "ün.en",
+        "eu.ul.ge.ei",
+        "#306.ei",
+        "hu.ang.d.e.b",
+        "ku.u.li"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 15,
+      "block": 1,
+      "g": "𘮴𘬜",
+      "r": "#306.ei",
+      "next": "dau.a.ai",
+      "next2": "𘯺𘮅𘲲",
+      "context": [
+        "#306.ei",
+        "dau.a.ai",
+        "a.al.hu"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 17,
+      "block": 7,
+      "g": "𘮴𘬜",
+      "r": "#306.ei",
+      "next": "au.ul.ha.ai",
+      "next2": "𘬕",
+      "context": [
+        "c.c",
+        "#156",
+        "#306.ei",
+        "au.ul.ha.ai",
+        "jau"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 17,
+      "block": 26,
+      "g": "𘮴𘰷𘭢",
+      "r": "#306.s.ii",
+      "next": "mu.u.ji",
+      "next2": "𘯥𘲆𘳕",
+      "context": [
+        "GREAT",
+        "ho.en",
+        "#306.s.ii",
+        "mu.u.ji",
+        "ku.u.un"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 21,
+      "block": 33,
+      "g": "𘮴𘰷𘭢",
+      "r": "#306.s.ii",
+      "next": "RECORD.e.c",
+      "next2": "𘯥𘲆𘳕",
+      "context": [
+        "#299",
+        "x.i",
+        "#306.s.ii",
+        "RECORD.e.c",
+        "ku.u.un"
+      ]
+    },
+    {
+      "doc": "XiaoHudujin_1091",
+      "line": 32,
+      "block": 20,
+      "g": "𘮴𘬜",
+      "r": "#306.ei",
+      "next": "n.iu.ur",
+      "next2": "𘯝𘯺𘮢",
+      "context": [
+        "ei.u",
+        "p.ul.u.ji",
+        "#306.ei",
+        "n.iu.ur",
+        "bai.a.an"
+      ]
+    },
+    {
+      "doc": "EmpressXuanyi_1101",
+      "line": 20,
+      "block": 4,
+      "g": "𘮴𘬜",
+      "r": "#306.ei",
+      "next": "s.eu.ur.un",
+      "next2": "𘳈",
+      "context": [
+        "giu",
+        "x.in",
+        "#306.ei",
+        "s.eu.ur.un",
+        "doro"
+      ]
+    }
+  ]
+}

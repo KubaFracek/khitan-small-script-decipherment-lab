@@ -1,0 +1,4066 @@
+{
+  "schema_version": "1.0",
+  "description": "Scout Phase 3 literature additions: 9 newly resolved signs from the 40-sign unresolved queue, U+18C99 parser fix, contextual/variant notes, 2023-2025 journal updates, and complete Rona-Tas (2026) Sec. 19.1 <-> Unicode crosswalk.",
+  "summary": {
+    "newly_resolved_from_40_queue": 9,
+    "newly_resolved_tokens_wikisource8": 20,
+    "remaining_unresolved_of_40_queue": 31,
+    "parser_bugs_identified": 1,
+    "contextual_notes_remaining": 8,
+    "ronatas_sec19_1_total_entries": 454,
+    "ronatas_sec19_1_unicode_mapped": 390
+  },
+  "newly_resolved_from_40_queue": [
+    {
+      "codepoint": "U+18C69",
+      "char": "𘱩",
+      "tokens_wikisource8": 4,
+      "ch1985": "343",
+      "wj2010": "343",
+      "ronatas2026_id": "343",
+      "category": "phonogram_proposal_allograph",
+      "proposal": "uid~ud",
+      "allograph_of": "U+18C68 (342 WINE / *uid~ud) & 343.1",
+      "semantic_gloss": "diligent, incorruptible (Confucian virtue 勤)",
+      "phonology": {
+        "syllable_type": "VC",
+        "onset": null,
+        "nucleus": "ui",
+        "coda": "d",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "source": "Tamirilaga (2025), Mongolian Studies 49(622), pp. 92-106 (table p. 104); DOI: 10.22353/ms20254907",
+      "status": "published_proposal_unvalidated"
+    },
+    {
+      "codepoint": "U+18CB8",
+      "char": "𘲸",
+      "tokens_wikisource8": 2,
+      "ch1985": "157",
+      "wj2010": "157",
+      "ronatas2026_id": "157",
+      "category": "phonogram_proposal",
+      "proposal": "l3",
+      "allograph_of": "liquid series with 149 <l2> and 158 <l4>",
+      "semantic_gloss": null,
+      "phonology": {
+        "syllable_type": "C",
+        "onset": "l",
+        "nucleus": null,
+        "coda": null,
+        "primary_vowel": null,
+        "harmony_3way": null,
+        "harmony_2way": null
+      },
+      "source": "Rona-Tas (2026) Vol. 1, Sec. 10.9.9.1, p. 488 (note: left as '157, n.i.' in Vol. 2 Sec. 19.1 p. 806; 26x in CWJ)",
+      "status": "published_proposal_unvalidated"
+    },
+    {
+      "codepoint": "U+18C14",
+      "char": "𘰔",
+      "tokens_wikisource8": 1,
+      "ch1985": "221",
+      "wj2010": "221",
+      "ronatas2026_id": "221",
+      "category": "phonogram_allograph_undotted_pair",
+      "proposal": "ñ",
+      "allograph_of": "U+18C15 (222 <ñ>, dotted counterpart; 6x in CWJ)",
+      "semantic_gloss": null,
+      "phonology": {
+        "syllable_type": "C",
+        "onset": "ñ",
+        "nucleus": null,
+        "coda": null,
+        "primary_vowel": null,
+        "harmony_3way": null,
+        "harmony_2way": null
+      },
+      "source": "Rona-Tas (2026) Vol. 1, pp. 35, 48, 308, 336 (221-an-abu-as = ñ-an-abu-as; pu-shi-221)",
+      "status": "published_proposal_unvalidated"
+    },
+    {
+      "codepoint": "U+18CD2",
+      "char": "𘳒",
+      "tokens_wikisource8": 1,
+      "ch1985": "278",
+      "wj2010": "278",
+      "ronatas2026_id": "278",
+      "category": "logogram_ligature_variant",
+      "proposal": "LUCK4",
+      "allograph_of": "275 LUCK / U+18CD1 (277 qudug ligature family); NOT an independent phonetic sign",
+      "semantic_gloss": "LUCK / qudug graphic variant",
+      "phonology": {
+        "syllable_type": null,
+        "onset": null,
+        "nucleus": null,
+        "coda": null,
+        "primary_vowel": null,
+        "harmony_3way": null,
+        "harmony_2way": null
+      },
+      "source": "Rona-Tas (2026) Vol. 1, Sec. 8.8.11, p. 338 ('(278) LUCK4 = 275', 0x in CWJ Sec. 8.8.12 p. 342)",
+      "status": "logograph_variant_not_independent_phonetic"
+    },
+    {
+      "codepoint": "U+18BBA",
+      "char": "𘮺",
+      "tokens_wikisource8": 5,
+      "ch1985": null,
+      "wj2010": "406",
+      "ch2010": "407",
+      "ronatas2026_id": null,
+      "category": "phonogram_proposal_undotted_pair",
+      "proposal": "tumx",
+      "allograph_of": "non-dotted counterpart of WJ2010 312 tum (caution: Rona-Tas 2026 reads 312 as lu3)",
+      "semantic_gloss": "ten thousand? (per WJ2010 p. 47)",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "t",
+        "nucleus": "u",
+        "coda": "m",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "source": "Wu & Janhunen (2010), pp. 47, 271; BabelStone KSS_Mappings p. 19 (unmatched in EXP08 because ch1985=None)",
+      "status": "published_proposal_competing_base_reading"
+    },
+    {
+      "codepoint": "U+18BB9",
+      "char": "𘮹",
+      "tokens_wikisource8": 2,
+      "ch1985": null,
+      "wj2010": "405",
+      "ch2010": "406",
+      "ronatas2026_id": "316.2",
+      "category": "logogram_variant",
+      "proposal": "COMPOSE3 / COMPOSE2",
+      "allograph_of": "308 COMPOSE / WJ2010 310 (semantic logograph variant; do not assign phonetic reading)",
+      "semantic_gloss": "COMPOSE",
+      "phonology": {
+        "syllable_type": null,
+        "onset": null,
+        "nucleus": null,
+        "coda": null,
+        "primary_vowel": null,
+        "harmony_3way": null,
+        "harmony_2way": null
+      },
+      "source": "Wu & Janhunen (2010), pp. 47, 271; Rona-Tas (2026) Vol. 1 p. 338 ('(308) COMPOSE = 405 COMPOSE')",
+      "status": "semantic_gloss_only"
+    },
+    {
+      "codepoint": "U+18BD8",
+      "char": "𘯘",
+      "tokens_wikisource8": 2,
+      "ch1985": null,
+      "wj2010": "451",
+      "ronatas2026_id": "165.1",
+      "category": "phonogram_allograph",
+      "proposal": "gu2",
+      "allograph_of": "U+18BD6 (165 <gu>, confirmed homoglyph in both WJ2010 & CWJ/RT2026; 11x in CWJ)",
+      "semantic_gloss": null,
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "g",
+        "nucleus": "u",
+        "coda": null,
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "source": "Wu & Janhunen (2010), pp. 47, 272; Rona-Tas (2026) Vol. 1 p. 316 & Vol. 2 p. 806 (165.1 gu2)",
+      "status": "published_proposal_unvalidated"
+    },
+    {
+      "codepoint": "U+18BF3",
+      "char": "𘯳",
+      "tokens_wikisource8": 2,
+      "ch1985": null,
+      "wj2010": "431",
+      "ch2010": "432",
+      "ronatas2026_id": "183.1",
+      "category": "phonogram_dotted_masc_variant",
+      "proposal": "car° / calo",
+      "allograph_of": "dotted masculine counterpart of 183 (<car> in WJ2010/CWJ; <cal> in Kara 2021 / Rona-Tas 2026)",
+      "semantic_gloss": null,
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "c",
+        "nucleus": "a",
+        "coda": "l",
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back",
+        "is_dotted_masc": true
+      },
+      "source": "Wu & Janhunen (2010), pp. 46, 271 (car°); Rona-Tas (2026) Vol. 1 p. 317 & Vol. 2 p. 806 (183.1 calo)",
+      "status": "published_proposal_unvalidated"
+    },
+    {
+      "codepoint": "U+18CCB",
+      "char": "𘳋",
+      "tokens_wikisource8": 1,
+      "ch1985": null,
+      "wj2010": "449",
+      "ch2010": "449",
+      "ronatas2026_id": "211.2",
+      "category": "logogram_numeral",
+      "proposal": "EIGHTY / nai2",
+      "allograph_of": "numeral 80 (Rona-Tas 211.2 <nai2> '?eighty?')",
+      "semantic_gloss": "EIGHTY",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "n",
+        "nucleus": "ai",
+        "coda": null,
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "source": "Wu & Janhunen (2010), pp. 46, 272 (EIGHTY); Rona-Tas (2026) Vol. 1 p. 317 & Vol. 2 p. 807 fn. 23 (211.2 nai2)",
+      "status": "semantic_numeral_and_proposal"
+    }
+  ],
+  "parser_bugs_identified": [
+    {
+      "codepoint": "U+18C99",
+      "char": "𘲙",
+      "tokens_wikisource8": 1,
+      "bug_in": "data/processed/kane2009_lexicon.json",
+      "erroneous_value": "ch1985=['4']",
+      "verified_value": "ch1985='附4' (Appendix 4, N4725R No. 411)",
+      "source": "BabelStone KSS_Mappings.pdf p. 42",
+      "impact": "Do NOT conflate U+18C99 with Hohhot 004 <siu> (U+18B03)! U+18C99 remains undeciphered."
+    }
+  ],
+  "contextual_and_variant_notes_remaining": [
+    {
+      "codepoint": "U+18C1B",
+      "hohhot": "227",
+      "cwj_freq": 215,
+      "tokens_wikisource8": 16,
+      "note": "Single most frequent undeciphered glyph in entire CWJ corpus (215x total; 155x standalone). Attested in Gao L26 (227 dai-ri5), Xiang 5-1, Wu 14-17, Zhong 10; no phonetic reading or CWJ gloss.",
+      "source": "Rona-Tas (2026) Vol. 1 pp. 96, 110, 112, 279, 341, 343"
+    },
+    {
+      "codepoint": "U+18BB4",
+      "hohhot": "307",
+      "cwj_freq": 110,
+      "tokens_wikisource8": 12,
+      "note": "307-y (62x in CWJ) appears to function as a sentence-closing assertion particle/predicate (also 307-hu, 307-y-hu). No phonetic value or Chinese gloss.",
+      "source": "Rona-Tas (2026) Vol. 1 pp. 50, 54, 98, 280, 342-343; Vol. 2 p. 751"
+    },
+    {
+      "codepoint": "U+18BAC",
+      "hohhot": "299",
+      "cwj_freq": 50,
+      "tokens_wikisource8": 8,
+      "note": "ci-299 (20x in CWJ, incl. Gao L19) glossed 'first, legal wife' (先配 xian pei, CWJ 407); personal name S-299 in Gao L12. Phonetic value unknown.",
+      "source": "Rona-Tas (2026) Vol. 1 pp. 61-62, 87-88, 342"
+    },
+    {
+      "codepoint": "U+18B9C",
+      "hohhot": "284",
+      "cwj_freq": 37,
+      "tokens_wikisource8": 6,
+      "note": "284-du3 in 284-du3 när-i ui = 'Imperial Daily Agenda' (Gao L2, Hu 13-1); likely refers to Emperor/imperial. Phonetic value unknown.",
+      "source": "Rona-Tas (2026) Vol. 1 pp. 24, 28, 96, 342; Vol. 2 p. 757"
+    },
+    {
+      "codepoint": "U+18C20",
+      "hohhot": "232",
+      "cwj_freq": 77,
+      "tokens_wikisource8": 6,
+      "note": "232-y o-oi2 (Gao L16, L21) glossed 'was awarded / received' (领授 ling shou); also 232-i. Phonetic value unknown.",
+      "source": "Rona-Tas (2026) Vol. 1 pp. 77, 79, 93, 96, 279, 341; Vol. 2 pp. 633, 755"
+    },
+    {
+      "codepoint": "U+18B47",
+      "hohhot": "055",
+      "cwj_freq": 25,
+      "tokens_wikisource8": 6,
+      "note": "Qiu Qinglian (2025) proves 055 is a distinct primitive glyph and NOT a graphic variant of 110 or 350 (whereas 110 and 350 ARE variants of each other).",
+      "source": "Qiu Qinglian (2025), Mongolian Studies 49(622), pp. 136-152 (conclusion p. 150); DOI: 10.22353/ms20254911"
+    },
+    {
+      "codepoint": "U+18B5F",
+      "hohhot": "077",
+      "cwj_freq": 77,
+      "tokens_wikisource8": 2,
+      "note": "Listed as <ii> in CI-syllable table (Vol. 1 p. 327) and queried as a possible dotted variant of 076 <or> (Vol. 2 p. 804 fn. 8; Vol. 1 p. 328). Earlier read ii in qi-ii-ñ (now te-li2-ñ).",
+      "source": "Rona-Tas (2026) Vol. 1 pp. 259, 327-328; Vol. 2 p. 804 fn. 8"
+    },
+    {
+      "codepoint": "U+18C9B",
+      "hohhot": "132",
+      "cwj_freq": 13,
+      "tokens_wikisource8": 2,
+      "note": "Grouped as a rare graphic counterpart of 133 <m> (1,205x in CWJ), still without confirmed reading in Sec. 19.1.",
+      "source": "Rona-Tas (2026) Vol. 1 pp. 312, 336, 340"
+    }
+  ],
+  "recent_2023_2025_literature_updates": {
+    "peng_daruhan_2023": {
+      "citation": "Peng Daruhan (2023), On Some Glyphs of Khitan Small Script, Acta Orientalia Hung. 76(4), 647-663",
+      "proposals": [
+        {
+          "hohhot": "066",
+          "unicode": "U+18B54",
+          "reading": "e",
+          "page": 659
+        },
+        {
+          "hohhot": "160",
+          "unicode": "U+18CBB",
+          "reading": "pæt/pa",
+          "page": 659
+        },
+        {
+          "hohhot": "164",
+          "unicode": "U+18BD6",
+          "reading": "yos",
+          "page": 659
+        },
+        {
+          "hohhot": "198",
+          "unicode": "U+18C05",
+          "reading": "hiu",
+          "page": 660
+        },
+        {
+          "hohhot": "198.1",
+          "unicode": null,
+          "reading": "hiu",
+          "page": 660
+        },
+        {
+          "hohhot": "282",
+          "unicode": "U+18B9A",
+          "reading": "ku",
+          "page": 660
+        },
+        {
+          "hohhot": "320",
+          "unicode": "U+18BCC",
+          "reading": "bul (Rona-Tas 2026: pu2)",
+          "page": 660
+        },
+        {
+          "hohhot": "336.1",
+          "unicode": null,
+          "reading": "po/pau",
+          "page": 660
+        },
+        {
+          "hohhot": "339.1",
+          "unicode": null,
+          "reading": "k~ek",
+          "page": 660
+        }
+      ]
+    },
+    "bai_yuanming_2025": {
+      "citation": "Bai Yuanming (2025), A Study on Newly Identified Glyphs and Phonetic Values in Khitan Small Script, Mongolian Studies 49(622), 64-72 (DOI: 10.22353/ms20254905)",
+      "proposals": [
+        {
+          "hohhot": "024",
+          "unicode": "U+18B21",
+          "reading": "du",
+          "page": 69,
+          "note": "33x in CWJ; alternates with 237 <du> in Jiedushi & Dujian in Lin (Yelu Yugulin Taishi)"
+        },
+        {
+          "hohhot": "188",
+          "unicode": "U+18BF9",
+          "reading": "tʃʰ~tʃ",
+          "page": 70,
+          "note": "Phonetic value of logograph SMALL (188-qó = tʃegu/tʃugu, cf. Mong. jiyaxan/jiyal)"
+        }
+      ]
+    },
+    "tamirilaga_2025": {
+      "citation": "Tamirilaga (2025), A Study of the Form and Phonetic Reconstruction of Khitan Small Script Glyph No. 342, Mongolian Studies 49(622), 92-106 (DOI: 10.22353/ms20254907)",
+      "proposals": [
+        {
+          "hohhot": "342",
+          "unicode": "U+18C68",
+          "reading": "uid~ud",
+          "page": 104,
+          "note": "Competing phonetic reading for WINE; allograph with 343 & 343.1; meaning 'diligent/incorruptible' (勤)"
+        },
+        {
+          "hohhot": "343",
+          "unicode": "U+18C69",
+          "reading": "uid~ud",
+          "page": 104,
+          "note": "Allograph of 342"
+        },
+        {
+          "hohhot": "343.1",
+          "unicode": null,
+          "reading": "uid~ud",
+          "page": 104,
+          "note": "Allograph of 342"
+        },
+        {
+          "hohhot": "335",
+          "unicode": "U+18C5B",
+          "reading": "ah~ha, ak~ka",
+          "page": 104,
+          "note": "Re-analysis of 335 (Rona-Tas: ia)"
+        }
+      ]
+    },
+    "qiu_qinglian_2025": {
+      "citation": "Qiu Qinglian (2025), Differentiation of Several Glyph Forms in Khitan Small Script and Related Studies, Mongolian Studies 49(622), 136-152 (DOI: 10.22353/ms20254911)",
+      "findings": [
+        {
+          "hohhot_group": [
+            "055",
+            "110",
+            "350"
+          ],
+          "page": 150,
+          "note": "055 is distinct primitive glyph; 110 and 350 (d2) are graphic variants of each other; 350-u-ji / 350-bir / 350-b-ir2 function as attributive verbs after negation es."
+        }
+      ]
+    }
+  },
+  "ronatas_2026_sec19_1_crosswalk": [
+    {
+      "hohhot_id": "001",
+      "unicode": "U+18B01",
+      "pua_ronatas": "U+E000",
+      "reading_raw": "hoi",
+      "reading_clean": "hoi",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "002",
+      "unicode": "U+18B02",
+      "pua_ronatas": "U+E001",
+      "reading_raw": "jur2",
+      "reading_clean": "jur2",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "003",
+      "unicode": "U+18B06",
+      "pua_ronatas": "",
+      "reading_raw": "",
+      "reading_clean": "",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "004",
+      "unicode": "U+18B08",
+      "pua_ronatas": "U+E003",
+      "reading_raw": "siu",
+      "reading_clean": "siu",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "005",
+      "unicode": "U+18B09",
+      "pua_ronatas": "U+E004",
+      "reading_raw": "siuo",
+      "reading_clean": "siuo",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "006",
+      "unicode": "U+18B0A",
+      "pua_ronatas": "U+E005",
+      "reading_raw": "har3",
+      "reading_clean": "har3",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "007",
+      "unicode": "U+18B0C",
+      "pua_ronatas": "U+E006",
+      "reading_raw": "nem1",
+      "reading_clean": "nem1",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "008",
+      "unicode": "U+18B0D",
+      "pua_ronatas": "U+E007",
+      "reading_raw": "nemo",
+      "reading_clean": "nemo",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "009",
+      "unicode": "U+18B0E",
+      "pua_ronatas": "",
+      "reading_raw": "n.i2",
+      "reading_clean": "n.i2",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "010",
+      "unicode": "U+18B0F",
+      "pua_ronatas": "U+E009",
+      "reading_raw": "hoii",
+      "reading_clean": "hoii",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "011",
+      "unicode": "U+18B10",
+      "pua_ronatas": "U+E00A",
+      "reading_raw": "an",
+      "reading_clean": "an",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "012",
+      "unicode": "U+18B11",
+      "pua_ronatas": "U+E00B",
+      "reading_raw": "012",
+      "reading_clean": "012",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "013",
+      "unicode": "U+18B12",
+      "pua_ronatas": "",
+      "reading_raw": "",
+      "reading_clean": "",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "014",
+      "unicode": "U+18B13",
+      "pua_ronatas": "U+E00D",
+      "reading_raw": "hu2 1",
+      "reading_clean": "hu2 1",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "015",
+      "unicode": "U+18B15",
+      "pua_ronatas": "U+E00E",
+      "reading_raw": "jau",
+      "reading_clean": "jau",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "016",
+      "unicode": "U+18B17",
+      "pua_ronatas": "U+E00F",
+      "reading_raw": "od",
+      "reading_clean": "od",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "017",
+      "unicode": "U+18B18",
+      "pua_ronatas": "U+E010",
+      "reading_raw": "dai",
+      "reading_clean": "dai",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "017.1",
+      "unicode": null,
+      "pua_ronatas": "",
+      "reading_raw": "",
+      "reading_clean": "",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "018",
+      "unicode": "U+18B1A",
+      "pua_ronatas": "U+E011",
+      "reading_raw": "in",
+      "reading_clean": "in",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "019",
+      "unicode": "U+18B1B",
+      "pua_ronatas": "U+E012",
+      "reading_raw": "iu",
+      "reading_clean": "iu",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "020",
+      "unicode": "U+18B1C",
+      "pua_ronatas": "U+E013",
+      "reading_raw": "y",
+      "reading_clean": "y",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "021",
+      "unicode": "U+18B1D",
+      "pua_ronatas": "U+E014",
+      "reading_raw": "eme",
+      "reading_clean": "eme",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "022",
+      "unicode": "U+18B1E",
+      "pua_ronatas": "U+E015",
+      "reading_raw": "cau",
+      "reading_clean": "cau",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "022.1",
+      "unicode": "U+18B1F",
+      "pua_ronatas": "U+E6EF",
+      "reading_raw": "i2",
+      "reading_clean": "i2",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "022.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1FB",
+      "reading_raw": "022.2",
+      "reading_clean": "022.2",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "023",
+      "unicode": "U+18B20",
+      "pua_ronatas": "U+E016",
+      "reading_raw": "023",
+      "reading_clean": "023",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "024",
+      "unicode": "U+18B21",
+      "pua_ronatas": "U+E017",
+      "reading_raw": "024",
+      "reading_clean": "024",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "025",
+      "unicode": "U+18B22",
+      "pua_ronatas": "U+E018",
+      "reading_raw": "025",
+      "reading_clean": "025",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "026",
+      "unicode": "U+18B23",
+      "pua_ronatas": "U+E019",
+      "reading_raw": "emu",
+      "reading_clean": "emu",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "027",
+      "unicode": "U+18B24",
+      "pua_ronatas": "U+E01A",
+      "reading_raw": "emuo",
+      "reading_clean": "emuo",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "028",
+      "unicode": "U+18B25",
+      "pua_ronatas": "U+E01B",
+      "reading_raw": "sh3",
+      "reading_clean": "sh3",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "029",
+      "unicode": "U+18B26",
+      "pua_ronatas": "U+E01C",
+      "reading_raw": "tau",
+      "reading_clean": "tau",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "030",
+      "unicode": "U+18B27",
+      "pua_ronatas": "U+E01D",
+      "reading_raw": "tauo",
+      "reading_clean": "tauo",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "031",
+      "unicode": "U+18B28",
+      "pua_ronatas": "U+E01E",
+      "reading_raw": "chi",
+      "reading_clean": "chi",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "031.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1F6",
+      "reading_raw": "031.1",
+      "reading_clean": "031.1",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "031.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1FE",
+      "reading_raw": "031.2 n.i.",
+      "reading_clean": "031.2 n.i.",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "032",
+      "unicode": "U+18B29",
+      "pua_ronatas": "U+E01F",
+      "reading_raw": "032",
+      "reading_clean": "032",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "033",
+      "unicode": "U+18B2A",
+      "pua_ronatas": "U+E020",
+      "reading_raw": "ishi4",
+      "reading_clean": "ishi4",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "034",
+      "unicode": "U+18B2B",
+      "pua_ronatas": "U+E021",
+      "reading_raw": "ishio",
+      "reading_clean": "ishio",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "035",
+      "unicode": "U+18B2C",
+      "pua_ronatas": "U+E022",
+      "reading_raw": "035",
+      "reading_clean": "035",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "035.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1E6",
+      "reading_raw": "035.1",
+      "reading_clean": "035.1",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "035.2",
+      "unicode": null,
+      "pua_ronatas": "U+E186",
+      "reading_raw": "035.2 3",
+      "reading_clean": "035.2 3",
+      "book_page": 803
+    },
+    {
+      "hohhot_id": "035.3",
+      "unicode": null,
+      "pua_ronatas": "U+E1F5",
+      "reading_raw": "iu2 n.i",
+      "reading_clean": "iu2 n.i",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "036",
+      "unicode": "U+18B2D",
+      "pua_ronatas": "U+E023",
+      "reading_raw": "xu",
+      "reading_clean": "xu",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "037",
+      "unicode": "U+18B2E",
+      "pua_ronatas": "U+E024",
+      "reading_raw": "di",
+      "reading_clean": "di",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "038",
+      "unicode": "U+18B2F",
+      "pua_ronatas": "U+E025",
+      "reading_raw": "ri3",
+      "reading_clean": "ri3",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "038.1",
+      "unicode": null,
+      "pua_ronatas": "U+E18B",
+      "reading_raw": "ri4",
+      "reading_clean": "ri4",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "039",
+      "unicode": "U+18B30",
+      "pua_ronatas": "U+E026",
+      "reading_raw": "39",
+      "reading_clean": "39",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "040",
+      "unicode": "U+18B36",
+      "pua_ronatas": "U+E027",
+      "reading_raw": "si2 5",
+      "reading_clean": "si2 5",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "041",
+      "unicode": "U+18B37",
+      "pua_ronatas": "U+E028",
+      "reading_raw": "su",
+      "reading_clean": "su",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "042",
+      "unicode": "U+18B38",
+      "pua_ronatas": "U+E029",
+      "reading_raw": "kus",
+      "reading_clean": "kus",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "043",
+      "unicode": "U+18B39",
+      "pua_ronatas": "U+E02A",
+      "reading_raw": "mod",
+      "reading_clean": "mod",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "043.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6F8",
+      "reading_raw": "043.1",
+      "reading_clean": "043.1",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "044",
+      "unicode": "U+18B93",
+      "pua_ronatas": "U+E02B",
+      "reading_raw": "044",
+      "reading_clean": "044",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "045",
+      "unicode": "U+18B3C",
+      "pua_ronatas": "U+E02C",
+      "reading_raw": "045",
+      "reading_clean": "045",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "046",
+      "unicode": "U+18B3D",
+      "pua_ronatas": "U+E02D",
+      "reading_raw": "046",
+      "reading_clean": "046",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "047",
+      "unicode": "U+18B3E",
+      "pua_ronatas": "U+E02E",
+      "reading_raw": "hor",
+      "reading_clean": "hor",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "048",
+      "unicode": "U+18B3F",
+      "pua_ronatas": "U+E02F",
+      "reading_raw": "hul",
+      "reading_clean": "hul",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "049",
+      "unicode": "U+18B40",
+      "pua_ronatas": "U+E030",
+      "reading_raw": "le2 n.i",
+      "reading_clean": "le2 n.i",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "050",
+      "unicode": "U+18B41",
+      "pua_ronatas": "U+E031",
+      "reading_raw": "050",
+      "reading_clean": "050",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "051",
+      "unicode": "U+18B42",
+      "pua_ronatas": "U+E032",
+      "reading_raw": "ha",
+      "reading_clean": "ha",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "052",
+      "unicode": "U+18B43",
+      "pua_ronatas": "U+E033",
+      "reading_raw": "RECORD",
+      "reading_clean": "RECORD",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "052.1",
+      "unicode": "U+18B44",
+      "pua_ronatas": "U+E6F6",
+      "reading_raw": "RECORD2 5",
+      "reading_clean": "RECORD2 5",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "053",
+      "unicode": "U+18B45",
+      "pua_ronatas": "U+E034",
+      "reading_raw": "qa",
+      "reading_clean": "qa",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "054",
+      "unicode": "U+18B46",
+      "pua_ronatas": "U+E035",
+      "reading_raw": "054",
+      "reading_clean": "054",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "055",
+      "unicode": "U+18B47",
+      "pua_ronatas": "U+E036",
+      "reading_raw": "055",
+      "reading_clean": "055",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "056",
+      "unicode": "U+18B49",
+      "pua_ronatas": "U+E037",
+      "reading_raw": "n.i",
+      "reading_clean": "n.i",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "056.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6F5",
+      "reading_raw": "056.16",
+      "reading_clean": "056.16",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "057",
+      "unicode": "U+18B4A",
+      "pua_ronatas": "U+E038",
+      "reading_raw": "xo",
+      "reading_clean": "xo",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "058",
+      "unicode": "U+18B4B",
+      "pua_ronatas": "U+E039",
+      "reading_raw": "058",
+      "reading_clean": "058",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "059",
+      "unicode": "U+18B4C",
+      "pua_ronatas": "U+E03A",
+      "reading_raw": "uni",
+      "reading_clean": "uni",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "060",
+      "unicode": "U+18B4D",
+      "pua_ronatas": "U+E03B",
+      "reading_raw": "bai2 n.i",
+      "reading_clean": "bai2 n.i",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "061",
+      "unicode": "U+18B4E",
+      "pua_ronatas": "U+E03C",
+      "reading_raw": "bai",
+      "reading_clean": "bai",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "062",
+      "unicode": "U+18B4F",
+      "pua_ronatas": "U+E03D",
+      "reading_raw": "iang, n.i.",
+      "reading_clean": "iang, n.i.",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "063",
+      "unicode": "U+18B50",
+      "pua_ronatas": "U+E03E",
+      "reading_raw": "ETERNAL",
+      "reading_clean": "ETERNAL",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "063.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6F4",
+      "reading_raw": "063.1",
+      "reading_clean": "063.1",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "064",
+      "unicode": "U+18B51",
+      "pua_ronatas": "U+E03F",
+      "reading_raw": "lu2",
+      "reading_clean": "lu2",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "065",
+      "unicode": "U+18B82",
+      "pua_ronatas": "U+E040",
+      "reading_raw": "065",
+      "reading_clean": "065",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "066",
+      "unicode": "U+18B54",
+      "pua_ronatas": "U+E041",
+      "reading_raw": "0667",
+      "reading_clean": "0667",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "066.1",
+      "unicode": null,
+      "pua_ronatas": "U+E195",
+      "reading_raw": "066.1",
+      "reading_clean": "066.1",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "067",
+      "unicode": "U+18B55",
+      "pua_ronatas": "U+E042",
+      "reading_raw": "eu",
+      "reading_clean": "eu",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "068",
+      "unicode": "U+18B56",
+      "pua_ronatas": "U+E043",
+      "reading_raw": "us",
+      "reading_clean": "us",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "069",
+      "unicode": "U+18B57",
+      "pua_ronatas": "U+E044",
+      "reading_raw": "ri",
+      "reading_clean": "ri",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "070",
+      "unicode": "U+18B58",
+      "pua_ronatas": "U+E045",
+      "reading_raw": "w 6",
+      "reading_clean": "w 6",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "071",
+      "unicode": "U+18B59",
+      "pua_ronatas": "U+E046",
+      "reading_raw": "ong",
+      "reading_clean": "ong",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "072",
+      "unicode": "U+18B5A",
+      "pua_ronatas": "U+E047",
+      "reading_raw": "dor2",
+      "reading_clean": "dor2",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "073",
+      "unicode": "U+18B5B",
+      "pua_ronatas": "U+E048",
+      "reading_raw": "ên",
+      "reading_clean": "ên",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "074",
+      "unicode": "U+18B5C",
+      "pua_ronatas": "U+E049",
+      "reading_raw": "tir",
+      "reading_clean": "tir",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "075",
+      "unicode": "U+18B5D",
+      "pua_ronatas": "U+E04A",
+      "reading_raw": "hong",
+      "reading_clean": "hong",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "076",
+      "unicode": "U+18B5E",
+      "pua_ronatas": "U+E04B",
+      "reading_raw": "or",
+      "reading_clean": "or",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "077",
+      "unicode": "U+18B5F",
+      "pua_ronatas": "U+E04C",
+      "reading_raw": "0778",
+      "reading_clean": "0778",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "078",
+      "unicode": "U+18B60",
+      "pua_ronatas": "U+E04D",
+      "reading_raw": "078",
+      "reading_clean": "078",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "079",
+      "unicode": "U+18B61",
+      "pua_ronatas": "U+E04E",
+      "reading_raw": "079",
+      "reading_clean": "079",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "080",
+      "unicode": "U+18B62",
+      "pua_ronatas": "U+E04F",
+      "reading_raw": "li2",
+      "reading_clean": "li2",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "081",
+      "unicode": "U+18B67",
+      "pua_ronatas": "U+E050",
+      "reading_raw": "sär9",
+      "reading_clean": "sär",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "082",
+      "unicode": "U+18B68",
+      "pua_ronatas": "U+E051",
+      "reading_raw": "üe",
+      "reading_clean": "üe",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "082.1",
+      "unicode": "U+18B66",
+      "pua_ronatas": "U+E212",
+      "reading_raw": "aju",
+      "reading_clean": "aju",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "083",
+      "unicode": "U+18B69",
+      "pua_ronatas": "U+E052",
+      "reading_raw": "sï",
+      "reading_clean": "sï",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "084",
+      "unicode": "U+18B6A",
+      "pua_ronatas": "U+E053",
+      "reading_raw": "ar2",
+      "reading_clean": "ar2",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "084.1",
+      "unicode": null,
+      "pua_ronatas": "U+E19A",
+      "reading_raw": "084.1, n.i",
+      "reading_clean": "084.1, n.i",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "085",
+      "unicode": "U+18B6C",
+      "pua_ronatas": "U+E054",
+      "reading_raw": "ñol10",
+      "reading_clean": "ñol",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "086",
+      "unicode": "U+18B6D",
+      "pua_ronatas": "U+E055",
+      "reading_raw": "ñolo",
+      "reading_clean": "ñolo",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "087",
+      "unicode": "U+18B6F",
+      "pua_ronatas": "U+E056",
+      "reading_raw": "jï",
+      "reading_clean": "jï",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "088",
+      "unicode": "U+18B70",
+      "pua_ronatas": "U+E057",
+      "reading_raw": "088",
+      "reading_clean": "088",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "089",
+      "unicode": "U+18B71",
+      "pua_ronatas": "U+E058",
+      "reading_raw": "du3 11 8",
+      "reading_clean": "du3 11 8",
+      "book_page": 804
+    },
+    {
+      "hohhot_id": "090",
+      "unicode": "U+18B72",
+      "pua_ronatas": "U+E059",
+      "reading_raw": "ó",
+      "reading_clean": "ó",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "091",
+      "unicode": "U+18B73",
+      "pua_ronatas": "U+E05A",
+      "reading_raw": "do2",
+      "reading_clean": "do2",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "092",
+      "unicode": "U+18B74",
+      "pua_ronatas": "U+E05B",
+      "reading_raw": "om",
+      "reading_clean": "om",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "093",
+      "unicode": "U+18B75",
+      "pua_ronatas": "U+E05C",
+      "reading_raw": "le",
+      "reading_clean": "le",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "094",
+      "unicode": "U+18B86",
+      "pua_ronatas": "U+E05D",
+      "reading_raw": "094",
+      "reading_clean": "094",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "094.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6F2",
+      "reading_raw": "n.i",
+      "reading_clean": "n.i",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "095",
+      "unicode": "U+18B90",
+      "pua_ronatas": "U+E05E",
+      "reading_raw": "095",
+      "reading_clean": "095",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "096",
+      "unicode": "U+18B91",
+      "pua_ronatas": "U+E05F",
+      "reading_raw": "096",
+      "reading_clean": "096",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "097",
+      "unicode": "U+18B92",
+      "pua_ronatas": "U+E060",
+      "reading_raw": "úr",
+      "reading_clean": "úr",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "098",
+      "unicode": "U+18B85",
+      "pua_ronatas": "U+E061",
+      "reading_raw": "al",
+      "reading_clean": "al",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "098.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1E9",
+      "reading_raw": "jih",
+      "reading_clean": "jih",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "099",
+      "unicode": "U+18B87",
+      "pua_ronatas": "U+E062",
+      "reading_raw": "ad",
+      "reading_clean": "ad",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "100",
+      "unicode": "U+18B88",
+      "pua_ronatas": "U+E063",
+      "reading_raw": "én2",
+      "reading_clean": "én2",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "100.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6F9",
+      "reading_raw": "én3",
+      "reading_clean": "én3",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "100.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1D4",
+      "reading_raw": "n.i.",
+      "reading_clean": "n.i.",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "101",
+      "unicode": "U+18B89",
+      "pua_ronatas": "U+E064",
+      "reading_raw": "deu",
+      "reading_clean": "deu",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "102",
+      "unicode": "U+18B8A",
+      "pua_ronatas": "U+E065",
+      "reading_raw": "cu",
+      "reading_clean": "cu",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "103",
+      "unicode": "U+18B8B",
+      "pua_ronatas": "U+E066",
+      "reading_raw": "us2",
+      "reading_clean": "us2",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "104",
+      "unicode": "U+18B8F",
+      "pua_ronatas": "U+E067",
+      "reading_raw": "j12 = ǰ",
+      "reading_clean": "j12 = ǰ",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "105",
+      "unicode": "U+18B76",
+      "pua_ronatas": "U+E068",
+      "reading_raw": "om13",
+      "reading_clean": "om",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "106",
+      "unicode": "U+18B77",
+      "pua_ronatas": "U+E069",
+      "reading_raw": "ung2",
+      "reading_clean": "ung2",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "107",
+      "unicode": "U+18B78",
+      "pua_ronatas": "U+E06A",
+      "reading_raw": "oi2 12",
+      "reading_clean": "oi2 12",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "108",
+      "unicode": "U+18B79",
+      "pua_ronatas": "U+E06B",
+      "reading_raw": "108, n.i",
+      "reading_clean": "108, n.i",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "109",
+      "unicode": "U+18B7A",
+      "pua_ronatas": "U+E06C",
+      "reading_raw": "e2",
+      "reading_clean": "e2",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "110",
+      "unicode": "U+18B7B",
+      "pua_ronatas": "U+E06D",
+      "reading_raw": "110",
+      "reading_clean": "110",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "111",
+      "unicode": "U+18B7C",
+      "pua_ronatas": "U+E06E",
+      "reading_raw": "111",
+      "reading_clean": "111",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "112",
+      "unicode": "U+18B7D",
+      "pua_ronatas": "U+E06F",
+      "reading_raw": "ge2",
+      "reading_clean": "ge2",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "113",
+      "unicode": "U+18B7E",
+      "pua_ronatas": "U+E070",
+      "reading_raw": "ï2 n.i.14",
+      "reading_clean": "ï2 n.i.14",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "114",
+      "unicode": "U+18B7F",
+      "pua_ronatas": "U+E071",
+      "reading_raw": "í2 n.i.15",
+      "reading_clean": "í2 n.i.15",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "115",
+      "unicode": "U+18B80",
+      "pua_ronatas": "U+E072",
+      "reading_raw": "ol",
+      "reading_clean": "ol",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "116",
+      "unicode": "U+18B81",
+      "pua_ronatas": "U+E073",
+      "reading_raw": "116",
+      "reading_clean": "116",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "117",
+      "unicode": "U+18B83",
+      "pua_ronatas": "U+E074",
+      "reading_raw": "117",
+      "reading_clean": "117",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "118",
+      "unicode": "U+18B84",
+      "pua_ronatas": "U+E075",
+      "reading_raw": "qú",
+      "reading_clean": "qú",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "119",
+      "unicode": "U+18C8C",
+      "pua_ronatas": "U+E076",
+      "reading_raw": "dau",
+      "reading_clean": "dau",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "120",
+      "unicode": "U+18C8E",
+      "pua_ronatas": "U+E077",
+      "reading_raw": "shi",
+      "reading_clean": "shi",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "121",
+      "unicode": "U+18C8F",
+      "pua_ronatas": "U+E078",
+      "reading_raw": "un3 n.i.",
+      "reading_clean": "un3 n.i.",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "122",
+      "unicode": "U+18C90",
+      "pua_ronatas": "U+E079",
+      "reading_raw": "ai",
+      "reading_clean": "ai",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "123",
+      "unicode": "U+18C91",
+      "pua_ronatas": "U+E07A",
+      "reading_raw": "ar",
+      "reading_clean": "ar",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "124",
+      "unicode": "U+18C92",
+      "pua_ronatas": "U+E07B",
+      "reading_raw": "124",
+      "reading_clean": "124",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "125",
+      "unicode": "U+18C93",
+      "pua_ronatas": "U+E07C",
+      "reading_raw": "aû",
+      "reading_clean": "aû",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "126",
+      "unicode": "U+18C94",
+      "pua_ronatas": "U+E07D",
+      "reading_raw": "n.i.",
+      "reading_clean": "n.i.",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "127",
+      "unicode": "U+18C95",
+      "pua_ronatas": "U+E07E",
+      "reading_raw": "ib",
+      "reading_clean": "ib",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "128",
+      "unicode": "U+18C96",
+      "pua_ronatas": "U+E07F",
+      "reading_raw": "ri2",
+      "reading_clean": "ri2",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "129",
+      "unicode": "U+18C97",
+      "pua_ronatas": "U+E080",
+      "reading_raw": "129, n.i. 14",
+      "reading_clean": "129, n.i. 14",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "129.1",
+      "unicode": null,
+      "pua_ronatas": "U+E17B",
+      "reading_raw": "129.1",
+      "reading_clean": "129.1",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "130",
+      "unicode": "U+18C98",
+      "pua_ronatas": "U+E081",
+      "reading_raw": "xa",
+      "reading_clean": "xa",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "131",
+      "unicode": "U+18C9A",
+      "pua_ronatas": "U+E082",
+      "reading_raw": "u",
+      "reading_clean": "u",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "132",
+      "unicode": "U+18C9B",
+      "pua_ronatas": "U+E083",
+      "reading_raw": "132",
+      "reading_clean": "132",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "133",
+      "unicode": "U+18C9C",
+      "pua_ronatas": "U+E084",
+      "reading_raw": "m",
+      "reading_clean": "m",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "134",
+      "unicode": "U+18C9D",
+      "pua_ronatas": "U+E085",
+      "reading_raw": "jur",
+      "reading_clean": "jur",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "135",
+      "unicode": "U+18C9E",
+      "pua_ronatas": "U+E086",
+      "reading_raw": "juro",
+      "reading_clean": "juro",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "135.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6FC",
+      "reading_raw": "135.1",
+      "reading_clean": "135.1",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "136",
+      "unicode": "U+18CA1",
+      "pua_ronatas": "U+E087",
+      "reading_raw": "136",
+      "reading_clean": "136",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "137",
+      "unicode": "U+18CA2",
+      "pua_ronatas": "U+E088",
+      "reading_raw": "ir",
+      "reading_clean": "ir",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "137.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1A0",
+      "reading_raw": "137.1 n.i.",
+      "reading_clean": "137.1 n.i.",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "138",
+      "unicode": "U+18CA3",
+      "pua_ronatas": "U+E089",
+      "reading_raw": "iuk",
+      "reading_clean": "iuk",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "139",
+      "unicode": "U+18CA4",
+      "pua_ronatas": "U+E08A",
+      "reading_raw": "na",
+      "reading_clean": "na",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "139.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1A4",
+      "reading_raw": "139.1",
+      "reading_clean": "139.1",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "140",
+      "unicode": "U+18CA6",
+      "pua_ronatas": "U+E08B",
+      "reading_raw": "en",
+      "reading_clean": "en",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "141",
+      "unicode": "U+18CA7",
+      "pua_ronatas": "U+E08C",
+      "reading_raw": "dalu16",
+      "reading_clean": "dalu",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "141.1",
+      "unicode": "U+18CA8",
+      "pua_ronatas": "U+E21A",
+      "reading_raw": "daluo",
+      "reading_clean": "daluo",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "142",
+      "unicode": "U+18CA9",
+      "pua_ronatas": "U+E08D",
+      "reading_raw": "MANAGE",
+      "reading_clean": "MANAGE",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "143",
+      "unicode": "U+18CAA",
+      "pua_ronatas": "U+E08E",
+      "reading_raw": "xua",
+      "reading_clean": "xua",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "144",
+      "unicode": "U+18CAB",
+      "pua_ronatas": "U+E08F",
+      "reading_raw": "un2",
+      "reading_clean": "un2",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "145",
+      "unicode": "U+18CAC",
+      "pua_ronatas": "U+E090",
+      "reading_raw": "FORTY",
+      "reading_clean": "FORTY",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "146",
+      "unicode": "U+18CAD",
+      "pua_ronatas": "U+E091",
+      "reading_raw": "es 16",
+      "reading_clean": "es 16",
+      "book_page": 805
+    },
+    {
+      "hohhot_id": "147",
+      "unicode": "U+18CAE",
+      "pua_ronatas": "U+E092",
+      "reading_raw": "ju",
+      "reading_clean": "ju",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "148",
+      "unicode": "U+18CAF",
+      "pua_ronatas": "U+E093",
+      "reading_raw": "148",
+      "reading_clean": "148",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "149",
+      "unicode": "U+18CB0",
+      "pua_ronatas": "U+E094",
+      "reading_raw": "l2",
+      "reading_clean": "l2",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "150",
+      "unicode": "U+18CB1",
+      "pua_ronatas": "U+E095",
+      "reading_raw": "ja",
+      "reading_clean": "ja",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "151",
+      "unicode": "U+18CB2",
+      "pua_ronatas": "U+E096",
+      "reading_raw": "hu",
+      "reading_clean": "hu",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "152",
+      "unicode": "U+18CB3",
+      "pua_ronatas": "U+E097",
+      "reading_raw": "ji",
+      "reading_clean": "ji",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "153",
+      "unicode": "U+18CB4",
+      "pua_ronatas": "U+E098",
+      "reading_raw": "ji2",
+      "reading_clean": "ji2",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "154",
+      "unicode": "U+18CB5",
+      "pua_ronatas": "U+E099",
+      "reading_raw": "on",
+      "reading_clean": "on",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "155",
+      "unicode": "U+18CB6",
+      "pua_ronatas": "U+E09A",
+      "reading_raw": "FIFTY",
+      "reading_clean": "FIFTY",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "156",
+      "unicode": "U+18CB7",
+      "pua_ronatas": "U+E09B",
+      "reading_raw": "156",
+      "reading_clean": "156",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "157",
+      "unicode": "U+18CB8",
+      "pua_ronatas": "U+E09C",
+      "reading_raw": "157, n.i.",
+      "reading_clean": "157, n.i.",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "158",
+      "unicode": "U+18CB9",
+      "pua_ronatas": "U+E09D",
+      "reading_raw": "l4",
+      "reading_clean": "l4",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "159",
+      "unicode": "U+18CBA",
+      "pua_ronatas": "U+E09E",
+      "reading_raw": "när",
+      "reading_clean": "när",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "160",
+      "unicode": "U+18CBB",
+      "pua_ronatas": "U+E09F",
+      "reading_raw": "16017",
+      "reading_clean": "16017",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "160.1",
+      "unicode": null,
+      "pua_ronatas": "U+E200",
+      "reading_raw": "160.1 n.i.",
+      "reading_clean": "160.1 n.i.",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "161",
+      "unicode": "U+18CBC",
+      "pua_ronatas": "U+E0A0",
+      "reading_raw": "au",
+      "reading_clean": "au",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "162",
+      "unicode": "U+18CBD",
+      "pua_ronatas": "U+E0A1",
+      "reading_raw": "ci",
+      "reading_clean": "ci",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "163",
+      "unicode": "U+18CBE",
+      "pua_ronatas": "U+E0A2",
+      "reading_raw": "ki",
+      "reading_clean": "ki",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "164",
+      "unicode": "U+18BD6",
+      "pua_ronatas": "U+E0A3",
+      "reading_raw": "yos18",
+      "reading_clean": "yos",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "165",
+      "unicode": "U+18BD7",
+      "pua_ronatas": "U+E0A4",
+      "reading_raw": "gu",
+      "reading_clean": "gu",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "165.1",
+      "unicode": "U+18BD8",
+      "pua_ronatas": "U+E6F3",
+      "reading_raw": "gu2 n.i.",
+      "reading_clean": "gu2 n.i.",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "166",
+      "unicode": "U+18BD9",
+      "pua_ronatas": "U+E0A5",
+      "reading_raw": "gur19 17",
+      "reading_clean": "gur19 17",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "167",
+      "unicode": "U+18BDA",
+      "pua_ronatas": "U+E0A6",
+      "reading_raw": "guro",
+      "reading_clean": "guro",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "168",
+      "unicode": "U+18BDB",
+      "pua_ronatas": "U+E0A7",
+      "reading_raw": "qo",
+      "reading_clean": "qo",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "169",
+      "unicode": "U+18BDC",
+      "pua_ronatas": "U+E0A8",
+      "reading_raw": "qó",
+      "reading_clean": "qó",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "170",
+      "unicode": "U+18BDD",
+      "pua_ronatas": "U+E0A9",
+      "reading_raw": "MR",
+      "reading_clean": "MR",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "171",
+      "unicode": "U+18BDE",
+      "pua_ronatas": "U+E0AA",
+      "reading_raw": "da",
+      "reading_clean": "da",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "172",
+      "unicode": "U+18BDF",
+      "pua_ronatas": "U+E0AB",
+      "reading_raw": "uh",
+      "reading_clean": "uh",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "173",
+      "unicode": "U+18BE0",
+      "pua_ronatas": "U+E0AC",
+      "reading_raw": "jel",
+      "reading_clean": "jel",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "174",
+      "unicode": "U+18BE2",
+      "pua_ronatas": "U+E0AD",
+      "reading_raw": "as",
+      "reading_clean": "as",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "175",
+      "unicode": "U+18BE1",
+      "pua_ronatas": "U+E0AE",
+      "reading_raw": "eng",
+      "reading_clean": "eng",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "176",
+      "unicode": "U+18BE3",
+      "pua_ronatas": "U+E0AF",
+      "reading_raw": "bud",
+      "reading_clean": "bud",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "177",
+      "unicode": "U+18BE4",
+      "pua_ronatas": "U+E0B0",
+      "reading_raw": "ur",
+      "reading_clean": "ur",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "177.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1F2",
+      "reading_raw": "177.1",
+      "reading_clean": "177.1",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "178",
+      "unicode": "U+18BE5",
+      "pua_ronatas": "U+E0B1",
+      "reading_raw": "ku",
+      "reading_clean": "ku",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "178.1",
+      "unicode": "U+18BEA",
+      "pua_ronatas": "U+E1AE",
+      "reading_raw": "kuo",
+      "reading_clean": "kuo",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "178.2",
+      "unicode": "U+18BEB",
+      "pua_ronatas": "U+E20C",
+      "reading_raw": "178.220",
+      "reading_clean": "178.220",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "179",
+      "unicode": "U+18BE8",
+      "pua_ronatas": "U+E0B2",
+      "reading_raw": "dú",
+      "reading_clean": "dú",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "179.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1EE",
+      "reading_raw": "179.1",
+      "reading_clean": "179.1",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "179.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1AF",
+      "reading_raw": "179.2",
+      "reading_clean": "179.2",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "180",
+      "unicode": "U+18BE9",
+      "pua_ronatas": "U+E0B3",
+      "reading_raw": "shï",
+      "reading_clean": "shï",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "181",
+      "unicode": "U+18BF0",
+      "pua_ronatas": "U+E0B4",
+      "reading_raw": "iúng n.i.",
+      "reading_clean": "iúng n.i.",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "182",
+      "unicode": "U+18BF1",
+      "pua_ronatas": "U+E0B5",
+      "reading_raw": "182",
+      "reading_clean": "182",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "183",
+      "unicode": "U+18BF2",
+      "pua_ronatas": "U+E0B6",
+      "reading_raw": "cal 20",
+      "reading_clean": "cal 20",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "183.1",
+      "unicode": "U+18BF3",
+      "pua_ronatas": "U+E6FF",
+      "reading_raw": "calo",
+      "reading_clean": "calo",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "184",
+      "unicode": "U+18BF4",
+      "pua_ronatas": "U+E0B7",
+      "reading_raw": "am",
+      "reading_clean": "am",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "185",
+      "unicode": "U+18BF5",
+      "pua_ronatas": "U+E0B8",
+      "reading_raw": "mor",
+      "reading_clean": "mor",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "186",
+      "unicode": "U+18BF6",
+      "pua_ronatas": "U+E0B9",
+      "reading_raw": "o",
+      "reading_clean": "o",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "186.1",
+      "unicode": null,
+      "pua_ronatas": "U+E225",
+      "reading_raw": "186.1 n.i.",
+      "reading_clean": "186.1 n.i.",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "187",
+      "unicode": "U+18BF8",
+      "pua_ronatas": "U+E0BA",
+      "reading_raw": "tum",
+      "reading_clean": "tum",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "188",
+      "unicode": "U+18BF9",
+      "pua_ronatas": "U+E0BB",
+      "reading_raw": "SMALL",
+      "reading_clean": "SMALL",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "189",
+      "unicode": "U+18BFA",
+      "pua_ronatas": "U+E0BC",
+      "reading_raw": "a",
+      "reading_clean": "a",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "190",
+      "unicode": "U+18BFB",
+      "pua_ronatas": "U+E0BD",
+      "reading_raw": "190",
+      "reading_clean": "190",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "191",
+      "unicode": "U+18BFD",
+      "pua_ronatas": "U+E0BE",
+      "reading_raw": "tou",
+      "reading_clean": "tou",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "192",
+      "unicode": "U+18BFE",
+      "pua_ronatas": "U+E0BF",
+      "reading_raw": "MRS",
+      "reading_clean": "MRS",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "193",
+      "unicode": "U+18BFF",
+      "pua_ronatas": "U+E0C0",
+      "reading_raw": "nas",
+      "reading_clean": "nas",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "194",
+      "unicode": "U+18C00",
+      "pua_ronatas": "U+E0C1",
+      "reading_raw": "194",
+      "reading_clean": "194",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "195",
+      "unicode": "U+18C01",
+      "pua_ronatas": "U+E0C2",
+      "reading_raw": "tal",
+      "reading_clean": "tal",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "196",
+      "unicode": "U+18C02",
+      "pua_ronatas": "U+E0C3",
+      "reading_raw": "abu",
+      "reading_clean": "abu",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "197",
+      "unicode": "U+18C04",
+      "pua_ronatas": "U+E0C4",
+      "reading_raw": "ai2",
+      "reading_clean": "ai2",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "198",
+      "unicode": "U+18C05",
+      "pua_ronatas": "U+E0C5",
+      "reading_raw": "hiu21",
+      "reading_clean": "hiu",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "198.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1B6",
+      "reading_raw": "hiu",
+      "reading_clean": "hiu",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "199",
+      "unicode": "U+18C06",
+      "pua_ronatas": "U+E0C6",
+      "reading_raw": "199, n.i.",
+      "reading_clean": "199, n.i.",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "200",
+      "unicode": "U+18C07",
+      "pua_ronatas": "U+E0C7",
+      "reading_raw": "200, n.i.",
+      "reading_clean": "200, n.i.",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "201",
+      "unicode": "U+18C08",
+      "pua_ronatas": "U+E0C8",
+      "reading_raw": "201",
+      "reading_clean": "201",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "202",
+      "unicode": "U+18C0A",
+      "pua_ronatas": "U+E0C9",
+      "reading_raw": "tu 21",
+      "reading_clean": "tu 21",
+      "book_page": 806
+    },
+    {
+      "hohhot_id": "203",
+      "unicode": "U+18C0B",
+      "pua_ronatas": "U+E0CA",
+      "reading_raw": "203, n.i.",
+      "reading_clean": "203, n.i.",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "204",
+      "unicode": "U+18C0C",
+      "pua_ronatas": "U+E0CB",
+      "reading_raw": "de2 22",
+      "reading_clean": "de2 22",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "205",
+      "unicode": "U+18C0D",
+      "pua_ronatas": "U+E0CC",
+      "reading_raw": "de",
+      "reading_clean": "de",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "206",
+      "unicode": "U+18C0E",
+      "pua_ronatas": "U+E0CD",
+      "reading_raw": "li",
+      "reading_clean": "li",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "207",
+      "unicode": "U+18C0F",
+      "pua_ronatas": "U+E0CE",
+      "reading_raw": "ming",
+      "reading_clean": "ming",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "208",
+      "unicode": "U+18C10",
+      "pua_ronatas": "U+E0CF",
+      "reading_raw": "lu",
+      "reading_clean": "lu",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "209",
+      "unicode": "U+18C11",
+      "pua_ronatas": "U+E0D0",
+      "reading_raw": "209, n.i.",
+      "reading_clean": "209, n.i.",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "210",
+      "unicode": "U+18C12",
+      "pua_ronatas": "U+E0D1",
+      "reading_raw": "aú",
+      "reading_clean": "aú",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "210.1",
+      "unicode": null,
+      "pua_ronatas": "U+E19D",
+      "reading_raw": "210.1",
+      "reading_clean": "210.1",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "210.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1AB",
+      "reading_raw": "n.i.",
+      "reading_clean": "n.i.",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "211",
+      "unicode": "U+18CC0",
+      "pua_ronatas": "U+E0D2",
+      "reading_raw": "THIRTY",
+      "reading_clean": "THIRTY",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "211.1",
+      "unicode": null,
+      "pua_ronatas": "U+E21F",
+      "reading_raw": "THIRTYo",
+      "reading_clean": "THIRTYo",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "211.2",
+      "unicode": "U+18CCB",
+      "pua_ronatas": "U+E6ED",
+      "reading_raw": "nai23",
+      "reading_clean": "nai",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "212",
+      "unicode": "U+18CC1",
+      "pua_ronatas": "U+E0D3",
+      "reading_raw": "od2",
+      "reading_clean": "od2",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "213",
+      "unicode": "U+18CC3",
+      "pua_ronatas": "U+E0D4",
+      "reading_raw": "to",
+      "reading_clean": "to",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "213.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6FA",
+      "reading_raw": "n.i.",
+      "reading_clean": "n.i.",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "213.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1BB",
+      "reading_raw": "213.2",
+      "reading_clean": "213.2",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "214",
+      "unicode": "U+18CC4",
+      "pua_ronatas": "U+E0D5",
+      "reading_raw": "da3",
+      "reading_clean": "da3",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "215",
+      "unicode": "U+18CCA",
+      "pua_ronatas": "U+E0AA",
+      "reading_raw": "deest=171",
+      "reading_clean": "deest=171",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "216",
+      "unicode": "U+18CC6",
+      "pua_ronatas": "U+E0D6",
+      "reading_raw": "hus",
+      "reading_clean": "hus",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "216.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1B7",
+      "reading_raw": "216.1 22",
+      "reading_clean": "216.1 22",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "217",
+      "unicode": "U+18CC7",
+      "pua_ronatas": "U+E0D7",
+      "reading_raw": "do",
+      "reading_clean": "do",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "218",
+      "unicode": "U+18CC8",
+      "pua_ronatas": "U+E0D8",
+      "reading_raw": "dor",
+      "reading_clean": "dor",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "219",
+      "unicode": "U+18CC9",
+      "pua_ronatas": "U+E0D9",
+      "reading_raw": "219",
+      "reading_clean": "219",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "220",
+      "unicode": "U+18C13",
+      "pua_ronatas": "U+E0DA",
+      "reading_raw": "mú",
+      "reading_clean": "mú",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "221",
+      "unicode": "U+18C14",
+      "pua_ronatas": "U+E0DB",
+      "reading_raw": "221",
+      "reading_clean": "221",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "222",
+      "unicode": "U+18C15",
+      "pua_ronatas": "U+E0DC",
+      "reading_raw": "ñ",
+      "reading_clean": "ñ",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "223",
+      "unicode": "U+18C16",
+      "pua_ronatas": "U+E0DD",
+      "reading_raw": "mu2",
+      "reading_clean": "mu2",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "224",
+      "unicode": "U+18C17",
+      "pua_ronatas": "U+E0DE",
+      "reading_raw": "mu",
+      "reading_clean": "mu",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "224.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1F3",
+      "reading_raw": "n.i.",
+      "reading_clean": "n.i.",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "225",
+      "unicode": "U+18C18",
+      "pua_ronatas": "U+E0DF",
+      "reading_raw": "bi",
+      "reading_clean": "bi",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "226",
+      "unicode": "U+18C19",
+      "pua_ronatas": "U+E0E0",
+      "reading_raw": "üe2 24",
+      "reading_clean": "üe2 24",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "227",
+      "unicode": "U+18C1B",
+      "pua_ronatas": "U+E0E1",
+      "reading_raw": "227",
+      "reading_clean": "227",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "228",
+      "unicode": "U+18C1C",
+      "pua_ronatas": "U+E0E2",
+      "reading_raw": "228",
+      "reading_clean": "228",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "229",
+      "unicode": "U+18C1D",
+      "pua_ronatas": "U+E0E3",
+      "reading_raw": "ta",
+      "reading_clean": "ta",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "230",
+      "unicode": "U+18C1E",
+      "pua_ronatas": "U+E0E4",
+      "reading_raw": "230",
+      "reading_clean": "230",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "231",
+      "unicode": "U+18C1F",
+      "pua_ronatas": "U+E0E5",
+      "reading_raw": "231",
+      "reading_clean": "231",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "232",
+      "unicode": "U+18C20",
+      "pua_ronatas": "U+E0E6",
+      "reading_raw": "232",
+      "reading_clean": "232",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "233",
+      "unicode": "U+18C21",
+      "pua_ronatas": "U+E0E7",
+      "reading_raw": "ku2 25",
+      "reading_clean": "ku2 25",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "234",
+      "unicode": "U+18C22",
+      "pua_ronatas": "U+E0E8",
+      "reading_raw": "234",
+      "reading_clean": "234",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "235",
+      "unicode": "U+18C23",
+      "pua_ronatas": "U+E0E9",
+      "reading_raw": "ri (iri)26",
+      "reading_clean": "ri (iri)26",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "236",
+      "unicode": "U+18C25",
+      "pua_ronatas": "U+E0EA",
+      "reading_raw": "ur2 24",
+      "reading_clean": "ur2 24",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "237",
+      "unicode": "U+18C26",
+      "pua_ronatas": "U+E0EB",
+      "reading_raw": "du",
+      "reading_clean": "du",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "238",
+      "unicode": "U+18C27",
+      "pua_ronatas": "U+E0EC",
+      "reading_raw": "sui",
+      "reading_clean": "sui",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "239",
+      "unicode": "U+18C28",
+      "pua_ronatas": "U+E0ED",
+      "reading_raw": "239",
+      "reading_clean": "239",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "240",
+      "unicode": "U+18C2F",
+      "pua_ronatas": "U+E0EE",
+      "reading_raw": "par 27",
+      "reading_clean": "par 27",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "240.1",
+      "unicode": "U+18C30",
+      "pua_ronatas": "U+E211",
+      "reading_raw": "paro",
+      "reading_clean": "paro",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "241",
+      "unicode": "U+18C29",
+      "pua_ronatas": "U+E0EF",
+      "reading_raw": "pu",
+      "reading_clean": "pu",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "242",
+      "unicode": "U+18C2A",
+      "pua_ronatas": "U+E0F0",
+      "reading_raw": "fu",
+      "reading_clean": "fu",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "243",
+      "unicode": "U+18C32",
+      "pua_ronatas": "U+E0F1",
+      "reading_raw": "HEAVEN",
+      "reading_clean": "HEAVEN",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "244",
+      "unicode": "U+18C37",
+      "pua_ronatas": "U+E0F2",
+      "reading_raw": "s",
+      "reading_clean": "s",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "245",
+      "unicode": "U+18C2B",
+      "pua_ronatas": "U+E0F3",
+      "reading_raw": "ú",
+      "reading_clean": "ú",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "246",
+      "unicode": "U+18C39",
+      "pua_ronatas": "U+E0F4",
+      "reading_raw": "qu",
+      "reading_clean": "qu",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "247",
+      "unicode": "U+18C3A",
+      "pua_ronatas": "U+E0F5",
+      "reading_raw": "t",
+      "reading_clean": "t",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "248",
+      "unicode": "U+18C33",
+      "pua_ronatas": "U+E0F6",
+      "reading_raw": "YOUNG",
+      "reading_clean": "YOUNG",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "249",
+      "unicode": "U+18C3B",
+      "pua_ronatas": "U+E0F7",
+      "reading_raw": "dû",
+      "reading_clean": "dû",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "250",
+      "unicode": "U+18C2C",
+      "pua_ronatas": "U+E0F8",
+      "reading_raw": "heu",
+      "reading_clean": "heu",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "251",
+      "unicode": "U+18C2D",
+      "pua_ronatas": "U+E0F9",
+      "reading_raw": "n",
+      "reading_clean": "n",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "252",
+      "unicode": "U+18C3C",
+      "pua_ronatas": "U+E0FA",
+      "reading_raw": "ô",
+      "reading_clean": "ô",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "253",
+      "unicode": "U+18C2E",
+      "pua_ronatas": "U+E0FB",
+      "reading_raw": "ô2",
+      "reading_clean": "ô2",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "254",
+      "unicode": "U+18C34",
+      "pua_ronatas": "U+E0FC",
+      "reading_raw": "d",
+      "reading_clean": "d",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "255",
+      "unicode": "U+18C3D",
+      "pua_ronatas": "U+E0FD",
+      "reading_raw": "ri5",
+      "reading_clean": "ri5",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "256",
+      "unicode": "U+18C3F",
+      "pua_ronatas": "U+E0FE",
+      "reading_raw": "256 27",
+      "reading_clean": "256 27",
+      "book_page": 807
+    },
+    {
+      "hohhot_id": "256.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1E3",
+      "reading_raw": "256.1",
+      "reading_clean": "256.1",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "257",
+      "unicode": "U+18C40",
+      "pua_ronatas": "U+E0FF",
+      "reading_raw": "em2",
+      "reading_clean": "em2",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "258",
+      "unicode": "U+18C41",
+      "pua_ronatas": "U+E100",
+      "reading_raw": "z",
+      "reading_clean": "z",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "259",
+      "unicode": "U+18C42",
+      "pua_ronatas": "U+E101",
+      "reading_raw": "hur28",
+      "reading_clean": "hur",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "260",
+      "unicode": "U+18C43",
+      "pua_ronatas": "U+E102",
+      "reading_raw": "t2",
+      "reading_clean": "t2",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "261",
+      "unicode": "U+18C44",
+      "pua_ronatas": "U+E103",
+      "reading_raw": "l",
+      "reading_clean": "l",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "261.1",
+      "unicode": null,
+      "pua_ronatas": "U+E204",
+      "reading_raw": "261.1",
+      "reading_clean": "261.1",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "262",
+      "unicode": "U+18C46",
+      "pua_ronatas": "U+E104",
+      "reading_raw": "ui",
+      "reading_clean": "ui",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "263",
+      "unicode": "U+18C47",
+      "pua_ronatas": "U+E105",
+      "reading_raw": "uio",
+      "reading_clean": "uio",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "264",
+      "unicode": "U+18C4A",
+      "pua_ronatas": "U+E106",
+      "reading_raw": "ng",
+      "reading_clean": "ng",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "264.1",
+      "unicode": null,
+      "pua_ronatas": "U+E210",
+      "reading_raw": "264.1 n.i.",
+      "reading_clean": "264.1 n.i.",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "265",
+      "unicode": "U+18C4B",
+      "pua_ronatas": "U+E107",
+      "reading_raw": "ui2",
+      "reading_clean": "ui2",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "266",
+      "unicode": "U+18C4C",
+      "pua_ronatas": "U+E108",
+      "reading_raw": "SIXTY",
+      "reading_clean": "SIXTY",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "266.1",
+      "unicode": "U+18C4D",
+      "pua_ronatas": "U+E1C8",
+      "reading_raw": "yun",
+      "reading_clean": "yun",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "267",
+      "unicode": "U+18C4E",
+      "pua_ronatas": "U+E109",
+      "reading_raw": "26729",
+      "reading_clean": "26729",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "268",
+      "unicode": "U+18C4F",
+      "pua_ronatas": "U+E10A",
+      "reading_raw": "xe",
+      "reading_clean": "xe",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "269",
+      "unicode": "U+18C50",
+      "pua_ronatas": "U+E10B",
+      "reading_raw": "er2 30",
+      "reading_clean": "er2 30",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "270",
+      "unicode": "U+18C51",
+      "pua_ronatas": "U+E10C",
+      "reading_raw": "ém",
+      "reading_clean": "ém",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "271",
+      "unicode": "U+18CD3",
+      "pua_ronatas": "U+E10D",
+      "reading_raw": "271",
+      "reading_clean": "271",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "272",
+      "unicode": "U+18CD4",
+      "pua_ronatas": "U+E10E",
+      "reading_raw": "búl",
+      "reading_clean": "búl",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "273",
+      "unicode": "U+18CD5",
+      "pua_ronatas": "U+E10F",
+      "reading_raw": "un",
+      "reading_clean": "un",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "274",
+      "unicode": "U+18CCD",
+      "pua_ronatas": "U+E110",
+      "reading_raw": "iá 28",
+      "reading_clean": "iá 28",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "275",
+      "unicode": "U+18CCF",
+      "pua_ronatas": "U+E111",
+      "reading_raw": "LUCK, n.i",
+      "reading_clean": "LUCK, n.i",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "275.1",
+      "unicode": null,
+      "pua_ronatas": "U+E214",
+      "reading_raw": "275.1",
+      "reading_clean": "275.1",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "276",
+      "unicode": "U+18CD0",
+      "pua_ronatas": "U+E112",
+      "reading_raw": "276, n.i.",
+      "reading_clean": "276, n.i.",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "277",
+      "unicode": "U+18CD1",
+      "pua_ronatas": "U+E113",
+      "reading_raw": "277, n.i.",
+      "reading_clean": "277, n.i.",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "278",
+      "unicode": "U+18CD2",
+      "pua_ronatas": "U+E114",
+      "reading_raw": "278, n.i.",
+      "reading_clean": "278, n.i.",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "278.1",
+      "unicode": null,
+      "pua_ronatas": "",
+      "reading_raw": "",
+      "reading_clean": "",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "279",
+      "unicode": "U+18B97",
+      "pua_ronatas": "U+E115",
+      "reading_raw": "po",
+      "reading_clean": "po",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "279.1",
+      "unicode": null,
+      "pua_ronatas": "U+E216",
+      "reading_raw": "279.1",
+      "reading_clean": "279.1",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "280",
+      "unicode": "U+18B98",
+      "pua_ronatas": "U+E116",
+      "reading_raw": "áng",
+      "reading_clean": "áng",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "281",
+      "unicode": "U+18B99",
+      "pua_ronatas": "U+E117",
+      "reading_raw": "281. n.i.",
+      "reading_clean": "281. n.i.",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "282",
+      "unicode": "U+18B9A",
+      "pua_ronatas": "U+E118",
+      "reading_raw": "ku31",
+      "reading_clean": "ku",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "283",
+      "unicode": "U+18B9B",
+      "pua_ronatas": "U+E119",
+      "reading_raw": "k",
+      "reading_clean": "k",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "284",
+      "unicode": "U+18B9C",
+      "pua_ronatas": "U+E11A",
+      "reading_raw": "284",
+      "reading_clean": "284",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "285",
+      "unicode": "U+18B9D",
+      "pua_ronatas": "U+E11B",
+      "reading_raw": "GOLD",
+      "reading_clean": "GOLD",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "286",
+      "unicode": "U+18B9E",
+      "pua_ronatas": "U+E11C",
+      "reading_raw": "GOLDo",
+      "reading_clean": "GOLDo",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "287",
+      "unicode": "U+18B9F",
+      "pua_ronatas": "U+E11D",
+      "reading_raw": "xar",
+      "reading_clean": "xar",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "288",
+      "unicode": "U+18BA0",
+      "pua_ronatas": "U+E11E",
+      "reading_raw": "bun32",
+      "reading_clean": "bun",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "289",
+      "unicode": "U+18BA1",
+      "pua_ronatas": "U+E11F",
+      "reading_raw": "iú",
+      "reading_clean": "iú",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "290",
+      "unicode": "U+18BA2",
+      "pua_ronatas": "U+E120",
+      "reading_raw": "án",
+      "reading_clean": "án",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "291",
+      "unicode": "U+18BA3",
+      "pua_ronatas": "U+E121",
+      "reading_raw": "291",
+      "reading_clean": "291",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "292",
+      "unicode": "U+18BA4",
+      "pua_ronatas": "U+E122",
+      "reading_raw": "292",
+      "reading_clean": "292",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "293",
+      "unicode": "U+18BA5",
+      "pua_ronatas": "U+E123",
+      "reading_raw": "si2 33 31",
+      "reading_clean": "si2 33 31",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "294",
+      "unicode": "U+18BA6",
+      "pua_ronatas": "U+E124",
+      "reading_raw": "dele",
+      "reading_clean": "dele",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "294.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1D2",
+      "reading_raw": "294.1",
+      "reading_clean": "294.1",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "294.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1D3",
+      "reading_raw": "294.1, n.i.",
+      "reading_clean": "294.1, n.i.",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "295",
+      "unicode": "U+18BA7",
+      "pua_ronatas": "U+E125",
+      "reading_raw": "p",
+      "reading_clean": "p",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "296",
+      "unicode": "U+18BA8",
+      "pua_ronatas": "U+E126",
+      "reading_raw": "296",
+      "reading_clean": "296",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "296.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1FD",
+      "reading_raw": "296.1, n.i.",
+      "reading_clean": "296.1, n.i.",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "297",
+      "unicode": "U+18BAA",
+      "pua_ronatas": "U+E127",
+      "reading_raw": "gú",
+      "reading_clean": "gú",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "298",
+      "unicode": "U+18BAB",
+      "pua_ronatas": "U+E128",
+      "reading_raw": "co",
+      "reading_clean": "co",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "299",
+      "unicode": "U+18BAC",
+      "pua_ronatas": "U+E129",
+      "reading_raw": "299",
+      "reading_clean": "299",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "300",
+      "unicode": "U+18BAD",
+      "pua_ronatas": "U+E12A",
+      "reading_raw": "SEVENTY",
+      "reading_clean": "SEVENTY",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "301",
+      "unicode": "U+18BAE",
+      "pua_ronatas": "U+E12B",
+      "reading_raw": "SEVENTYo",
+      "reading_clean": "SEVENTYo",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "302",
+      "unicode": "U+18BAF",
+      "pua_ronatas": "U+E12C",
+      "reading_raw": "il",
+      "reading_clean": "il",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "303",
+      "unicode": "U+18BB0",
+      "pua_ronatas": "U+E12D",
+      "reading_raw": "ing",
+      "reading_clean": "ing",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "304",
+      "unicode": "U+18BB1",
+      "pua_ronatas": "U+E12E",
+      "reading_raw": "du2",
+      "reading_clean": "du2",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "305",
+      "unicode": "U+18BB2",
+      "pua_ronatas": "U+E12F",
+      "reading_raw": "305",
+      "reading_clean": "305",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "306",
+      "unicode": "U+18BB3",
+      "pua_ronatas": "U+E130",
+      "reading_raw": "306",
+      "reading_clean": "306",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "307",
+      "unicode": "U+18BB4",
+      "pua_ronatas": "U+E131",
+      "reading_raw": "307",
+      "reading_clean": "307",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "308",
+      "unicode": "U+18BB5",
+      "pua_ronatas": "U+E132",
+      "reading_raw": "COMPOSE",
+      "reading_clean": "COMPOSE",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "309",
+      "unicode": "U+18BB6",
+      "pua_ronatas": "U+E133",
+      "reading_raw": "bod",
+      "reading_clean": "bod",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "310",
+      "unicode": "U+18BB7",
+      "pua_ronatas": "U+E134",
+      "reading_raw": "li4",
+      "reading_clean": "li4",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "310.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1CF",
+      "reading_raw": "dus",
+      "reading_clean": "dus",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "310.2",
+      "unicode": null,
+      "pua_ronatas": "",
+      "reading_raw": ", n.i.",
+      "reading_clean": ", n.i.",
+      "book_page": 808
+    },
+    {
+      "hohhot_id": "310.3",
+      "unicode": null,
+      "pua_ronatas": "U+E21D",
+      "reading_raw": "310.3, n.i.",
+      "reading_clean": "310.3, n.i.",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "311",
+      "unicode": "U+18BBD",
+      "pua_ronatas": "U+E135",
+      "reading_raw": "b",
+      "reading_clean": "b",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "312",
+      "unicode": "U+18BBE",
+      "pua_ronatas": "U+E136",
+      "reading_raw": "lu3",
+      "reading_clean": "lu3",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "313",
+      "unicode": "U+18BBF",
+      "pua_ronatas": "U+E137",
+      "reading_raw": "lu4, n.i.",
+      "reading_clean": "lu4, n.i.",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "314",
+      "unicode": "U+18BC0",
+      "pua_ronatas": "U+E138",
+      "reading_raw": "iang",
+      "reading_clean": "iang",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "315",
+      "unicode": "U+18BC1",
+      "pua_ronatas": "U+E139",
+      "reading_raw": "she",
+      "reading_clean": "she",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "316",
+      "unicode": "U+18BC2",
+      "pua_ronatas": "U+E13A",
+      "reading_raw": "zhul",
+      "reading_clean": "zhul",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "316.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1CE",
+      "reading_raw": "COMPOSE3",
+      "reading_clean": "COMPOSE3",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "316.2",
+      "unicode": "U+18BB9",
+      "pua_ronatas": "U+E1D1",
+      "reading_raw": "COMPOSE2",
+      "reading_clean": "COMPOSE2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "317",
+      "unicode": "U+18BC3",
+      "pua_ronatas": "U+E13B",
+      "reading_raw": "317",
+      "reading_clean": "317",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "318",
+      "unicode": "U+18BC4",
+      "pua_ronatas": "U+E13C",
+      "reading_raw": "na2",
+      "reading_clean": "na2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "318.1",
+      "unicode": null,
+      "pua_ronatas": "U+E202",
+      "reading_raw": "318.1",
+      "reading_clean": "318.1",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "319",
+      "unicode": "U+18BC6",
+      "pua_ronatas": "U+E13D",
+      "reading_raw": "go",
+      "reading_clean": "go",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "320",
+      "unicode": "U+18BCC",
+      "pua_ronatas": "U+E13E",
+      "reading_raw": "pu2 34",
+      "reading_clean": "pu2 34",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "321",
+      "unicode": "U+18BCD",
+      "pua_ronatas": "U+E13F",
+      "reading_raw": "har",
+      "reading_clean": "har",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "321.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1E1",
+      "reading_raw": "har2",
+      "reading_clean": "har2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "322",
+      "unicode": "U+18BCE",
+      "pua_ronatas": "U+E140",
+      "reading_raw": "ón",
+      "reading_clean": "ón",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "323",
+      "unicode": "U+18BCF",
+      "pua_ronatas": "U+E141",
+      "reading_raw": "te",
+      "reading_clean": "te",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "324",
+      "unicode": "U+18BD0",
+      "pua_ronatas": "U+E142",
+      "reading_raw": "en2 35",
+      "reading_clean": "en2 35",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "324.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6FD",
+      "reading_raw": "n.i.",
+      "reading_clean": "n.i.",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "324.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1E2",
+      "reading_raw": "úng2 n.i.36 34",
+      "reading_clean": "úng2 n.i.36 34",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "324.3",
+      "unicode": null,
+      "pua_ronatas": "U+E1F1",
+      "reading_raw": "324.3",
+      "reading_clean": "324.3",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "325",
+      "unicode": "U+18BD1",
+      "pua_ronatas": "U+E143",
+      "reading_raw": "325",
+      "reading_clean": "325",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "326",
+      "unicode": "U+18C52",
+      "pua_ronatas": "U+E144",
+      "reading_raw": "326",
+      "reading_clean": "326",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "327",
+      "unicode": "U+18C53",
+      "pua_ronatas": "U+E145",
+      "reading_raw": "ie",
+      "reading_clean": "ie",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "328",
+      "unicode": "U+18C54",
+      "pua_ronatas": "U+E146",
+      "reading_raw": "kei",
+      "reading_clean": "kei",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "329",
+      "unicode": "U+18C55",
+      "pua_ronatas": "U+E147",
+      "reading_raw": "ün",
+      "reading_clean": "ün",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "330",
+      "unicode": "U+18C56",
+      "pua_ronatas": "U+E148",
+      "reading_raw": "ž",
+      "reading_clean": "ž",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "331",
+      "unicode": "U+18C57",
+      "pua_ronatas": "U+E149",
+      "reading_raw": "neu",
+      "reading_clean": "neu",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "332",
+      "unicode": "U+18C58",
+      "pua_ronatas": "U+E14A",
+      "reading_raw": "nai",
+      "reading_clean": "nai",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "333",
+      "unicode": "U+18C59",
+      "pua_ronatas": "U+E14B",
+      "reading_raw": "QUEEN",
+      "reading_clean": "QUEEN",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "334",
+      "unicode": "U+18C5A",
+      "pua_ronatas": "U+E14C",
+      "reading_raw": "g",
+      "reading_clean": "g",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "335",
+      "unicode": "U+18C5B",
+      "pua_ronatas": "U+E14D",
+      "reading_raw": "ia",
+      "reading_clean": "ia",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "336",
+      "unicode": "U+18C5D",
+      "pua_ronatas": "U+E14E",
+      "reading_raw": "ul2",
+      "reading_clean": "ul2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "336.1",
+      "unicode": null,
+      "pua_ronatas": "U+E213",
+      "reading_raw": "336.137",
+      "reading_clean": "336.137",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "336.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1E4",
+      "reading_raw": "336.2",
+      "reading_clean": "336.2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "336.3",
+      "unicode": null,
+      "pua_ronatas": "U+E1DF",
+      "reading_raw": "336.3",
+      "reading_clean": "336.3",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "337",
+      "unicode": "U+18C5E",
+      "pua_ronatas": "U+E14F",
+      "reading_raw": "ji3",
+      "reading_clean": "ji3",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "337.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1EC",
+      "reading_raw": "pen",
+      "reading_clean": "pen",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "337.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1D7",
+      "reading_raw": "337.2",
+      "reading_clean": "337.2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "338",
+      "unicode": "U+18C62",
+      "pua_ronatas": "U+E150",
+      "reading_raw": "i3",
+      "reading_clean": "i3",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "339",
+      "unicode": "U+18C64",
+      "pua_ronatas": "U+E151",
+      "reading_raw": "i 37",
+      "reading_clean": "i 37",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "339.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1DE",
+      "reading_raw": "339.138",
+      "reading_clean": "339.138",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "339.2",
+      "unicode": null,
+      "pua_ronatas": "U+E1ED",
+      "reading_raw": "339.2",
+      "reading_clean": "339.2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "340",
+      "unicode": "U+18C65",
+      "pua_ronatas": "U+E152",
+      "reading_raw": "h",
+      "reading_clean": "h",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "341",
+      "unicode": "U+18C66",
+      "pua_ronatas": "U+E153",
+      "reading_raw": "er",
+      "reading_clean": "er",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "342",
+      "unicode": "U+18C68",
+      "pua_ronatas": "U+E154",
+      "reading_raw": "WINE",
+      "reading_clean": "WINE",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "343",
+      "unicode": "U+18C69",
+      "pua_ronatas": "U+E155",
+      "reading_raw": "343",
+      "reading_clean": "343",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "343.1",
+      "unicode": null,
+      "pua_ronatas": "U+E1DB",
+      "reading_raw": "343.1",
+      "reading_clean": "343.1",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "344",
+      "unicode": "U+18C6A",
+      "pua_ronatas": "U+E156",
+      "reading_raw": "ud",
+      "reading_clean": "ud",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "345",
+      "unicode": "U+18C6B",
+      "pua_ronatas": "U+E157",
+      "reading_raw": "ung",
+      "reading_clean": "ung",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "346",
+      "unicode": "U+18C6C",
+      "pua_ronatas": "U+E158",
+      "reading_raw": "ung3",
+      "reading_clean": "ung3",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "347",
+      "unicode": "U+18C6D",
+      "pua_ronatas": "U+E159",
+      "reading_raw": "oi",
+      "reading_clean": "oi",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "348",
+      "unicode": "U+18C6E",
+      "pua_ronatas": "U+E15A",
+      "reading_raw": "e",
+      "reading_clean": "e",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "349",
+      "unicode": "U+18C6F",
+      "pua_ronatas": "U+E15B",
+      "reading_raw": "ge",
+      "reading_clean": "ge",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "350",
+      "unicode": "U+18C70",
+      "pua_ronatas": "U+E15C",
+      "reading_raw": "d2",
+      "reading_clean": "d2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "351",
+      "unicode": "U+18C71",
+      "pua_ronatas": "U+E15D",
+      "reading_raw": "n.i.",
+      "reading_clean": "n.i.",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "352",
+      "unicode": "U+18C72",
+      "pua_ronatas": "U+E15E",
+      "reading_raw": "í",
+      "reading_clean": "í",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "353",
+      "unicode": "U+18C73",
+      "pua_ronatas": "U+E15F",
+      "reading_raw": "ï, n.i.",
+      "reading_clean": "ï, n.i.",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "354",
+      "unicode": "U+18C74",
+      "pua_ronatas": "U+E160",
+      "reading_raw": "s2",
+      "reading_clean": "s2",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "355",
+      "unicode": "U+18C75",
+      "pua_ronatas": "U+E161",
+      "reading_raw": "odu",
+      "reading_clean": "odu",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "355.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6FB",
+      "reading_raw": "355.1, n.i.",
+      "reading_clean": "355.1, n.i.",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "356",
+      "unicode": "U+18C31",
+      "pua_ronatas": "U+E162",
+      "reading_raw": "te2 38",
+      "reading_clean": "te2 38",
+      "book_page": 809
+    },
+    {
+      "hohhot_id": "357",
+      "unicode": "U+18C76",
+      "pua_ronatas": "U+E163",
+      "reading_raw": "úng",
+      "reading_clean": "úng",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "358",
+      "unicode": "U+18C35",
+      "pua_ronatas": "U+E164",
+      "reading_raw": "mû",
+      "reading_clean": "mû",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "359",
+      "unicode": "U+18C36",
+      "pua_ronatas": "U+E165",
+      "reading_raw": "n.i.",
+      "reading_clean": "n.i.",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "360",
+      "unicode": "U+18C77",
+      "pua_ronatas": "U+E166",
+      "reading_raw": "pang39 n.i.",
+      "reading_clean": "pang39 n.i.",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "361",
+      "unicode": "U+18C78",
+      "pua_ronatas": "U+E167",
+      "reading_raw": "én",
+      "reading_clean": "én",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "361.1",
+      "unicode": null,
+      "pua_ronatas": "U+E6EE",
+      "reading_raw": "deu2",
+      "reading_clean": "deu2",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "362",
+      "unicode": "U+18C79",
+      "pua_ronatas": "U+E168",
+      "reading_raw": "iau",
+      "reading_clean": "iau",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "363",
+      "unicode": "U+18C7D",
+      "pua_ronatas": "U+E169",
+      "reading_raw": "che",
+      "reading_clean": "che",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "364",
+      "unicode": "U+18C7E",
+      "pua_ronatas": "U+E16A",
+      "reading_raw": "dele2 39",
+      "reading_clean": "dele2 39",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "365",
+      "unicode": "U+18C7F",
+      "pua_ronatas": "U+E16B",
+      "reading_raw": "qita",
+      "reading_clean": "qita",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "366",
+      "unicode": "U+18C80",
+      "pua_ronatas": "U+E16C",
+      "reading_raw": "ul",
+      "reading_clean": "ul",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "367",
+      "unicode": "U+18C81",
+      "pua_ronatas": "U+E16D",
+      "reading_raw": "rung",
+      "reading_clean": "rung",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "368",
+      "unicode": "U+18C82",
+      "pua_ronatas": "U+E16E",
+      "reading_raw": "dur",
+      "reading_clean": "dur",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "369",
+      "unicode": "U+18C83",
+      "pua_ronatas": "U+E16F",
+      "reading_raw": "duro",
+      "reading_clean": "duro",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "370",
+      "unicode": "U+18C84",
+      "pua_ronatas": "U+E170",
+      "reading_raw": "REGION",
+      "reading_clean": "REGION",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "371",
+      "unicode": "U+18C85",
+      "pua_ronatas": "U+E171",
+      "reading_raw": "ja2",
+      "reading_clean": "ja2",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "372",
+      "unicode": "U+18C86",
+      "pua_ronatas": "U+E172",
+      "reading_raw": "û",
+      "reading_clean": "û",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "373",
+      "unicode": "U+18C87",
+      "pua_ronatas": "U+E173",
+      "reading_raw": "GREAT",
+      "reading_clean": "GREAT",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "374",
+      "unicode": "U+18C88",
+      "pua_ronatas": "U+E174",
+      "reading_raw": "tai",
+      "reading_clean": "tai",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "375",
+      "unicode": "U+18C89",
+      "pua_ronatas": "U+E175",
+      "reading_raw": "ca",
+      "reading_clean": "ca",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "376",
+      "unicode": "U+18C8A",
+      "pua_ronatas": "U+E176",
+      "reading_raw": "376",
+      "reading_clean": "376",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "377",
+      "unicode": "U+18C8B",
+      "pua_ronatas": "U+E177",
+      "reading_raw": "oh",
+      "reading_clean": "oh",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "377.1",
+      "unicode": null,
+      "pua_ronatas": "U+E226",
+      "reading_raw": "377.1",
+      "reading_clean": "377.1",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "378",
+      "unicode": "U+18B00",
+      "pua_ronatas": "U+E178",
+      "reading_raw": "DITTO",
+      "reading_clean": "DITTO",
+      "book_page": 810
+    },
+    {
+      "hohhot_id": "378.1",
+      "unicode": null,
+      "pua_ronatas": "U+25A1",
+      "reading_raw": "illegible",
+      "reading_clean": "illegible",
+      "book_page": 810
+    }
+  ]
+}

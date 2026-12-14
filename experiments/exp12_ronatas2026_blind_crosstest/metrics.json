@@ -1,0 +1,4888 @@
+{
+  "experiment": "exp12_ronatas2026_blind_crosstest",
+  "seed": 20261213,
+  "n_perm": 1000,
+  "n_proposals_tested": 26,
+  "verdict_counts": {
+    "CONFLICTING_EVIDENCE": 5,
+    "INDEPENDENTLY_CORROBORATED": 8,
+    "PARTIALLY_CONSISTENT": 1,
+    "UNDERPOWERED": 12
+  },
+  "aggregate_tests": {
+    "structural_p_logo_auc_all_in_exp01": {
+      "n_signs": 22,
+      "n_root_or_gloss": 11,
+      "n_phonogram": 11,
+      "roc_auc": 0.8843,
+      "null_mean_auc": 0.503,
+      "perm_p": 0.002
+    },
+    "structural_p_logo_auc_phonetic_only_in_exp01": {
+      "n_signs": 20,
+      "n_root_or_gloss": 9,
+      "n_phonogram": 11,
+      "roc_auc": 0.8889,
+      "null_mean_auc": 0.4979,
+      "perm_p": 0.001
+    },
+    "syllable_shape_bound_vc_c_vs_cinit_exp02_vinit": {
+      "n_signs": 10,
+      "n_bound_vc_c": 3,
+      "roc_auc": 0.9524,
+      "null_mean_auc": 0.4981,
+      "perm_p": 0.017
+    },
+    "harmony_explore_train_freq_ge_2": {
+      "n_signs": 8,
+      "n_neighbor_tokens_h3": 28,
+      "obs_tok_h3_agree": 0.3571,
+      "obs_macro_h3_agree": 0.4375,
+      "null_tok_h3_mean": 0.3601,
+      "perm_p_h3": 0.5594,
+      "n_neighbor_tokens_h2_ref4": 28,
+      "obs_tok_h2_ref4_agree": 0.3571,
+      "obs_macro_h2_ref4_agree": 0.375,
+      "null_tok_h2_ref4_mean": 0.5665,
+      "perm_p_h2_ref4": 0.9421
+    },
+    "harmony_explore_train_freq_ge_3": {
+      "n_signs": 6,
+      "n_neighbor_tokens_h3": 19,
+      "obs_tok_h3_agree": 0.4211,
+      "obs_macro_h3_agree": 0.4167,
+      "null_tok_h3_mean": 0.3133,
+      "perm_p_h3": 0.2498,
+      "n_neighbor_tokens_h2_ref4": 19,
+      "obs_tok_h2_ref4_agree": 0.4211,
+      "obs_macro_h2_ref4_agree": 0.3333,
+      "null_tok_h2_ref4_mean": 0.4508,
+      "perm_p_h2_ref4": 0.8412
+    },
+    "harmony_full_8text_freq_ge_2": {
+      "n_signs": 10,
+      "n_neighbor_tokens_h3": 49,
+      "obs_tok_h3_agree": 0.2653,
+      "obs_macro_h3_agree": 0.2988,
+      "null_tok_h3_mean": 0.3419,
+      "perm_p_h3": 0.7602,
+      "n_neighbor_tokens_h2_ref4": 49,
+      "obs_tok_h2_ref4_agree": 0.4082,
+      "obs_macro_h2_ref4_agree": 0.4548,
+      "null_tok_h2_ref4_mean": 0.6418,
+      "perm_p_h2_ref4": 0.973
+    },
+    "harmony_full_8text_freq_ge_3": {
+      "n_signs": 8,
+      "n_neighbor_tokens_h3": 43,
+      "obs_tok_h3_agree": 0.2558,
+      "obs_macro_h3_agree": 0.2485,
+      "null_tok_h3_mean": 0.3502,
+      "perm_p_h3": 0.7692,
+      "n_neighbor_tokens_h2_ref4": 43,
+      "obs_tok_h2_ref4_agree": 0.3256,
+      "obs_macro_h2_ref4_agree": 0.3185,
+      "null_tok_h2_ref4_mean": 0.6119,
+      "perm_p_h2_ref4": 0.989
+    },
+    "dir_overlap_explore_train": {
+      "n_signs": 3,
+      "n_triggers": 4,
+      "n_matches": 0,
+      "obs_match_rate": 0.0,
+      "n_triggers_non_i": 3,
+      "n_matches_non_i": 0,
+      "obs_match_rate_non_i": 0.0,
+      "null_mean_rate": 0.1325,
+      "perm_p": 1.0
+    },
+    "dir_overlap_full_8text": {
+      "n_signs": 5,
+      "n_triggers": 9,
+      "n_matches": 0,
+      "obs_match_rate": 0.0,
+      "n_triggers_non_i": 5,
+      "n_matches_non_i": 0,
+      "obs_match_rate_non_i": 0.0,
+      "null_mean_rate": 0.1756,
+      "perm_p": 1.0
+    },
+    "seqgain_explore_train": {
+      "n_signs": 18,
+      "mean_mong_seqgain": 0.192,
+      "mean_basq_seqgain": -0.1432,
+      "mean_finn_seqgain": 0.0036,
+      "mean_mong_minus_max_ctrl": 0.0625,
+      "n_mong_beats_both_controls": 8,
+      "wilcoxon_greater_p": 0.4493,
+      "null_rand_kane_mean_mong_sg": -0.0302,
+      "perm_p_vs_rand_kane_mong_sg": 0.029,
+      "null_rand_kane_mean_margin": -0.0987,
+      "perm_p_vs_rand_kane_margin": 0.0919,
+      "null_shuffled_rt_mean_mong_sg": 0.0411,
+      "perm_p_vs_shuffled_rt_mong_sg": 0.0809,
+      "null_shuffled_rt_mean_margin": -0.0639,
+      "perm_p_vs_shuffled_rt_margin": 0.1409
+    },
+    "seqgain_full_8text": {
+      "n_signs": 21,
+      "mean_mong_seqgain": 0.2431,
+      "mean_basq_seqgain": -0.0765,
+      "mean_finn_seqgain": 0.0032,
+      "mean_mong_minus_max_ctrl": 0.0945,
+      "n_mong_beats_both_controls": 12,
+      "wilcoxon_greater_p": 0.3166,
+      "null_rand_kane_mean_mong_sg": 0.0351,
+      "perm_p_vs_rand_kane_mong_sg": 0.032,
+      "null_rand_kane_mean_margin": -0.0968,
+      "perm_p_vs_rand_kane_margin": 0.04,
+      "null_shuffled_rt_mean_mong_sg": 0.0874,
+      "perm_p_vs_shuffled_rt_mong_sg": 0.0559,
+      "null_shuffled_rt_mean_margin": -0.0524,
+      "perm_p_vs_shuffled_rt_margin": 0.0699
+    }
+  },
+  "bh_fdr_summary": [
+    {
+      "test": "structural_p_logo_auc_all_in_exp01",
+      "perm_p": 0.002,
+      "bh_fdr_q": 0.019
+    },
+    {
+      "test": "structural_p_logo_auc_phonetic_only_in_exp01",
+      "perm_p": 0.001,
+      "bh_fdr_q": 0.019
+    },
+    {
+      "test": "syllable_shape_bound_vc_c_vs_cinit_exp02_vinit",
+      "perm_p": 0.017,
+      "bh_fdr_q": 0.1076
+    },
+    {
+      "test": "harmony_explore_train_freq_ge_2_h3",
+      "perm_p": 0.5594,
+      "bh_fdr_q": 0.9663
+    },
+    {
+      "test": "harmony_explore_train_freq_ge_2_h2_ref4",
+      "perm_p": 0.9421,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "test": "harmony_explore_train_freq_ge_3_h3",
+      "perm_p": 0.2498,
+      "bh_fdr_q": 0.4745
+    },
+    {
+      "test": "harmony_explore_train_freq_ge_3_h2_ref4",
+      "perm_p": 0.8412,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "test": "harmony_full_8text_freq_ge_2_h3",
+      "perm_p": 0.7602,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "test": "harmony_full_8text_freq_ge_2_h2_ref4",
+      "perm_p": 0.973,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "test": "harmony_full_8text_freq_ge_3_h3",
+      "perm_p": 0.7692,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "test": "harmony_full_8text_freq_ge_3_h2_ref4",
+      "perm_p": 0.989,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "test": "dir_overlap_explore_train",
+      "perm_p": 1.0,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "test": "dir_overlap_full_8text",
+      "perm_p": 1.0,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "test": "seqgain_explore_train_vs_rand_kane_mong",
+      "perm_p": 0.029,
+      "bh_fdr_q": 0.1215
+    },
+    {
+      "test": "seqgain_explore_train_vs_rand_kane_margin",
+      "perm_p": 0.0919,
+      "bh_fdr_q": 0.194
+    },
+    {
+      "test": "seqgain_explore_train_vs_shuffled_rt_mong",
+      "perm_p": 0.0809,
+      "bh_fdr_q": 0.1922
+    },
+    {
+      "test": "seqgain_full_8text_vs_rand_kane_mong",
+      "perm_p": 0.032,
+      "bh_fdr_q": 0.1215
+    },
+    {
+      "test": "seqgain_full_8text_vs_rand_kane_margin",
+      "perm_p": 0.04,
+      "bh_fdr_q": 0.1265
+    },
+    {
+      "test": "seqgain_full_8text_vs_shuffled_rt_mong",
+      "perm_p": 0.0559,
+      "bh_fdr_q": 0.1518
+    }
+  ],
+  "corpus_mi_upgrade": {
+    "n_corroborated_rt_phonetic_added": 8,
+    "corroborated_rt_added_list": [
+      "U+18BC2:zhul",
+      "U+18CC1:od2",
+      "U+18B9F:xar",
+      "U+18BB7:li4",
+      "U+18CB9:l4",
+      "U+18C8F:un3",
+      "U+18C70:d2",
+      "U+18C8E:shi"
+    ],
+    "explore_train": {
+      "kane_original": {
+        "n_h2_pairs": 3199,
+        "h2_agree_rate": 0.7162,
+        "h2_mi_bits": 0.0307,
+        "n_h4_pairs": 3199,
+        "h4_agree_rate": 0.5314,
+        "h4_mi_bits": 0.1173,
+        "n_cv_vc_pairs": 1420,
+        "cv_vc_exact_vowel_rate": 0.5507,
+        "cv_vc_non_i_exact_vowel_rate": 0.6149,
+        "cv_vc_mi_bits": 0.456
+      },
+      "exp07_ou_split_4class": {
+        "n_h2_pairs": 3199,
+        "h2_agree_rate": 0.7083,
+        "h2_mi_bits": 0.1033,
+        "n_h4_pairs": 3199,
+        "h4_agree_rate": 0.4458,
+        "h4_mi_bits": 0.1796,
+        "n_cv_vc_pairs": 1420,
+        "cv_vc_exact_vowel_rate": 0.5507,
+        "cv_vc_non_i_exact_vowel_rate": 0.6149,
+        "cv_vc_mi_bits": 0.456
+      },
+      "exp07_plus_corroborated_rt2026": {
+        "n_h2_pairs": 3213,
+        "h2_agree_rate": 0.7077,
+        "h2_mi_bits": 0.103,
+        "n_h4_pairs": 3213,
+        "h4_agree_rate": 0.4448,
+        "h4_mi_bits": 0.1804,
+        "n_cv_vc_pairs": 1420,
+        "cv_vc_exact_vowel_rate": 0.5507,
+        "cv_vc_non_i_exact_vowel_rate": 0.6149,
+        "cv_vc_mi_bits": 0.456
+      }
+    },
+    "blind_test": {
+      "kane_original": {
+        "n_h2_pairs": 931,
+        "h2_agree_rate": 0.6831,
+        "h2_mi_bits": 0.0144,
+        "n_h4_pairs": 931,
+        "h4_agree_rate": 0.4962,
+        "h4_mi_bits": 0.1001,
+        "n_cv_vc_pairs": 388,
+        "cv_vc_exact_vowel_rate": 0.5232,
+        "cv_vc_non_i_exact_vowel_rate": 0.5888,
+        "cv_vc_mi_bits": 0.4089
+      },
+      "exp07_ou_split_4class": {
+        "n_h2_pairs": 931,
+        "h2_agree_rate": 0.6692,
+        "h2_mi_bits": 0.061,
+        "n_h4_pairs": 931,
+        "h4_agree_rate": 0.4114,
+        "h4_mi_bits": 0.1619,
+        "n_cv_vc_pairs": 388,
+        "cv_vc_exact_vowel_rate": 0.5232,
+        "cv_vc_non_i_exact_vowel_rate": 0.5888,
+        "cv_vc_mi_bits": 0.4089
+      },
+      "exp07_plus_corroborated_rt2026": {
+        "n_h2_pairs": 938,
+        "h2_agree_rate": 0.6695,
+        "h2_mi_bits": 0.0608,
+        "n_h4_pairs": 938,
+        "h4_agree_rate": 0.4104,
+        "h4_mi_bits": 0.1596,
+        "n_cv_vc_pairs": 388,
+        "cv_vc_exact_vowel_rate": 0.5232,
+        "cv_vc_non_i_exact_vowel_rate": 0.5888,
+        "cv_vc_mi_bits": 0.4089
+      }
+    },
+    "full_8text": {
+      "kane_original": {
+        "n_h2_pairs": 4130,
+        "h2_agree_rate": 0.7087,
+        "h2_mi_bits": 0.0264,
+        "n_h4_pairs": 4130,
+        "h4_agree_rate": 0.5235,
+        "h4_mi_bits": 0.1124,
+        "n_cv_vc_pairs": 1808,
+        "cv_vc_exact_vowel_rate": 0.5448,
+        "cv_vc_non_i_exact_vowel_rate": 0.6093,
+        "cv_vc_mi_bits": 0.433
+      },
+      "exp07_ou_split_4class": {
+        "n_h2_pairs": 4130,
+        "h2_agree_rate": 0.6995,
+        "h2_mi_bits": 0.0926,
+        "n_h4_pairs": 4130,
+        "h4_agree_rate": 0.438,
+        "h4_mi_bits": 0.1698,
+        "n_cv_vc_pairs": 1808,
+        "cv_vc_exact_vowel_rate": 0.5448,
+        "cv_vc_non_i_exact_vowel_rate": 0.6093,
+        "cv_vc_mi_bits": 0.433
+      },
+      "exp07_plus_corroborated_rt2026": {
+        "n_h2_pairs": 4151,
+        "h2_agree_rate": 0.6991,
+        "h2_mi_bits": 0.0923,
+        "n_h4_pairs": 4151,
+        "h4_agree_rate": 0.437,
+        "h4_mi_bits": 0.1699,
+        "n_cv_vc_pairs": 1808,
+        "cv_vc_exact_vowel_rate": 0.5448,
+        "cv_vc_non_i_exact_vowel_rate": 0.6093,
+        "cv_vc_mi_bits": 0.433
+      }
+    }
+  },
+  "per_proposal": [
+    {
+      "char": "𘭐",
+      "codepoint": "U+18B50",
+      "hohhot_id": 63,
+      "kane_no": "063",
+      "page": 804,
+      "reading_or_gloss": "ETERNAL",
+      "norm_reading": null,
+      "kind": "semantic_gloss",
+      "phonology": null,
+      "notes": "Semantic gloss only. Do not assign phonetic value.",
+      "competing_readings": [],
+      "freq_explore": 5,
+      "freq_blind": 7,
+      "freq_all": 12,
+      "full_p_initial_all": 0.5833,
+      "full_p_standalone": 0.25,
+      "exp01_p_logo": 0.2394,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": 0.1564,
+      "exp02_pred_harmony_3way": "back_a",
+      "exp02_harmony_conf": 0.5001,
+      "exp02_pred_shape": "V",
+      "exp02_p_vinit": 0.5866,
+      "exp05_tier": "TIER_B_FEATURE_CONSTRAINED",
+      "exp05_top3": [
+        "bai",
+        "ang",
+        "iang"
+      ],
+      "exp07_pred_vowel": "a",
+      "exp07_pred_conf": 0.7196,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "no_vowel_or_semantic_gloss",
+          "n_h3_neighbors": 4,
+          "nb_h3_counts": {
+            "back_a": 3,
+            "front_e": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 3,
+            "front": 1
+          },
+          "nb_h2_ref4_counts": {
+            "back": 3,
+            "front": 1
+          },
+          "H_fb": -0.8196,
+          "H_fb_n_front_e": 1,
+          "H_fb_n_back_a": 3
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "n_triggers": 0,
+          "n_matches": 0,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 2,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "no_vowel_or_semantic_gloss",
+          "n_h3_neighbors": 10,
+          "nb_h3_counts": {
+            "back_a": 4,
+            "back_ou": 4,
+            "front_e": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 8,
+            "front": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 8,
+            "front": 2
+          },
+          "H_fb": -0.557,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 4
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "n_triggers": 0,
+          "n_matches": 0,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 7,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "verdict": "CONFLICTING_EVIDENCE",
+      "verdict_reasons": [
+        "Semantic gloss 'ETERNAL' conflicts with frozen EXP01 p_logo=0.24 (and EXP06 blind p_logo=0.1564), non-initial rate=0.42, EXP02 p_vinit=0.59 (behaves as a medial/final phonogram rather than a pure logogram)."
+      ]
+    },
+    {
+      "char": "𘯂",
+      "codepoint": "U+18BC2",
+      "hohhot_id": 316,
+      "kane_no": "316",
+      "page": 809,
+      "reading_or_gloss": "zhul",
+      "norm_reading": "zhul",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "zh",
+        "nucleus": "u",
+        "coda": "l",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "Do not conflate with 316.1 or 316.2 (COMPOSE variants).",
+      "competing_readings": [],
+      "freq_explore": 9,
+      "freq_blind": 1,
+      "freq_all": 10,
+      "full_p_initial_all": 0.9,
+      "full_p_standalone": 0.7,
+      "exp01_p_logo": 0.68,
+      "exp01_predicted_class": "LIKELY_LOGOGRAM",
+      "exp06_blind_p_logo": 0.7816,
+      "exp02_pred_harmony_3way": "back_a",
+      "exp02_harmony_conf": 0.3769,
+      "exp02_pred_shape": "CV",
+      "exp02_p_vinit": 0.0,
+      "exp05_tier": "LOGOGRAM_PROFILE",
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 4,
+          "h3_match_tokens": 1,
+          "h3_agree_rate": 0.25,
+          "dom_h3": "front_e",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 4,
+          "h2_kane_agree_rate": 0.5,
+          "n_h2_ref4_neighbors": 4,
+          "h2_ref4_match_tokens": 2,
+          "h2_ref4_agree_rate": 0.5,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 1,
+            "back_ou": 1,
+            "front_e": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2,
+            "front": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2,
+            "front": 2
+          },
+          "H_fb": 0.5375,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 1,
+          "possible_front_rounded_ou": true
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 0.6704,
+          "mong_seqgain": 0.0399,
+          "basq_seqgain": -0.1603,
+          "finn_seqgain": -0.2842,
+          "mong_minus_max_ctrl": 0.2001,
+          "n_mong_hits": 2,
+          "witnesses": [
+            {
+              "block": "𘯂𘰍",
+              "freq": 1,
+              "frame": "[zhul]de",
+              "transcribed": "zhulde",
+              "mong_score": 1.006,
+              "cognate_gloss": "1-ED Dagur: chulee (space)"
+            },
+            {
+              "block": "𘯂𘱸",
+              "freq": 1,
+              "frame": "[zhul]en",
+              "transcribed": "zhulen",
+              "mong_score": 1.006,
+              "cognate_gloss": "1-ED Dagur: chween (few)"
+            },
+            {
+              "block": "𘱘𘯂𘳕",
+              "freq": 1,
+              "frame": "nai[zhul]un",
+              "transcribed": "naizhulun",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 4,
+          "h3_match_tokens": 1,
+          "h3_agree_rate": 0.25,
+          "dom_h3": "front_e",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 4,
+          "h2_kane_agree_rate": 0.5,
+          "n_h2_ref4_neighbors": 4,
+          "h2_ref4_match_tokens": 2,
+          "h2_ref4_agree_rate": 0.5,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 1,
+            "back_ou": 1,
+            "front_e": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2,
+            "front": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2,
+            "front": 2
+          },
+          "H_fb": 0.5375,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 1,
+          "possible_front_rounded_ou": true
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 0.6704,
+          "mong_seqgain": 0.0399,
+          "basq_seqgain": -0.1603,
+          "finn_seqgain": -0.2842,
+          "mong_minus_max_ctrl": 0.2001,
+          "n_mong_hits": 2,
+          "witnesses": [
+            {
+              "block": "𘯂𘰍",
+              "freq": 1,
+              "frame": "[zhul]de",
+              "transcribed": "zhulde",
+              "mong_score": 1.006,
+              "cognate_gloss": "1-ED Dagur: chulee (space)"
+            },
+            {
+              "block": "𘯂𘱸",
+              "freq": 1,
+              "frame": "[zhul]en",
+              "transcribed": "zhulen",
+              "mong_score": 1.006,
+              "cognate_gloss": "1-ED Dagur: chween (few)"
+            },
+            {
+              "block": "𘱘𘯂𘳕",
+              "freq": 1,
+              "frame": "nai[zhul]un",
+              "transcribed": "naizhulun",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "INDEPENDENTLY_CORROBORATED",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: root/stem 'zhul' (CVC) matches EXP01 p_logo=0.68 / initial_rate=0.90.",
+        "S2_HARMONY_4WAY: Latin 'zhul' (o/u) matches EXP02 back_ou=False while H_fb=+0.54 indicates front-rounded /ö,ü/ subclass."
+      ]
+    },
+    {
+      "char": "𘱝",
+      "codepoint": "U+18C5D",
+      "hohhot_id": 336,
+      "kane_no": "336",
+      "page": 809,
+      "reading_or_gloss": "ul2",
+      "norm_reading": "ul",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "VC",
+        "onset": null,
+        "nucleus": "u",
+        "coda": "l",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "Preverbal negation. Older gi reading; keep both hypotheses.",
+      "competing_readings": [
+        "gi (older proposal)"
+      ],
+      "freq_explore": 7,
+      "freq_blind": 2,
+      "freq_all": 9,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 1.0,
+      "exp01_p_logo": 0.9481,
+      "exp01_predicted_class": "LIKELY_LOGOGRAM",
+      "exp06_blind_p_logo": 0.9026,
+      "exp02_pred_harmony_3way": "back_ou",
+      "exp02_harmony_conf": 0.4404,
+      "exp02_pred_shape": "CV",
+      "exp02_p_vinit": 0.0,
+      "exp05_tier": "LOGOGRAM_PROFILE",
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "VC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "VC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "verdict": "PARTIALLY_CONSISTENT",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: root/stem 'ul2' (VC) matches EXP01 p_logo=0.9481 / initial_rate=1.00."
+      ]
+    },
+    {
+      "char": "𘲧",
+      "codepoint": "U+18CA7",
+      "hohhot_id": 141,
+      "kane_no": "141",
+      "page": 805,
+      "reading_or_gloss": "dalu",
+      "norm_reading": "dalu",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "POLY",
+        "onset": "d",
+        "nucleus": "a",
+        "coda": null,
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "notes": "Seven; source gives dalu and CWJ dol. Keep competing readings.",
+      "competing_readings": [
+        "dol (CWJ / Wu & Janhunen)",
+        "SEVEN (BabelStone calendar)"
+      ],
+      "freq_explore": 8,
+      "freq_blind": 1,
+      "freq_all": 9,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.5556,
+      "exp01_p_logo": 0.6857,
+      "exp01_predicted_class": "LIKELY_LOGOGRAM",
+      "exp06_blind_p_logo": 0.7816,
+      "exp02_pred_harmony_3way": "front_e",
+      "exp02_harmony_conf": 0.7187,
+      "exp02_pred_shape": "CV",
+      "exp02_p_vinit": 0.0777,
+      "exp05_tier": "LOGOGRAM_PROFILE",
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": "month_numeral:seven",
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_a",
+          "prop_h2": "back",
+          "n_h3_neighbors": 3,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "front_e",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 3,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 3,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "front",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "front_e": 3
+          },
+          "nb_h2_kane_counts": {
+            "front": 3
+          },
+          "nb_h2_ref4_counts": {
+            "front": 3
+          },
+          "H_fb": 1.9617,
+          "H_fb_n_front_e": 3,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "POLY",
+          "prop_vowel": "a",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 4,
+          "n_anchored_tokens": 4,
+          "mong_raw_score": 1.8434,
+          "mong_seqgain": 1.2971,
+          "basq_seqgain": 0.6387,
+          "finn_seqgain": 0.7939,
+          "mong_minus_max_ctrl": 0.5032,
+          "n_mong_hits": 4,
+          "witnesses": [
+            {
+              "block": "𘲧𘰍",
+              "freq": 1,
+              "frame": "[dalu]de",
+              "transcribed": "dalude",
+              "mong_score": 1.83,
+              "cognate_gloss": "EXACT WrMong: dalu (scapula)"
+            },
+            {
+              "block": "𘲧𘰭",
+              "freq": 1,
+              "frame": "[dalu]n",
+              "transcribed": "dalun",
+              "mong_score": 1.885,
+              "cognate_gloss": "1-ED WrMong: dalu (scapula)"
+            },
+            {
+              "block": "𘲧𘱦",
+              "freq": 1,
+              "frame": "[dalu]er",
+              "transcribed": "daluer",
+              "mong_score": 1.83,
+              "cognate_gloss": "EXACT WrMong: dalu (scapula)"
+            },
+            {
+              "block": "𘲧𘱸",
+              "freq": 1,
+              "frame": "[dalu]en",
+              "transcribed": "daluen",
+              "mong_score": 1.83,
+              "cognate_gloss": "EXACT WrMong: dalu (scapula)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_a",
+          "prop_h2": "back",
+          "n_h3_neighbors": 3,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "front_e",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 3,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 3,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "front",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "front_e": 3
+          },
+          "nb_h2_kane_counts": {
+            "front": 3
+          },
+          "nb_h2_ref4_counts": {
+            "front": 3
+          },
+          "H_fb": 1.9617,
+          "H_fb_n_front_e": 3,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "POLY",
+          "prop_vowel": "a",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 4,
+          "n_anchored_tokens": 4,
+          "mong_raw_score": 1.8434,
+          "mong_seqgain": 1.2971,
+          "basq_seqgain": 0.6387,
+          "finn_seqgain": 0.7939,
+          "mong_minus_max_ctrl": 0.5032,
+          "n_mong_hits": 4,
+          "witnesses": [
+            {
+              "block": "𘲧𘰍",
+              "freq": 1,
+              "frame": "[dalu]de",
+              "transcribed": "dalude",
+              "mong_score": 1.83,
+              "cognate_gloss": "EXACT WrMong: dalu (scapula)"
+            },
+            {
+              "block": "𘲧𘰭",
+              "freq": 1,
+              "frame": "[dalu]n",
+              "transcribed": "dalun",
+              "mong_score": 1.885,
+              "cognate_gloss": "1-ED WrMong: dalu (scapula)"
+            },
+            {
+              "block": "𘲧𘱦",
+              "freq": 1,
+              "frame": "[dalu]er",
+              "transcribed": "daluer",
+              "mong_score": 1.83,
+              "cognate_gloss": "EXACT WrMong: dalu (scapula)"
+            },
+            {
+              "block": "𘲧𘱸",
+              "freq": 1,
+              "frame": "[dalu]en",
+              "transcribed": "daluen",
+              "mong_score": 1.83,
+              "cognate_gloss": "EXACT WrMong: dalu (scapula)"
+            }
+          ]
+        }
+      },
+      "verdict": "CONFLICTING_EVIDENCE",
+      "verdict_reasons": [
+        "HARMONY_CONFLICT: proposed back_a has 0/3 3-way and 0/3 refined 2-way agreement (neighbors={'front_e': 3}).",
+        "S1_STRUCTURAL: root/stem 'dalu' (POLY) matches EXP01 p_logo=0.6857 / initial_rate=1.00.",
+        "S4_COGNATE_SEQGAIN: MongSG=+1.297 > max(Basq=+0.639, Finn=+0.794) (margin=+0.503, hits=4/4).",
+        "S4_CALENDAR_ANCHOR: BabelStone calendar confirms 'month_numeral:seven'."
+      ]
+    },
+    {
+      "char": "𘳁",
+      "codepoint": "U+18CC1",
+      "hohhot_id": 212,
+      "kane_no": "212",
+      "page": 807,
+      "reading_or_gloss": "od2",
+      "norm_reading": "od",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "VC",
+        "onset": null,
+        "nucleus": "o",
+        "coda": "d",
+        "primary_vowel": "o",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 7,
+      "freq_blind": 1,
+      "freq_all": 8,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.7099,
+      "exp01_predicted_class": "LIKELY_LOGOGRAM",
+      "exp06_blind_p_logo": 0.5327,
+      "exp02_pred_harmony_3way": "back_ou",
+      "exp02_harmony_conf": 0.7743,
+      "exp02_pred_shape": "CV",
+      "exp02_p_vinit": 0.0,
+      "exp05_tier": "LOGOGRAM_PROFILE",
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 2,
+          "h3_match_tokens": 2,
+          "h3_agree_rate": 1.0,
+          "dom_h3": "back_ou",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 2,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 2,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "front",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "back_ou": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2
+          },
+          "nb_h2_ref4_counts": {
+            "front": 2
+          },
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "VC",
+          "prop_vowel": "o",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 7,
+          "mong_raw_score": 0.7282,
+          "mong_seqgain": 0.1431,
+          "basq_seqgain": -0.4406,
+          "finn_seqgain": 0.6148,
+          "mong_minus_max_ctrl": -0.4718,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘳁𘱤",
+              "freq": 5,
+              "frame": "[od]i",
+              "transcribed": "odi",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘳁𘲚",
+              "freq": 2,
+              "frame": "[od]u",
+              "transcribed": "odu",
+              "mong_score": 1.916,
+              "cognate_gloss": "EXACT WrMong: odu (now)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 6,
+          "h3_match_tokens": 3,
+          "h3_agree_rate": 0.5,
+          "dom_h3": "back_ou",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 6,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 6,
+          "h2_ref4_match_tokens": 4,
+          "h2_ref4_agree_rate": 0.6667,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_ou": 3,
+            "back_a": 3
+          },
+          "nb_h2_kane_counts": {
+            "back": 6
+          },
+          "nb_h2_ref4_counts": {
+            "front": 2,
+            "back": 4
+          },
+          "H_fb": -1.9305,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 3,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "VC",
+          "prop_vowel": "o",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 8,
+          "mong_raw_score": 0.5874,
+          "mong_seqgain": 0.0022,
+          "basq_seqgain": -0.4406,
+          "finn_seqgain": 0.4152,
+          "mong_minus_max_ctrl": -0.413,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘳁𘱤",
+              "freq": 5,
+              "frame": "[od]i",
+              "transcribed": "odi",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘳁𘲚",
+              "freq": 2,
+              "frame": "[od]u",
+              "transcribed": "odu",
+              "mong_score": 1.916,
+              "cognate_gloss": "EXACT WrMong: odu (now)"
+            },
+            {
+              "block": "𘳁𘭂𘮅𘲲𘱘",
+              "freq": 1,
+              "frame": "[od]haalhunai",
+              "transcribed": "odhaalhunai",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "INDEPENDENTLY_CORROBORATED",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: root/stem 'od2' (VC) matches EXP01 p_logo=0.7099 / initial_rate=1.00.",
+        "S2_HARMONY: proposed back_ou agrees with Kane neighbors (3-way=0.50 [3/6], ref4-2way=0.67 [4/6])."
+      ]
+    },
+    {
+      "char": "𘮟",
+      "codepoint": "U+18B9F",
+      "hohhot_id": 287,
+      "kane_no": "287",
+      "page": 808,
+      "reading_or_gloss": "xar",
+      "norm_reading": "xar",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "x",
+        "nucleus": "a",
+        "coda": "r",
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 3,
+      "freq_blind": 3,
+      "freq_all": 6,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.5698,
+      "exp01_predicted_class": "LIKELY_LOGOGRAM",
+      "exp06_blind_p_logo": 0.5382,
+      "exp02_pred_harmony_3way": "back_a",
+      "exp02_harmony_conf": 0.6443,
+      "exp02_pred_shape": "CV",
+      "exp02_p_vinit": 0.0,
+      "exp05_tier": "LOGOGRAM_PROFILE",
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_a",
+          "prop_h2": "back",
+          "n_h3_neighbors": 4,
+          "h3_match_tokens": 3,
+          "h3_agree_rate": 0.75,
+          "dom_h3": "back_a",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 4,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 4,
+          "h2_ref4_match_tokens": 4,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 3,
+            "back_ou": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 4
+          },
+          "nb_h2_ref4_counts": {
+            "back": 4
+          },
+          "H_fb": -1.9305,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 3,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "a",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.6098,
+          "basq_seqgain": -0.7381,
+          "finn_seqgain": -0.2833,
+          "mong_minus_max_ctrl": -0.3265,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘮟𘲑𘭂𘮅𘲫",
+              "freq": 1,
+              "frame": "[xar]arhaalun",
+              "transcribed": "xararhaalun",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_a",
+          "prop_h2": "back",
+          "n_h3_neighbors": 7,
+          "h3_match_tokens": 4,
+          "h3_agree_rate": 0.5714,
+          "dom_h3": "back_a",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 7,
+          "h2_kane_agree_rate": 0.7143,
+          "n_h2_ref4_neighbors": 7,
+          "h2_ref4_match_tokens": 5,
+          "h2_ref4_agree_rate": 0.7143,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 4,
+            "back_ou": 1,
+            "front_e": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 5,
+            "front": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 5,
+            "front": 2
+          },
+          "H_fb": -0.557,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 4,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "a",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 4,
+          "mong_raw_score": 1.2921,
+          "mong_seqgain": 0.6822,
+          "basq_seqgain": 0.4934,
+          "finn_seqgain": 0.3355,
+          "mong_minus_max_ctrl": 0.1888,
+          "n_mong_hits": 2,
+          "witnesses": [
+            {
+              "block": "𘮟𘰍",
+              "freq": 2,
+              "frame": "[xar]de",
+              "transcribed": "xarde",
+              "mong_score": 1.792,
+              "cognate_gloss": "EXACT Dagur: har (black)"
+            },
+            {
+              "block": "𘮟𘮅",
+              "freq": 1,
+              "frame": "[xar]al",
+              "transcribed": "xaral",
+              "mong_score": 1.792,
+              "cognate_gloss": "1-ED WrMong: aral (shaft or thill of a cart)"
+            },
+            {
+              "block": "𘮟𘲑𘭂𘮅𘲫",
+              "freq": 1,
+              "frame": "[xar]arhaalun",
+              "transcribed": "xararhaalun",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "INDEPENDENTLY_CORROBORATED",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: root/stem 'xar' (CVC) matches EXP01 p_logo=0.5698 / initial_rate=1.00.",
+        "S2_HARMONY: proposed back_a agrees with Kane neighbors (3-way=0.57 [4/7], ref4-2way=0.71 [5/7]).",
+        "S4_COGNATE_SEQGAIN: MongSG=+0.682 > max(Basq=+0.493, Finn=+0.336) (margin=+0.189, hits=2/3)."
+      ]
+    },
+    {
+      "char": "𘮷",
+      "codepoint": "U+18BB7",
+      "hohhot_id": 310,
+      "kane_no": "310",
+      "page": 808,
+      "reading_or_gloss": "li4",
+      "norm_reading": "li",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "l",
+        "nucleus": "i",
+        "coda": null,
+        "primary_vowel": "i",
+        "harmony_3way": "neutral_i",
+        "harmony_2way": "neutral"
+      },
+      "notes": "BabelStone labels COMPOSE2; do not conflate transcription systems.",
+      "competing_readings": [
+        "COMPOSE2 (BabelStone label)"
+      ],
+      "freq_explore": 5,
+      "freq_blind": 0,
+      "freq_all": 5,
+      "full_p_initial_all": 0.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.1048,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": "back_a",
+      "exp02_harmony_conf": 0.5757,
+      "exp02_pred_shape": "VC",
+      "exp02_p_vinit": 0.5292,
+      "exp05_tier": "TIER_B_FEATURE_CONSTRAINED",
+      "exp05_top3": [
+        "as",
+        "al",
+        "da"
+      ],
+      "exp07_pred_vowel": "a",
+      "exp07_pred_conf": 0.4806,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "neutral_i_transparent",
+          "prop_h3": "neutral_i",
+          "prop_h2": "neutral",
+          "n_h3_neighbors": 11,
+          "nb_h3_counts": {
+            "back_a": 6,
+            "front_e": 4,
+            "back_ou": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 7,
+            "front": 4
+          },
+          "nb_h2_ref4_counts": {
+            "back": 7,
+            "front": 4
+          },
+          "H_fb": -0.3347,
+          "H_fb_n_front_e": 4,
+          "H_fb_n_back_a": 6
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "i",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.6583,
+          "basq_seqgain": -0.4625,
+          "finn_seqgain": -0.6154,
+          "mong_minus_max_ctrl": -0.1958,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘰺𘰂𘮷𘭂𘮢",
+              "freq": 1,
+              "frame": "tbu[li]haan",
+              "transcribed": "tbulihaan",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘱥𘬱𘮷𘱚𘲦",
+              "freq": 1,
+              "frame": "xzai[li]gen",
+              "transcribed": "xzailigen",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘱥𘬱𘮷𘱯𘭢",
+              "freq": 1,
+              "frame": "xzai[li]geii",
+              "transcribed": "xzailigeii",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "neutral_i_transparent",
+          "prop_h3": "neutral_i",
+          "prop_h2": "neutral",
+          "n_h3_neighbors": 11,
+          "nb_h3_counts": {
+            "back_a": 6,
+            "front_e": 4,
+            "back_ou": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 7,
+            "front": 4
+          },
+          "nb_h2_ref4_counts": {
+            "back": 7,
+            "front": 4
+          },
+          "H_fb": -0.3347,
+          "H_fb_n_front_e": 4,
+          "H_fb_n_back_a": 6
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "i",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.6583,
+          "basq_seqgain": -0.4625,
+          "finn_seqgain": -0.6154,
+          "mong_minus_max_ctrl": -0.1958,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘰺𘰂𘮷𘭂𘮢",
+              "freq": 1,
+              "frame": "tbu[li]haan",
+              "transcribed": "tbulihaan",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘱥𘬱𘮷𘱚𘲦",
+              "freq": 1,
+              "frame": "xzai[li]gen",
+              "transcribed": "xzailigen",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘱥𘬱𘮷𘱯𘭢",
+              "freq": 1,
+              "frame": "xzai[li]geii",
+              "transcribed": "xzailigeii",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "INDEPENDENTLY_CORROBORATED",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: phonogram 'li4' (CV) matches EXP01 p_logo=0.10.",
+        "S2_HARMONY_NEUTRAL_I: neutral vowel 'i' transparently co-occurs with both front (4) and back (7) neighbors."
+      ]
+    },
+    {
+      "char": "𘲹",
+      "codepoint": "U+18CB9",
+      "hohhot_id": 158,
+      "kane_no": "158",
+      "page": 806,
+      "reading_or_gloss": "l4",
+      "norm_reading": "l",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "C",
+        "onset": "l",
+        "nucleus": null,
+        "coda": null,
+        "primary_vowel": null,
+        "harmony_3way": null,
+        "harmony_2way": null
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 4,
+      "freq_blind": 1,
+      "freq_all": 5,
+      "full_p_initial_all": 0.4,
+      "full_p_standalone": 0.2,
+      "exp01_p_logo": 0.1304,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": 0.7816,
+      "exp02_pred_harmony_3way": "back_ou",
+      "exp02_harmony_conf": 0.7791,
+      "exp02_pred_shape": "CV",
+      "exp02_p_vinit": 0.3501,
+      "exp05_tier": "TIER_A_EXACT_CROSS_READING",
+      "exp05_top3": [
+        "go",
+        "on",
+        "ong"
+      ],
+      "exp07_pred_vowel": "o",
+      "exp07_pred_conf": 0.3321,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "no_vowel_or_semantic_gloss",
+          "n_h3_neighbors": 4,
+          "nb_h3_counts": {
+            "back_a": 1,
+            "back_ou": 3
+          },
+          "nb_h2_kane_counts": {
+            "back": 4
+          },
+          "nb_h2_ref4_counts": {
+            "back": 4
+          },
+          "H_fb": -1.0866,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 1
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "C",
+          "prop_vowel": null,
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 4,
+          "mong_raw_score": 0.8766,
+          "mong_seqgain": 0.2888,
+          "basq_seqgain": 0.1017,
+          "finn_seqgain": 0.1498,
+          "mong_minus_max_ctrl": 0.139,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘮧𘯶𘲹𘭢",
+              "freq": 2,
+              "frame": "po[l]ii",
+              "transcribed": "polii",
+              "mong_score": 1.983,
+              "cognate_gloss": "1-ED WrMong: bol- (become; be (Vi))"
+            },
+            {
+              "block": "𘰓𘲹",
+              "freq": 1,
+              "frame": "mu[l]",
+              "transcribed": "mul",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘲹𘲐",
+              "freq": 1,
+              "frame": "[l]ai",
+              "transcribed": "lai",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "no_vowel_or_semantic_gloss",
+          "n_h3_neighbors": 4,
+          "nb_h3_counts": {
+            "back_a": 1,
+            "back_ou": 3
+          },
+          "nb_h2_kane_counts": {
+            "back": 4
+          },
+          "nb_h2_ref4_counts": {
+            "back": 4
+          },
+          "H_fb": -1.0866,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 1
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "C",
+          "prop_vowel": null,
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 4,
+          "mong_raw_score": 0.8766,
+          "mong_seqgain": 0.2888,
+          "basq_seqgain": 0.1017,
+          "finn_seqgain": 0.1498,
+          "mong_minus_max_ctrl": 0.139,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘮧𘯶𘲹𘭢",
+              "freq": 2,
+              "frame": "po[l]ii",
+              "transcribed": "polii",
+              "mong_score": 1.983,
+              "cognate_gloss": "1-ED WrMong: bol- (become; be (Vi))"
+            },
+            {
+              "block": "𘰓𘲹",
+              "freq": 1,
+              "frame": "mu[l]",
+              "transcribed": "mul",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘲹𘲐",
+              "freq": 1,
+              "frame": "[l]ai",
+              "transcribed": "lai",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "INDEPENDENTLY_CORROBORATED",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: phonogram 'l4' (C) matches EXP01 p_logo=0.13 AND non-initial coda distribution (p_init=0.40, EXP02 p_vinit=0.35).",
+        "S4_COGNATE_SEQGAIN: MongSG=+0.289 > max(Basq=+0.102, Finn=+0.150) (margin=+0.139, hits=1/3)."
+      ]
+    },
+    {
+      "char": "𘲏",
+      "codepoint": "U+18C8F",
+      "hohhot_id": 121,
+      "kane_no": "121",
+      "page": 805,
+      "reading_or_gloss": "un3",
+      "norm_reading": "un",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "VC",
+        "onset": null,
+        "nucleus": "u",
+        "coda": "n",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "Source marks n.i.; preserve this qualification.",
+      "competing_readings": [],
+      "freq_explore": 4,
+      "freq_blind": 0,
+      "freq_all": 4,
+      "full_p_initial_all": 0.25,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.1051,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": "back_ou",
+      "exp02_harmony_conf": 0.5872,
+      "exp02_pred_shape": "VC",
+      "exp02_p_vinit": 0.9077,
+      "exp05_tier": "TIER_A_EXACT_CROSS_READING",
+      "exp05_top3": [
+        "ud",
+        "ui",
+        "ong"
+      ],
+      "exp07_pred_vowel": "e",
+      "exp07_pred_conf": 0.7045,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 4,
+          "h3_match_tokens": 2,
+          "h3_agree_rate": 0.5,
+          "dom_h3": "back_ou",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 4,
+          "h2_kane_agree_rate": 0.5,
+          "n_h2_ref4_neighbors": 4,
+          "h2_ref4_match_tokens": 2,
+          "h2_ref4_agree_rate": 0.5,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_ou": 2,
+            "front_e": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2,
+            "front": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2,
+            "front": 2
+          },
+          "H_fb": 1.6242,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": true
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "VC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 4,
+          "mong_raw_score": 0.2771,
+          "mong_seqgain": -0.7157,
+          "basq_seqgain": -0.2607,
+          "finn_seqgain": -0.5971,
+          "mong_minus_max_ctrl": -0.4551,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘮧𘲏",
+              "freq": 2,
+              "frame": "p[un]",
+              "transcribed": "pun",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘬘𘰽𘲏𘱦",
+              "freq": 1,
+              "frame": "soor[un]er",
+              "transcribed": "sooruner",
+              "mong_score": 0.993,
+              "cognate_gloss": "1-ED WrMong: orun (place; location)"
+            },
+            {
+              "block": "𘲏𘲦𘭗𘭢",
+              "freq": 1,
+              "frame": "[un]enriii",
+              "transcribed": "unenriii",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 4,
+          "h3_match_tokens": 2,
+          "h3_agree_rate": 0.5,
+          "dom_h3": "back_ou",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 4,
+          "h2_kane_agree_rate": 0.5,
+          "n_h2_ref4_neighbors": 4,
+          "h2_ref4_match_tokens": 2,
+          "h2_ref4_agree_rate": 0.5,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_ou": 2,
+            "front_e": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2,
+            "front": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2,
+            "front": 2
+          },
+          "H_fb": 1.6242,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": true
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "VC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 4,
+          "mong_raw_score": 0.2771,
+          "mong_seqgain": -0.7157,
+          "basq_seqgain": -0.2607,
+          "finn_seqgain": -0.5971,
+          "mong_minus_max_ctrl": -0.4551,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘮧𘲏",
+              "freq": 2,
+              "frame": "p[un]",
+              "transcribed": "pun",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘬘𘰽𘲏𘱦",
+              "freq": 1,
+              "frame": "soor[un]er",
+              "transcribed": "sooruner",
+              "mong_score": 0.993,
+              "cognate_gloss": "1-ED WrMong: orun (place; location)"
+            },
+            {
+              "block": "𘲏𘲦𘭗𘭢",
+              "freq": 1,
+              "frame": "[un]enriii",
+              "transcribed": "unenriii",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "INDEPENDENTLY_CORROBORATED",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: phonogram 'un3' (VC) matches EXP01 p_logo=0.11 AND EXP02 p_vinit=0.91 (strongly predicts V/VC!).",
+        "S2_HARMONY_4WAY: Latin 'un3' (o/u) matches EXP02 back_ou=True while H_fb=+1.62 indicates front-rounded /ö,ü/ subclass."
+      ]
+    },
+    {
+      "char": "𘯄",
+      "codepoint": "U+18BC4",
+      "hohhot_id": 318,
+      "kane_no": "318",
+      "page": 809,
+      "reading_or_gloss": "na2",
+      "norm_reading": "na",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "n",
+        "nucleus": "a",
+        "coda": null,
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 3,
+      "freq_blind": 0,
+      "freq_all": 3,
+      "full_p_initial_all": 0.6667,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.1564,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": "front_e",
+      "exp02_harmony_conf": 0.7312,
+      "exp02_pred_shape": "CV",
+      "exp02_p_vinit": 0.1728,
+      "exp05_tier": "TIER_A_EXACT_CROSS_READING",
+      "exp05_top3": [
+        "de",
+        "ke",
+        "zung"
+      ],
+      "exp07_pred_vowel": "e",
+      "exp07_pred_conf": 0.6583,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_a",
+          "prop_h2": "back",
+          "n_h3_neighbors": 2,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "front_e",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 2,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 2,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "front",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "front_e": 2
+          },
+          "nb_h2_kane_counts": {
+            "front": 2
+          },
+          "nb_h2_ref4_counts": {
+            "front": 2
+          },
+          "H_fb": 1.6242,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": true,
+          "prop_shape": "CV",
+          "prop_vowel": "a",
+          "n_triggers": 2,
+          "n_matches": 0,
+          "match_rate": 0.0,
+          "n_triggers_non_i": 2,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": 0.0,
+          "triggers": [
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "ei",
+              "neighbor_vowel": "e",
+              "count": 1,
+              "exact_match": false
+            },
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "er",
+              "neighbor_vowel": "e",
+              "count": 1,
+              "exact_match": false
+            }
+          ]
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 0.958,
+          "mong_seqgain": 0.2962,
+          "basq_seqgain": 0.2872,
+          "finn_seqgain": -0.1602,
+          "mong_minus_max_ctrl": 0.009,
+          "n_mong_hits": 3,
+          "witnesses": [
+            {
+              "block": "𘯄𘬜",
+              "freq": 1,
+              "frame": "[na]ei",
+              "transcribed": "naei",
+              "mong_score": 0.817,
+              "cognate_gloss": "1-ED Mongolic/SH match"
+            },
+            {
+              "block": "𘯄𘱦",
+              "freq": 1,
+              "frame": "[na]er",
+              "transcribed": "naer",
+              "mong_score": 1.119,
+              "cognate_gloss": "1-ED Dagur: ner (wear; put on (Vt))"
+            },
+            {
+              "block": "𘱄𘱤𘯄",
+              "freq": 1,
+              "frame": "li[na]",
+              "transcribed": "lina",
+              "mong_score": 0.938,
+              "cognate_gloss": "1-ED MidMong(SH): lin (SH freq=2)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_a",
+          "prop_h2": "back",
+          "n_h3_neighbors": 2,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "front_e",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 2,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 2,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "front",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "front_e": 2
+          },
+          "nb_h2_kane_counts": {
+            "front": 2
+          },
+          "nb_h2_ref4_counts": {
+            "front": 2
+          },
+          "H_fb": 1.6242,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": true,
+          "prop_shape": "CV",
+          "prop_vowel": "a",
+          "n_triggers": 2,
+          "n_matches": 0,
+          "match_rate": 0.0,
+          "n_triggers_non_i": 2,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": 0.0,
+          "triggers": [
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "ei",
+              "neighbor_vowel": "e",
+              "count": 1,
+              "exact_match": false
+            },
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "er",
+              "neighbor_vowel": "e",
+              "count": 1,
+              "exact_match": false
+            }
+          ]
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 3,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 0.958,
+          "mong_seqgain": 0.2962,
+          "basq_seqgain": 0.2872,
+          "finn_seqgain": -0.1602,
+          "mong_minus_max_ctrl": 0.009,
+          "n_mong_hits": 3,
+          "witnesses": [
+            {
+              "block": "𘯄𘬜",
+              "freq": 1,
+              "frame": "[na]ei",
+              "transcribed": "naei",
+              "mong_score": 0.817,
+              "cognate_gloss": "1-ED Mongolic/SH match"
+            },
+            {
+              "block": "𘯄𘱦",
+              "freq": 1,
+              "frame": "[na]er",
+              "transcribed": "naer",
+              "mong_score": 1.119,
+              "cognate_gloss": "1-ED Dagur: ner (wear; put on (Vt))"
+            },
+            {
+              "block": "𘱄𘱤𘯄",
+              "freq": 1,
+              "frame": "li[na]",
+              "transcribed": "lina",
+              "mong_score": 0.938,
+              "cognate_gloss": "1-ED MidMong(SH): lin (SH freq=2)"
+            }
+          ]
+        }
+      },
+      "verdict": "CONFLICTING_EVIDENCE",
+      "verdict_reasons": [
+        "HARMONY_CONFLICT: proposed back_a has 0/2 3-way and 0/2 refined 2-way agreement (neighbors={'front_e': 2}).",
+        "DIR_OVERLAP_CONFLICT: 0/2 non-i directional (C)V->VC matches (proposed vowel 'a' vs triggers [('ei', 'e', 1), ('er', 'e', 1)]).",
+        "S1_STRUCTURAL: phonogram 'na2' (CV) matches EXP01 p_logo=0.16."
+      ]
+    },
+    {
+      "char": "𘰌",
+      "codepoint": "U+18C0C",
+      "hohhot_id": 204,
+      "kane_no": "204",
+      "page": 807,
+      "reading_or_gloss": "de2",
+      "norm_reading": "de",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "d",
+        "nucleus": "e",
+        "coda": null,
+        "primary_vowel": "e",
+        "harmony_3way": "front_e",
+        "harmony_2way": "front"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 2,
+      "freq_blind": 1,
+      "freq_all": 3,
+      "full_p_initial_all": 0.6667,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.3192,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "front_e",
+          "prop_h2": "front",
+          "n_h3_neighbors": 7,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_ou",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 7,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 7,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "back_ou": 6,
+            "back_a": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 7
+          },
+          "nb_h2_ref4_counts": {
+            "back": 7
+          },
+          "H_fb": -1.0866,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 1,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "e",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.6929,
+          "basq_seqgain": -0.6556,
+          "finn_seqgain": -0.5156,
+          "mong_minus_max_ctrl": -0.1773,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘰌𘮀𘭲𘯶𘯹",
+              "freq": 1,
+              "frame": "[de]daoozo",
+              "transcribed": "dedaoozo",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "front_e",
+          "prop_h2": "front",
+          "n_h3_neighbors": 11,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_ou",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 11,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 11,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "back_ou": 9,
+            "back_a": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 11
+          },
+          "nb_h2_ref4_counts": {
+            "back": 11
+          },
+          "H_fb": -1.595,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 2,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "e",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.6929,
+          "basq_seqgain": -0.6556,
+          "finn_seqgain": -0.5156,
+          "mong_minus_max_ctrl": -0.1773,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘰌𘮀𘭲𘯶𘭞",
+              "freq": 1,
+              "frame": "[de]daooho",
+              "transcribed": "dedaooho",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘰌𘮀𘭲𘯶𘯹",
+              "freq": 1,
+              "frame": "[de]daoozo",
+              "transcribed": "dedaoozo",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "CONFLICTING_EVIDENCE",
+      "verdict_reasons": [
+        "HARMONY_CONFLICT: proposed front_e has 0/11 3-way and 0/11 refined 2-way agreement (neighbors={'back_ou': 9, 'back_a': 2}).",
+        "S1_STRUCTURAL: phonogram 'de2' (CV) matches EXP01 p_logo=0.32."
+      ]
+    },
+    {
+      "char": "𘱰",
+      "codepoint": "U+18C70",
+      "hohhot_id": 350,
+      "kane_no": "350",
+      "page": 809,
+      "reading_or_gloss": "d2",
+      "norm_reading": "d",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "C",
+        "onset": "d",
+        "nucleus": null,
+        "coda": null,
+        "primary_vowel": null,
+        "harmony_3way": null,
+        "harmony_2way": null
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 3,
+      "freq_blind": 0,
+      "freq_all": 3,
+      "full_p_initial_all": 0.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.0406,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": "back_ou",
+      "exp02_harmony_conf": 0.5819,
+      "exp02_pred_shape": "VC",
+      "exp02_p_vinit": 0.6314,
+      "exp05_tier": "TIER_B_FEATURE_CONSTRAINED",
+      "exp05_top3": [
+        "t",
+        "tu",
+        "to"
+      ],
+      "exp07_pred_vowel": "o",
+      "exp07_pred_conf": 0.743,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "no_vowel_or_semantic_gloss",
+          "n_h3_neighbors": 4,
+          "nb_h3_counts": {
+            "back_ou": 3,
+            "front_e": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 3,
+            "front": 1
+          },
+          "nb_h2_ref4_counts": {
+            "front": 4
+          },
+          "H_fb": 1.1109,
+          "H_fb_n_front_e": 1,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "C",
+          "prop_vowel": null,
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 1.7919,
+          "mong_seqgain": 1.2166,
+          "basq_seqgain": -0.3815,
+          "finn_seqgain": -0.0709,
+          "mong_minus_max_ctrl": 1.2874,
+          "n_mong_hits": 2,
+          "witnesses": [
+            {
+              "block": "𘬝𘱰",
+              "freq": 2,
+              "frame": "mo[d]",
+              "transcribed": "mod",
+              "mong_score": 1.792,
+              "cognate_gloss": "EXACT Dagur: mood (tree)"
+            },
+            {
+              "block": "𘬝𘱰𘲦",
+              "freq": 1,
+              "frame": "mo[d]en",
+              "transcribed": "moden",
+              "mong_score": 1.792,
+              "cognate_gloss": "EXACT Dagur: mood (tree)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "no_vowel_or_semantic_gloss",
+          "n_h3_neighbors": 4,
+          "nb_h3_counts": {
+            "back_ou": 3,
+            "front_e": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 3,
+            "front": 1
+          },
+          "nb_h2_ref4_counts": {
+            "front": 4
+          },
+          "H_fb": 1.1109,
+          "H_fb_n_front_e": 1,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "C",
+          "prop_vowel": null,
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 1.7919,
+          "mong_seqgain": 1.2166,
+          "basq_seqgain": -0.3815,
+          "finn_seqgain": -0.0709,
+          "mong_minus_max_ctrl": 1.2874,
+          "n_mong_hits": 2,
+          "witnesses": [
+            {
+              "block": "𘬝𘱰",
+              "freq": 2,
+              "frame": "mo[d]",
+              "transcribed": "mod",
+              "mong_score": 1.792,
+              "cognate_gloss": "EXACT Dagur: mood (tree)"
+            },
+            {
+              "block": "𘬝𘱰𘲦",
+              "freq": 1,
+              "frame": "mo[d]en",
+              "transcribed": "moden",
+              "mong_score": 1.792,
+              "cognate_gloss": "EXACT Dagur: mood (tree)"
+            }
+          ]
+        }
+      },
+      "verdict": "INDEPENDENTLY_CORROBORATED",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: phonogram 'd2' (C) matches EXP01 p_logo=0.04 AND non-initial coda distribution (p_init=0.00, EXP02 p_vinit=0.63).",
+        "S4_COGNATE_SEQGAIN: MongSG=+1.217 > max(Basq=-0.382, Finn=-0.071) (margin=+1.287, hits=2/2)."
+      ]
+    },
+    {
+      "char": "𘱽",
+      "codepoint": "U+18C7D",
+      "hohhot_id": 363,
+      "kane_no": "363",
+      "page": 810,
+      "reading_or_gloss": "che",
+      "norm_reading": "che",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "ch",
+        "nucleus": "e",
+        "coda": null,
+        "primary_vowel": "e",
+        "harmony_3way": "front_e",
+        "harmony_2way": "front"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 1,
+      "freq_blind": 2,
+      "freq_all": 3,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.4688,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "front_e",
+          "prop_h2": "front",
+          "n_h3_neighbors": 2,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 2,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 2,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "back_a": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2
+          },
+          "H_fb": -1.595,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 2,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": true,
+          "prop_shape": "CV",
+          "prop_vowel": "e",
+          "n_triggers": 1,
+          "n_matches": 0,
+          "match_rate": 0.0,
+          "n_triggers_non_i": 1,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": 0.0,
+          "triggers": [
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "a",
+              "neighbor_vowel": "a",
+              "count": 1,
+              "exact_match": false
+            }
+          ]
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 0.8382,
+          "mong_seqgain": 0.3722,
+          "basq_seqgain": -0.2703,
+          "finn_seqgain": -0.2377,
+          "mong_minus_max_ctrl": 0.6099,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘱽𘯺𘲑",
+              "freq": 1,
+              "frame": "[che]aar",
+              "transcribed": "cheaar",
+              "mong_score": 0.838,
+              "cognate_gloss": "1-ED Mongolic/SH match"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "front_e",
+          "prop_h2": "front",
+          "n_h3_neighbors": 6,
+          "h3_match_tokens": 1,
+          "h3_agree_rate": 0.1667,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 6,
+          "h2_kane_agree_rate": 0.1667,
+          "n_h2_ref4_neighbors": 6,
+          "h2_ref4_match_tokens": 1,
+          "h2_ref4_agree_rate": 0.1667,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "back_a": 5,
+            "front_e": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 5,
+            "front": 1
+          },
+          "nb_h2_ref4_counts": {
+            "back": 5,
+            "front": 1
+          },
+          "H_fb": -1.2706,
+          "H_fb_n_front_e": 1,
+          "H_fb_n_back_a": 5,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": true,
+          "prop_shape": "CV",
+          "prop_vowel": "e",
+          "n_triggers": 2,
+          "n_matches": 0,
+          "match_rate": 0.0,
+          "n_triggers_non_i": 2,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": 0.0,
+          "triggers": [
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "a",
+              "neighbor_vowel": "a",
+              "count": 2,
+              "exact_match": false
+            }
+          ]
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 3,
+          "mong_raw_score": 0.5139,
+          "mong_seqgain": 0.0479,
+          "basq_seqgain": -0.2703,
+          "finn_seqgain": -0.2377,
+          "mong_minus_max_ctrl": 0.2857,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘱽𘯺𘲑",
+              "freq": 2,
+              "frame": "[che]aar",
+              "transcribed": "cheaar",
+              "mong_score": 0.838,
+              "cognate_gloss": "1-ED Mongolic/SH match"
+            },
+            {
+              "block": "𘱽𘭂𘭗𘱦",
+              "freq": 1,
+              "frame": "[che]harier",
+              "transcribed": "cheharier",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "CONFLICTING_EVIDENCE",
+      "verdict_reasons": [
+        "DIR_OVERLAP_CONFLICT: 0/2 non-i directional (C)V->VC matches (proposed vowel 'e' vs triggers [('a', 'a', 2)])."
+      ]
+    },
+    {
+      "char": "𘲎",
+      "codepoint": "U+18C8E",
+      "hohhot_id": 120,
+      "kane_no": "120",
+      "page": 805,
+      "reading_or_gloss": "shi",
+      "norm_reading": "shi",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "sh",
+        "nucleus": "i",
+        "coda": null,
+        "primary_vowel": "i",
+        "harmony_3way": "neutral_i",
+        "harmony_2way": "neutral"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 2,
+      "freq_blind": 1,
+      "freq_all": 3,
+      "full_p_initial_all": 0.3333,
+      "full_p_standalone": 0.3333,
+      "exp01_p_logo": 0.1246,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "neutral_i_transparent",
+          "prop_h3": "neutral_i",
+          "prop_h2": "neutral",
+          "n_h3_neighbors": 2,
+          "nb_h3_counts": {
+            "front_e": 1,
+            "back_ou": 1
+          },
+          "nb_h2_kane_counts": {
+            "front": 1,
+            "back": 1
+          },
+          "nb_h2_ref4_counts": {
+            "front": 1,
+            "back": 1
+          },
+          "H_fb": 1.1109,
+          "H_fb_n_front_e": 1,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "i",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.6413,
+          "basq_seqgain": -0.5664,
+          "finn_seqgain": -0.7579,
+          "mong_minus_max_ctrl": -0.0749,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘬜𘲰𘲎",
+              "freq": 1,
+              "frame": "eiju[shi]",
+              "transcribed": "eijushi",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "neutral_i_transparent",
+          "prop_h3": "neutral_i",
+          "prop_h2": "neutral",
+          "n_h3_neighbors": 3,
+          "nb_h3_counts": {
+            "front_e": 1,
+            "back_ou": 2
+          },
+          "nb_h2_kane_counts": {
+            "front": 1,
+            "back": 2
+          },
+          "nb_h2_ref4_counts": {
+            "front": 1,
+            "back": 2
+          },
+          "H_fb": 1.1109,
+          "H_fb_n_front_e": 1,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "i",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 0.8959,
+          "mong_seqgain": 0.2547,
+          "basq_seqgain": -0.0945,
+          "finn_seqgain": -0.1678,
+          "mong_minus_max_ctrl": 0.3492,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘬜𘲰𘲎",
+              "freq": 1,
+              "frame": "eiju[shi]",
+              "transcribed": "eijushi",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘰷𘲎𘰻",
+              "freq": 1,
+              "frame": "s[shi]du",
+              "transcribed": "sshidu",
+              "mong_score": 1.792,
+              "cognate_gloss": "EXACT WrMong: sidü(n) (tooth; teeth)"
+            }
+          ]
+        }
+      },
+      "verdict": "INDEPENDENTLY_CORROBORATED",
+      "verdict_reasons": [
+        "S1_STRUCTURAL: phonogram 'shi' (CV) matches EXP01 p_logo=0.12.",
+        "S2_HARMONY_NEUTRAL_I: neutral vowel 'i' transparently co-occurs with both front (1) and back (2) neighbors.",
+        "S4_COGNATE_SEQGAIN: MongSG=+0.255 > max(Basq=-0.095, Finn=-0.168) (margin=+0.349, hits=1/2)."
+      ]
+    },
+    {
+      "char": "𘬏",
+      "codepoint": "U+18B0F",
+      "hohhot_id": 10,
+      "kane_no": "010",
+      "page": 803,
+      "reading_or_gloss": "hoii",
+      "norm_reading": "hoii",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "h",
+        "nucleus": "oii",
+        "coda": null,
+        "primary_vowel": "o",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 2,
+      "freq_blind": 0,
+      "freq_all": 2,
+      "full_p_initial_all": 0.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.0222,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "o",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 1.3601,
+          "mong_seqgain": 0.8979,
+          "basq_seqgain": 0.093,
+          "finn_seqgain": -0.3644,
+          "mong_minus_max_ctrl": 0.8049,
+          "n_mong_hits": 2,
+          "witnesses": [
+            {
+              "block": "𘱤𘬏",
+              "freq": 1,
+              "frame": "i[hoii]",
+              "transcribed": "ihoii",
+              "mong_score": 0.979,
+              "cognate_gloss": "1-ED MidMong(SH): hoi (SH freq=4)"
+            },
+            {
+              "block": "𘱥𘬏",
+              "freq": 1,
+              "frame": "x[hoii]",
+              "transcribed": "xhoii",
+              "mong_score": 1.741,
+              "cognate_gloss": "EXACT MidMong(SH): hoi (SH freq=4)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "o",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 1.3601,
+          "mong_seqgain": 0.8979,
+          "basq_seqgain": 0.093,
+          "finn_seqgain": -0.3644,
+          "mong_minus_max_ctrl": 0.8049,
+          "n_mong_hits": 2,
+          "witnesses": [
+            {
+              "block": "𘱤𘬏",
+              "freq": 1,
+              "frame": "i[hoii]",
+              "transcribed": "ihoii",
+              "mong_score": 0.979,
+              "cognate_gloss": "1-ED MidMong(SH): hoi (SH freq=4)"
+            },
+            {
+              "block": "𘱥𘬏",
+              "freq": 1,
+              "frame": "x[hoii]",
+              "transcribed": "xhoii",
+              "mong_score": 1.741,
+              "cognate_gloss": "EXACT MidMong(SH): hoi (SH freq=4)"
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=2, freq_exp=2). Notable anecdotal cognate signal: MongSG=+0.898 (margin=+0.805)."
+      ]
+    },
+    {
+      "char": "𘬯",
+      "codepoint": "U+18B2F",
+      "hohhot_id": 38,
+      "kane_no": "038",
+      "page": 804,
+      "reading_or_gloss": "ri3",
+      "norm_reading": "ri",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "r",
+        "nucleus": "i",
+        "coda": null,
+        "primary_vowel": "i",
+        "harmony_3way": "neutral_i",
+        "harmony_2way": "neutral"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 0,
+      "freq_blind": 2,
+      "freq_all": 2,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": null,
+      "exp01_predicted_class": null,
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "neutral_i_transparent",
+          "prop_h3": "neutral_i",
+          "prop_h2": "neutral",
+          "n_h3_neighbors": 0,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "i",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "neutral_i_transparent",
+          "prop_h3": "neutral_i",
+          "prop_h2": "neutral",
+          "n_h3_neighbors": 2,
+          "nb_h3_counts": {
+            "back_a": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2
+          },
+          "H_fb": -1.595,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 2
+        },
+        "dir_overlap": {
+          "evaluable": true,
+          "prop_shape": "CV",
+          "prop_vowel": "i",
+          "n_triggers": 2,
+          "n_matches": 0,
+          "match_rate": 0.0,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": [
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "al",
+              "neighbor_vowel": "a",
+              "count": 2,
+              "exact_match": false
+            }
+          ]
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 0.8797,
+          "mong_seqgain": 0.1401,
+          "basq_seqgain": 0.1371,
+          "finn_seqgain": -0.5486,
+          "mong_minus_max_ctrl": 0.0031,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘬯𘮅",
+              "freq": 2,
+              "frame": "[ri]al",
+              "transcribed": "rial",
+              "mong_score": 0.88,
+              "cognate_gloss": "1-ED Mongolic/SH match"
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=2, freq_exp=0)."
+      ]
+    },
+    {
+      "char": "𘬹",
+      "codepoint": "U+18B39",
+      "hohhot_id": 43,
+      "kane_no": "043",
+      "page": 804,
+      "reading_or_gloss": "mod",
+      "norm_reading": "mod",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "m",
+        "nucleus": "o",
+        "coda": "d",
+        "primary_vowel": "o",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 1,
+      "freq_blind": 1,
+      "freq_all": 2,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.4688,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 2,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 2,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 2,
+          "h2_ref4_match_tokens": 2,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2
+          },
+          "H_fb": -1.595,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 2,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "o",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 1.0057,
+          "mong_seqgain": 0.4357,
+          "basq_seqgain": 1.4135,
+          "finn_seqgain": 0.921,
+          "mong_minus_max_ctrl": -0.9779,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘬹𘯺𘮢",
+              "freq": 1,
+              "frame": "[mod]aan",
+              "transcribed": "modaan",
+              "mong_score": 1.006,
+              "cognate_gloss": "1-ED Khamn: odaan (slow)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 4,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 4,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 4,
+          "h2_ref4_match_tokens": 4,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 4
+          },
+          "nb_h2_kane_counts": {
+            "back": 4
+          },
+          "nb_h2_ref4_counts": {
+            "back": 4
+          },
+          "H_fb": -2.1812,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 4,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "o",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 1.0057,
+          "mong_seqgain": 0.4357,
+          "basq_seqgain": 1.4135,
+          "finn_seqgain": 0.921,
+          "mong_minus_max_ctrl": -0.9779,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘬹𘯺𘮢",
+              "freq": 2,
+              "frame": "[mod]aan",
+              "transcribed": "modaan",
+              "mong_score": 1.006,
+              "cognate_gloss": "1-ED Khamn: odaan (slow)"
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=2, freq_exp=1)."
+      ]
+    },
+    {
+      "char": "𘯿",
+      "codepoint": "U+18BFF",
+      "hohhot_id": 193,
+      "kane_no": "193",
+      "page": 806,
+      "reading_or_gloss": "nas",
+      "norm_reading": "nas",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "n",
+        "nucleus": "a",
+        "coda": "s",
+        "primary_vowel": "a",
+        "harmony_3way": "back_a",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 2,
+      "freq_blind": 0,
+      "freq_all": 2,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.6678,
+      "exp01_predicted_class": "LIKELY_LOGOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_a",
+          "prop_h2": "back",
+          "n_h3_neighbors": 2,
+          "h3_match_tokens": 2,
+          "h3_agree_rate": 1.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 2,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 2,
+          "h2_ref4_match_tokens": 2,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2
+          },
+          "H_fb": -1.595,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 2,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "a",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 1.8847,
+          "mong_seqgain": 1.1017,
+          "basq_seqgain": -0.6727,
+          "finn_seqgain": 0.2172,
+          "mong_minus_max_ctrl": 0.8845,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘯿𘮇",
+              "freq": 2,
+              "frame": "[nas]ad",
+              "transcribed": "nasad",
+              "mong_score": 1.885,
+              "cognate_gloss": "EXACT Dagur: nas (age)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_a",
+          "prop_h2": "back",
+          "n_h3_neighbors": 2,
+          "h3_match_tokens": 2,
+          "h3_agree_rate": 1.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 2,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 2,
+          "h2_ref4_match_tokens": 2,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2
+          },
+          "H_fb": -1.595,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 2,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "a",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 1.8847,
+          "mong_seqgain": 1.1017,
+          "basq_seqgain": -0.6727,
+          "finn_seqgain": 0.2172,
+          "mong_minus_max_ctrl": 0.8845,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘯿𘮇",
+              "freq": 2,
+              "frame": "[nas]ad",
+              "transcribed": "nasad",
+              "mong_score": 1.885,
+              "cognate_gloss": "EXACT Dagur: nas (age)"
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=2, freq_exp=2). Notable anecdotal cognate signal: MongSG=+1.102 (margin=+0.884)."
+      ]
+    },
+    {
+      "char": "𘲖",
+      "codepoint": "U+18C96",
+      "hohhot_id": 128,
+      "kane_no": "128",
+      "page": 805,
+      "reading_or_gloss": "ri2",
+      "norm_reading": "ri",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "r",
+        "nucleus": "i",
+        "coda": null,
+        "primary_vowel": "i",
+        "harmony_3way": "neutral_i",
+        "harmony_2way": "neutral"
+      },
+      "notes": "Source differs from alternative zhi2 transcription in BabelStone.",
+      "competing_readings": [
+        "zhi2 (BabelStone alternative)"
+      ],
+      "freq_explore": 1,
+      "freq_blind": 1,
+      "freq_all": 2,
+      "full_p_initial_all": 0.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.1384,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "neutral_i_transparent",
+          "prop_h3": "neutral_i",
+          "prop_h2": "neutral",
+          "n_h3_neighbors": 2,
+          "nb_h3_counts": {
+            "front_e": 1,
+            "back_ou": 1
+          },
+          "nb_h2_kane_counts": {
+            "front": 1,
+            "back": 1
+          },
+          "nb_h2_ref4_counts": {
+            "front": 2
+          },
+          "H_fb": 1.1109,
+          "H_fb_n_front_e": 1,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": true,
+          "prop_shape": "CV",
+          "prop_vowel": "i",
+          "n_triggers": 1,
+          "n_matches": 0,
+          "match_rate": 0.0,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": [
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "ei",
+              "neighbor_vowel": "e",
+              "count": 1,
+              "exact_match": false
+            }
+          ]
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.7396,
+          "basq_seqgain": -0.7364,
+          "finn_seqgain": -0.5486,
+          "mong_minus_max_ctrl": -0.191,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘱥𘲖𘬜𘲚𘲳",
+              "freq": 1,
+              "frame": "x[ri]eiuji",
+              "transcribed": "xrieiuji",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "neutral_i_transparent",
+          "prop_h3": "neutral_i",
+          "prop_h2": "neutral",
+          "n_h3_neighbors": 3,
+          "nb_h3_counts": {
+            "front_e": 2,
+            "back_ou": 1
+          },
+          "nb_h2_kane_counts": {
+            "front": 2,
+            "back": 1
+          },
+          "nb_h2_ref4_counts": {
+            "front": 3
+          },
+          "H_fb": 1.6242,
+          "H_fb_n_front_e": 2,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": true,
+          "prop_shape": "CV",
+          "prop_vowel": "i",
+          "n_triggers": 2,
+          "n_matches": 0,
+          "match_rate": 0.0,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": [
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "ei",
+              "neighbor_vowel": "e",
+              "count": 2,
+              "exact_match": false
+            }
+          ]
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 2,
+          "n_anchored_tokens": 2,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.7396,
+          "basq_seqgain": -0.7364,
+          "finn_seqgain": -0.1449,
+          "mong_minus_max_ctrl": -0.5947,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘱥𘲖𘬜𘭢",
+              "freq": 1,
+              "frame": "x[ri]eiii",
+              "transcribed": "xrieiii",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            },
+            {
+              "block": "𘱥𘲖𘬜𘲚𘲳",
+              "freq": 1,
+              "frame": "x[ri]eiuji",
+              "transcribed": "xrieiuji",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=2, freq_exp=1)."
+      ]
+    },
+    {
+      "char": "𘬸",
+      "codepoint": "U+18B38",
+      "hohhot_id": 42,
+      "kane_no": "042",
+      "page": 804,
+      "reading_or_gloss": "kus",
+      "norm_reading": "kus",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "k",
+        "nucleus": "u",
+        "coda": "s",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 1,
+      "freq_blind": 0,
+      "freq_all": 1,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.4371,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 1,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 1,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 1,
+          "h2_ref4_match_tokens": 1,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 1
+          },
+          "nb_h2_ref4_counts": {
+            "back": 1
+          },
+          "H_fb": -1.0866,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 1,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 0.9933,
+          "mong_seqgain": 0.0904,
+          "basq_seqgain": 0.4456,
+          "finn_seqgain": 0.3795,
+          "mong_minus_max_ctrl": -0.3552,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘬸𘯺",
+              "freq": 1,
+              "frame": "[kus]a",
+              "transcribed": "kusa",
+              "mong_score": 0.993,
+              "cognate_gloss": "1-ED WrMong: γuwa (beautiful; fine)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 1,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 1,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 1,
+          "h2_ref4_match_tokens": 1,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 1
+          },
+          "nb_h2_ref4_counts": {
+            "back": 1
+          },
+          "H_fb": -1.0866,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 1,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 0.9933,
+          "mong_seqgain": 0.0904,
+          "basq_seqgain": 0.4456,
+          "finn_seqgain": 0.3795,
+          "mong_minus_max_ctrl": -0.3552,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘬸𘯺",
+              "freq": 1,
+              "frame": "[kus]a",
+              "transcribed": "kusa",
+              "mong_score": 0.993,
+              "cognate_gloss": "1-ED WrMong: γuwa (beautiful; fine)"
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=1, freq_exp=1)."
+      ]
+    },
+    {
+      "char": "𘭳",
+      "codepoint": "U+18B73",
+      "hohhot_id": 91,
+      "kane_no": "091",
+      "page": 805,
+      "reading_or_gloss": "do2",
+      "norm_reading": "do",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "d",
+        "nucleus": "o",
+        "coda": null,
+        "primary_vowel": "o",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 0,
+      "freq_blind": 1,
+      "freq_all": 1,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": null,
+      "exp01_predicted_class": null,
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "o",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 2,
+          "h3_match_tokens": 2,
+          "h3_agree_rate": 1.0,
+          "dom_h3": "back_ou",
+          "dom_h3_match": true,
+          "n_h2_kane_neighbors": 2,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 2,
+          "h2_ref4_match_tokens": 2,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_ou": 2
+          },
+          "nb_h2_kane_counts": {
+            "back": 2
+          },
+          "nb_h2_ref4_counts": {
+            "back": 2
+          },
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": true,
+          "prop_shape": "CV",
+          "prop_vowel": "o",
+          "n_triggers": 1,
+          "n_matches": 0,
+          "match_rate": 0.0,
+          "n_triggers_non_i": 1,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": 0.0,
+          "triggers": [
+            {
+              "direction": "target_CV->right_VC",
+              "neighbor": "ul",
+              "neighbor_vowel": "u",
+              "count": 1,
+              "exact_match": false
+            }
+          ]
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 1.0057,
+          "mong_seqgain": 0.4699,
+          "basq_seqgain": -0.5378,
+          "finn_seqgain": -0.469,
+          "mong_minus_max_ctrl": 0.9389,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘭳𘲀𘲲",
+              "freq": 1,
+              "frame": "[do]ulhu",
+              "transcribed": "doulhu",
+              "mong_score": 1.006,
+              "cognate_gloss": "1-ED Dagur: doullu (limp)"
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=1, freq_exp=0). Notable anecdotal cognate signal: MongSG=+0.470 (margin=+0.939)."
+      ]
+    },
+    {
+      "char": "𘯠",
+      "codepoint": "U+18BE0",
+      "hohhot_id": 173,
+      "kane_no": "173",
+      "page": 806,
+      "reading_or_gloss": "jel",
+      "norm_reading": "jel",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "j",
+        "nucleus": "e",
+        "coda": "l",
+        "primary_vowel": "e",
+        "harmony_3way": "front_e",
+        "harmony_2way": "front"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 1,
+      "freq_blind": 0,
+      "freq_all": 1,
+      "full_p_initial_all": 0.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.06,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "front_e",
+          "prop_h2": "front",
+          "n_h3_neighbors": 1,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 1,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 1,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "back_a": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 1
+          },
+          "nb_h2_ref4_counts": {
+            "back": 1
+          },
+          "H_fb": -1.0866,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 1,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "e",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "front_e",
+          "prop_h2": "front",
+          "n_h3_neighbors": 1,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 1,
+          "h2_kane_agree_rate": 0.0,
+          "n_h2_ref4_neighbors": 1,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": 0.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": false,
+          "nb_h3_counts": {
+            "back_a": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 1
+          },
+          "nb_h2_ref4_counts": {
+            "back": 1
+          },
+          "H_fb": -1.0866,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 1,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "e",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=1, freq_exp=1)."
+      ]
+    },
+    {
+      "char": "𘰅",
+      "codepoint": "U+18C05",
+      "hohhot_id": 198,
+      "kane_no": "198",
+      "page": 806,
+      "reading_or_gloss": "hiu",
+      "norm_reading": "hiu",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "h",
+        "nucleus": "iu",
+        "coda": null,
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 0,
+      "freq_blind": 1,
+      "freq_all": 1,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": null,
+      "exp01_predicted_class": null,
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=1, freq_exp=0)."
+      ]
+    },
+    {
+      "char": "𘰖",
+      "codepoint": "U+18C16",
+      "hohhot_id": 223,
+      "kane_no": "223",
+      "page": 807,
+      "reading_or_gloss": "mu2",
+      "norm_reading": "mu",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CV",
+        "onset": "m",
+        "nucleus": "u",
+        "coda": null,
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 1,
+      "freq_blind": 0,
+      "freq_all": 1,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.4371,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 1.8847,
+          "mong_seqgain": 1.3348,
+          "basq_seqgain": -0.2121,
+          "finn_seqgain": 1.4231,
+          "mong_minus_max_ctrl": -0.0883,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘰖𘰭",
+              "freq": 1,
+              "frame": "[mu]n",
+              "transcribed": "mun",
+              "mong_score": 1.885,
+              "cognate_gloss": "EXACT MidMong(SH): mün (SH freq=12)"
+            }
+          ]
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CV",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 1.8847,
+          "mong_seqgain": 1.3348,
+          "basq_seqgain": -0.2121,
+          "finn_seqgain": 1.4231,
+          "mong_minus_max_ctrl": -0.0883,
+          "n_mong_hits": 1,
+          "witnesses": [
+            {
+              "block": "𘰖𘰭",
+              "freq": 1,
+              "frame": "[mu]n",
+              "transcribed": "mun",
+              "mong_score": 1.885,
+              "cognate_gloss": "EXACT MidMong(SH): mün (SH freq=12)"
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=1, freq_exp=1)."
+      ]
+    },
+    {
+      "char": "𘱨",
+      "codepoint": "U+18C68",
+      "hohhot_id": 342,
+      "kane_no": "342",
+      "page": 809,
+      "reading_or_gloss": "WINE",
+      "norm_reading": null,
+      "kind": "semantic_gloss",
+      "phonology": null,
+      "notes": "Semantic gloss only, not a phonetic value. Competing uid~ud proposal: https://journal.num.edu.mn/ms/article/view/10331",
+      "competing_readings": [
+        "uid~ud (Tamirilaga 2025, unconfirmed)"
+      ],
+      "freq_explore": 1,
+      "freq_blind": 0,
+      "freq_all": 1,
+      "full_p_initial_all": 1.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": 0.5007,
+      "exp01_predicted_class": "LIKELY_PHONOGRAM",
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": null,
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "no_vowel_or_semantic_gloss",
+          "n_h3_neighbors": 0,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "n_triggers": 0,
+          "n_matches": 0,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": false,
+          "reason": "no_vowel_or_semantic_gloss",
+          "n_h3_neighbors": 0,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "n_triggers": 0,
+          "n_matches": 0,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Semantic gloss only with freq_all=1 (cannot test phonetically)."
+      ]
+    },
+    {
+      "char": "𘳆",
+      "codepoint": "U+18CC6",
+      "hohhot_id": 216,
+      "kane_no": "216",
+      "page": 807,
+      "reading_or_gloss": "hus",
+      "norm_reading": "hus",
+      "kind": "published_transcription",
+      "phonology": {
+        "syllable_type": "CVC",
+        "onset": "h",
+        "nucleus": "u",
+        "coda": "s",
+        "primary_vowel": "u",
+        "harmony_3way": "back_ou",
+        "harmony_2way": "back"
+      },
+      "notes": "",
+      "competing_readings": [],
+      "freq_explore": 0,
+      "freq_blind": 1,
+      "freq_all": 1,
+      "full_p_initial_all": 0.0,
+      "full_p_standalone": 0.0,
+      "exp01_p_logo": null,
+      "exp01_predicted_class": null,
+      "exp06_blind_p_logo": null,
+      "exp02_pred_harmony_3way": null,
+      "exp02_harmony_conf": null,
+      "exp02_pred_shape": null,
+      "exp02_p_vinit": null,
+      "exp05_tier": null,
+      "exp05_top3": null,
+      "exp07_pred_vowel": null,
+      "exp07_pred_conf": null,
+      "babelstone_calendar_anchor": "zodiac_animal_component:{?.hu} = rat",
+      "explore_train": {
+        "harmony": {
+          "evaluable": false,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 0,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": null,
+          "dom_h3": null,
+          "dom_h3_match": null,
+          "n_h2_kane_neighbors": 0,
+          "h2_kane_agree_rate": null,
+          "n_h2_ref4_neighbors": 0,
+          "h2_ref4_match_tokens": 0,
+          "h2_ref4_agree_rate": null,
+          "dom_h2_ref4": null,
+          "dom_h2_ref4_match": null,
+          "nb_h3_counts": {},
+          "nb_h2_kane_counts": {},
+          "nb_h2_ref4_counts": {},
+          "H_fb": null,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 0,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": false,
+          "n_anchored_frames": 0,
+          "mong_seqgain": null,
+          "basq_seqgain": null,
+          "finn_seqgain": null,
+          "mong_minus_max_ctrl": null,
+          "n_mong_hits": 0,
+          "witnesses": []
+        }
+      },
+      "full_8text": {
+        "harmony": {
+          "evaluable": true,
+          "prop_h3": "back_ou",
+          "prop_h2": "back",
+          "n_h3_neighbors": 1,
+          "h3_match_tokens": 0,
+          "h3_agree_rate": 0.0,
+          "dom_h3": "back_a",
+          "dom_h3_match": false,
+          "n_h2_kane_neighbors": 1,
+          "h2_kane_agree_rate": 1.0,
+          "n_h2_ref4_neighbors": 1,
+          "h2_ref4_match_tokens": 1,
+          "h2_ref4_agree_rate": 1.0,
+          "dom_h2_ref4": "back",
+          "dom_h2_ref4_match": true,
+          "nb_h3_counts": {
+            "back_a": 1
+          },
+          "nb_h2_kane_counts": {
+            "back": 1
+          },
+          "nb_h2_ref4_counts": {
+            "back": 1
+          },
+          "H_fb": -1.0866,
+          "H_fb_n_front_e": 0,
+          "H_fb_n_back_a": 1,
+          "possible_front_rounded_ou": false
+        },
+        "dir_overlap": {
+          "evaluable": false,
+          "prop_shape": "CVC",
+          "prop_vowel": "u",
+          "n_triggers": 0,
+          "n_matches": 0,
+          "match_rate": null,
+          "n_triggers_non_i": 0,
+          "n_matches_non_i": 0,
+          "match_rate_non_i": null,
+          "triggers": []
+        },
+        "seqgain": {
+          "evaluable": true,
+          "n_anchored_frames": 1,
+          "n_anchored_tokens": 1,
+          "mong_raw_score": 0.0,
+          "mong_seqgain": -0.6846,
+          "basq_seqgain": -0.3316,
+          "finn_seqgain": -0.3917,
+          "mong_minus_max_ctrl": -0.353,
+          "n_mong_hits": 0,
+          "witnesses": [
+            {
+              "block": "𘲌𘳆",
+              "freq": 1,
+              "frame": "dau[hus]",
+              "transcribed": "dauhus",
+              "mong_score": 0.0,
+              "cognate_gloss": ""
+            }
+          ]
+        }
+      },
+      "verdict": "UNDERPOWERED",
+      "verdict_reasons": [
+        "Low corpus frequency (freq_all=1, freq_exp=0)."
+      ]
+    }
+  ]
+}

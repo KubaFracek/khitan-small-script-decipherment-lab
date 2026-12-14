@@ -1,0 +1,4951 @@
+{
+  "status": "exploratory_not_confirmatory",
+  "counts": {
+    "lines": 145,
+    "adj": 4003,
+    "adj_clean": 3905,
+    "triple": 3858,
+    "triple_clean": 3685
+  },
+  "duplicate_line_candidates": [
+    {
+      "doc": "EmpressXuanyi_1101",
+      "line": 2,
+      "blocks": 7,
+      "glyphs": 16
+    }
+  ],
+  "tests": {
+    "all": {
+      "227": {
+        "eligible": 1568,
+        "target": 8,
+        "hits": 3,
+        "baseline_hits": 15,
+        "witnesses": [
+          {
+            "doc": "YeluDilie_1092",
+            "line": 9,
+            "block": 18,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘮛𘱀",
+            "next2": "𘲱𘮅𘭂𘲐",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 22,
+            "block": 17,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘮛𘱀",
+            "next2": "𘲱𘮅𘭂𘲐",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 22,
+            "block": 42,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘬘𘲰",
+            "next2": "𘰷𘭢",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 24,
+            "block": 7,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘲱𘯡𘭢",
+            "next2": "𘬥𘱛",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 25,
+            "block": 2,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘬘𘰽",
+            "next2": "𘲭",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 25,
+            "block": 8,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘮛𘱀",
+            "next2": "𘬘𘮱𘱄𘲫",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 34,
+            "block": 19,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘬥𘱓𘭪𘮏",
+            "next2": "𘮯𘱓",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 35,
+            "block": 22,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘯺𘮢𘮧𘱸",
+            "next2": "𘬢𘯺𘮅",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          }
+        ]
+      },
+      "307": {
+        "eligible": 2881,
+        "target": 3,
+        "hits": 3,
+        "baseline_hits": 14,
+        "witnesses": [
+          {
+            "doc": "YeluDilie_1092",
+            "line": 28,
+            "block": 34,
+            "glyphs": "𘮴𘰷𘭢",
+            "reading": "?18BB4.s.ii",
+            "next": "𘯌𘲫",
+            "next2": "𘯥𘲆𘳕",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 17,
+            "block": 26,
+            "glyphs": "𘮴𘰷𘭢",
+            "reading": "?18BB4.s.ii",
+            "next": "𘰗𘲚𘲳",
+            "next2": "𘯥𘲆𘳕",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 21,
+            "block": 33,
+            "glyphs": "𘮴𘰷𘭢",
+            "reading": "?18BB4.s.ii",
+            "next": "𘭃𘭺𘲽",
+            "next2": "𘯥𘲆𘳕",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          }
+        ]
+      },
+      "284": {
+        "eligible": 3685,
+        "target": 6,
+        "hits": 3,
+        "baseline_hits": 3,
+        "witnesses": [
+          {
+            "doc": "YeluDilie_1092",
+            "line": 15,
+            "block": 13,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘲺𘱤",
+            "next2": "𘱆",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 33,
+            "block": 34,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘮧𘲓𘱸",
+            "next2": "𘲉𘰋",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 37,
+            "block": 20,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘱥𘮒𘰱𘲚𘯨",
+            "next2": "𘯥𘬷",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 13,
+            "block": 2,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘲺𘱤",
+            "next2": "𘱆𘰍",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "EmpressXuanyi_1101",
+            "line": 3,
+            "block": 19,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘲺𘱤",
+            "next2": "𘱆",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "EmpressXuanyi_1101",
+            "line": 18,
+            "block": 2,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘰺𘬗𘭂𘲐",
+            "next2": "𘲇",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          }
+        ]
+      },
+      "232": {
+        "eligible": 3027,
+        "target": 3,
+        "hits": 2,
+        "baseline_hits": 15,
+        "witnesses": [
+          {
+            "doc": "YeluDilie_1092",
+            "line": 17,
+            "block": 35,
+            "glyphs": "𘰠𘱤",
+            "reading": "?18C20.i",
+            "next": "𘯺𘲐",
+            "next2": "𘯥𘬷",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 4,
+            "block": 36,
+            "glyphs": "𘰠𘱤",
+            "reading": "?18C20.i",
+            "next": "𘯺𘲐",
+            "next2": "𘰺𘳍𘮇",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 11,
+            "block": 21,
+            "glyphs": "𘰠𘱤",
+            "reading": "?18C20.i",
+            "next": "𘯥𘬷",
+            "next2": "𘲆𘮒",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          }
+        ]
+      }
+    },
+    "without_adjacent_duplicate_lines": {
+      "227": {
+        "eligible": 1568,
+        "target": 8,
+        "hits": 3,
+        "baseline_hits": 15,
+        "witnesses": [
+          {
+            "doc": "YeluDilie_1092",
+            "line": 9,
+            "block": 18,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘮛𘱀",
+            "next2": "𘲱𘮅𘭂𘲐",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 22,
+            "block": 17,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘮛𘱀",
+            "next2": "𘲱𘮅𘭂𘲐",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 22,
+            "block": 42,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘬘𘲰",
+            "next2": "𘰷𘭢",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 24,
+            "block": 7,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘲱𘯡𘭢",
+            "next2": "𘬥𘱛",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 25,
+            "block": 2,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘬘𘰽",
+            "next2": "𘲭",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 25,
+            "block": 8,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘮛𘱀",
+            "next2": "𘬘𘮱𘱄𘲫",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 34,
+            "block": 19,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘬥𘱓𘭪𘮏",
+            "next2": "𘮯𘱓",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 35,
+            "block": 22,
+            "glyphs": "𘰛",
+            "reading": "?18C1B",
+            "next": "𘯺𘮢𘮧𘱸",
+            "next2": "𘬢𘯺𘮅",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          }
+        ]
+      },
+      "307": {
+        "eligible": 2881,
+        "target": 3,
+        "hits": 3,
+        "baseline_hits": 14,
+        "witnesses": [
+          {
+            "doc": "YeluDilie_1092",
+            "line": 28,
+            "block": 34,
+            "glyphs": "𘮴𘰷𘭢",
+            "reading": "?18BB4.s.ii",
+            "next": "𘯌𘲫",
+            "next2": "𘯥𘲆𘳕",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 17,
+            "block": 26,
+            "glyphs": "𘮴𘰷𘭢",
+            "reading": "?18BB4.s.ii",
+            "next": "𘰗𘲚𘲳",
+            "next2": "𘯥𘲆𘳕",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 21,
+            "block": 33,
+            "glyphs": "𘮴𘰷𘭢",
+            "reading": "?18BB4.s.ii",
+            "next": "𘭃𘭺𘲽",
+            "next2": "𘯥𘲆𘳕",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          }
+        ]
+      },
+      "284": {
+        "eligible": 3680,
+        "target": 6,
+        "hits": 3,
+        "baseline_hits": 3,
+        "witnesses": [
+          {
+            "doc": "YeluDilie_1092",
+            "line": 15,
+            "block": 13,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘲺𘱤",
+            "next2": "𘱆",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 33,
+            "block": 34,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘮧𘲓𘱸",
+            "next2": "𘲉𘰋",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "YeluDilie_1092",
+            "line": 37,
+            "block": 20,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘱥𘮒𘰱𘲚𘯨",
+            "next2": "𘯥𘬷",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 13,
+            "block": 2,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘲺𘱤",
+            "next2": "𘱆𘰍",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "EmpressXuanyi_1101",
+            "line": 3,
+            "block": 19,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘲺𘱤",
+            "next2": "𘱆",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "EmpressXuanyi_1101",
+            "line": 18,
+            "block": 2,
+            "glyphs": "𘮜𘭱",
+            "reading": "?18B9C.zu",
+            "next": "𘰺𘬗𘭂𘲐",
+            "next2": "𘲇",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          }
+        ]
+      },
+      "232": {
+        "eligible": 3027,
+        "target": 3,
+        "hits": 2,
+        "baseline_hits": 15,
+        "witnesses": [
+          {
+            "doc": "YeluDilie_1092",
+            "line": 17,
+            "block": 35,
+            "glyphs": "𘰠𘱤",
+            "reading": "?18C20.i",
+            "next": "𘯺𘲐",
+            "next2": "𘯥𘬷",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 4,
+            "block": 36,
+            "glyphs": "𘰠𘱤",
+            "reading": "?18C20.i",
+            "next": "𘯺𘲐",
+            "next2": "𘰺𘳍𘮇",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          },
+          {
+            "doc": "XiaoHudujin_1091",
+            "line": 11,
+            "block": 21,
+            "glyphs": "𘰠𘱤",
+            "reading": "?18C20.i",
+            "next": "𘯥𘬷",
+            "next2": "𘲆𘮒",
+            "clean_pair": true,
+            "clean_triple": true,
+            "duplicate_line": false
+          }
+        ]
+      }
+    }
+  },
+  "frontier": [
+    {
+      "codepoint": "18C1B",
+      "glyph": "𘰛",
+      "kane": "227",
+      "ch1985": [
+        "227"
+      ],
+      "wj2010": [
+        "227"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 16,
+      "documents": 3,
+      "forms": {
+        "𘮉𘰛": 1,
+        "𘰛": 12,
+        "𘰛𘱚": 3
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 6,
+          "block": 37,
+          "glyphs": "𘮉𘰛",
+          "reading": "deu.?18C1B",
+          "next": null,
+          "next2": null,
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 9,
+          "block": 18,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘮛𘱀",
+          "next2": "𘲱𘮅𘭂𘲐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 22,
+          "block": 17,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘮛𘱀",
+          "next2": "𘲱𘮅𘭂𘲐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 22,
+          "block": 42,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘬘𘲰",
+          "next2": "𘰷𘭢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 24,
+          "block": 7,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘲱𘯡𘭢",
+          "next2": "𘬥𘱛",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 25,
+          "block": 2,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘬘𘰽",
+          "next2": "𘲭",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 25,
+          "block": 8,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘮛𘱀",
+          "next2": "𘬘𘮱𘱄𘲫",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 29,
+          "block": 15,
+          "glyphs": "𘰛𘱚",
+          "reading": "?18C1B.g",
+          "next": "𘲭",
+          "next2": "𘯻𘬐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 34,
+          "block": 19,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘬥𘱓𘭪𘮏",
+          "next2": "𘮯𘱓",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 35,
+          "block": 22,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘯺𘮢𘮧𘱸",
+          "next2": "𘬢𘯺𘮅",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 39,
+          "block": 32,
+          "glyphs": "𘰛𘱚",
+          "reading": "?18C1B.g",
+          "next": "𘭕𘲀",
+          "next2": "𘲚𘲳",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 11,
+          "block": 18,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘬕𘲀𘭂𘮅",
+          "next2": "𘱝",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 15,
+          "block": 15,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘯥𘲀𘱤",
+          "next2": "𘮧𘭕𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 25,
+          "block": 34,
+          "glyphs": "𘰛𘱚",
+          "reading": "?18C1B.g",
+          "next": "𘲚𘲴",
+          "next2": "𘯺𘮇𘰕",
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 31,
+          "block": 15,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘱒𘭺",
+          "next2": "𘭩",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Langjun_1134",
+          "line": 3,
+          "block": 7,
+          "glyphs": "𘰛",
+          "reading": "?18C1B",
+          "next": "𘰷𘯜𘯹𘱄𘭂𘮅𘲫",
+          "next2": "𘲫𘱮",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B50",
+      "glyph": "𘭐",
+      "kane": "063",
+      "ch1985": [
+        "63"
+      ],
+      "wj2010": [
+        "063"
+      ],
+      "status": "published_proposal",
+      "proposal": "ETERNAL",
+      "tokens": 12,
+      "documents": 4,
+      "forms": {
+        "𘮧𘭐": 1,
+        "𘭐": 3,
+        "𘭐𘮷𘭂𘮢": 1,
+        "𘭐𘲽𘯠𘲑": 1,
+        "𘭐𘰕": 1,
+        "𘰭𘭐": 1,
+        "𘰜𘭐𘬜𘮡": 1,
+        "𘰜𘭐": 1,
+        "𘲽𘱹𘮄𘭐": 1,
+        "𘭐𘰱": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 25,
+          "block": 7,
+          "glyphs": "𘮧𘭐",
+          "reading": "p.?18B50",
+          "next": "𘰛",
+          "next2": "𘮛𘱀",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 27,
+          "block": 31,
+          "glyphs": "𘭐",
+          "reading": "?18B50",
+          "next": "𘰕𘰹𘮯",
+          "next2": "𘯾𘰕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 29,
+          "block": 43,
+          "glyphs": "𘭐𘮷𘭂𘮢",
+          "reading": "?18B50.?18BB7.ha.an",
+          "next": "𘭕𘭌",
+          "next2": null,
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 38,
+          "block": 1,
+          "glyphs": "𘭐𘲽𘯠𘲑",
+          "reading": "?18B50.c.?18BE0.ar",
+          "next": "𘱆",
+          "next2": "𘮶𘰱𘲲𘱴",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 6,
+          "block": 27,
+          "glyphs": "𘭐",
+          "reading": "?18B50",
+          "next": "𘱛𘳑",
+          "next2": "𘲲𘯶𘮱",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 7,
+          "block": 11,
+          "glyphs": "𘭐",
+          "reading": "?18B50",
+          "next": "𘰕𘲑𘭂𘮅𘲲",
+          "next2": "𘬣𘰷𘱚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 11,
+          "block": 6,
+          "glyphs": "𘭐𘰕",
+          "reading": "?18B50.n",
+          "next": "𘲺",
+          "next2": "𘭧",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 24,
+          "block": 4,
+          "glyphs": "𘰭𘭐",
+          "reading": "n.?18B50",
+          "next": "𘱛𘭪",
+          "next2": "𘭞𘬜𘱮𘲽",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 26,
+          "block": 16,
+          "glyphs": "𘰜𘭐𘬜𘮡",
+          "reading": "lo.?18B50.ei.iu",
+          "next": "𘰭𘯴𘮒",
+          "next2": "𘲲𘮘𘰢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 28,
+          "block": 17,
+          "glyphs": "𘰜𘭐",
+          "reading": "lo.?18B50",
+          "next": "𘰺𘱓𘭪",
+          "next2": "𘯺𘯴𘰕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Shilu_1100",
+          "line": 12,
+          "block": 2,
+          "glyphs": "𘲽𘱹𘮄𘭐",
+          "reading": "c.iau.qu.?18B50",
+          "next": "𘱽𘯺𘲑",
+          "next2": "𘮇",
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "KaesongMirror",
+          "line": 5,
+          "block": 4,
+          "glyphs": "𘭐𘰱",
+          "reading": "?18B50.cen",
+          "next": "𘰺𘯜𘯺",
+          "next2": null,
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BB4",
+      "glyph": "𘮴",
+      "kane": "306",
+      "ch1985": [
+        "307"
+      ],
+      "wj2010": [
+        "307"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 12,
+      "documents": 3,
+      "forms": {
+        "𘮴𘬜": 8,
+        "𘮴𘰷𘭢": 3,
+        "𘮴𘭢": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 3,
+          "block": 17,
+          "glyphs": "𘮴𘬜",
+          "reading": "?18BB4.ei",
+          "next": "𘭅𘭂𘲦",
+          "next2": "𘱥𘰷𘱯𘱪",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 28,
+          "block": 34,
+          "glyphs": "𘮴𘰷𘭢",
+          "reading": "?18BB4.s.ii",
+          "next": "𘯌𘲫",
+          "next2": "𘯥𘲆𘳕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 29,
+          "block": 39,
+          "glyphs": "𘮴𘭢",
+          "reading": "?18BB4.ii",
+          "next": "𘰺𘯡𘮶",
+          "next2": "𘭃𘱚𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 30,
+          "block": 9,
+          "glyphs": "𘮴𘬜",
+          "reading": "?18BB4.ei",
+          "next": "𘰺𘱑𘬪𘱦",
+          "next2": "𘲭",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 39,
+          "block": 15,
+          "glyphs": "𘮴𘬜",
+          "reading": "?18BB4.ei",
+          "next": "𘲌𘱆",
+          "next2": "𘮯𘭂𘲑",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 12,
+          "block": 23,
+          "glyphs": "𘮴𘬜",
+          "reading": "?18BB4.ei",
+          "next": "𘲲𘮘𘰴𘱮𘮽",
+          "next2": "𘯥𘲆𘰎",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 15,
+          "block": 1,
+          "glyphs": "𘮴𘬜",
+          "reading": "?18BB4.ei",
+          "next": "𘲌𘯺𘲐",
+          "next2": "𘯺𘮅𘲲",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 17,
+          "block": 7,
+          "glyphs": "𘮴𘬜",
+          "reading": "?18BB4.ei",
+          "next": "𘲼𘲀𘭂𘲐",
+          "next2": "𘬕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 17,
+          "block": 26,
+          "glyphs": "𘮴𘰷𘭢",
+          "reading": "?18BB4.s.ii",
+          "next": "𘰗𘲚𘲳",
+          "next2": "𘯥𘲆𘳕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 21,
+          "block": 33,
+          "glyphs": "𘮴𘰷𘭢",
+          "reading": "?18BB4.s.ii",
+          "next": "𘭃𘭺𘲽",
+          "next2": "𘯥𘲆𘳕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 32,
+          "block": 20,
+          "glyphs": "𘮴𘬜",
+          "reading": "?18BB4.ei",
+          "next": "𘰭𘲣𘮒",
+          "next2": "𘯝𘯺𘮢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 20,
+          "block": 4,
+          "glyphs": "𘮴𘬜",
+          "reading": "?18BB4.ei",
+          "next": "𘰷𘭕𘮒𘲫",
+          "next2": "𘳈",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BC2",
+      "glyph": "𘯂",
+      "kane": "316",
+      "ch1985": [
+        "316"
+      ],
+      "wj2010": [
+        "316"
+      ],
+      "status": "published_proposal",
+      "proposal": "zhul",
+      "tokens": 10,
+      "documents": 4,
+      "forms": {
+        "𘱘𘯂𘳕": 1,
+        "𘯂": 7,
+        "𘯂𘱸": 1,
+        "𘯂𘰍": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 3,
+          "block": 33,
+          "glyphs": "𘱘𘯂𘳕",
+          "reading": "nai.?18BC2.un",
+          "next": "𘮽𘯛𘱤",
+          "next2": "𘮽𘯛",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 9,
+          "block": 38,
+          "glyphs": "𘯂",
+          "reading": "?18BC2",
+          "next": "𘮦",
+          "next2": "𘲽𘱤𘬪𘰴𘮠",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 14,
+          "block": 33,
+          "glyphs": "𘯂",
+          "reading": "?18BC2",
+          "next": "𘳈𘱄𘭂𘲐",
+          "next2": "𘬥𘭽𘱄𘭽𘲮𘰍",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 15,
+          "block": 11,
+          "glyphs": "𘯂",
+          "reading": "?18BC2",
+          "next": "𘰭𘱤𘯗",
+          "next2": "𘱕𘱸𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 18,
+          "block": 5,
+          "glyphs": "𘯂𘱸",
+          "reading": "?18BC2.en",
+          "next": "𘭕𘲀𘭽𘬜",
+          "next2": "𘯸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 22,
+          "block": 14,
+          "glyphs": "𘯂𘰍",
+          "reading": "?18BC2.de",
+          "next": "𘬜𘲚",
+          "next2": "𘬾𘬜𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 25,
+          "block": 38,
+          "glyphs": "𘯂",
+          "reading": "?18BC2",
+          "next": "𘯱",
+          "next2": "𘬥𘬪𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 38,
+          "block": 3,
+          "glyphs": "𘯂",
+          "reading": "?18BC2",
+          "next": "𘱚𘮒",
+          "next2": "𘰭𘮇𘯣",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 12,
+          "block": 20,
+          "glyphs": "𘯂",
+          "reading": "?18BC2",
+          "next": "𘰷𘯹𘰼𘭸𘱮𘲽",
+          "next2": "𘱏",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "WhitePagodaA",
+          "line": 1,
+          "block": 1,
+          "glyphs": "𘯂",
+          "reading": "?18BC2",
+          "next": "𘲲𘮾𘲆𘯶𘲵",
+          "next2": "𘲡𘲆𘮒",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CD1",
+      "glyph": "𘳑",
+      "kane": "277",
+      "ch1985": null,
+      "wj2010": null,
+      "status": "ligature_component",
+      "proposal": null,
+      "tokens": 10,
+      "documents": 4,
+      "forms": {
+        "𘱛𘳑": 6,
+        "𘱛𘳑𘰕": 3,
+        "𘱛𘳑𘱦": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 3,
+          "block": 8,
+          "glyphs": "𘱛𘳑",
+          "reading": "ia.?18CD1",
+          "next": "𘱑𘭪𘱤",
+          "next2": "𘯍𘰱𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 29,
+          "block": 5,
+          "glyphs": "𘱛𘳑",
+          "reading": "ia.?18CD1",
+          "next": "𘱑𘭪𘱤",
+          "next2": "𘯍𘰱𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 2,
+          "block": 3,
+          "glyphs": "𘱛𘳑𘰕",
+          "reading": "ia.?18CD1.n",
+          "next": "𘲽𘰥𘱸𘲦",
+          "next2": "𘰺𘱄𘭽𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 7,
+          "block": 4,
+          "glyphs": "𘱛𘳑𘰕",
+          "reading": "ia.?18CD1.n",
+          "next": "𘭜𘮽𘲫",
+          "next2": "𘲈",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 8,
+          "block": 39,
+          "glyphs": "𘱛𘳑𘰕",
+          "reading": "ia.?18CD1.n",
+          "next": "𘲈",
+          "next2": "𘯩",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 32,
+          "block": 2,
+          "glyphs": "𘱛𘳑",
+          "reading": "ia.?18CD1",
+          "next": "𘮉𘮒",
+          "next2": "𘰺𘭽𘱄𘭽𘭺𘲽",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 6,
+          "block": 28,
+          "glyphs": "𘱛𘳑",
+          "reading": "ia.?18CD1",
+          "next": "𘲲𘯶𘮱",
+          "next2": "𘭅𘰂𘰱",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 12,
+          "block": 27,
+          "glyphs": "𘱛𘳑𘱦",
+          "reading": "ia.?18CD1.er",
+          "next": "𘯺𘲐",
+          "next2": null,
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 24,
+          "block": 7,
+          "glyphs": "𘱛𘳑",
+          "reading": "ia.?18CD1",
+          "next": "𘰫𘰻𘭲𘲀𘲲𘬐",
+          "next2": "𘲭",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "WhitePagodaA",
+          "line": 4,
+          "block": 1,
+          "glyphs": "𘱛𘳑",
+          "reading": "ia.?18CD1",
+          "next": "𘮧𘲚",
+          "next2": "𘲚𘲀",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C52",
+      "glyph": "𘱒",
+      "kane": "326",
+      "ch1985": [
+        "1985",
+        "326"
+      ],
+      "wj2010": [
+        "2010",
+        "326"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 9,
+      "documents": 3,
+      "forms": {
+        "𘱒𘱄𘭂𘭗𘱸": 1,
+        "𘱒𘱤𘮷𘱯𘱸": 1,
+        "𘱒𘱄𘭂𘲐": 4,
+        "𘱒𘭺": 1,
+        "𘱒𘱄𘭂𘮢𘰍": 1,
+        "𘱒𘱄𘭂𘯺𘮢": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 32,
+          "block": 30,
+          "glyphs": "𘱒𘱄𘭂𘭗𘱸",
+          "reading": "?18C52.l.ha.ri.en",
+          "next": "𘲳𘲦",
+          "next2": "𘭕𘮒",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 36,
+          "block": 5,
+          "glyphs": "𘱒𘱤𘮷𘱯𘱸",
+          "reading": "?18C52.i.?18BB7.ge.en",
+          "next": "𘱚𘲚𘯟",
+          "next2": "𘱆𘮯𘭂𘮈",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 37,
+          "block": 31,
+          "glyphs": "𘱒𘱄𘭂𘲐",
+          "reading": "?18C52.l.ha.ai",
+          "next": "𘭡",
+          "next2": "𘲻𘲐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 4,
+          "block": 5,
+          "glyphs": "𘱒𘱄𘭂𘲐",
+          "reading": "?18C52.l.ha.ai",
+          "next": "𘭚",
+          "next2": "𘬥𘲀𘭲𘮒𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 4,
+          "block": 23,
+          "glyphs": "𘱒𘱄𘭂𘲐",
+          "reading": "?18C52.l.ha.ai",
+          "next": "𘰲",
+          "next2": "𘬓𘰫",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 6,
+          "block": 30,
+          "glyphs": "𘱒𘱄𘭂𘲐",
+          "reading": "?18C52.l.ha.ai",
+          "next": "𘭬",
+          "next2": "𘭖𘱚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 31,
+          "block": 16,
+          "glyphs": "𘱒𘭺",
+          "reading": "?18C52.e",
+          "next": "𘭩",
+          "next2": "𘱚𘱛",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 38,
+          "block": 11,
+          "glyphs": "𘱒𘱄𘭂𘮢𘰍",
+          "reading": "?18C52.l.ha.an.de",
+          "next": "𘭯𘮰",
+          "next2": "𘱚𘮒𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 24,
+          "block": 25,
+          "glyphs": "𘱒𘱄𘭂𘯺𘮢",
+          "reading": "?18C52.l.ha.a.an",
+          "next": "𘱤𘰣𘰍",
+          "next2": "𘭎𘲫",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C5D",
+      "glyph": "𘱝",
+      "kane": "336",
+      "ch1985": [
+        "336"
+      ],
+      "wj2010": [
+        "336"
+      ],
+      "status": "published_proposal",
+      "proposal": "ul2",
+      "tokens": 9,
+      "documents": 3,
+      "forms": {
+        "𘱝": 9
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 11,
+          "block": 16,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": "𘮅𘲚𘲳",
+          "next2": "𘰛",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 11,
+          "block": 20,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": "𘰠𘱤",
+          "next2": "𘯥𘬷",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 13,
+          "block": 15,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": "𘰁𘲲𘱪",
+          "next2": "𘰷𘲦𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 16,
+          "block": 39,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": "𘰺𘰂𘬜𘱤",
+          "next2": "𘰗𘲚𘲳",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 19,
+          "block": 35,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": "𘯺𘮾𘭂𘲐",
+          "next2": "𘬥𘰣𘰷",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 22,
+          "block": 9,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": "𘬜𘲼",
+          "next2": "𘭂𘯺𘮢",
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 23,
+          "block": 10,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": "𘰺𘱴𘯺𘮢",
+          "next2": "𘬝𘰴𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 27,
+          "block": 3,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": "𘮽𘭪",
+          "next2": "𘲇",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Langjun_1134",
+          "line": 2,
+          "block": 14,
+          "glyphs": "𘱝",
+          "reading": "?18C5D",
+          "next": null,
+          "next2": null,
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CA7",
+      "glyph": "𘲧",
+      "kane": "141",
+      "ch1985": [
+        "141"
+      ],
+      "wj2010": [
+        "141"
+      ],
+      "status": "published_proposal",
+      "proposal": "dalu",
+      "tokens": 9,
+      "documents": 3,
+      "forms": {
+        "𘲧𘰭": 1,
+        "𘲧": 5,
+        "𘲧𘱸": 1,
+        "𘲧𘱦": 1,
+        "𘲧𘰍": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 4,
+          "block": 26,
+          "glyphs": "𘲧𘰭",
+          "reading": "?18CA7.n",
+          "next": "𘲽𘰥𘱸𘲦",
+          "next2": "𘰷𘲑𘭂𘮢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 9,
+          "block": 4,
+          "glyphs": "𘲧",
+          "reading": "?18CA7",
+          "next": "𘭃𘱦𘰴",
+          "next2": "𘰷𘮒𘰴",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 11,
+          "block": 25,
+          "glyphs": "𘲧𘱸",
+          "reading": "?18CA7.en",
+          "next": "𘯝",
+          "next2": "𘯥𘬷",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 11,
+          "block": 41,
+          "glyphs": "𘲧𘱦",
+          "reading": "?18CA7.er",
+          "next": "𘰒𘱆",
+          "next2": "𘲤𘭂𘮢𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 26,
+          "block": 33,
+          "glyphs": "𘲧𘰍",
+          "reading": "?18CA7.de",
+          "next": "𘱸",
+          "next2": "𘰺𘱀𘰭",
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 41,
+          "block": 9,
+          "glyphs": "𘲧",
+          "reading": "?18CA7",
+          "next": "𘲺",
+          "next2": "𘭖𘱚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 16,
+          "block": 5,
+          "glyphs": "𘲧",
+          "reading": "?18CA7",
+          "next": "𘲐",
+          "next2": "𘲝",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 29,
+          "block": 25,
+          "glyphs": "𘲧",
+          "reading": "?18CA7",
+          "next": "𘲐",
+          "next2": "𘲐𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 23,
+          "block": 3,
+          "glyphs": "𘲧",
+          "reading": "?18CA7",
+          "next": "𘭁𘲚𘱪𘱄𘱚",
+          "next2": "𘱆𘰍",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BAC",
+      "glyph": "𘮬",
+      "kane": "299",
+      "ch1985": [
+        "299"
+      ],
+      "wj2010": [
+        "299"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 8,
+      "documents": 3,
+      "forms": {
+        "𘲽𘮬": 2,
+        "𘮬𘯺𘯴𘰕𘱦": 1,
+        "𘮬": 5
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 3,
+          "block": 42,
+          "glyphs": "𘲽𘮬",
+          "reading": "c.?18BAC",
+          "next": "𘭖𘱚𘰍",
+          "next2": null,
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 26,
+          "block": 9,
+          "glyphs": "𘮬𘯺𘯴𘰕𘱦",
+          "reading": "?18BAC.a.am.n.er",
+          "next": "𘬢𘲚𘲳",
+          "next2": "𘮛𘱀",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 21,
+          "block": 25,
+          "glyphs": "𘮬",
+          "reading": "?18BAC",
+          "next": "𘰺𘬛𘲢",
+          "next2": "𘬝𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 21,
+          "block": 31,
+          "glyphs": "𘮬",
+          "reading": "?18BAC",
+          "next": "𘱥𘱤",
+          "next2": "𘮴𘰷𘭢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 21,
+          "block": 36,
+          "glyphs": "𘮬",
+          "reading": "?18BAC",
+          "next": "𘲭",
+          "next2": "𘰺𘬛𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 21,
+          "block": 41,
+          "glyphs": "𘮬",
+          "reading": "?18BAC",
+          "next": "𘮧𘲀𘰴𘱤",
+          "next2": "𘭗𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 35,
+          "block": 9,
+          "glyphs": "𘮬",
+          "reading": "?18BAC",
+          "next": "𘮧𘯺𘲑",
+          "next2": "𘱚𘲦𘲫",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 14,
+          "block": 15,
+          "glyphs": "𘲽𘮬",
+          "reading": "c.?18BAC",
+          "next": "𘬥𘮅𘰷",
+          "next2": "𘱥𘭱𘭽𘬜",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CC1",
+      "glyph": "𘳁",
+      "kane": "212",
+      "ch1985": [
+        "212"
+      ],
+      "wj2010": [
+        "212"
+      ],
+      "status": "published_proposal",
+      "proposal": "od2",
+      "tokens": 8,
+      "documents": 2,
+      "forms": {
+        "𘳁𘱤": 5,
+        "𘳁𘲚": 2,
+        "𘳁𘭂𘮅𘲲𘱘": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 8,
+          "block": 31,
+          "glyphs": "𘳁𘱤",
+          "reading": "?18CC1.i",
+          "next": "𘭎𘬪",
+          "next2": "𘲼𘯺𘮡𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 11,
+          "block": 8,
+          "glyphs": "𘳁𘲚",
+          "reading": "?18CC1.u",
+          "next": "𘯥𘬷",
+          "next2": "𘲆𘲦𘰍",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 11,
+          "block": 15,
+          "glyphs": "𘳁𘲚",
+          "reading": "?18CC1.u",
+          "next": "𘱝",
+          "next2": "𘮅𘲚𘲳",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 17,
+          "block": 13,
+          "glyphs": "𘳁𘱤",
+          "reading": "?18CC1.i",
+          "next": "𘯸",
+          "next2": "𘰭𘲵𘰍",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 17,
+          "block": 19,
+          "glyphs": "𘳁𘱤",
+          "reading": "?18CC1.i",
+          "next": "𘭪𘱄𘭲𘯶𘯎",
+          "next2": "𘮽𘲆𘮱𘱸𘰍",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 20,
+          "block": 36,
+          "glyphs": "𘳁𘱤",
+          "reading": "?18CC1.i",
+          "next": "𘰗𘲚𘲳",
+          "next2": "𘯥𘲆𘳕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 34,
+          "block": 21,
+          "glyphs": "𘳁𘱤",
+          "reading": "?18CC1.i",
+          "next": "𘭁𘲚𘲀𘱤",
+          "next2": "𘰗𘲚𘲳𘰴",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 19,
+          "block": 18,
+          "glyphs": "𘳁𘭂𘮅𘲲𘱘",
+          "reading": "?18CC1.ha.al.hu.nai",
+          "next": "𘰺𘰗𘰴𘭢",
+          "next2": "𘮽𘬠𘭪",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B47",
+      "glyph": "𘭇",
+      "kane": "055",
+      "ch1985": [
+        "55"
+      ],
+      "wj2010": [
+        "055"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 6,
+      "documents": 3,
+      "forms": {
+        "𘭕𘭞𘭇𘱄𘲲𘮡": 1,
+        "𘭇𘱤": 1,
+        "𘭇𘱸": 1,
+        "𘭇𘮈": 1,
+        "𘭇𘱄𘭂𘯺𘲑": 1,
+        "𘬥𘭇𘬜𘱸": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 14,
+          "block": 2,
+          "glyphs": "𘭕𘭞𘭇𘱄𘲲𘮡",
+          "reading": "eu.ho.?18B47.l.hu.iu",
+          "next": "𘱥𘭱𘱯𘱦",
+          "next2": "𘭕𘰥",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 17,
+          "block": 30,
+          "glyphs": "𘭇𘱤",
+          "reading": "?18B47.i",
+          "next": "𘭃𘭺",
+          "next2": "𘯥𘲆𘳕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 18,
+          "block": 34,
+          "glyphs": "𘭇𘱸",
+          "reading": "?18B47.en",
+          "next": "𘭕𘲀𘭽𘬜",
+          "next2": "𘰕𘭺",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 21,
+          "block": 29,
+          "glyphs": "𘭇𘮈",
+          "reading": "?18B47.en",
+          "next": "𘰲",
+          "next2": "𘮬",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 28,
+          "block": 36,
+          "glyphs": "𘭇𘱄𘭂𘯺𘲑",
+          "reading": "?18B47.l.ha.a.ar",
+          "next": "𘮊𘯨",
+          "next2": "𘱥𘱆𘲫𘰴𘭢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 15,
+          "block": 5,
+          "glyphs": "𘬥𘭇𘬜𘱸",
+          "reading": "s.?18B47.ei.en",
+          "next": "𘭴𘮒𘰱",
+          "next2": "𘰭𘲐𘲽𘱸𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B61",
+      "glyph": "𘭡",
+      "kane": "079",
+      "ch1985": [
+        "79"
+      ],
+      "wj2010": [
+        "079"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 6,
+      "documents": 2,
+      "forms": {
+        "𘭡": 6
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 4,
+          "block": 18,
+          "glyphs": "𘭡",
+          "reading": "?18B61",
+          "next": "𘰷𘯀",
+          "next2": "𘱚𘱫",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 21,
+          "block": 16,
+          "glyphs": "𘭡",
+          "reading": "?18B61",
+          "next": "𘬥𘭋𘰱𘱦",
+          "next2": "𘯏",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 29,
+          "block": 18,
+          "glyphs": "𘭡",
+          "reading": "?18B61",
+          "next": "𘯻𘮡",
+          "next2": "𘱥𘱆𘰣𘮽𘰕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 37,
+          "block": 32,
+          "glyphs": "𘭡",
+          "reading": "?18B61",
+          "next": "𘲻𘲐",
+          "next2": "𘱥𘭱𘱯𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 15,
+          "block": 5,
+          "glyphs": "𘭡",
+          "reading": "?18B61",
+          "next": "𘭗𘱄𘭲𘲀𘲲",
+          "next2": "𘮽𘲆𘮱𘱄𘲲",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 21,
+          "block": 10,
+          "glyphs": "𘭡",
+          "reading": "?18B61",
+          "next": "𘮧𘲚",
+          "next2": "𘲇",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B9C",
+      "glyph": "𘮜",
+      "kane": "284",
+      "ch1985": [
+        "284"
+      ],
+      "wj2010": [
+        "284"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 6,
+      "documents": 3,
+      "forms": {
+        "𘮜𘭱": 6
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 15,
+          "block": 13,
+          "glyphs": "𘮜𘭱",
+          "reading": "?18B9C.zu",
+          "next": "𘲺𘱤",
+          "next2": "𘱆",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 33,
+          "block": 34,
+          "glyphs": "𘮜𘭱",
+          "reading": "?18B9C.zu",
+          "next": "𘮧𘲓𘱸",
+          "next2": "𘲉𘰋",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 37,
+          "block": 20,
+          "glyphs": "𘮜𘭱",
+          "reading": "?18B9C.zu",
+          "next": "𘱥𘮒𘰱𘲚𘯨",
+          "next2": "𘯥𘬷",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 13,
+          "block": 2,
+          "glyphs": "𘮜𘭱",
+          "reading": "?18B9C.zu",
+          "next": "𘲺𘱤",
+          "next2": "𘱆𘰍",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 3,
+          "block": 19,
+          "glyphs": "𘮜𘭱",
+          "reading": "?18B9C.zu",
+          "next": "𘲺𘱤",
+          "next2": "𘱆",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 18,
+          "block": 2,
+          "glyphs": "𘮜𘭱",
+          "reading": "?18B9C.zu",
+          "next": "𘰺𘬗𘭂𘲐",
+          "next2": "𘲇",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B9F",
+      "glyph": "𘮟",
+      "kane": "287",
+      "ch1985": [
+        "287"
+      ],
+      "wj2010": [
+        "287"
+      ],
+      "status": "published_proposal",
+      "proposal": "xar",
+      "tokens": 6,
+      "documents": 4,
+      "forms": {
+        "𘮟𘲑𘭂𘮅𘲫": 1,
+        "𘮟𘭦": 2,
+        "𘮟𘮅": 1,
+        "𘮟𘰍": 2
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 6,
+          "block": 32,
+          "glyphs": "𘮟𘲑𘭂𘮅𘲫",
+          "reading": "?18B9F.ar.ha.al.un",
+          "next": "𘯏",
+          "next2": "𘲘𘯁",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 13,
+          "block": 23,
+          "glyphs": "𘮟𘭦",
+          "reading": "?18B9F.TENT",
+          "next": "𘮧𘬗𘱤",
+          "next2": "𘬥𘬷𘱄𘭂𘲐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 14,
+          "block": 3,
+          "glyphs": "𘮟𘭦",
+          "reading": "?18B9F.TENT",
+          "next": "𘲽𘰥𘱸",
+          "next2": "𘯟𘲀",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 28,
+          "block": 20,
+          "glyphs": "𘮟𘮅",
+          "reading": "?18B9F.al",
+          "next": "𘰷𘲎𘰻",
+          "next2": "𘱫𘬷",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Shilu_1100",
+          "line": 3,
+          "block": 5,
+          "glyphs": "𘮟𘰍",
+          "reading": "?18B9F.de",
+          "next": "𘮧𘮄𘰻",
+          "next2": "𘲳𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Shilu_1100",
+          "line": 13,
+          "block": 10,
+          "glyphs": "𘮟𘰍",
+          "reading": "?18B9F.de",
+          "next": "𘰩𘱕",
+          "next2": "𘳕",
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C20",
+      "glyph": "𘰠",
+      "kane": "232",
+      "ch1985": [
+        "1985",
+        "232"
+      ],
+      "wj2010": [
+        "2010",
+        "232"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 6,
+      "documents": 3,
+      "forms": {
+        "𘭁𘲚𘰠𘲦𘲑": 1,
+        "𘭁𘲚𘰠𘮘𘰍": 1,
+        "𘰠𘱤": 3,
+        "𘰠𘲫": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 15,
+          "block": 29,
+          "glyphs": "𘭁𘲚𘰠𘲦𘲑",
+          "reading": "li.u.?18C20.en.ar",
+          "next": "𘭁𘲚𘰠𘮘𘰍",
+          "next2": "𘮧𘬠𘭪𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 15,
+          "block": 30,
+          "glyphs": "𘭁𘲚𘰠𘮘𘰍",
+          "reading": "li.u.?18C20.ang.de",
+          "next": "𘮧𘬠𘭪𘱦",
+          "next2": "𘮅𘲲",
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 17,
+          "block": 35,
+          "glyphs": "𘰠𘱤",
+          "reading": "?18C20.i",
+          "next": "𘯺𘲐",
+          "next2": "𘯥𘬷",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 4,
+          "block": 36,
+          "glyphs": "𘰠𘱤",
+          "reading": "?18C20.i",
+          "next": "𘯺𘲐",
+          "next2": "𘰺𘳍𘮇",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 11,
+          "block": 21,
+          "glyphs": "𘰠𘱤",
+          "reading": "?18C20.i",
+          "next": "𘯥𘬷",
+          "next2": "𘲆𘮒",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 14,
+          "block": 18,
+          "glyphs": "𘰠𘲫",
+          "reading": "?18C20.un",
+          "next": "𘯌𘲫",
+          "next2": "𘭖𘱚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B3C",
+      "glyph": "𘬼",
+      "kane": "045",
+      "ch1985": [
+        "45"
+      ],
+      "wj2010": [
+        "045"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 5,
+      "documents": 2,
+      "forms": {
+        "𘬼𘰹𘰮𘮄": 1,
+        "𘰺𘬛𘬼": 1,
+        "𘬼𘱛𘬠": 1,
+        "𘲽𘬼𘭽𘲫": 1,
+        "𘬼𘱄𘲲𘬐": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 5,
+          "block": 31,
+          "glyphs": "𘬼𘰹𘰮𘮄",
+          "reading": "?18B3C.qu.o.qu",
+          "next": "𘰣",
+          "next2": "𘰲",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 15,
+          "block": 10,
+          "glyphs": "𘰺𘬛𘬼",
+          "reading": "t.iu.?18B3C",
+          "next": "𘮽𘮘𘲲𘲐",
+          "next2": "𘮅𘯺𘮢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 16,
+          "block": 4,
+          "glyphs": "𘬼𘱛𘬠",
+          "reading": "?18B3C.ia.iu",
+          "next": "𘰷𘱄𘮽",
+          "next2": "𘰺𘰂𘬜𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 22,
+          "block": 17,
+          "glyphs": "𘲽𘬼𘭽𘲫",
+          "reading": "c.?18B3C.ge.un",
+          "next": "𘯺𘮅",
+          "next2": "𘭗𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 24,
+          "block": 23,
+          "glyphs": "𘬼𘱄𘲲𘬐",
+          "reading": "?18B3C.l.hu.an",
+          "next": "𘬓𘰫",
+          "next2": "𘱒𘱄𘭂𘯺𘮢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BB7",
+      "glyph": "𘮷",
+      "kane": "310",
+      "ch1985": [
+        "310"
+      ],
+      "wj2010": [
+        "310"
+      ],
+      "status": "published_proposal",
+      "proposal": "li4",
+      "tokens": 5,
+      "documents": 1,
+      "forms": {
+        "𘱥𘬱𘮷𘱚𘲦": 1,
+        "𘰺𘰂𘮷𘭂𘮢": 1,
+        "𘱥𘬱𘮷𘱯𘭢": 1,
+        "𘭐𘮷𘭂𘮢": 1,
+        "𘱒𘱤𘮷𘱯𘱸": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 18,
+          "block": 21,
+          "glyphs": "𘱥𘬱𘮷𘱚𘲦",
+          "reading": "x.zai.?18BB7.g.en",
+          "next": "𘬜𘯜𘯶𘲰",
+          "next2": "𘰷𘲫",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 21,
+          "block": 5,
+          "glyphs": "𘰺𘰂𘮷𘭂𘮢",
+          "reading": "t.bu.?18BB7.ha.an",
+          "next": "𘲱𘭂𘲐𘮯𘭂𘭗𘱸",
+          "next2": "𘲜𘭂",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 25,
+          "block": 36,
+          "glyphs": "𘱥𘬱𘮷𘱯𘭢",
+          "reading": "x.zai.?18BB7.ge.ii",
+          "next": "𘯺𘯴𘰕",
+          "next2": "𘭴",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 29,
+          "block": 43,
+          "glyphs": "𘭐𘮷𘭂𘮢",
+          "reading": "?18B50.?18BB7.ha.an",
+          "next": "𘭕𘭌",
+          "next2": null,
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 36,
+          "block": 5,
+          "glyphs": "𘱒𘱤𘮷𘱯𘱸",
+          "reading": "?18C52.i.?18BB7.ge.en",
+          "next": "𘱚𘲚𘯟",
+          "next2": "𘱆𘮯𘭂𘮈",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BBA",
+      "glyph": "𘮺",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "406"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 5,
+      "documents": 1,
+      "forms": {
+        "𘰒𘮺": 1,
+        "𘬔𘮺": 1,
+        "𘯞𘮺𘰍": 1,
+        "𘮽𘮺𘮡": 1,
+        "𘰫𘮺": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 7,
+          "block": 15,
+          "glyphs": "𘰒𘮺",
+          "reading": "au.?18BBA",
+          "next": "𘰒𘯝𘲑𘱤",
+          "next2": "𘯥𘲆𘳕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 23,
+          "block": 32,
+          "glyphs": "𘬔𘮺",
+          "reading": "?18B14.?18BBA",
+          "next": "𘰒𘯝",
+          "next2": "𘬿𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 24,
+          "block": 27,
+          "glyphs": "𘯞𘮺𘰍",
+          "reading": "da.?18BBA.de",
+          "next": "𘮠𘲫",
+          "next2": "𘮧𘯶𘲰𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 25,
+          "block": 22,
+          "glyphs": "𘮽𘮺𘮡",
+          "reading": "b.?18BBA.iu",
+          "next": "𘮽𘭆",
+          "next2": "𘰫𘮺",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 25,
+          "block": 24,
+          "glyphs": "𘰫𘮺",
+          "reading": "u.?18BBA",
+          "next": "𘱐𘮅",
+          "next2": "𘮶",
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CB9",
+      "glyph": "𘲹",
+      "kane": "158",
+      "ch1985": [
+        "158"
+      ],
+      "wj2010": [
+        "158"
+      ],
+      "status": "published_proposal",
+      "proposal": "l4",
+      "tokens": 5,
+      "documents": 3,
+      "forms": {
+        "𘲹𘲐": 1,
+        "𘰓𘲹": 1,
+        "𘮧𘯶𘲹𘭢": 2,
+        "𘲹": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 13,
+          "block": 32,
+          "glyphs": "𘲹𘲐",
+          "reading": "?18CB9.ai",
+          "next": "𘰷𘮽",
+          "next2": "𘱚𘱫",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 39,
+          "block": 7,
+          "glyphs": "𘰓𘲹",
+          "reading": "mu.?18CB9",
+          "next": "𘲚𘲳",
+          "next2": "𘬜𘲚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 4,
+          "block": 20,
+          "glyphs": "𘮧𘯶𘲹𘭢",
+          "reading": "p.o.?18CB9.ii",
+          "next": "𘰺𘱓𘭛𘰴",
+          "next2": "𘮅𘯺",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 13,
+          "block": 29,
+          "glyphs": "𘮧𘯶𘲹𘭢",
+          "reading": "p.o.?18CB9.ii",
+          "next": "𘲇",
+          "next2": "𘰺𘬛𘲢",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Shilu_1100",
+          "line": 14,
+          "block": 8,
+          "glyphs": "𘲹",
+          "reading": "?18CB9",
+          "next": "𘰴",
+          "next2": "𘭂𘲑",
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C69",
+      "glyph": "𘱩",
+      "kane": "343",
+      "ch1985": [
+        "343"
+      ],
+      "wj2010": [
+        "343"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 4,
+      "documents": 2,
+      "forms": {
+        "𘮧𘮅𘰷𘮧𘮅𘱩": 1,
+        "𘮧𘮅𘱩": 1,
+        "𘱩𘰷𘱄𘱥𘲳": 1,
+        "𘱩𘮽": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 28,
+          "block": 12,
+          "glyphs": "𘮧𘮅𘰷𘮧𘮅𘱩",
+          "reading": "p.al.s.p.al.?18C69",
+          "next": "𘰷𘲐",
+          "next2": "𘮧𘭙𘲵",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 38,
+          "block": 25,
+          "glyphs": "𘮧𘮅𘱩",
+          "reading": "p.al.?18C69",
+          "next": "𘰳𘲼𘱦",
+          "next2": "𘰺𘱑𘬪",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 24,
+          "block": 2,
+          "glyphs": "𘱩𘰷𘱄𘱥𘲳",
+          "reading": "?18C69.s.l.x.ji",
+          "next": "𘬜𘲚",
+          "next2": "𘰭𘭐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 25,
+          "block": 1,
+          "glyphs": "𘱩𘮽",
+          "reading": "?18C69.b",
+          "next": "𘱥𘭚𘲢𘱸",
+          "next2": "𘭕𘰕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C8F",
+      "glyph": "𘲏",
+      "kane": "121",
+      "ch1985": [
+        "121"
+      ],
+      "wj2010": [
+        "121"
+      ],
+      "status": "published_proposal",
+      "proposal": "un3",
+      "tokens": 4,
+      "documents": 2,
+      "forms": {
+        "𘬘𘰽𘲏𘱦": 1,
+        "𘮧𘲏": 2,
+        "𘲏𘲦𘭗𘭢": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 3,
+          "block": 1,
+          "glyphs": "𘬘𘰽𘲏𘱦",
+          "reading": "so.or.?18C8F.er",
+          "next": "𘬥𘳍𘰄",
+          "next2": "𘮊𘰥𘱯𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 22,
+          "block": 36,
+          "glyphs": "𘮧𘲏",
+          "reading": "p.?18C8F",
+          "next": "𘮧𘯶𘲰𘭂𘲐",
+          "next2": "𘭗𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 23,
+          "block": 16,
+          "glyphs": "𘲏𘲦𘭗𘭢",
+          "reading": "?18C8F.en.ri.ii",
+          "next": "𘳄𘭂𘲑𘱤",
+          "next2": "𘬦𘬷𘱄𘭂𘲐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 39,
+          "block": 20,
+          "glyphs": "𘮧𘲏",
+          "reading": "p.?18C8F",
+          "next": "𘱛𘭪",
+          "next2": "𘰕𘭺𘰷",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B52",
+      "glyph": "𘭒",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "391"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 3,
+      "documents": 1,
+      "forms": {
+        "𘮽𘭒": 1,
+        "𘭒": 2
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 12,
+          "block": 31,
+          "glyphs": "𘮽𘭒",
+          "reading": "b.?18B52",
+          "next": "𘰺𘱪",
+          "next2": "𘮽𘭌𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 21,
+          "block": 7,
+          "glyphs": "𘭒",
+          "reading": "?18B52",
+          "next": "𘬥𘲆𘯨",
+          "next2": "𘮧𘬗𘱄𘲲",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 24,
+          "block": 5,
+          "glyphs": "𘭒",
+          "reading": "?18B52",
+          "next": "𘭕𘮒",
+          "next2": "𘯹𘯜",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BA3",
+      "glyph": "𘮣",
+      "kane": "291",
+      "ch1985": [
+        "291"
+      ],
+      "wj2010": [
+        "291"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 3,
+      "documents": 2,
+      "forms": {
+        "𘮣𘱦": 1,
+        "𘮣": 2
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 34,
+          "block": 2,
+          "glyphs": "𘮣𘱦",
+          "reading": "?18BA3.er",
+          "next": "𘭃𘭺",
+          "next2": "𘯥𘲆𘳕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 39,
+          "block": 30,
+          "glyphs": "𘮣",
+          "reading": "?18BA3",
+          "next": null,
+          "next2": null,
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 24,
+          "block": 12,
+          "glyphs": "𘮣",
+          "reading": "?18BA3",
+          "next": "𘬹𘯺𘮢",
+          "next2": "𘬥𘭕𘱪𘱄𘱚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BC4",
+      "glyph": "𘯄",
+      "kane": "318",
+      "ch1985": [
+        "318"
+      ],
+      "wj2010": [
+        "318"
+      ],
+      "status": "published_proposal",
+      "proposal": "na2",
+      "tokens": 3,
+      "documents": 2,
+      "forms": {
+        "𘱄𘱤𘯄": 1,
+        "𘯄𘬜": 1,
+        "𘯄𘱦": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 12,
+          "block": 29,
+          "glyphs": "𘱄𘱤𘯄",
+          "reading": "l.i.?18BC4",
+          "next": "𘲈",
+          "next2": "𘬥𘱤𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 14,
+          "block": 30,
+          "glyphs": "𘯄𘬜",
+          "reading": "?18BC4.ei",
+          "next": "𘱄𘯁𘰫",
+          "next2": "𘲜𘬚𘰍𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 37,
+          "block": 21,
+          "glyphs": "𘯄𘱦",
+          "reading": "?18BC4.er",
+          "next": "𘯌𘰱",
+          "next2": "𘲱𘯡",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BC7",
+      "glyph": "𘯇",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "411"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 3,
+      "documents": 1,
+      "forms": {
+        "𘬥𘳍𘮇𘯇": 2,
+        "𘯇𘲚": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 14,
+          "block": 12,
+          "glyphs": "𘬥𘳍𘮇𘯇",
+          "reading": "s.ia.ad.?18BC7",
+          "next": "𘱥𘭕𘲦",
+          "next2": "𘮛𘱀𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 26,
+          "block": 4,
+          "glyphs": "𘯇𘲚",
+          "reading": "?18BC7.u",
+          "next": "𘬦𘱄𘱦",
+          "next2": "𘮧𘯶𘰽",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 30,
+          "block": 15,
+          "glyphs": "𘬥𘳍𘮇𘯇",
+          "reading": "s.ia.ad.?18BC7",
+          "next": "𘰭𘲣𘮒",
+          "next2": "𘲩𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C0C",
+      "glyph": "𘰌",
+      "kane": "204",
+      "ch1985": [
+        "1985",
+        "204"
+      ],
+      "wj2010": [
+        "2010",
+        "204"
+      ],
+      "status": "published_proposal",
+      "proposal": "de2",
+      "tokens": 3,
+      "documents": 2,
+      "forms": {
+        "𘲲𘰌𘬪𘭲𘱆": 1,
+        "𘰌𘮀𘭲𘯶𘯹": 1,
+        "𘰌𘮀𘭲𘯶𘭞": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 20,
+          "block": 44,
+          "glyphs": "𘲲𘰌𘬪𘭲𘱆",
+          "reading": "hu.?18C0C.NINE.o.ui",
+          "next": null,
+          "next2": null,
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 22,
+          "block": 22,
+          "glyphs": "𘰌𘮀𘭲𘯶𘯹",
+          "reading": "?18C0C.da.o.o.zo",
+          "next": "𘲽𘱦",
+          "next2": "𘱥𘬏",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 28,
+          "block": 25,
+          "glyphs": "𘰌𘮀𘭲𘯶𘭞",
+          "reading": "?18C0C.da.o.o.ho",
+          "next": "𘲽𘱓𘭹𘲦",
+          "next2": null,
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C70",
+      "glyph": "𘱰",
+      "kane": "350",
+      "ch1985": [
+        "1985",
+        "350"
+      ],
+      "wj2010": [
+        "2010",
+        "350"
+      ],
+      "status": "published_proposal",
+      "proposal": "d2",
+      "tokens": 3,
+      "documents": 1,
+      "forms": {
+        "𘬝𘱰𘲦": 1,
+        "𘬝𘱰": 2
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 17,
+          "block": 33,
+          "glyphs": "𘬝𘱰𘲦",
+          "reading": "mo.?18C70.en",
+          "next": "𘲽𘱯𘭢",
+          "next2": "𘰝𘲚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 31,
+          "block": 22,
+          "glyphs": "𘬝𘱰",
+          "reading": "mo.?18C70",
+          "next": "𘬥𘯺𘬐",
+          "next2": "𘲭",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 38,
+          "block": 20,
+          "glyphs": "𘬝𘱰",
+          "reading": "mo.?18C70",
+          "next": "𘮶",
+          "next2": "𘬣",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C7D",
+      "glyph": "𘱽",
+      "kane": "363",
+      "ch1985": [
+        "363"
+      ],
+      "wj2010": [
+        "363"
+      ],
+      "status": "published_proposal",
+      "proposal": "che",
+      "tokens": 3,
+      "documents": 2,
+      "forms": {
+        "𘱽𘯺𘲑": 2,
+        "𘱽𘭂𘭗𘱦": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 5,
+          "block": 23,
+          "glyphs": "𘱽𘯺𘲑",
+          "reading": "?18C7D.a.ar",
+          "next": "𘮽𘭽𘰷𘭢",
+          "next2": "𘲝",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Shilu_1100",
+          "line": 4,
+          "block": 1,
+          "glyphs": "𘱽𘭂𘭗𘱦",
+          "reading": "?18C7D.ha.ri.er",
+          "next": "𘬊𘰕",
+          "next2": "𘬥𘱶𘲳",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Shilu_1100",
+          "line": 12,
+          "block": 3,
+          "glyphs": "𘱽𘯺𘲑",
+          "reading": "?18C7D.a.ar",
+          "next": "𘮇",
+          "next2": "𘲫",
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C8E",
+      "glyph": "𘲎",
+      "kane": "120",
+      "ch1985": [
+        "1985",
+        "120"
+      ],
+      "wj2010": [
+        "2010",
+        "120"
+      ],
+      "status": "published_proposal",
+      "proposal": "shi",
+      "tokens": 3,
+      "documents": 3,
+      "forms": {
+        "𘲎": 1,
+        "𘬜𘲰𘲎": 1,
+        "𘰷𘲎𘰻": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 5,
+          "block": 11,
+          "glyphs": "𘲎",
+          "reading": "?18C8E",
+          "next": "𘰂𘰕",
+          "next2": "𘰺𘬗𘭂𘲑𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 39,
+          "block": 11,
+          "glyphs": "𘬜𘲰𘲎",
+          "reading": "ei.ju.?18C8E",
+          "next": "𘯵",
+          "next2": "𘭚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 28,
+          "block": 21,
+          "glyphs": "𘰷𘲎𘰻",
+          "reading": "s.?18C8E.du",
+          "next": "𘱫𘬷",
+          "next2": "𘬥𘭛",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B0F",
+      "glyph": "𘬏",
+      "kane": "010",
+      "ch1985": [
+        "10"
+      ],
+      "wj2010": [
+        "010"
+      ],
+      "status": "published_proposal",
+      "proposal": "hoii",
+      "tokens": 2,
+      "documents": 2,
+      "forms": {
+        "𘱤𘬏": 1,
+        "𘱥𘬏": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 3,
+          "block": 41,
+          "glyphs": "𘱤𘬏",
+          "reading": "i.?18B0F",
+          "next": "𘲽𘮬",
+          "next2": "𘭖𘱚𘰍",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 22,
+          "block": 24,
+          "glyphs": "𘱥𘬏",
+          "reading": "x.?18B0F",
+          "next": "𘱥𘰷𘱯𘱪",
+          "next2": "𘮽𘲢𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B12",
+      "glyph": "𘬒",
+      "kane": "013",
+      "ch1985": [
+        "1985",
+        "13"
+      ],
+      "wj2010": [
+        "2010",
+        "013"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 2,
+      "forms": {
+        "𘬒𘲚𘱪𘱄𘱚": 1,
+        "𘰺𘬛𘬒": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 21,
+          "block": 1,
+          "glyphs": "𘬒𘲚𘱪𘱄𘱚",
+          "reading": "?18B12.u.ud.l.g",
+          "next": "𘰭𘲐𘰣𘭂𘮅𘲲",
+          "next2": "𘲇",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 24,
+          "block": 16,
+          "glyphs": "𘰺𘬛𘬒",
+          "reading": "t.iu.?18B12",
+          "next": "𘯶𘭸",
+          "next2": "𘲭",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B2F",
+      "glyph": "𘬯",
+      "kane": "038",
+      "ch1985": [
+        "38"
+      ],
+      "wj2010": [
+        "038"
+      ],
+      "status": "published_proposal",
+      "proposal": "ri3",
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘬯𘮅": 2
+      },
+      "witnesses": [
+        {
+          "doc": "Shilu_1100",
+          "line": 5,
+          "block": 4,
+          "glyphs": "𘬯𘮅",
+          "reading": "?18B2F.al",
+          "next": "𘱘",
+          "next2": "𘲽𘮡𘰷𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "Shilu_1100",
+          "line": 6,
+          "block": 6,
+          "glyphs": "𘬯𘮅",
+          "reading": "?18B2F.al",
+          "next": "𘱄𘱛𘭂𘮢",
+          "next2": "𘬡𘭲𘱆𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B39",
+      "glyph": "𘬹",
+      "kane": "043",
+      "ch1985": [
+        "43"
+      ],
+      "wj2010": [
+        "043"
+      ],
+      "status": "published_proposal",
+      "proposal": "mod",
+      "tokens": 2,
+      "documents": 2,
+      "forms": {
+        "𘬹𘯺𘮢": 2
+      },
+      "witnesses": [
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 24,
+          "block": 13,
+          "glyphs": "𘬹𘯺𘮢",
+          "reading": "?18B39.a.an",
+          "next": "𘬥𘭕𘱪𘱄𘱚",
+          "next2": "𘱥𘭱𘭽𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "KaesongMirror",
+          "line": 4,
+          "block": 1,
+          "glyphs": "𘬹𘯺𘮢",
+          "reading": "?18B39.a.an",
+          "next": "𘬥𘳍𘰄",
+          "next2": "𘲽𘲜",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B5F",
+      "glyph": "𘭟",
+      "kane": "077",
+      "ch1985": [
+        "77"
+      ],
+      "wj2010": [
+        "077"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘰷𘭞𘭟": 2
+      },
+      "witnesses": [
+        {
+          "doc": "KaesongMirror",
+          "line": 3,
+          "block": 3,
+          "glyphs": "𘰷𘭞𘭟",
+          "reading": "s.ho.?18B5F",
+          "next": "𘰷𘭞𘭟",
+          "next2": "𘱓𘮯𘮡",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "KaesongMirror",
+          "line": 3,
+          "block": 4,
+          "glyphs": "𘰷𘭞𘭟",
+          "reading": "s.ho.?18B5F",
+          "next": "𘱓𘮯𘮡",
+          "next2": null,
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B79",
+      "glyph": "𘭹",
+      "kane": "108",
+      "ch1985": [
+        "108"
+      ],
+      "wj2010": [
+        "108"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘲚𘭹": 1,
+        "𘲽𘱓𘭹𘲦": 1
+      },
+      "witnesses": [
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 7,
+          "block": 20,
+          "glyphs": "𘲚𘭹",
+          "reading": "u.?18B79",
+          "next": "𘮽𘯛𘱤",
+          "next2": "𘮽𘯛",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 28,
+          "block": 26,
+          "glyphs": "𘲽𘱓𘭹𘲦",
+          "reading": "c.ie.?18B79.en",
+          "next": null,
+          "next2": null,
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BB9",
+      "glyph": "𘮹",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "405"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘮹𘲆𘱦": 2
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 3,
+          "block": 13,
+          "glyphs": "𘮹𘲆𘱦",
+          "reading": "?18BB9.u.er",
+          "next": "𘲈",
+          "next2": "𘱇",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 3,
+          "block": 29,
+          "glyphs": "𘮹𘲆𘱦",
+          "reading": "?18BB9.u.er",
+          "next": "𘲈",
+          "next2": "𘱇𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BD8",
+      "glyph": "𘯘",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "451"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘰭𘱤𘯘": 1,
+        "𘰭𘲜𘯘": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 22,
+          "block": 31,
+          "glyphs": "𘰭𘱤𘯘",
+          "reading": "n.i.?18BD8",
+          "next": "𘱕𘱸",
+          "next2": "𘲽𘱤𘬪𘰴𘮠",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 38,
+          "block": 24,
+          "glyphs": "𘰭𘲜𘯘",
+          "reading": "n.m.?18BD8",
+          "next": "𘲱𘮅𘭂𘯺𘮢𘲦",
+          "next2": "𘰊",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BF1",
+      "glyph": "𘯱",
+      "kane": "182",
+      "ch1985": [
+        "182"
+      ],
+      "wj2010": [
+        "182"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘯱": 2
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 10,
+          "block": 28,
+          "glyphs": "𘯱",
+          "reading": "?18BF1",
+          "next": "𘬥𘬪𘲦",
+          "next2": "𘭖𘱚",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 25,
+          "block": 39,
+          "glyphs": "𘯱",
+          "reading": "?18BF1",
+          "next": "𘬥𘬪𘲦",
+          "next2": "𘬝𘰺",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BF3",
+      "glyph": "𘯳",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "431"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘯳𘯺𘮢": 2
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 26,
+          "block": 39,
+          "glyphs": "𘯳𘯺𘮢",
+          "reading": "?18BF3.a.an",
+          "next": "𘱚𘱆𘬚",
+          "next2": "𘲱𘰣𘯜𘲵",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 27,
+          "block": 21,
+          "glyphs": "𘯳𘯺𘮢",
+          "reading": "?18BF3.a.an",
+          "next": "𘲱𘰣𘯜𘲵",
+          "next2": "𘯆𘰺",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BFF",
+      "glyph": "𘯿",
+      "kane": "193",
+      "ch1985": [
+        "193"
+      ],
+      "wj2010": [
+        "193"
+      ],
+      "status": "published_proposal",
+      "proposal": "nas",
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘯿𘮇": 2
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 34,
+          "block": 11,
+          "glyphs": "𘯿𘮇",
+          "reading": "?18BFF.ad",
+          "next": "𘲱𘮅𘭂𘲐",
+          "next2": "𘭃𘭺",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 37,
+          "block": 14,
+          "glyphs": "𘯿𘮇",
+          "reading": "?18BFF.ad",
+          "next": "𘭔𘭢",
+          "next2": "𘭎𘰷𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C00",
+      "glyph": "𘰀",
+      "kane": "194",
+      "ch1985": [
+        "194"
+      ],
+      "wj2010": [
+        "194"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 2,
+      "forms": {
+        "𘰀𘯺": 1,
+        "𘰀": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 27,
+          "block": 18,
+          "glyphs": "𘰀𘯺",
+          "reading": "?18C00.a",
+          "next": "𘬪",
+          "next2": "𘲆𘲀𘱯𘱦",
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 34,
+          "block": 29,
+          "glyphs": "𘰀",
+          "reading": "?18C00",
+          "next": "𘰞𘲑",
+          "next2": null,
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C0B",
+      "glyph": "𘰋",
+      "kane": "203",
+      "ch1985": [
+        "203"
+      ],
+      "wj2010": [
+        "203"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘲉𘰋𘰕": 1,
+        "𘲉𘰋": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 22,
+          "block": 3,
+          "glyphs": "𘲉𘰋𘰕",
+          "reading": "ca.?18C0B.n",
+          "next": "𘱥𘰷𘱯𘰱𘱦",
+          "next2": "𘮦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "YeluDilie_1092",
+          "line": 33,
+          "block": 36,
+          "glyphs": "𘲉𘰋",
+          "reading": "ca.?18C0B",
+          "next": "𘭧",
+          "next2": "𘲳𘲦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C96",
+      "glyph": "𘲖",
+      "kane": "128",
+      "ch1985": [
+        "128"
+      ],
+      "wj2010": [
+        "128"
+      ],
+      "status": "published_proposal",
+      "proposal": "ri2",
+      "tokens": 2,
+      "documents": 2,
+      "forms": {
+        "𘱥𘲖𘬜𘲚𘲳": 1,
+        "𘱥𘲖𘬜𘭢": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 26,
+          "block": 10,
+          "glyphs": "𘱥𘲖𘬜𘲚𘲳",
+          "reading": "x.?18C96.ei.u.ji",
+          "next": "𘰺𘬗𘭂𘲑",
+          "next2": "𘮽𘯛𘮡",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 3,
+          "block": 22,
+          "glyphs": "𘱥𘲖𘬜𘭢",
+          "reading": "x.?18C96.ei.ii",
+          "next": "𘭖𘱚",
+          "next2": "𘬓𘰫𘳕",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C9B",
+      "glyph": "𘲛",
+      "kane": "132",
+      "ch1985": [
+        "132"
+      ],
+      "wj2010": [
+        "132"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 2,
+      "forms": {
+        "𘲛": 1,
+        "𘲛𘲢": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 1,
+          "block": 1,
+          "glyphs": "𘲛",
+          "reading": "?18C9B",
+          "next": "𘰺𘱹𘰻",
+          "next2": "𘬭𘯤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 31,
+          "block": 6,
+          "glyphs": "𘲛𘲢",
+          "reading": "?18C9B.ren",
+          "next": "𘲽𘭢",
+          "next2": "𘲌𘯺𘲑",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CB7",
+      "glyph": "𘲷",
+      "kane": "156",
+      "ch1985": [
+        "156"
+      ],
+      "wj2010": [
+        "156"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 1,
+      "forms": {
+        "𘲷": 2
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 16,
+          "block": 38,
+          "glyphs": "𘲷",
+          "reading": "?18CB7",
+          "next": "𘱝",
+          "next2": "𘰺𘰂𘬜𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 17,
+          "block": 6,
+          "glyphs": "𘲷",
+          "reading": "?18CB7",
+          "next": "𘮴𘬜",
+          "next2": "𘲼𘲀𘭂𘲐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CB8",
+      "glyph": "𘲸",
+      "kane": "157",
+      "ch1985": [
+        "157"
+      ],
+      "wj2010": [
+        "157"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 2,
+      "documents": 2,
+      "forms": {
+        "𘭕𘲸𘰕": 1,
+        "𘮽𘯶𘲸𘭢": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 10,
+          "block": 40,
+          "glyphs": "𘭕𘲸𘰕",
+          "reading": "eu.?18CB8.n",
+          "next": "𘲽𘲲",
+          "next2": "𘮅𘲦𘯞𘰍𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        },
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 22,
+          "block": 5,
+          "glyphs": "𘮽𘯶𘲸𘭢",
+          "reading": "b.o.?18CB8.ii",
+          "next": "𘭃𘱯𘲽𘲦",
+          "next2": "𘬝𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B14",
+      "glyph": "𘬔",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "459"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘬔𘮺": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 23,
+          "block": 32,
+          "glyphs": "𘬔𘮺",
+          "reading": "?18B14.?18BBA",
+          "next": "𘰒𘯝",
+          "next2": "𘬿𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B2C",
+      "glyph": "𘬬",
+      "kane": "035",
+      "ch1985": [
+        "35"
+      ],
+      "wj2010": [
+        "035"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘬬": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 19,
+          "block": 21,
+          "glyphs": "𘬬",
+          "reading": "?18B2C",
+          "next": "𘮧𘯶𘲰𘮽𘰕",
+          "next2": "𘲜𘬚𘱤",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B38",
+      "glyph": "𘬸",
+      "kane": "042",
+      "ch1985": [
+        "42"
+      ],
+      "wj2010": [
+        "042"
+      ],
+      "status": "published_proposal",
+      "proposal": "kus",
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘬸𘯺": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 7,
+          "block": 9,
+          "glyphs": "𘬸𘯺",
+          "reading": "?18B38.a",
+          "next": "𘲽𘯡𘯺",
+          "next2": "𘭽𘱦",
+          "clean_pair": true,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B3D",
+      "glyph": "𘬽",
+      "kane": "046",
+      "ch1985": [
+        "46"
+      ],
+      "wj2010": [
+        "046"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘬽𘮅𘭂𘮅": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 36,
+          "block": 32,
+          "glyphs": "𘬽𘮅𘭂𘮅",
+          "reading": "?18B3D.al.ha.al",
+          "next": "𘭃𘱚𘱦",
+          "next2": "𘭃𘱚𘱸",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B60",
+      "glyph": "𘭠",
+      "kane": "078",
+      "ch1985": [
+        "78"
+      ],
+      "wj2010": [
+        "078"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘭠𘯴𘯹": 1
+      },
+      "witnesses": [
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 20,
+          "block": 23,
+          "glyphs": "𘭠𘯴𘯹",
+          "reading": "?18B60.am.zo",
+          "next": "𘬝𘭽",
+          "next2": "𘯽",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B73",
+      "glyph": "𘭳",
+      "kane": "091",
+      "ch1985": [
+        "91"
+      ],
+      "wj2010": [
+        "091"
+      ],
+      "status": "published_proposal",
+      "proposal": "do2",
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘭳𘲀𘲲": 1
+      },
+      "witnesses": [
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 7,
+          "block": 16,
+          "glyphs": "𘭳𘲀𘲲",
+          "reading": "?18B73.ul.hu",
+          "next": "𘬣𘰷𘱚",
+          "next2": "𘰺𘯡𘭂𘯴",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B82",
+      "glyph": "𘮂",
+      "kane": "065",
+      "ch1985": [
+        "65"
+      ],
+      "wj2010": [
+        "065"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘮂": 1
+      },
+      "witnesses": [
+        {
+          "doc": "WhitePagodaB",
+          "line": 2,
+          "block": 2,
+          "glyphs": "𘮂",
+          "reading": "?18B82",
+          "next": "𘭙",
+          "next2": "𘬐",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18B93",
+      "glyph": "𘮓",
+      "kane": "044",
+      "ch1985": [
+        "44"
+      ],
+      "wj2010": [
+        "044"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘮓": 1
+      },
+      "witnesses": [
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 26,
+          "block": 26,
+          "glyphs": "𘮓",
+          "reading": "?18B93",
+          "next": "𘮀",
+          "next2": "𘲽𘱤𘬪",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BE0",
+      "glyph": "𘯠",
+      "kane": "173",
+      "ch1985": [
+        "173"
+      ],
+      "wj2010": [
+        "173"
+      ],
+      "status": "published_proposal",
+      "proposal": "jel",
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘭐𘲽𘯠𘲑": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 38,
+          "block": 1,
+          "glyphs": "𘭐𘲽𘯠𘲑",
+          "reading": "?18B50.c.?18BE0.ar",
+          "next": "𘱆",
+          "next2": "𘮶𘰱𘲲𘱴",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18BFC",
+      "glyph": "𘯼",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "457"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘮛𘱀𘯼": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 12,
+          "block": 41,
+          "glyphs": "𘮛𘱀𘯼",
+          "reading": "k.em.?18BFC",
+          "next": "𘭩𘰍",
+          "next2": "𘰢𘱤𘲳",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C05",
+      "glyph": "𘰅",
+      "kane": "198",
+      "ch1985": [
+        "198"
+      ],
+      "wj2010": [
+        "198"
+      ],
+      "status": "published_proposal",
+      "proposal": "hiu",
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘰅𘬪": 1
+      },
+      "witnesses": [
+        {
+          "doc": "Shilu_1100",
+          "line": 9,
+          "block": 7,
+          "glyphs": "𘰅𘬪",
+          "reading": "?18C05.NINE",
+          "next": "𘰺𘱑𘬪",
+          "next2": "𘲭",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C14",
+      "glyph": "𘰔",
+      "kane": "221",
+      "ch1985": [
+        "221"
+      ],
+      "wj2010": [
+        "221"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘰔𘬜𘱸": 1
+      },
+      "witnesses": [
+        {
+          "doc": "EmpressXuanyi_1101",
+          "line": 20,
+          "block": 16,
+          "glyphs": "𘰔𘬜𘱸",
+          "reading": "?18C14.ei.en",
+          "next": "𘬘𘲰𘱄𘭲𘲳",
+          "next2": "𘮀",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C16",
+      "glyph": "𘰖",
+      "kane": "223",
+      "ch1985": [
+        "1985",
+        "223"
+      ],
+      "wj2010": [
+        "2010",
+        "223"
+      ],
+      "status": "published_proposal",
+      "proposal": "mu2",
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘰖𘰭": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 39,
+          "block": 24,
+          "glyphs": "𘰖𘰭",
+          "reading": "?18C16.n",
+          "next": "𘰷𘭲𘲀𘲫",
+          "next2": "𘬊",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C1F",
+      "glyph": "𘰟",
+      "kane": "231",
+      "ch1985": [
+        "231"
+      ],
+      "wj2010": [
+        "231"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘰟𘬐": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 37,
+          "block": 17,
+          "glyphs": "𘰟𘬐",
+          "reading": "?18C1F.an",
+          "next": "𘱵𘱄",
+          "next2": "𘭂𘲐𘲆𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C3F",
+      "glyph": "𘰿",
+      "kane": "256",
+      "ch1985": [
+        "256"
+      ],
+      "wj2010": [
+        "256"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘰿": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 14,
+          "block": 9,
+          "glyphs": "𘰿",
+          "reading": "?18C3F",
+          "next": "𘬥𘭕𘯨",
+          "next2": "𘯺𘲐𘱦",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C68",
+      "glyph": "𘱨",
+      "kane": "342",
+      "ch1985": [
+        "342"
+      ],
+      "wj2010": [
+        "342"
+      ],
+      "status": "published_proposal",
+      "proposal": "WINE",
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘱨𘮽𘲝𘲽": 1
+      },
+      "witnesses": [
+        {
+          "doc": "Langjun_1134",
+          "line": 4,
+          "block": 9,
+          "glyphs": "𘱨𘮽𘲝𘲽",
+          "reading": "?18C68.b.TWO.c",
+          "next": "𘱥𘱤𘬪𘲆𘱆",
+          "next2": "𘮧𘬗𘱄𘲫𘯏",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18C99",
+      "glyph": "𘲙",
+      "kane": null,
+      "ch1985": [
+        "4"
+      ],
+      "wj2010": null,
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘮽𘲙": 1
+      },
+      "witnesses": [
+        {
+          "doc": "WhitePagodaA",
+          "line": 1,
+          "block": 7,
+          "glyphs": "𘮽𘲙",
+          "reading": "b.?18C99",
+          "next": null,
+          "next2": null,
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CA5",
+      "glyph": "𘲥",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "444"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘰝𘲥𘲦": 1
+      },
+      "witnesses": [
+        {
+          "doc": "KaesongMirror",
+          "line": 2,
+          "block": 2,
+          "glyphs": "𘰝𘲥𘲦",
+          "reading": "ta.?18CA5.en",
+          "next": "𘲲𘯴𘱆",
+          "next2": "𘳍𘰄",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CC6",
+      "glyph": "𘳆",
+      "kane": "216",
+      "ch1985": [
+        "216"
+      ],
+      "wj2010": [
+        "216"
+      ],
+      "status": "published_proposal",
+      "proposal": "hus",
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘲌𘳆": 1
+      },
+      "witnesses": [
+        {
+          "doc": "WhitePagodaB",
+          "line": 3,
+          "block": 7,
+          "glyphs": "𘲌𘳆",
+          "reading": "dau.?18CC6",
+          "next": "𘯟",
+          "next2": "𘰦",
+          "clean_pair": false,
+          "clean_triple": false,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CCB",
+      "glyph": "𘳋",
+      "kane": null,
+      "ch1985": null,
+      "wj2010": [
+        "449"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘳋": 1
+      },
+      "witnesses": [
+        {
+          "doc": "XiaoHudujin_1091",
+          "line": 24,
+          "block": 24,
+          "glyphs": "𘳋",
+          "reading": "?18CCB",
+          "next": "𘰭𘲐𘱚𘱸𘰍",
+          "next2": "𘰺𘮄",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    },
+    {
+      "codepoint": "18CD2",
+      "glyph": "𘳒",
+      "kane": "278",
+      "ch1985": [
+        "278"
+      ],
+      "wj2010": [
+        "278"
+      ],
+      "status": "unresolved",
+      "proposal": null,
+      "tokens": 1,
+      "documents": 1,
+      "forms": {
+        "𘳒𘱦": 1
+      },
+      "witnesses": [
+        {
+          "doc": "YeluDilie_1092",
+          "line": 16,
+          "block": 37,
+          "glyphs": "𘳒𘱦",
+          "reading": "?18CD2.er",
+          "next": "𘰺𘰴",
+          "next2": "𘬕𘲀𘭂𘲀",
+          "clean_pair": true,
+          "clean_triple": true,
+          "duplicate_line": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Gap markers are barriers; other possible punctuation/spacing ambiguities are not resolved.",
+    "Identical adjacent lines flagged; retain both in raw corpus until facsimile review.",
+    "Published proposals are not confirmed readings.",
+    "No fresh blind holdout. All tests are exploratory."
+  ],
+  "input_sha256": {
+    "data/processed/corpus_blocks.json": "53d3696b569198e1fc79e16278fca02ed67ab1f71cc995f42bab68c581dde443",
+    "data/processed/kane2009_lexicon.json": "f5d52a0ef307ee62491768558f0477f269bbe4859c981bb64ca083b266fc93e5",
+    "data/external/khitan/wikisource_8_texts_raw.json": "874f38921760dc88c9f2ad634c18f3596fa02b4a03bb2e1242a738f32d732c61"
+  },
+  "exp03_gap_impact_audit": {
+    "within_block_stats_exp01_to_exp07_invariant": true,
+    "within_block_invariance_note": "All 4,148 word blocks (and all explore_train/blind_test block lists) are byte-for-byte identical between v1 and v2; therefore all within-block analyses in EXP01, EXP02, EXP04, EXP05, EXP06, and EXP07 are mathematically unaffected by gap-aware cross-block filtering.",
+    "explore_train_within_line_pairs_raw": 3245,
+    "explore_train_within_line_pairs_clean": 3160,
+    "explore_train_pairs_dropped_by_gaps": 85,
+    "exp03_2block_chinese_hits_total": 5,
+    "exp03_2block_hits_unchanged_total_freq": 5,
+    "exp03_2block_hits_count_reduced_by_line_or_gap": 0,
+    "exp03_2block_hits_affected_by_gap_barrier": 0,
+    "exp03_2block_hits_dropped_below_freq2": 0,
+    "exp03_2block_hits_surviving_freq2": 5,
+    "hit_comparisons": [
+      {
+        "kss": "𘱄𘬛 𘬥𘭕",
+        "kss_reading": "l.iu s.eu",
+        "zh": "留守",
+        "gloss": "regent_governor",
+        "sim": 0.8333,
+        "exp03_flat_freq": 3,
+        "within_line_freq": 3,
+        "gap_aware_clean_freq": 3,
+        "lost_to_line_boundary": 0,
+        "lost_to_gap_barrier": 0,
+        "survives_freq_ge_2": true
+      },
+      {
+        "kss": "𘲈 𘱇",
+        "kss_reading": "tai ui",
+        "zh": "太師",
+        "gloss": "grand_preceptor",
+        "sim": 0.8,
+        "exp03_flat_freq": 4,
+        "within_line_freq": 4,
+        "gap_aware_clean_freq": 4,
+        "lost_to_line_boundary": 0,
+        "lost_to_gap_barrier": 0,
+        "survives_freq_ge_2": true
+      },
+      {
+        "kss": "𘲈 𘯩",
+        "kss_reading": "tai sh",
+        "zh": "太師",
+        "gloss": "grand_preceptor",
+        "sim": 0.8,
+        "exp03_flat_freq": 3,
+        "within_line_freq": 3,
+        "gap_aware_clean_freq": 3,
+        "lost_to_line_boundary": 0,
+        "lost_to_gap_barrier": 0,
+        "survives_freq_ge_2": true
+      },
+      {
+        "kss": "𘱁𘱓 𘰦",
+        "kss_reading": "z.ie du",
+        "zh": "司徒",
+        "gloss": "minister_education",
+        "sim": 0.8,
+        "exp03_flat_freq": 2,
+        "within_line_freq": 2,
+        "gap_aware_clean_freq": 2,
+        "lost_to_line_boundary": 0,
+        "lost_to_gap_barrier": 0,
+        "survives_freq_ge_2": true
+      },
+      {
+        "kss": "𘲽𘰆 𘯩",
+        "kss_reading": "c.ang sh",
+        "zh": "尚書",
+        "gloss": "director_secretariat",
+        "sim": 0.8,
+        "exp03_flat_freq": 2,
+        "within_line_freq": 2,
+        "gap_aware_clean_freq": 2,
+        "lost_to_line_boundary": 0,
+        "lost_to_gap_barrier": 0,
+        "survives_freq_ge_2": true
+      }
+    ]
+  }
+}

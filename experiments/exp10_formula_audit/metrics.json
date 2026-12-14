@@ -1,0 +1,337 @@
+{
+  "eligible_with_two_following_blocks": 3858,
+  "284_089": {
+    "total": 6,
+    "matching_formula": 3,
+    "formula_total": 3,
+    "witnesses": [
+      {
+        "doc": "YeluDilie_1092",
+        "line": 15,
+        "block": 13,
+        "glyphs": "𘮜𘭱",
+        "ids": [
+          284,
+          89
+        ],
+        "next_ids": [
+          159,
+          339
+        ],
+        "next2_ids": [
+          262
+        ]
+      },
+      {
+        "doc": "YeluDilie_1092",
+        "line": 33,
+        "block": 34,
+        "glyphs": "𘮜𘭱",
+        "ids": [
+          284,
+          89
+        ],
+        "next_ids": [
+          295,
+          125,
+          361
+        ],
+        "next2_ids": [
+          375,
+          203
+        ]
+      },
+      {
+        "doc": "YeluDilie_1092",
+        "line": 37,
+        "block": 20,
+        "glyphs": "𘮜𘭱",
+        "ids": [
+          284,
+          89
+        ],
+        "next_ids": [
+          340,
+          97,
+          356,
+          131,
+          179
+        ],
+        "next2_ids": [
+          178,
+          41
+        ]
+      },
+      {
+        "doc": "XiaoHudujin_1091",
+        "line": 13,
+        "block": 2,
+        "glyphs": "𘮜𘭱",
+        "ids": [
+          284,
+          89
+        ],
+        "next_ids": [
+          159,
+          339
+        ],
+        "next2_ids": [
+          262,
+          205
+        ]
+      },
+      {
+        "doc": "EmpressXuanyi_1101",
+        "line": 3,
+        "block": 19,
+        "glyphs": "𘮜𘭱",
+        "ids": [
+          284,
+          89
+        ],
+        "next_ids": [
+          159,
+          339
+        ],
+        "next2_ids": [
+          262
+        ]
+      },
+      {
+        "doc": "EmpressXuanyi_1101",
+        "line": 18,
+        "block": 2,
+        "glyphs": "𘮜𘭱",
+        "ids": [
+          284,
+          89
+        ],
+        "next_ids": [
+          247,
+          16,
+          51,
+          122
+        ],
+        "next2_ids": [
+          373
+        ]
+      }
+    ]
+  },
+  "307_244_080": {
+    "total": 3,
+    "person_genitive_at_offset_2": 3,
+    "same_suffix_controls": 6,
+    "control_matches": 0,
+    "same_document_controls": 4,
+    "same_document_control_matches": 0,
+    "witnesses": [
+      {
+        "doc": "YeluDilie_1092",
+        "line": 28,
+        "block": 34,
+        "glyphs": "𘮴𘰷𘭢",
+        "ids": [
+          307,
+          244,
+          80
+        ],
+        "next_ids": [
+          320,
+          144
+        ],
+        "next2_ids": [
+          178,
+          372,
+          273
+        ]
+      },
+      {
+        "doc": "XiaoHudujin_1091",
+        "line": 17,
+        "block": 26,
+        "glyphs": "𘮴𘰷𘭢",
+        "ids": [
+          307,
+          244,
+          80
+        ],
+        "next_ids": [
+          224,
+          131,
+          152
+        ],
+        "next2_ids": [
+          178,
+          372,
+          273
+        ]
+      },
+      {
+        "doc": "XiaoHudujin_1091",
+        "line": 21,
+        "block": 33,
+        "glyphs": "𘮴𘰷𘭢",
+        "ids": [
+          307,
+          244,
+          80
+        ],
+        "next_ids": [
+          52,
+          109,
+          162
+        ],
+        "next2_ids": [
+          178,
+          372,
+          273
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "doc": "YeluDilie_1092",
+        "line": 16,
+        "block": 8,
+        "glyphs": "𘰷𘭢",
+        "ids": [
+          244,
+          80
+        ],
+        "next_ids": [
+          151,
+          175
+        ],
+        "next2_ids": [
+          133,
+          18,
+          341
+        ]
+      },
+      {
+        "doc": "XiaoHudujin_1091",
+        "line": 5,
+        "block": 24,
+        "glyphs": "𘮽𘭽𘰷𘭢",
+        "ids": [
+          311,
+          112,
+          244,
+          80
+        ],
+        "next_ids": [
+          134
+        ],
+        "next2_ids": [
+          334,
+          97,
+          244
+        ]
+      },
+      {
+        "doc": "XiaoHudujin_1091",
+        "line": 15,
+        "block": 22,
+        "glyphs": "𘲐𘰣𘰷𘭢",
+        "ids": [
+          122,
+          235,
+          244,
+          80
+        ],
+        "next_ids": [
+          373
+        ],
+        "next2_ids": [
+          247,
+          19,
+          137
+        ]
+      },
+      {
+        "doc": "XiaoHudujin_1091",
+        "line": 25,
+        "block": 16,
+        "glyphs": "𘰢𘲚𘱄𘭽𘰷𘭢",
+        "ids": [
+          234,
+          131,
+          261,
+          112,
+          244,
+          80
+        ],
+        "next_ids": [
+          261,
+          151,
+          11
+        ],
+        "next2_ids": [
+          340,
+          244,
+          112,
+          344
+        ]
+      },
+      {
+        "doc": "Shilu_1100",
+        "line": 7,
+        "block": 3,
+        "glyphs": "𘱆𘰷𘭢",
+        "ids": [
+          262,
+          244,
+          80
+        ],
+        "next_ids": [
+          24,
+          90,
+          262,
+          361
+        ],
+        "next2_ids": [
+          247,
+          270,
+          33
+        ]
+      },
+      {
+        "doc": "Langjun_1134",
+        "line": 3,
+        "block": 11,
+        "glyphs": "𘱥𘱆𘯥𘰷𘭢",
+        "ids": [
+          340,
+          262,
+          178,
+          244,
+          80
+        ],
+        "next_ids": [
+          144,
+          320
+        ],
+        "next2_ids": [
+          134,
+          361
+        ]
+      }
+    ]
+  },
+  "307_forms": {
+    "307-20": 8,
+    "307-244-80": 3,
+    "307-80": 1
+  },
+  "277_ligature": {
+    "blocks": 10,
+    "preceded_by_18C5B": 10
+  },
+  "limitations": [
+    "Exploratory, post hoc; no claim of phonetic decipherment.",
+    "Only within-line contexts; no cross-line reconstruction.",
+    "Numbering follows explicit corpus crosswalk, not Kane numbers."
+  ],
+  "source": "https://konfuciuszintezet.hu/downloads/monographs/Rona-Tas_Gaoshi_VOL-2.pdf"
+}

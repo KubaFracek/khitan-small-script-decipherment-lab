@@ -1,0 +1,4197 @@
+{
+  "experiment": "exp14_multimodal_decipherment_v2",
+  "seed": 20261213,
+  "n_perm": 1000,
+  "corpus_splits": {
+    "explore_v2_vector": {
+      "description": "Original 8 Wikisource Unicode KSS texts (100% vector-exact).",
+      "docs": [
+        "Epitaph_for_Yelü_Dilie",
+        "Epitaph_for_Xiao_Hudujin",
+        "Epitaph_for_Empress_Xuanyi",
+        "Epitaph_for_Grand_Preceptor_Shilu",
+        "大金皇弟都統經略郎君行記",
+        "Kaesong_mirror_inscription",
+        "Khitan_inscription_A_on_the_White_Pagoda",
+        "Khitan_inscription_B_on_the_White_Pagoda"
+      ],
+      "n_docs": 8,
+      "n_blocks": 4148,
+      "n_graphemes": 10399,
+      "n_unique_graphemes": 335
+    },
+    "explore_v2_full": {
+      "description": "Expanded exploration set: 8 Wikisource texts (vector_exact) + Xiao Dilu (1114) & Yelu Xiangwen (1091) (ocr_index_verified with □ gap barriers). Strictly excludes blind_test_v2 (Gao Shi).",
+      "docs": [
+        "Epitaph_for_Yelü_Dilie",
+        "Epitaph_for_Xiao_Hudujin",
+        "Epitaph_for_Empress_Xuanyi",
+        "Epitaph_for_Grand_Preceptor_Shilu",
+        "大金皇弟都統經略郎君行記",
+        "Kaesong_mirror_inscription",
+        "Khitan_inscription_A_on_the_White_Pagoda",
+        "Khitan_inscription_B_on_the_White_Pagoda",
+        "Epitaph_for_Xiao_Dilu",
+        "Epitaph_for_Yelü_Xiangwen"
+      ],
+      "n_docs": 10,
+      "n_blocks": 6364,
+      "n_graphemes": 15948,
+      "n_unique_graphemes": 362
+    },
+    "blind_test_v2": {
+      "description": "Fresh 100% vector-exact blind holdout (Epitaph of Yelu Han Gaoshi, ~1078 CE, Rona-Tas 2026); strictly untouched by exp00-exp12 and excluded from explore_v2_vector / explore_v2_full.",
+      "docs": [
+        "Epitaph_for_Yelü_Han_Gaoshi"
+      ],
+      "n_docs": 1,
+      "n_blocks": 744,
+      "n_graphemes": 1715,
+      "n_unique_graphemes": 205
+    }
+  },
+  "lexicon_multilayer_v2_summary": {
+    "n_total_signs": 470,
+    "n_otake2017": 38,
+    "n_exp07_ou_split": 43,
+    "n_ronatas2026_full_sec19_1": 390,
+    "n_exp08_26_proposals": 26,
+    "n_scout_9_additions": 9,
+    "n_peng2023": 6,
+    "n_bai2025": 2,
+    "n_tamirilaga2025": 3,
+    "n_qiu2025": 3,
+    "n_u18c99_parser_fix": 1,
+    "n_contextual_glosses": 8,
+    "n_exp12_crosstest_verdict": 26,
+    "n_exp14_blind_validation": 35,
+    "consensus_tier_counts": {
+      "tier1_kane2009": 288,
+      "tier4_undeciphered": 138,
+      "tier3_ronatas2026_proposal": 25,
+      "tier4_undeciphered_with_contextual_note": 8,
+      "tier3_scout_literature_proposal": 9,
+      "tier2_babelstone_calendar": 1,
+      "tier2_ligature_component": 1
+    }
+  },
+  "m1_loo_calibration_v2_vs_v1": {
+    "exp04_v1_reference_freq5": {
+      "n_eval": 172,
+      "exact_top1": 0.0814,
+      "exact_top3": 0.1512,
+      "exact_top5": 0.2035,
+      "mrr_top10": 0.1298,
+      "harmony_3way_top1": 0.6296,
+      "primary_vowel_top1": 0.4768,
+      "syllable_shape_top1": 0.4709,
+      "onset_class_top1": 0.2371,
+      "coda_class_top1": 0.24,
+      "true_reading_mean_seqgain": 0.0858,
+      "n_with_ge3_frames": 156
+    },
+    "exp04_v1_reference_freq10": {
+      "n_eval": 140,
+      "exact_top1": 0.0786,
+      "exact_top3": 0.1643,
+      "exact_top5": 0.2214,
+      "mrr_top10": 0.1338,
+      "harmony_3way_top1": 0.6875,
+      "primary_vowel_top1": 0.541,
+      "syllable_shape_top1": 0.4571,
+      "onset_class_top1": 0.2222,
+      "coda_class_top1": 0.2391,
+      "true_reading_mean_seqgain": 0.082,
+      "n_with_ge3_frames": 134
+    },
+    "v2_explore_vector_freq5": {
+      "n_eval": 180,
+      "exact_top1": 0.0667,
+      "exact_top3": 0.1722,
+      "exact_top5": 0.2389,
+      "mrr_top10": 0.1368,
+      "harmony_4way_posterior_acc": 0.5786,
+      "harmony_3way_top1": 0.6357,
+      "primary_vowel_top1": 0.4937,
+      "syllable_shape_top1": 0.4833,
+      "coda_class_top1": 0.2692,
+      "n_with_ge3_frames": 169,
+      "true_mong_mean_seqgain": 0.0681,
+      "true_basq_mean_seqgain": 0.0302,
+      "true_finn_mean_seqgain": 0.0228,
+      "p_mong_gt_basq": 0.10303,
+      "p_mong_gt_finn": 0.08418
+    },
+    "v2_explore_vector_freq10": {
+      "n_eval": 152,
+      "exact_top1": 0.0724,
+      "exact_top3": 0.1908,
+      "exact_top5": 0.2566,
+      "mrr_top10": 0.1487,
+      "harmony_4way_posterior_acc": 0.595,
+      "harmony_3way_top1": 0.6694,
+      "primary_vowel_top1": 0.5338,
+      "syllable_shape_top1": 0.4868,
+      "coda_class_top1": 0.2708,
+      "n_with_ge3_frames": 148,
+      "true_mong_mean_seqgain": 0.0603,
+      "true_basq_mean_seqgain": 0.0226,
+      "true_finn_mean_seqgain": 0.01,
+      "p_mong_gt_basq": 0.13098,
+      "p_mong_gt_finn": 0.06307
+    },
+    "v2_explore_full_freq5": {
+      "n_eval": 197,
+      "exact_top1": 0.0863,
+      "exact_top3": 0.1777,
+      "exact_top5": 0.2538,
+      "mrr_top10": 0.1521,
+      "harmony_4way_posterior_acc": 0.5425,
+      "harmony_3way_top1": 0.6405,
+      "primary_vowel_top1": 0.5057,
+      "syllable_shape_top1": 0.4822,
+      "coda_class_top1": 0.2105,
+      "n_with_ge3_frames": 190,
+      "true_mong_mean_seqgain": 0.0747,
+      "true_basq_mean_seqgain": 0.0545,
+      "true_finn_mean_seqgain": 0.0368,
+      "p_mong_gt_basq": 0.3832,
+      "p_mong_gt_finn": 0.15882
+    },
+    "v2_explore_full_freq10": {
+      "n_eval": 175,
+      "exact_top1": 0.0857,
+      "exact_top3": 0.1886,
+      "exact_top5": 0.2743,
+      "mrr_top10": 0.1584,
+      "harmony_4way_posterior_acc": 0.5588,
+      "harmony_3way_top1": 0.6471,
+      "primary_vowel_top1": 0.5359,
+      "syllable_shape_top1": 0.4971,
+      "coda_class_top1": 0.2245,
+      "n_with_ge3_frames": 173,
+      "true_mong_mean_seqgain": 0.0692,
+      "true_basq_mean_seqgain": 0.0401,
+      "true_finn_mean_seqgain": 0.0286,
+      "p_mong_gt_basq": 0.30553,
+      "p_mong_gt_finn": 0.16923
+    },
+    "v1_recipe_on_explore_full_freq5": {
+      "n_eval": 197,
+      "exact_top1": 0.0914,
+      "exact_top3": 0.1675,
+      "exact_top5": 0.2132,
+      "mrr_top10": 0.1447,
+      "harmony_4way_posterior_acc": 0.5425,
+      "harmony_3way_top1": 0.6471,
+      "primary_vowel_top1": 0.5115,
+      "syllable_shape_top1": 0.4822,
+      "coda_class_top1": 0.2105,
+      "n_with_ge3_frames": 190,
+      "true_mong_mean_seqgain": 0.0747,
+      "true_basq_mean_seqgain": 0.0545,
+      "true_finn_mean_seqgain": 0.0368,
+      "p_mong_gt_basq": 0.3832,
+      "p_mong_gt_finn": 0.15882
+    },
+    "v2_explore_full_freq5_basque_ctrl": {
+      "n_eval": 197,
+      "exact_top1": 0.0761,
+      "exact_top3": 0.1574,
+      "exact_top5": 0.2132,
+      "mrr_top10": 0.1406,
+      "harmony_4way_posterior_acc": 0.5425,
+      "harmony_3way_top1": 0.6405,
+      "primary_vowel_top1": 0.5,
+      "syllable_shape_top1": 0.4569,
+      "coda_class_top1": 0.2281,
+      "n_with_ge3_frames": 190,
+      "true_mong_mean_seqgain": 0.0747,
+      "true_basq_mean_seqgain": 0.0545,
+      "true_finn_mean_seqgain": 0.0368,
+      "p_mong_gt_basq": 0.3832,
+      "p_mong_gt_finn": 0.15882
+    },
+    "v2_explore_full_freq5_finnish_ctrl": {
+      "n_eval": 197,
+      "exact_top1": 0.0558,
+      "exact_top3": 0.1726,
+      "exact_top5": 0.2284,
+      "mrr_top10": 0.1294,
+      "harmony_4way_posterior_acc": 0.5425,
+      "harmony_3way_top1": 0.6471,
+      "primary_vowel_top1": 0.5172,
+      "syllable_shape_top1": 0.4873,
+      "coda_class_top1": 0.2105,
+      "n_with_ge3_frames": 190,
+      "true_mong_mean_seqgain": 0.0747,
+      "true_basq_mean_seqgain": 0.0545,
+      "true_finn_mean_seqgain": 0.0368,
+      "p_mong_gt_basq": 0.3832,
+      "p_mong_gt_finn": 0.15882
+    },
+    "true_seqgain_1000perm_null": {
+      "n_targets_ge3_frames": 190,
+      "observed_mong_seqgain": 0.0747,
+      "null_shuffled_mean": -0.0258,
+      "null_shuffled_std": 0.0164,
+      "perm_p": 0.001
+    }
+  },
+  "m2_blind_gao_validation": {
+    "b1_structural_gao": {
+      "trained_on_explore_v2_full": {
+        "gao_freq_ge_2": {
+          "n_signs": 155,
+          "n_logograms": 21,
+          "n_phonograms": 134,
+          "blind_roc_auc": 0.8595,
+          "blind_f1_t05": 0.5385,
+          "perm_p": 0.001
+        },
+        "gao_freq_ge_3": {
+          "n_signs": 133,
+          "n_logograms": 18,
+          "n_phonograms": 115,
+          "blind_roc_auc": 0.8795,
+          "blind_f1_t05": 0.5217,
+          "perm_p": 0.001
+        }
+      },
+      "trained_on_explore_v2_vector": {
+        "gao_freq_ge_2": {
+          "n_signs": 155,
+          "n_logograms": 21,
+          "n_phonograms": 134,
+          "blind_roc_auc": 0.8634,
+          "blind_f1_t05": 0.5172,
+          "perm_p": 0.001
+        },
+        "gao_freq_ge_3": {
+          "n_signs": 133,
+          "n_logograms": 18,
+          "n_phonograms": 115,
+          "blind_roc_auc": 0.8804,
+          "blind_f1_t05": 0.5,
+          "perm_p": 0.001
+        }
+      }
+    },
+    "b2_ou_split_gao": {
+      "trained_on_explore_v2_full": {
+        "ou_gao_n_fb_ge_2": {
+          "n": 30,
+          "spearman_rho": 0.7576,
+          "spearman_p_param": 0.0,
+          "spearman_p_perm": 0.001,
+          "pearson_r": 0.6981,
+          "n_strong": 24,
+          "strong_sign_hits": 22,
+          "strong_sign_rate": 0.9167
+        },
+        "ou_gao_n_fb_ge_3": {
+          "n": 23,
+          "spearman_rho": 0.7257,
+          "spearman_p_param": 9e-05,
+          "spearman_p_perm": 0.001,
+          "pearson_r": 0.755,
+          "n_strong": 19,
+          "strong_sign_hits": 19,
+          "strong_sign_rate": 1.0
+        },
+        "all_phono_gao_n_fb_ge_2": {
+          "n": 89,
+          "spearman_rho": 0.75,
+          "spearman_p_param": 0.0,
+          "spearman_p_perm": 0.001,
+          "pearson_r": 0.7338,
+          "n_strong": 69,
+          "strong_sign_hits": 62,
+          "strong_sign_rate": 0.8986
+        },
+        "gao_harmony_mi_kane_original": {
+          "n_h2_pairs": 553,
+          "h2_agree_rate": 0.7233,
+          "h2_mi_bits": 0.0448,
+          "n_h4_pairs": 553,
+          "h4_mi_bits": 0.1651
+        },
+        "gao_harmony_mi_refined_4way": {
+          "n_h2_pairs": 553,
+          "h2_agree_rate": 0.7089,
+          "h2_mi_bits": 0.1323,
+          "n_h4_pairs": 553,
+          "h4_mi_bits": 0.2959
+        },
+        "h2_mi_gain_factor": 2.95,
+        "h4_mi_gain_factor": 1.79,
+        "ou_scatter_points": [
+          {
+            "char": "𘬘",
+            "cp": "U+18B18",
+            "reading": "so",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.2902,
+            "train_n_fb": 5,
+            "H_fb_gao": -2.1728,
+            "gao_n_fb": 4
+          },
+          {
+            "char": "𘬝",
+            "cp": "U+18B1D",
+            "reading": "mo",
+            "kane_h3": "back_ou",
+            "H_fb_train": 3.3903,
+            "train_n_fb": 43,
+            "H_fb_gao": 1.9702,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘭱",
+            "cp": "U+18B71",
+            "reading": "zu",
+            "kane_h3": "back_ou",
+            "H_fb_train": 4.7554,
+            "train_n_fb": 56,
+            "H_fb_gao": 1.6321,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘭲",
+            "cp": "U+18B72",
+            "reading": "o",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.5496,
+            "train_n_fb": 91,
+            "H_fb_gao": -3.1092,
+            "gao_n_fb": 11
+          },
+          {
+            "char": "𘮒",
+            "cp": "U+18B92",
+            "reading": "ur",
+            "kane_h3": "back_ou",
+            "H_fb_train": 1.016,
+            "train_n_fb": 102,
+            "H_fb_gao": 0.9375,
+            "gao_n_fb": 11
+          },
+          {
+            "char": "𘭸",
+            "cp": "U+18B78",
+            "reading": "oi",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.855,
+            "train_n_fb": 20,
+            "H_fb_gao": 1.9702,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘮄",
+            "cp": "U+18B84",
+            "reading": "qu",
+            "kane_h3": "back_ou",
+            "H_fb_train": -1.8008,
+            "train_n_fb": 10,
+            "H_fb_gao": -2.1728,
+            "gao_n_fb": 4
+          },
+          {
+            "char": "𘲚",
+            "cp": "U+18C9A",
+            "reading": "u",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.5937,
+            "train_n_fb": 155,
+            "H_fb_gao": 1.3433,
+            "gao_n_fb": 6
+          },
+          {
+            "char": "𘲫",
+            "cp": "U+18CAB",
+            "reading": "un",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.5208,
+            "train_n_fb": 174,
+            "H_fb_gao": 1.9702,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘲰",
+            "cp": "U+18CB0",
+            "reading": "ju",
+            "kane_h3": "back_ou",
+            "H_fb_train": -2.1442,
+            "train_n_fb": 54,
+            "H_fb_gao": -2.1728,
+            "gao_n_fb": 4
+          },
+          {
+            "char": "𘲲",
+            "cp": "U+18CB2",
+            "reading": "hu",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.9431,
+            "train_n_fb": 220,
+            "H_fb_gao": -0.46,
+            "gao_n_fb": 11
+          },
+          {
+            "char": "𘲵",
+            "cp": "U+18CB5",
+            "reading": "on",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.2021,
+            "train_n_fb": 26,
+            "H_fb_gao": -1.5875,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘲻",
+            "cp": "U+18CBB",
+            "reading": "gio",
+            "kane_h3": "back_ou",
+            "H_fb_train": -3.0183,
+            "train_n_fb": 10,
+            "H_fb_gao": -1.9224,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘯜",
+            "cp": "U+18BDC",
+            "reading": "qo",
+            "kane_h3": "back_ou",
+            "H_fb_train": -1.0481,
+            "train_n_fb": 13,
+            "H_fb_gao": -2.6824,
+            "gao_n_fb": 7
+          },
+          {
+            "char": "𘯟",
+            "cp": "U+18BDF",
+            "reading": "uh",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.4317,
+            "train_n_fb": 15,
+            "H_fb_gao": 2.8599,
+            "gao_n_fb": 8
+          },
+          {
+            "char": "𘯥",
+            "cp": "U+18BE5",
+            "reading": "ku",
+            "kane_h3": "back_ou",
+            "H_fb_train": -1.3138,
+            "train_n_fb": 31,
+            "H_fb_gao": 0.0372,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘯶",
+            "cp": "U+18BF6",
+            "reading": "o",
+            "kane_h3": "back_ou",
+            "H_fb_train": -1.3515,
+            "train_n_fb": 93,
+            "H_fb_gao": -0.5407,
+            "gao_n_fb": 6
+          },
+          {
+            "char": "𘰥",
+            "cp": "U+18C25",
+            "reading": "ur",
+            "kane_h3": "back_ou",
+            "H_fb_train": 1.5836,
+            "train_n_fb": 86,
+            "H_fb_gao": 1.7356,
+            "gao_n_fb": 15
+          },
+          {
+            "char": "𘰩",
+            "cp": "U+18C29",
+            "reading": "pu",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.0536,
+            "train_n_fb": 24,
+            "H_fb_gao": 1.6321,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘰫",
+            "cp": "U+18C2B",
+            "reading": "u",
+            "kane_h3": "back_ou",
+            "H_fb_train": -2.4666,
+            "train_n_fb": 19,
+            "H_fb_gao": -1.9224,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘰹",
+            "cp": "U+18C39",
+            "reading": "qu",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.0377,
+            "train_n_fb": 21,
+            "H_fb_gao": 1.5107,
+            "gao_n_fb": 7
+          },
+          {
+            "char": "𘰻",
+            "cp": "U+18C3B",
+            "reading": "du",
+            "kane_h3": "back_ou",
+            "H_fb_train": -2.5692,
+            "train_n_fb": 21,
+            "H_fb_gao": -2.1728,
+            "gao_n_fb": 4
+          },
+          {
+            "char": "𘱆",
+            "cp": "U+18C46",
+            "reading": "ui",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.2129,
+            "train_n_fb": 139,
+            "H_fb_gao": 0.0515,
+            "gao_n_fb": 12
+          },
+          {
+            "char": "𘳕",
+            "cp": "U+18CD5",
+            "reading": "un",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.9864,
+            "train_n_fb": 68,
+            "H_fb_gao": 2.7345,
+            "gao_n_fb": 7
+          },
+          {
+            "char": "𘮡",
+            "cp": "U+18BA1",
+            "reading": "iu",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.9673,
+            "train_n_fb": 50,
+            "H_fb_gao": -1.5875,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘯆",
+            "cp": "U+18BC6",
+            "reading": "go",
+            "kane_h3": "back_ou",
+            "H_fb_train": 3.0906,
+            "train_n_fb": 32,
+            "H_fb_gao": 2.7345,
+            "gao_n_fb": 7
+          },
+          {
+            "char": "𘯎",
+            "cp": "U+18BCE",
+            "reading": "on",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.7155,
+            "train_n_fb": 29,
+            "H_fb_gao": 0.0372,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘱪",
+            "cp": "U+18C6A",
+            "reading": "ud",
+            "kane_h3": "back_ou",
+            "H_fb_train": 1.715,
+            "train_n_fb": 46,
+            "H_fb_gao": 1.1421,
+            "gao_n_fb": 5
+          },
+          {
+            "char": "𘲀",
+            "cp": "U+18C80",
+            "reading": "ul",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.2643,
+            "train_n_fb": 226,
+            "H_fb_gao": -3.3407,
+            "gao_n_fb": 14
+          },
+          {
+            "char": "𘲆",
+            "cp": "U+18C86",
+            "reading": "u",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.6716,
+            "train_n_fb": 86,
+            "H_fb_gao": 1.6321,
+            "gao_n_fb": 2
+          }
+        ]
+      },
+      "trained_on_explore_v2_vector": {
+        "ou_gao_n_fb_ge_2": {
+          "n": 30,
+          "spearman_rho": 0.7625,
+          "spearman_p_param": 0.0,
+          "spearman_p_perm": 0.001,
+          "pearson_r": 0.714,
+          "n_strong": 23,
+          "strong_sign_hits": 21,
+          "strong_sign_rate": 0.913
+        },
+        "ou_gao_n_fb_ge_3": {
+          "n": 23,
+          "spearman_rho": 0.7346,
+          "spearman_p_param": 7e-05,
+          "spearman_p_perm": 0.001,
+          "pearson_r": 0.7635,
+          "n_strong": 18,
+          "strong_sign_hits": 18,
+          "strong_sign_rate": 1.0
+        },
+        "all_phono_gao_n_fb_ge_2": {
+          "n": 85,
+          "spearman_rho": 0.7439,
+          "spearman_p_param": 0.0,
+          "spearman_p_perm": 0.001,
+          "pearson_r": 0.7238,
+          "n_strong": 63,
+          "strong_sign_hits": 56,
+          "strong_sign_rate": 0.8889
+        },
+        "gao_harmony_mi_kane_original": {
+          "n_h2_pairs": 553,
+          "h2_agree_rate": 0.7233,
+          "h2_mi_bits": 0.0448,
+          "n_h4_pairs": 553,
+          "h4_mi_bits": 0.1651
+        },
+        "gao_harmony_mi_refined_4way": {
+          "n_h2_pairs": 553,
+          "h2_agree_rate": 0.7251,
+          "h2_mi_bits": 0.1384,
+          "n_h4_pairs": 553,
+          "h4_mi_bits": 0.3047
+        },
+        "h2_mi_gain_factor": 3.09,
+        "h4_mi_gain_factor": 1.85,
+        "ou_scatter_points": [
+          {
+            "char": "𘬘",
+            "cp": "U+18B18",
+            "reading": "so",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.2958,
+            "train_n_fb": 5,
+            "H_fb_gao": -2.1757,
+            "gao_n_fb": 4
+          },
+          {
+            "char": "𘬝",
+            "cp": "U+18B1D",
+            "reading": "mo",
+            "kane_h3": "back_ou",
+            "H_fb_train": 3.1761,
+            "train_n_fb": 35,
+            "H_fb_gao": 1.9673,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘭱",
+            "cp": "U+18B71",
+            "reading": "zu",
+            "kane_h3": "back_ou",
+            "H_fb_train": 4.5572,
+            "train_n_fb": 46,
+            "H_fb_gao": 1.6294,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘭲",
+            "cp": "U+18B72",
+            "reading": "o",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.3159,
+            "train_n_fb": 49,
+            "H_fb_gao": -3.1123,
+            "gao_n_fb": 11
+          },
+          {
+            "char": "𘮒",
+            "cp": "U+18B92",
+            "reading": "ur",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.8618,
+            "train_n_fb": 69,
+            "H_fb_gao": 0.9315,
+            "gao_n_fb": 11
+          },
+          {
+            "char": "𘭸",
+            "cp": "U+18B78",
+            "reading": "oi",
+            "kane_h3": "back_ou",
+            "H_fb_train": 2.0768,
+            "train_n_fb": 12,
+            "H_fb_gao": 1.9673,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘮄",
+            "cp": "U+18B84",
+            "reading": "qu",
+            "kane_h3": "back_ou",
+            "H_fb_train": -1.8062,
+            "train_n_fb": 10,
+            "H_fb_gao": -2.1757,
+            "gao_n_fb": 4
+          },
+          {
+            "char": "𘲚",
+            "cp": "U+18C9A",
+            "reading": "u",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.5405,
+            "train_n_fb": 111,
+            "H_fb_gao": 1.338,
+            "gao_n_fb": 6
+          },
+          {
+            "char": "𘲫",
+            "cp": "U+18CAB",
+            "reading": "un",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.4148,
+            "train_n_fb": 115,
+            "H_fb_gao": 1.9673,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘲰",
+            "cp": "U+18CB0",
+            "reading": "ju",
+            "kane_h3": "back_ou",
+            "H_fb_train": -2.2993,
+            "train_n_fb": 39,
+            "H_fb_gao": -2.1757,
+            "gao_n_fb": 4
+          },
+          {
+            "char": "𘲲",
+            "cp": "U+18CB2",
+            "reading": "hu",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.9839,
+            "train_n_fb": 138,
+            "H_fb_gao": -0.4661,
+            "gao_n_fb": 11
+          },
+          {
+            "char": "𘲵",
+            "cp": "U+18CB5",
+            "reading": "on",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.2225,
+            "train_n_fb": 14,
+            "H_fb_gao": -1.5901,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘲻",
+            "cp": "U+18CBB",
+            "reading": "gio",
+            "kane_h3": "back_ou",
+            "H_fb_train": -2.9215,
+            "train_n_fb": 9,
+            "H_fb_gao": -1.9252,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘯜",
+            "cp": "U+18BDC",
+            "reading": "qo",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.9542,
+            "train_n_fb": 12,
+            "H_fb_gao": -2.6854,
+            "gao_n_fb": 7
+          },
+          {
+            "char": "𘯟",
+            "cp": "U+18BDF",
+            "reading": "uh",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.8304,
+            "train_n_fb": 7,
+            "H_fb_gao": 2.8566,
+            "gao_n_fb": 8
+          },
+          {
+            "char": "𘯥",
+            "cp": "U+18BE5",
+            "reading": "ku",
+            "kane_h3": "back_ou",
+            "H_fb_train": -1.0525,
+            "train_n_fb": 21,
+            "H_fb_gao": 0.0328,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘯶",
+            "cp": "U+18BF6",
+            "reading": "o",
+            "kane_h3": "back_ou",
+            "H_fb_train": -1.5617,
+            "train_n_fb": 62,
+            "H_fb_gao": -0.5463,
+            "gao_n_fb": 6
+          },
+          {
+            "char": "𘰥",
+            "cp": "U+18C25",
+            "reading": "ur",
+            "kane_h3": "back_ou",
+            "H_fb_train": 1.3469,
+            "train_n_fb": 48,
+            "H_fb_gao": 1.7297,
+            "gao_n_fb": 15
+          },
+          {
+            "char": "𘰩",
+            "cp": "U+18C29",
+            "reading": "pu",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.2448,
+            "train_n_fb": 9,
+            "H_fb_gao": 1.6294,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘰫",
+            "cp": "U+18C2B",
+            "reading": "u",
+            "kane_h3": "back_ou",
+            "H_fb_train": -2.0803,
+            "train_n_fb": 13,
+            "H_fb_gao": -1.9252,
+            "gao_n_fb": 3
+          },
+          {
+            "char": "𘰹",
+            "cp": "U+18C39",
+            "reading": "qu",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.6809,
+            "train_n_fb": 12,
+            "H_fb_gao": 1.5054,
+            "gao_n_fb": 7
+          },
+          {
+            "char": "𘰻",
+            "cp": "U+18C3B",
+            "reading": "du",
+            "kane_h3": "back_ou",
+            "H_fb_train": -1.9062,
+            "train_n_fb": 11,
+            "H_fb_gao": -2.1757,
+            "gao_n_fb": 4
+          },
+          {
+            "char": "𘱆",
+            "cp": "U+18C46",
+            "reading": "ui",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.1168,
+            "train_n_fb": 87,
+            "H_fb_gao": 0.0453,
+            "gao_n_fb": 12
+          },
+          {
+            "char": "𘳕",
+            "cp": "U+18CD5",
+            "reading": "un",
+            "kane_h3": "back_ou",
+            "H_fb_train": 0.3439,
+            "train_n_fb": 33,
+            "H_fb_gao": 2.7313,
+            "gao_n_fb": 7
+          },
+          {
+            "char": "𘮡",
+            "cp": "U+18BA1",
+            "reading": "iu",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.428,
+            "train_n_fb": 29,
+            "H_fb_gao": -1.5901,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘯆",
+            "cp": "U+18BC6",
+            "reading": "go",
+            "kane_h3": "back_ou",
+            "H_fb_train": 2.6053,
+            "train_n_fb": 20,
+            "H_fb_gao": 2.7313,
+            "gao_n_fb": 7
+          },
+          {
+            "char": "𘯎",
+            "cp": "U+18BCE",
+            "reading": "on",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.99,
+            "train_n_fb": 20,
+            "H_fb_gao": 0.0328,
+            "gao_n_fb": 2
+          },
+          {
+            "char": "𘱪",
+            "cp": "U+18C6A",
+            "reading": "ud",
+            "kane_h3": "back_ou",
+            "H_fb_train": 1.5249,
+            "train_n_fb": 34,
+            "H_fb_gao": 1.1368,
+            "gao_n_fb": 5
+          },
+          {
+            "char": "𘲀",
+            "cp": "U+18C80",
+            "reading": "ul",
+            "kane_h3": "back_ou",
+            "H_fb_train": -0.3477,
+            "train_n_fb": 137,
+            "H_fb_gao": -3.3439,
+            "gao_n_fb": 14
+          },
+          {
+            "char": "𘲆",
+            "cp": "U+18C86",
+            "reading": "u",
+            "kane_h3": "back_ou",
+            "H_fb_train": 1.2297,
+            "train_n_fb": 48,
+            "H_fb_gao": 1.6294,
+            "gao_n_fb": 2
+          }
+        ]
+      }
+    },
+    "b3_vowel_overlap_gao": {
+      "cv_to_vc_adjacent": {
+        "n": 248,
+        "n_non_i": 216,
+        "exact_vowel_match": 0.6694,
+        "exact_vowel_match_non_i": 0.7269,
+        "mi_vowel_bits": 0.7727,
+        "null_exact_vowel_match": 0.2143,
+        "z_exact_vowel": 9.11,
+        "perm_p_exact_vowel": 0.001,
+        "null_mi_vowel_bits": 0.1628,
+        "perm_p_mi_vowel": 0.001
+      },
+      "vc_to_cv_reverse": {
+        "n": 81,
+        "n_non_i": 55,
+        "exact_vowel_match": 0.2963,
+        "exact_vowel_match_non_i": 0.2364,
+        "mi_vowel_bits": 0.588
+      },
+      "other_adjacent": {
+        "n": 137,
+        "n_non_i": 108,
+        "exact_vowel_match": 0.4234,
+        "exact_vowel_match_non_i": 0.5093,
+        "mi_vowel_bits": 0.3996
+      },
+      "non_adjacent_within_block": {
+        "n": 217,
+        "n_non_i": 174,
+        "exact_vowel_match": 0.2719,
+        "exact_vowel_match_non_i": 0.3276,
+        "mi_vowel_bits": 0.1966
+      }
+    },
+    "b4_scout9_newly_resolved_expanded": [
+      {
+        "char": "𘱩",
+        "codepoint": "U+18C69",
+        "proposal": "uid~ud",
+        "category": "phonogram_proposal_allograph",
+        "norm_reading": "uid",
+        "source": "Tamirilaga (2025), Mongolian Studies 49(622), pp. 92-106 (table p. 104); DOI: 10.22353/ms20254907",
+        "explore_v2_p_logo": 0.0304,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 4,
+          "p_initial": 0.5,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 3
+          },
+          "nb_h4": {
+            "back_a": 3
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘱩𘰷𘱄𘱥𘲳",
+              "?18C69.s.l.x.ji",
+              1
+            ],
+            [
+              "𘱩𘮽",
+              "?18C69.b",
+              1
+            ],
+            [
+              "𘮧𘮅𘰷𘮧𘮅𘱩",
+              "p.al.s.p.al.?18C69",
+              1
+            ],
+            [
+              "𘮧𘮅𘱩",
+              "p.al.?18C69",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 24,
+              "block_idx": 2,
+              "kss": "𘱩𘰷𘱄𘱥𘲳",
+              "reading": "?18C69.s.l.x.ji",
+              "clean_prev": "mu.u.ji.de",
+              "clean_next": "ei.u"
+            },
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 25,
+              "block_idx": 1,
+              "kss": "𘱩𘮽",
+              "reading": "?18C69.b",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "x.deu.ren.en"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 28,
+              "block_idx": 12,
+              "kss": "𘮧𘮅𘰷𘮧𘮅𘱩",
+              "reading": "p.al.s.p.al.?18C69",
+              "clean_prev": "k.ii.u.ji",
+              "clean_next": "s.ai"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 38,
+              "block_idx": 25,
+              "kss": "𘮧𘮅𘱩",
+              "reading": "p.al.?18C69",
+              "clean_prev": "s.a.ar",
+              "clean_next": "[YOUNG].au.er"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 4,
+          "p_initial": 0.5,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 3
+          },
+          "nb_h4": {
+            "back_a": 3
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘱩𘰷𘱄𘱥𘲳",
+              "?18C69.s.l.x.ji",
+              1
+            ],
+            [
+              "𘱩𘮽",
+              "?18C69.b",
+              1
+            ],
+            [
+              "𘮧𘮅𘰷𘮧𘮅𘱩",
+              "p.al.s.p.al.?18C69",
+              1
+            ],
+            [
+              "𘮧𘮅𘱩",
+              "p.al.?18C69",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 4,
+          "mong_sg": -0.572,
+          "basq_sg": -0.2807,
+          "finn_sg": -0.3714,
+          "margin_vs_max_ctrl": -0.2914,
+          "top_witnesses": [
+            {
+              "frame": "[uid]slxji",
+              "freq": 1,
+              "word": "uidslxji",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "[uid]b",
+              "freq": 1,
+              "word": "uidb",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "palspal[uid]",
+              "freq": 1,
+              "word": "palspaluid",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "pal[uid]",
+              "freq": 1,
+              "word": "paluid",
+              "score": 0.817,
+              "gloss": "1-ED Mongolic/SH match"
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘲸",
+        "codepoint": "U+18CB8",
+        "proposal": "l3",
+        "category": "phonogram_proposal",
+        "norm_reading": "l",
+        "source": "Rona-Tas (2026) Vol. 1, Sec. 10.9.9.1, p. 488 (note: left as '157, n.i.' in Vol. 2 Sec. 19.1 p. 806; 26x in CWJ)",
+        "explore_v2_p_logo": 0.019,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 2,
+          "p_initial": 0.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_ou": 1,
+            "front_e": 1
+          },
+          "nb_h4": {
+            "back_ou": 1,
+            "front_e": 1
+          },
+          "left_cv_triggers": [
+            [
+              "o",
+              "o",
+              1
+            ],
+            [
+              "eu",
+              "e",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "ii",
+              "i",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘮽𘯶𘲸𘭢",
+              "b.o.?18CB8.ii",
+              1
+            ],
+            [
+              "𘭕𘲸𘰕",
+              "eu.?18CB8.n",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 22,
+              "block_idx": 5,
+              "kss": "𘮽𘯶𘲸𘭢",
+              "reading": "b.o.?18CB8.ii",
+              "clean_prev": "s.mi.u.ji",
+              "clean_next": "[RECORD].ge.c.en"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 10,
+              "block_idx": 40,
+              "kss": "𘭕𘲸𘰕",
+              "reading": "eu.?18CB8.n",
+              "clean_prev": "a.ai",
+              "clean_next": "c.hu"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 2,
+          "p_initial": 0.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_ou": 1,
+            "front_e": 1
+          },
+          "nb_h4": {
+            "back_ou": 1,
+            "front_e": 1
+          },
+          "left_cv_triggers": [
+            [
+              "o",
+              "o",
+              1
+            ],
+            [
+              "eu",
+              "e",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "ii",
+              "i",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘮽𘯶𘲸𘭢",
+              "b.o.?18CB8.ii",
+              1
+            ],
+            [
+              "𘭕𘲸𘰕",
+              "eu.?18CB8.n",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 2,
+          "mong_sg": 0.9167,
+          "basq_sg": 0.6865,
+          "finn_sg": 0.7654,
+          "margin_vs_max_ctrl": 0.1513,
+          "top_witnesses": [
+            {
+              "frame": "bo[l]ii",
+              "freq": 1,
+              "word": "bolii",
+              "score": 1.983,
+              "gloss": "1-ED WrMong: bol- (become; be (Vi))"
+            },
+            {
+              "frame": "eu[l]n",
+              "freq": 1,
+              "word": "euln",
+              "score": 1.006,
+              "gloss": "1-ED Mongolic/SH match"
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘰔",
+        "codepoint": "U+18C14",
+        "proposal": "ñ",
+        "category": "phonogram_allograph_undotted_pair",
+        "norm_reading": "n",
+        "source": "Rona-Tas (2026) Vol. 1, pp. 35, 48, 308, 336 (221-an-abu-as = ñ-an-abu-as; pu-shi-221)",
+        "explore_v2_p_logo": 0.1514,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "front_e": 2
+          },
+          "nb_h4": {
+            "front_e": 2
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "ei",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘰔𘬜𘱸",
+              "?18C14.ei.en",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 20,
+              "block_idx": 16,
+              "kss": "𘰔𘬜𘱸",
+              "reading": "?18C14.ei.en",
+              "clean_prev": "hu.eng.al",
+              "clean_next": "so.ju.l.o.ji"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "front_e": 2
+          },
+          "nb_h4": {
+            "front_e": 2
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "ei",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘰔𘬜𘱸",
+              "?18C14.ei.en",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 1,
+          "mong_sg": 0.4205,
+          "basq_sg": -0.3476,
+          "finn_sg": 0.4479,
+          "margin_vs_max_ctrl": -0.0275,
+          "top_witnesses": [
+            {
+              "frame": "[n]eien",
+              "freq": 1,
+              "word": "neien",
+              "score": 1.006,
+              "gloss": "1-ED Dagur: eieng (donkey)"
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘳒",
+        "codepoint": "U+18CD2",
+        "proposal": "LUCK4",
+        "category": "logogram_ligature_variant",
+        "norm_reading": null,
+        "source": "Rona-Tas (2026) Vol. 1, Sec. 8.8.11, p. 338 ('(278) LUCK4 = 275', 0x in CWJ Sec. 8.8.12 p. 342)",
+        "explore_v2_p_logo": 0.1435,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "front_e": 1
+          },
+          "nb_h4": {
+            "front_e": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "er",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘳒𘱦",
+              "?18CD2.er",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "YeluDilie_1092",
+              "line": 16,
+              "block_idx": 37,
+              "kss": "𘳒𘱦",
+              "reading": "?18CD2.er",
+              "clean_prev": "eu.ul",
+              "clean_next": "t.d"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "front_e": 1
+          },
+          "nb_h4": {
+            "front_e": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "er",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘳒𘱦",
+              "?18CD2.er",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": null
+      },
+      {
+        "char": "𘮺",
+        "codepoint": "U+18BBA",
+        "proposal": "tumx",
+        "category": "phonogram_proposal_undotted_pair",
+        "norm_reading": "tumx",
+        "source": "Wu & Janhunen (2010), pp. 47, 271; BabelStone KSS_Mappings p. 19 (unmatched in EXP08 because ch1985=None)",
+        "explore_v2_p_logo": 0.0153,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 5,
+          "p_initial": 0.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 2,
+            "front_e": 1,
+            "back_ou": 2
+          },
+          "nb_h4": {
+            "back_a": 2,
+            "front_e": 1,
+            "back_ou": 2
+          },
+          "left_cv_triggers": [
+            [
+              "au",
+              "a",
+              1
+            ],
+            [
+              "da",
+              "a",
+              1
+            ],
+            [
+              "u",
+              "u",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "iu",
+              "u",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘰒𘮺",
+              "au.?18BBA",
+              1
+            ],
+            [
+              "𘬔𘮺",
+              "?18B14.?18BBA",
+              1
+            ],
+            [
+              "𘯞𘮺𘰍",
+              "da.?18BBA.de",
+              1
+            ],
+            [
+              "𘮽𘮺𘮡",
+              "b.?18BBA.iu",
+              1
+            ],
+            [
+              "𘰫𘮺",
+              "u.?18BBA",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 7,
+              "block_idx": 15,
+              "kss": "𘰒𘮺",
+              "reading": "au.?18BBA",
+              "clean_prev": "u.ul",
+              "clean_next": "au.bai.ar.i"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 23,
+              "block_idx": 32,
+              "kss": "𘬔𘮺",
+              "reading": "?18B14.?18BBA",
+              "clean_prev": "x.ui.ri.oi.ei",
+              "clean_next": "au.bai"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 24,
+              "block_idx": 27,
+              "kss": "𘯞𘮺𘰍",
+              "reading": "da.?18BBA.de",
+              "clean_prev": "t.qu",
+              "clean_next": "bun.un"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 25,
+              "block_idx": 22,
+              "kss": "𘮽𘮺𘮡",
+              "reading": "b.?18BBA.iu",
+              "clean_prev": "m.in",
+              "clean_next": "b.mu"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 25,
+              "block_idx": 24,
+              "kss": "𘰫𘮺",
+              "reading": "u.?18BBA",
+              "clean_prev": "b.mu",
+              "clean_next": "<GAP/EOL>"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 2,
+          "p_initial": 0.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 1,
+            "front_e": 1
+          },
+          "nb_h4": {
+            "back_a": 1,
+            "front_e": 1
+          },
+          "left_cv_triggers": [
+            [
+              "au",
+              "a",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "en",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘱍𘮺",
+              "?18C4D.?18BBA",
+              1
+            ],
+            [
+              "𘰒𘮺𘲦",
+              "au.?18BBA.en",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 18,
+              "block_idx": 3,
+              "kss": "𘱍𘮺",
+              "reading": "?18C4D.?18BBA",
+              "clean_prev": "n.i.gu",
+              "clean_next": "[BORN].i"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 22,
+              "block_idx": 5,
+              "kss": "𘰒𘮺𘲦",
+              "reading": "au.?18BBA.en",
+              "clean_prev": "ung.ka",
+              "clean_next": "ün.en"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 7,
+          "p_initial": 0.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 3,
+            "front_e": 2,
+            "back_ou": 2
+          },
+          "nb_h4": {
+            "back_a": 3,
+            "front_e": 2,
+            "back_ou": 2
+          },
+          "left_cv_triggers": [
+            [
+              "au",
+              "a",
+              2
+            ],
+            [
+              "da",
+              "a",
+              1
+            ],
+            [
+              "u",
+              "u",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "iu",
+              "u",
+              1
+            ],
+            [
+              "en",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘱍𘮺",
+              "?18C4D.?18BBA",
+              1
+            ],
+            [
+              "𘰒𘮺",
+              "au.?18BBA",
+              1
+            ],
+            [
+              "𘬔𘮺",
+              "?18B14.?18BBA",
+              1
+            ],
+            [
+              "𘯞𘮺𘰍",
+              "da.?18BBA.de",
+              1
+            ],
+            [
+              "𘮽𘮺𘮡",
+              "b.?18BBA.iu",
+              1
+            ],
+            [
+              "𘰫𘮺",
+              "u.?18BBA",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 5,
+          "mong_sg": 0.08,
+          "basq_sg": -0.0029,
+          "finn_sg": -0.0273,
+          "margin_vs_max_ctrl": 0.083,
+          "top_witnesses": [
+            {
+              "frame": "au[tumx]",
+              "freq": 1,
+              "word": "autumx",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "da[tumx]de",
+              "freq": 1,
+              "word": "datumxde",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "b[tumx]iu",
+              "freq": 1,
+              "word": "btumxiu",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "u[tumx]",
+              "freq": 1,
+              "word": "utumx",
+              "score": 0.797,
+              "gloss": "1-ED Mongolic/SH match"
+            },
+            {
+              "frame": "au[tumx]en",
+              "freq": 1,
+              "word": "autumxen",
+              "score": 0.0,
+              "gloss": ""
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘮹",
+        "codepoint": "U+18BB9",
+        "proposal": "COMPOSE3 / COMPOSE2",
+        "category": "logogram_variant",
+        "norm_reading": null,
+        "source": "Wu & Janhunen (2010), pp. 47, 271; Rona-Tas (2026) Vol. 1 p. 338 ('(308) COMPOSE = 405 COMPOSE')",
+        "explore_v2_p_logo": 0.2416,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 2,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_ou": 2,
+            "front_e": 2
+          },
+          "nb_h4": {
+            "front_öü": 2,
+            "front_e": 2
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "u",
+              "u",
+              2
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘮹𘲆𘱦",
+              "?18BB9.u.er",
+              2
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 3,
+              "block_idx": 13,
+              "kss": "𘮹𘲆𘱦",
+              "reading": "?18BB9.u.er",
+              "clean_prev": "b.qo",
+              "clean_next": "tai"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 3,
+              "block_idx": 29,
+              "kss": "𘮹𘲆𘱦",
+              "reading": "?18BB9.u.er",
+              "clean_prev": "p.o.go.l.un",
+              "clean_next": "tai"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 2,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_ou": 1,
+            "front_e": 2
+          },
+          "nb_h4": {
+            "front_öü": 1,
+            "front_e": 2
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "u",
+              "u",
+              1
+            ],
+            [
+              "en",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘮹𘲚𘱦",
+              "?18BB9.u.er",
+              1
+            ],
+            [
+              "𘮹𘱸",
+              "?18BB9.en",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 3,
+              "block_idx": 11,
+              "kss": "𘮹𘲚𘱦",
+              "reading": "?18BB9.u.er",
+              "clean_prev": "ai",
+              "clean_next": "<GAP/EOL>"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 34,
+              "block_idx": 26,
+              "kss": "𘮹𘱸",
+              "reading": "?18BB9.en",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "<GAP/EOL>"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 4,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_ou": 3,
+            "front_e": 4
+          },
+          "nb_h4": {
+            "front_öü": 3,
+            "front_e": 4
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "u",
+              "u",
+              3
+            ],
+            [
+              "en",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘮹𘲆𘱦",
+              "?18BB9.u.er",
+              2
+            ],
+            [
+              "𘮹𘲚𘱦",
+              "?18BB9.u.er",
+              1
+            ],
+            [
+              "𘮹𘱸",
+              "?18BB9.en",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": null
+      },
+      {
+        "char": "𘯘",
+        "codepoint": "U+18BD8",
+        "proposal": "gu2",
+        "category": "phonogram_allograph",
+        "norm_reading": "gu",
+        "source": "Wu & Janhunen (2010), pp. 47, 272; Rona-Tas (2026) Vol. 1 p. 316 & Vol. 2 p. 806 (165.1 gu2)",
+        "explore_v2_p_logo": 0.0379,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 2,
+          "p_initial": 0.0,
+          "p_standalone": 0.0,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [
+            [
+              "i",
+              "i",
+              1
+            ]
+          ],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘰭𘱤𘯘",
+              "n.i.?18BD8",
+              1
+            ],
+            [
+              "𘰭𘲜𘯘",
+              "n.m.?18BD8",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 22,
+              "block_idx": 31,
+              "kss": "𘰭𘱤𘯘",
+              "reading": "n.i.?18BD8",
+              "clean_prev": "[RECORD].ge.c",
+              "clean_next": "ün.en"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 38,
+              "block_idx": 24,
+              "kss": "𘰭𘲜𘯘",
+              "reading": "n.m.?18BD8",
+              "clean_prev": "[BORN].en",
+              "clean_next": "ja.al.ha.a.an.en"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 3,
+          "p_initial": 0.0,
+          "p_standalone": 0.0,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [
+            [
+              "i",
+              "i",
+              2
+            ]
+          ],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘰭𘱤𘯘",
+              "n.i.?18BD8",
+              2
+            ],
+            [
+              "𘰺𘯘",
+              "t.?18BD8",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 31,
+              "block_idx": 17,
+              "kss": "𘰭𘱤𘯘",
+              "reading": "n.i.?18BD8",
+              "clean_prev": "ke",
+              "clean_next": "<GAP/EOL>"
+            },
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 33,
+              "block_idx": 4,
+              "kss": "𘰭𘱤𘯘",
+              "reading": "n.i.?18BD8",
+              "clean_prev": "ei.al.ha.al",
+              "clean_next": "x.zu.ge.en"
+            },
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 42,
+              "block_idx": 2,
+              "kss": "𘰺𘯘",
+              "reading": "t.?18BD8",
+              "clean_prev": "?18B44.g.en",
+              "clean_next": "<GAP/EOL>"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 5,
+          "p_initial": 0.0,
+          "p_standalone": 0.0,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [
+            [
+              "i",
+              "i",
+              3
+            ]
+          ],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘰭𘱤𘯘",
+              "n.i.?18BD8",
+              3
+            ],
+            [
+              "𘰺𘯘",
+              "t.?18BD8",
+              1
+            ],
+            [
+              "𘰭𘲜𘯘",
+              "n.m.?18BD8",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 3,
+          "mong_sg": 0.1836,
+          "basq_sg": 0.263,
+          "finn_sg": 0.205,
+          "margin_vs_max_ctrl": -0.0794,
+          "top_witnesses": [
+            {
+              "frame": "ni[gu]",
+              "freq": 3,
+              "word": "nigu",
+              "score": 1.769,
+              "gloss": "EXACT WrMong: niγu- (hide; conceal (Vt))"
+            },
+            {
+              "frame": "t[gu]",
+              "freq": 1,
+              "word": "tgu",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "nm[gu]",
+              "freq": 1,
+              "word": "nmgu",
+              "score": 0.825,
+              "gloss": "1-ED Mongolic/SH match"
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘯳",
+        "codepoint": "U+18BF3",
+        "proposal": "car° / calo",
+        "category": "phonogram_dotted_masc_variant",
+        "norm_reading": "car",
+        "source": "Wu & Janhunen (2010), pp. 46, 271 (car°); Rona-Tas (2026) Vol. 1 p. 317 & Vol. 2 p. 806 (183.1 calo)",
+        "explore_v2_p_logo": 0.6456,
+        "explore_v2_struct_class": "LIKELY_LOGOGRAM",
+        "ws8": {
+          "freq": 2,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 4
+          },
+          "nb_h4": {
+            "back_a": 4
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "a",
+              "a",
+              2
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘯳𘯺𘮢",
+              "?18BF3.a.an",
+              2
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 26,
+              "block_idx": 39,
+              "kss": "𘯳𘯺𘮢",
+              "reading": "?18BF3.a.an",
+              "clean_prev": "ai.en",
+              "clean_next": "g.ui.in"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 27,
+              "block_idx": 21,
+              "kss": "𘯳𘯺𘮢",
+              "reading": "?18BF3.a.an",
+              "clean_prev": "x.an",
+              "clean_next": "ja.ri.qo.on"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 5,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 6,
+            "back_ou": 1
+          },
+          "nb_h4": {
+            "back_a": 6,
+            "back_ou": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "a",
+              "a",
+              5
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘯳𘯺",
+              "?18BF3.a",
+              3
+            ],
+            [
+              "𘯳𘯺𘮢",
+              "?18BF3.a.an",
+              1
+            ],
+            [
+              "𘯳𘯺𘮡",
+              "?18BF3.a.iu",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 13,
+              "block_idx": 7,
+              "kss": "𘯳𘯺𘮢",
+              "reading": "?18BF3.a.an",
+              "clean_prev": "ai.en",
+              "clean_next": "g.ui.in"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 15,
+              "block_idx": 3,
+              "kss": "𘯳𘯺",
+              "reading": "?18BF3.a",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "bai"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 19,
+              "block_idx": 9,
+              "kss": "𘯳𘯺",
+              "reading": "?18BF3.a",
+              "clean_prev": "u.ul.ge.en",
+              "clean_next": "bai"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 38,
+              "block_idx": 19,
+              "kss": "𘯳𘯺",
+              "reading": "?18BF3.a",
+              "clean_prev": "b.hu.an",
+              "clean_next": "bai"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 46,
+              "block_idx": 19,
+              "kss": "𘯳𘯺𘮡",
+              "reading": "?18BF3.a.iu",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "<GAP/EOL>"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 7,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 10,
+            "back_ou": 1
+          },
+          "nb_h4": {
+            "back_a": 10,
+            "back_ou": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "a",
+              "a",
+              7
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘯳𘯺𘮢",
+              "?18BF3.a.an",
+              3
+            ],
+            [
+              "𘯳𘯺",
+              "?18BF3.a",
+              3
+            ],
+            [
+              "𘯳𘯺𘮡",
+              "?18BF3.a.iu",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 3,
+          "mong_sg": 0.2633,
+          "basq_sg": 0.224,
+          "finn_sg": 0.453,
+          "margin_vs_max_ctrl": -0.1896,
+          "top_witnesses": [
+            {
+              "frame": "[car]aan",
+              "freq": 3,
+              "word": "caraan",
+              "score": 1.016,
+              "gloss": "1-ED Khamn: araa (molar)"
+            },
+            {
+              "frame": "[car]a",
+              "freq": 3,
+              "word": "cara",
+              "score": 1.016,
+              "gloss": "1-ED Khamn: araa (molar)"
+            },
+            {
+              "frame": "[car]aiu",
+              "freq": 1,
+              "word": "caraiu",
+              "score": 0.742,
+              "gloss": "1-ED Mongolic/SH match"
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘳋",
+        "codepoint": "U+18CCB",
+        "proposal": "EIGHTY / nai2",
+        "category": "logogram_numeral",
+        "norm_reading": "eighty",
+        "source": "Wu & Janhunen (2010), pp. 46, 272 (EIGHTY); Rona-Tas (2026) Vol. 1 p. 317 & Vol. 2 p. 807 fn. 23 (211.2 nai2)",
+        "explore_v2_p_logo": 0.8463,
+        "explore_v2_struct_class": "LIKELY_LOGOGRAM",
+        "ws8": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 1.0,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘳋",
+              "?18CCB",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 24,
+              "block_idx": 24,
+              "kss": "𘳋",
+              "reading": "?18CCB",
+              "clean_prev": "p.u.tz.er",
+              "clean_next": "n.ai.g.en.de"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 1.0,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘳋",
+              "?18CCB",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 31,
+              "block_idx": 1,
+              "kss": "𘳋",
+              "reading": "?18CCB",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "[TWO].de"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 2,
+          "p_initial": 1.0,
+          "p_standalone": 1.0,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘳋",
+              "?18CCB",
+              2
+            ]
+          ]
+        },
+        "expanded_seqgain": null
+      }
+    ],
+    "b4_exp12_5_conflicts_expanded": [
+      {
+        "char": "𘭐",
+        "codepoint": "U+18B50",
+        "proposal": "ETERNAL",
+        "norm_reading": null,
+        "exp12_issue": "Pure gloss vs EXP01/EXP06 phonogram p_logo=0.24/0.16",
+        "explore_v2_p_logo": 0.2053,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 12,
+          "p_initial": 0.583,
+          "p_standalone": 0.25,
+          "nb_h3": {
+            "back_ou": 4,
+            "front_e": 2,
+            "back_a": 4
+          },
+          "nb_h4": {
+            "back_ou": 4,
+            "front_e": 2,
+            "back_a": 4
+          },
+          "left_cv_triggers": [
+            [
+              "lo",
+              "o",
+              2
+            ],
+            [
+              "qu",
+              "u",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "ei",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘭐",
+              "?18B50",
+              3
+            ],
+            [
+              "𘭐𘰕",
+              "?18B50.n",
+              1
+            ],
+            [
+              "𘰭𘭐",
+              "n.?18B50",
+              1
+            ],
+            [
+              "𘰜𘭐𘬜𘮡",
+              "lo.?18B50.ei.iu",
+              1
+            ],
+            [
+              "𘰜𘭐",
+              "lo.?18B50",
+              1
+            ],
+            [
+              "𘲽𘱹𘮄𘭐",
+              "c.iau.qu.?18B50",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 6,
+              "block_idx": 27,
+              "kss": "𘭐",
+              "reading": "?18B50",
+              "clean_prev": "[DAY]",
+              "clean_next": "ia.?18CD1"
+            },
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 7,
+              "block_idx": 11,
+              "kss": "𘭐",
+              "reading": "?18B50",
+              "clean_prev": "p.od.ei.en",
+              "clean_next": "n.ar.ha.al.hu"
+            },
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 11,
+              "block_idx": 6,
+              "kss": "𘭐𘰕",
+              "reading": "?18B50.n",
+              "clean_prev": "x.eu.ul.un",
+              "clean_next": "[DAY]"
+            },
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 24,
+              "block_idx": 4,
+              "kss": "𘰭𘭐",
+              "reading": "n.?18B50",
+              "clean_prev": "ei.u",
+              "clean_next": "ia.ra"
+            },
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 26,
+              "block_idx": 16,
+              "kss": "𘰜𘭐𘬜𘮡",
+              "reading": "lo.?18B50.ei.iu",
+              "clean_prev": "[DAY].de",
+              "clean_next": "n.am.ur"
+            },
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 28,
+              "block_idx": 17,
+              "kss": "𘰜𘭐",
+              "reading": "lo.?18B50",
+              "clean_prev": "[GOLD]",
+              "clean_next": "t.ie.ra"
+            },
+            {
+              "doc": "Shilu_1100",
+              "line": 12,
+              "block_idx": 2,
+              "kss": "𘲽𘱹𘮄𘭐",
+              "reading": "c.iau.qu.?18B50",
+              "clean_prev": "s.ul.l.ge.ei",
+              "clean_next": "?18C7D.a.ar"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 25,
+              "block_idx": 7,
+              "kss": "𘮧𘭐",
+              "reading": "p.?18B50",
+              "clean_prev": "a.am.n.er",
+              "clean_next": "?18C1B"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 11,
+          "p_initial": 0.818,
+          "p_standalone": 0.364,
+          "nb_h3": {
+            "back_a": 12,
+            "back_ou": 1
+          },
+          "nb_h4": {
+            "back_a": 12,
+            "back_ou": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "ia",
+              "a",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘭐",
+              "?18B50",
+              4
+            ],
+            [
+              "𘭐𘮷𘭂𘯺𘲑",
+              "?18B50.?18BB7.ha.a.ar",
+              2
+            ],
+            [
+              "𘮽𘭐𘱄𘭂𘮢",
+              "b.?18B50.l.ha.an",
+              1
+            ],
+            [
+              "𘮽𘭐𘱄𘭂𘯺𘮢",
+              "b.?18B50.l.ha.a.an",
+              1
+            ],
+            [
+              "𘭐𘱛𘬠𘱤",
+              "?18B50.ia.iu.i",
+              1
+            ],
+            [
+              "𘭐𘬪",
+              "?18B50.[NINE]",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 1,
+              "block_idx": 12,
+              "kss": "𘭐𘮷𘭂𘯺𘲑",
+              "reading": "?18B50.?18BB7.ha.a.ar",
+              "clean_prev": "n.u",
+              "clean_next": "<GAP/EOL>"
+            },
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 37,
+              "block_idx": 9,
+              "kss": "𘭐𘮷𘭂𘯺𘲑",
+              "reading": "?18B50.?18BB7.ha.a.ar",
+              "clean_prev": "?18C0C.da.o.o.on.de",
+              "clean_next": "[RECORD].e"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 15,
+              "block_idx": 21,
+              "kss": "𘮽𘭐𘱄𘭂𘮢",
+              "reading": "b.?18B50.l.ha.an",
+              "clean_prev": "ku",
+              "clean_next": "au.ui"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 20,
+              "block_idx": 17,
+              "kss": "𘮽𘭐𘱄𘭂𘯺𘮢",
+              "reading": "b.?18B50.l.ha.a.an",
+              "clean_prev": "g.ün",
+              "clean_next": "au.ui"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 28,
+              "block_idx": 29,
+              "kss": "𘭐𘱛𘬠𘱤",
+              "reading": "?18B50.ia.iu.i",
+              "clean_prev": "c.?18BAC",
+              "clean_next": "[RECORD].g.un"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 31,
+              "block_idx": 20,
+              "kss": "𘭐𘬪",
+              "reading": "?18B50.[NINE]",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "[DAY]"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 34,
+              "block_idx": 30,
+              "kss": "𘭐",
+              "reading": "?18B50",
+              "clean_prev": "a.an",
+              "clean_next": "c.qo"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 35,
+              "block_idx": 21,
+              "kss": "𘭐",
+              "reading": "?18B50",
+              "clean_prev": "p.mu.fei",
+              "clean_next": "k.ho.u.j"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 3
+          },
+          "nb_h4": {
+            "back_a": 3
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘭐𘮷𘭂𘯺𘲑",
+              "?18B50.?18BB7.ha.a.ar",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "Gaoshi_1078",
+              "line": 9,
+              "block_idx": 4,
+              "kss": "𘭐𘮷𘭂𘯺𘲑",
+              "reading": "?18B50.?18BB7.ha.a.ar",
+              "clean_prev": "?18C5D",
+              "clean_next": "[EIGHT].ri.er"
+            }
+          ]
+        },
+        "all11_summary": {
+          "freq": 24,
+          "p_initial": 0.708,
+          "p_standalone": 0.292,
+          "nb_h3": {
+            "back_ou": 5,
+            "front_e": 2,
+            "back_a": 19
+          },
+          "nb_h4": {
+            "back_ou": 5,
+            "front_e": 2,
+            "back_a": 19
+          },
+          "left_cv_triggers": [
+            [
+              "lo",
+              "o",
+              2
+            ],
+            [
+              "qu",
+              "u",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "ei",
+              "e",
+              1
+            ],
+            [
+              "ia",
+              "a",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘭐",
+              "?18B50",
+              7
+            ],
+            [
+              "𘭐𘮷𘭂𘯺𘲑",
+              "?18B50.?18BB7.ha.a.ar",
+              3
+            ],
+            [
+              "𘭐𘰕",
+              "?18B50.n",
+              2
+            ],
+            [
+              "𘰭𘭐",
+              "n.?18B50",
+              1
+            ],
+            [
+              "𘰜𘭐𘬜𘮡",
+              "lo.?18B50.ei.iu",
+              1
+            ],
+            [
+              "𘰜𘭐",
+              "lo.?18B50",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": null
+      },
+      {
+        "char": "𘲧",
+        "codepoint": "U+18CA7",
+        "proposal": "dalu (vs CWJ dol)",
+        "norm_reading": "dalu",
+        "exp12_issue": "SEVEN confirmed, but 0/3 back_a harmony (front -en/-er/-de)",
+        "explore_v2_p_logo": 0.7743,
+        "explore_v2_struct_class": "LIKELY_LOGOGRAM",
+        "ws8": {
+          "freq": 9,
+          "p_initial": 1.0,
+          "p_standalone": 0.556,
+          "nb_h3": {
+            "front_e": 3
+          },
+          "nb_h4": {
+            "front_e": 3
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "en",
+              "e",
+              1
+            ],
+            [
+              "er",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘲧",
+              "?18CA7",
+              5
+            ],
+            [
+              "𘲧𘰭",
+              "?18CA7.n",
+              1
+            ],
+            [
+              "𘲧𘱸",
+              "?18CA7.en",
+              1
+            ],
+            [
+              "𘲧𘱦",
+              "?18CA7.er",
+              1
+            ],
+            [
+              "𘲧𘰍",
+              "?18CA7.de",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 23,
+              "block_idx": 3,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "mo",
+              "clean_next": "li.u.ud.l.g"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 16,
+              "block_idx": 5,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "ordu.du.o.o.on",
+              "clean_next": "ai"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 29,
+              "block_idx": 25,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "u.du.o.o.on",
+              "clean_next": "ai"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 4,
+              "block_idx": 26,
+              "kss": "𘲧𘰭",
+              "reading": "?18CA7.n",
+              "clean_prev": "i.ri",
+              "clean_next": "c.ur.en.en"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 9,
+              "block_idx": 4,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "ge.er",
+              "clean_next": "[RECORD].er.d"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 11,
+              "block_idx": 25,
+              "kss": "𘲧𘱸",
+              "reading": "?18CA7.en",
+              "clean_prev": "[ONE♂]",
+              "clean_next": "bai"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 11,
+              "block_idx": 41,
+              "kss": "𘲧𘱦",
+              "reading": "?18CA7.er",
+              "clean_prev": "ku",
+              "clean_next": "au.ui"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 26,
+              "block_idx": 33,
+              "kss": "𘲧𘰍",
+              "reading": "?18CA7.de",
+              "clean_prev": "[SIXTY]",
+              "clean_next": "<GAP/EOL>"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 6,
+          "p_initial": 1.0,
+          "p_standalone": 0.667,
+          "nb_h3": {
+            "front_e": 1
+          },
+          "nb_h4": {
+            "front_e": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘲧",
+              "?18CA7",
+              4
+            ],
+            [
+              "𘲧𘰕",
+              "?18CA7.n",
+              1
+            ],
+            [
+              "𘲧𘰍",
+              "?18CA7.de",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 45,
+              "block_idx": 9,
+              "kss": "𘲧𘰕",
+              "reading": "?18CA7.n",
+              "clean_prev": "[FOUR]",
+              "clean_next": "ho.de"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 2,
+              "block_idx": 1,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "[MONTH]"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 12,
+              "block_idx": 10,
+              "kss": "𘲧𘰍",
+              "reading": "?18CA7.de",
+              "clean_prev": "[SIXTY]",
+              "clean_next": "<GAP/EOL>"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 30,
+              "block_idx": 25,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "u.du.o.on",
+              "clean_next": "ai"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 44,
+              "block_idx": 21,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "u.du.o.on",
+              "clean_next": "ai"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 48,
+              "block_idx": 3,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "u.du.o.on",
+              "clean_next": "ai"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 2,
+          "p_initial": 1.0,
+          "p_standalone": 1.0,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘲧",
+              "?18CA7",
+              2
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "Gaoshi_1078",
+              "line": 16,
+              "block_idx": 4,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "[TEN]",
+              "clean_next": "ai.de"
+            },
+            {
+              "doc": "Gaoshi_1078",
+              "line": 24,
+              "block_idx": 30,
+              "kss": "𘲧",
+              "reading": "?18CA7",
+              "clean_prev": "xi.a.ar",
+              "clean_next": "<GAP/EOL>"
+            }
+          ]
+        },
+        "all11_summary": {
+          "freq": 17,
+          "p_initial": 1.0,
+          "p_standalone": 0.647,
+          "nb_h3": {
+            "front_e": 4
+          },
+          "nb_h4": {
+            "front_e": 4
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "en",
+              "e",
+              1
+            ],
+            [
+              "er",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘲧",
+              "?18CA7",
+              11
+            ],
+            [
+              "𘲧𘰍",
+              "?18CA7.de",
+              2
+            ],
+            [
+              "𘲧𘰕",
+              "?18CA7.n",
+              1
+            ],
+            [
+              "𘲧𘰭",
+              "?18CA7.n",
+              1
+            ],
+            [
+              "𘲧𘱸",
+              "?18CA7.en",
+              1
+            ],
+            [
+              "𘲧𘱦",
+              "?18CA7.er",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 5,
+          "mong_sg": 1.2744,
+          "basq_sg": 0.5207,
+          "finn_sg": 0.7843,
+          "margin_vs_max_ctrl": 0.4902,
+          "top_witnesses": [
+            {
+              "frame": "[dalu]de",
+              "freq": 2,
+              "word": "dalude",
+              "score": 1.83,
+              "gloss": "EXACT WrMong: dalu (scapula)"
+            },
+            {
+              "frame": "[dalu]n",
+              "freq": 1,
+              "word": "dalun",
+              "score": 1.885,
+              "gloss": "1-ED WrMong: dalu (scapula)"
+            },
+            {
+              "frame": "[dalu]n",
+              "freq": 1,
+              "word": "dalun",
+              "score": 1.885,
+              "gloss": "1-ED WrMong: dalu (scapula)"
+            },
+            {
+              "frame": "[dalu]en",
+              "freq": 1,
+              "word": "daluen",
+              "score": 1.83,
+              "gloss": "EXACT WrMong: dalu (scapula)"
+            },
+            {
+              "frame": "[dalu]er",
+              "freq": 1,
+              "word": "daluer",
+              "score": 1.83,
+              "gloss": "EXACT WrMong: dalu (scapula)"
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘯄",
+        "codepoint": "U+18BC4",
+        "proposal": "na2",
+        "norm_reading": "na",
+        "exp12_issue": "0/2 harmony & 0/2 (C)V->VC overlap (front ei/er)",
+        "explore_v2_p_logo": 0.1082,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 3,
+          "p_initial": 0.667,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "front_e": 2
+          },
+          "nb_h4": {
+            "front_e": 2
+          },
+          "left_cv_triggers": [
+            [
+              "i",
+              "i",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "ei",
+              "e",
+              1
+            ],
+            [
+              "er",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘯄𘬜",
+              "?18BC4.ei",
+              1
+            ],
+            [
+              "𘯄𘱦",
+              "?18BC4.er",
+              1
+            ],
+            [
+              "𘱄𘱤𘯄",
+              "l.i.?18BC4",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 14,
+              "block_idx": 30,
+              "kss": "𘯄𘬜",
+              "reading": "?18BC4.ei",
+              "clean_prev": "mo.er",
+              "clean_next": "l.iang.u"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 37,
+              "block_idx": 21,
+              "kss": "𘯄𘱦",
+              "reading": "?18BC4.er",
+              "clean_prev": "d.eu.li",
+              "clean_next": "yo.cen"
+            },
+            {
+              "doc": "YeluDilie_1092",
+              "line": 12,
+              "block_idx": 29,
+              "kss": "𘱄𘱤𘯄",
+              "reading": "l.i.?18BC4",
+              "clean_prev": "l.iu.n",
+              "clean_next": "tai"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 3,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "front_e": 4
+          },
+          "nb_h4": {
+            "front_e": 4
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "ii",
+              "i",
+              1
+            ],
+            [
+              "ei",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘯄𘱄𘭽𘱄𘱚",
+              "?18BC4.l.ge.l.g",
+              1
+            ],
+            [
+              "𘯄𘭢𘱯𘬜",
+              "?18BC4.ii.ge.ei",
+              1
+            ],
+            [
+              "𘯄𘬜",
+              "?18BC4.ei",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 19,
+              "block_idx": 2,
+              "kss": "𘯄𘱄𘭽𘱄𘱚",
+              "reading": "?18BC4.l.ge.l.g",
+              "clean_prev": "[REGION].a.iu",
+              "clean_next": "s.a.ri"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 24,
+              "block_idx": 17,
+              "kss": "𘯄𘭢𘱯𘬜",
+              "reading": "?18BC4.ii.ge.ei",
+              "clean_prev": "c.un.en",
+              "clean_next": "<GAP/EOL>"
+            },
+            {
+              "doc": "YeluXiangwen_1091",
+              "line": 30,
+              "block_idx": 10,
+              "kss": "𘯄𘬜",
+              "reading": "?18BC4.ei",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "c.an"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "front_e": 2
+          },
+          "nb_h4": {
+            "front_e": 2
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "ii",
+              "i",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘯄𘭢𘭽𘬜",
+              "?18BC4.ii.ge.ei",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "Gaoshi_1078",
+              "line": 19,
+              "block_idx": 10,
+              "kss": "𘯄𘭢𘭽𘬜",
+              "reading": "?18BC4.ii.ge.ei",
+              "clean_prev": "mo.er",
+              "clean_next": "[HEAVEN]"
+            }
+          ]
+        },
+        "all11_summary": {
+          "freq": 7,
+          "p_initial": 0.857,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "front_e": 8
+          },
+          "nb_h4": {
+            "front_e": 8
+          },
+          "left_cv_triggers": [
+            [
+              "i",
+              "i",
+              1
+            ]
+          ],
+          "right_vc_triggers": [
+            [
+              "ei",
+              "e",
+              2
+            ],
+            [
+              "ii",
+              "i",
+              2
+            ],
+            [
+              "er",
+              "e",
+              1
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘯄𘬜",
+              "?18BC4.ei",
+              2
+            ],
+            [
+              "𘯄𘱄𘭽𘱄𘱚",
+              "?18BC4.l.ge.l.g",
+              1
+            ],
+            [
+              "𘯄𘱦",
+              "?18BC4.er",
+              1
+            ],
+            [
+              "𘱄𘱤𘯄",
+              "l.i.?18BC4",
+              1
+            ],
+            [
+              "𘯄𘭢𘭽𘬜",
+              "?18BC4.ii.ge.ei",
+              1
+            ],
+            [
+              "𘯄𘭢𘱯𘬜",
+              "?18BC4.ii.ge.ei",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 6,
+          "mong_sg": 0.113,
+          "basq_sg": -0.0875,
+          "finn_sg": -0.087,
+          "margin_vs_max_ctrl": 0.2,
+          "top_witnesses": [
+            {
+              "frame": "[na]ei",
+              "freq": 2,
+              "word": "naei",
+              "score": 0.817,
+              "gloss": "1-ED Mongolic/SH match"
+            },
+            {
+              "frame": "[na]lgelg",
+              "freq": 1,
+              "word": "nalgelg",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "[na]er",
+              "freq": 1,
+              "word": "naer",
+              "score": 1.119,
+              "gloss": "1-ED Dagur: ner (wear; put on (Vt))"
+            },
+            {
+              "frame": "li[na]",
+              "freq": 1,
+              "word": "lina",
+              "score": 0.938,
+              "gloss": "1-ED MidMong(SH): lin (SH freq=2)"
+            },
+            {
+              "frame": "[na]iigeei",
+              "freq": 1,
+              "word": "naiigeei",
+              "score": 0.993,
+              "gloss": "1-ED WrMong: nige(n) (the first day of a month)"
+            },
+            {
+              "frame": "[na]iigeei",
+              "freq": 1,
+              "word": "naiigeei",
+              "score": 0.993,
+              "gloss": "1-ED WrMong: nige(n) (the first day of a month)"
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘰌",
+        "codepoint": "U+18C0C",
+        "proposal": "de2",
+        "norm_reading": "de",
+        "exp12_issue": "0/11 front harmony (9 back_ou, 2 back_a)",
+        "explore_v2_p_logo": 0.1219,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 3,
+          "p_initial": 0.667,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 2,
+            "back_ou": 9
+          },
+          "nb_h4": {
+            "back_a": 2,
+            "back_ou": 9
+          },
+          "left_cv_triggers": [
+            [
+              "hu",
+              "u",
+              1
+            ]
+          ],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘰌𘮀𘭲𘯶𘭞",
+              "?18C0C.da.o.o.ho",
+              1
+            ],
+            [
+              "𘲲𘰌𘬪𘭲𘱆",
+              "hu.?18C0C.[NINE].o.ui",
+              1
+            ],
+            [
+              "𘰌𘮀𘭲𘯶𘯹",
+              "?18C0C.da.o.o.zo",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "EmpressXuanyi_1101",
+              "line": 28,
+              "block_idx": 25,
+              "kss": "𘰌𘮀𘭲𘯶𘭞",
+              "reading": "?18C0C.da.o.o.ho",
+              "clean_prev": "m.em",
+              "clean_next": "c.ie.?18B79.en"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 20,
+              "block_idx": 44,
+              "kss": "𘲲𘰌𘬪𘭲𘱆",
+              "reading": "hu.?18C0C.[NINE].o.ui",
+              "clean_prev": "x.zu.ge.en",
+              "clean_next": "<GAP/EOL>"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 22,
+              "block_idx": 22,
+              "kss": "𘰌𘮀𘭲𘯶𘯹",
+              "reading": "?18C0C.da.o.o.zo",
+              "clean_prev": "[TWENTY]",
+              "clean_next": "c.er"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 1,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 1,
+            "back_ou": 3,
+            "front_e": 1
+          },
+          "nb_h4": {
+            "back_a": 1,
+            "back_ou": 3,
+            "front_e": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘰌𘮀𘭲𘯶𘯎𘰍",
+              "?18C0C.da.o.o.on.de",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "XiaoDilu_1114",
+              "line": 37,
+              "block_idx": 8,
+              "kss": "𘰌𘮀𘭲𘯶𘯎𘰍",
+              "reading": "?18C0C.da.o.o.on.de",
+              "clean_prev": "[RECORD].g.ei",
+              "clean_next": "?18B50.?18BB7.ha.a.ar"
+            }
+          ]
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 4,
+          "p_initial": 0.75,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 3,
+            "back_ou": 12,
+            "front_e": 1
+          },
+          "nb_h4": {
+            "back_a": 3,
+            "back_ou": 12,
+            "front_e": 1
+          },
+          "left_cv_triggers": [
+            [
+              "hu",
+              "u",
+              1
+            ]
+          ],
+          "right_vc_triggers": [],
+          "top_blocks": [
+            [
+              "𘰌𘮀𘭲𘯶𘭞",
+              "?18C0C.da.o.o.ho",
+              1
+            ],
+            [
+              "𘰌𘮀𘭲𘯶𘯎𘰍",
+              "?18C0C.da.o.o.on.de",
+              1
+            ],
+            [
+              "𘲲𘰌𘬪𘭲𘱆",
+              "hu.?18C0C.[NINE].o.ui",
+              1
+            ],
+            [
+              "𘰌𘮀𘭲𘯶𘯹",
+              "?18C0C.da.o.o.zo",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 3,
+          "mong_sg": -0.7405,
+          "basq_sg": -0.6843,
+          "finn_sg": -0.2544,
+          "margin_vs_max_ctrl": -0.4861,
+          "top_witnesses": [
+            {
+              "frame": "[de]daooho",
+              "freq": 1,
+              "word": "dedaooho",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "[de]daooonde",
+              "freq": 1,
+              "word": "dedaooonde",
+              "score": 0.0,
+              "gloss": ""
+            },
+            {
+              "frame": "[de]daoozo",
+              "freq": 1,
+              "word": "dedaoozo",
+              "score": 0.0,
+              "gloss": ""
+            }
+          ]
+        }
+      },
+      {
+        "char": "𘱽",
+        "codepoint": "U+18C7D",
+        "proposal": "che",
+        "norm_reading": "che",
+        "exp12_issue": "0/2 (C)V->VC overlap in [che].a.ar",
+        "explore_v2_p_logo": 0.3475,
+        "explore_v2_struct_class": "LIKELY_PHONOGRAM",
+        "ws8": {
+          "freq": 3,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 5,
+            "front_e": 1
+          },
+          "nb_h4": {
+            "back_a": 5,
+            "front_e": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "a",
+              "a",
+              2
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘱽𘯺𘲑",
+              "?18C7D.a.ar",
+              2
+            ],
+            [
+              "𘱽𘭂𘭗𘱦",
+              "?18C7D.ha.ri.er",
+              1
+            ]
+          ],
+          "witnesses_sample": [
+            {
+              "doc": "Shilu_1100",
+              "line": 4,
+              "block_idx": 1,
+              "kss": "𘱽𘭂𘭗𘱦",
+              "reading": "?18C7D.ha.ri.er",
+              "clean_prev": "<GAP/BOL>",
+              "clean_next": "[MOUNTAIN/TOMB].n"
+            },
+            {
+              "doc": "Shilu_1100",
+              "line": 12,
+              "block_idx": 3,
+              "kss": "𘱽𘯺𘲑",
+              "reading": "?18C7D.a.ar",
+              "clean_prev": "c.iau.qu.?18B50",
+              "clean_next": "<GAP/EOL>"
+            },
+            {
+              "doc": "XiaoHudujin_1091",
+              "line": 5,
+              "block_idx": 23,
+              "kss": "𘱽𘯺𘲑",
+              "reading": "?18C7D.a.ar",
+              "clean_prev": "nen.ei",
+              "clean_next": "b.ge.s.ii"
+            }
+          ]
+        },
+        "ocr_dix_xiang": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "blind_gao": {
+          "freq": 0,
+          "p_initial": null,
+          "p_standalone": null,
+          "nb_h3": {},
+          "nb_h4": {},
+          "left_cv_triggers": [],
+          "right_vc_triggers": [],
+          "top_blocks": [],
+          "witnesses_sample": []
+        },
+        "all11_summary": {
+          "freq": 3,
+          "p_initial": 1.0,
+          "p_standalone": 0.0,
+          "nb_h3": {
+            "back_a": 5,
+            "front_e": 1
+          },
+          "nb_h4": {
+            "back_a": 5,
+            "front_e": 1
+          },
+          "left_cv_triggers": [],
+          "right_vc_triggers": [
+            [
+              "a",
+              "a",
+              2
+            ]
+          ],
+          "top_blocks": [
+            [
+              "𘱽𘯺𘲑",
+              "?18C7D.a.ar",
+              2
+            ],
+            [
+              "𘱽𘭂𘭗𘱦",
+              "?18C7D.ha.ri.er",
+              1
+            ]
+          ]
+        },
+        "expanded_seqgain": {
+          "n_frames_all11": 2,
+          "mong_sg": 0.0378,
+          "basq_sg": -0.2673,
+          "finn_sg": -0.2556,
+          "margin_vs_max_ctrl": 0.2934,
+          "top_witnesses": [
+            {
+              "frame": "[che]aar",
+              "freq": 2,
+              "word": "cheaar",
+              "score": 0.838,
+              "gloss": "1-ED Mongolic/SH match"
+            },
+            {
+              "frame": "[che]harier",
+              "freq": 1,
+              "word": "cheharier",
+              "score": 0.0,
+              "gloss": ""
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "m3_frontier_summary": {
+    "n_total_unresolved_v3_evaluated": 55,
+    "n_detailed_dossiers": 22,
+    "n_compact_low_freq": 33,
+    "verdict_counts": {
+      "BLIND_VALIDATED_FEATURES_OR_GLOSS": 5,
+      "EXPANDED_CORPUS_STRUCTURAL_PROFILE": 11,
+      "HYPOTHESIS_ONLY": 3,
+      "INSUFFICIENT_DATA": 36
+    },
+    "top_dossiers_overview": [
+      {
+        "codepoint": "U+18C1B",
+        "kane_no": "227",
+        "freq_exp": 24,
+        "freq_gao": 1,
+        "class": "LIKELY_LOGOGRAM",
+        "p_logo": 0.8792,
+        "pred_h4": "front_e",
+        "top1": "ju",
+        "verdict": "BLIND_VALIDATED_FEATURES_OR_GLOSS"
+      },
+      {
+        "codepoint": "U+18BB4",
+        "kane_no": "306",
+        "freq_exp": 22,
+        "freq_gao": 1,
+        "class": "LIKELY_LOGOGRAM",
+        "p_logo": 0.7233,
+        "pred_h4": "front_e",
+        "top1": "nen",
+        "verdict": "BLIND_VALIDATED_FEATURES_OR_GLOSS"
+      },
+      {
+        "codepoint": "U+18C52",
+        "kane_no": "326",
+        "freq_exp": 14,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.2629,
+        "pred_h4": "back_a",
+        "top1": "ta",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18BAC",
+        "kane_no": "299",
+        "freq_exp": 9,
+        "freq_gao": 2,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.4865,
+        "pred_h4": "back_a",
+        "top1": "xua",
+        "verdict": "BLIND_VALIDATED_FEATURES_OR_GLOSS"
+      },
+      {
+        "codepoint": "U+18C20",
+        "kane_no": "232",
+        "freq_exp": 9,
+        "freq_gao": 2,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.4479,
+        "pred_h4": "front_e",
+        "top1": "qid",
+        "verdict": "BLIND_VALIDATED_FEATURES_OR_GLOSS"
+      },
+      {
+        "codepoint": "U+18B61",
+        "kane_no": "079",
+        "freq_exp": 8,
+        "freq_gao": 0,
+        "class": "LIKELY_LOGOGRAM",
+        "p_logo": 0.9602,
+        "pred_h4": "back_ou",
+        "top1": "ku",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18CB7",
+        "kane_no": "156",
+        "freq_exp": 8,
+        "freq_gao": 0,
+        "class": "LIKELY_LOGOGRAM",
+        "p_logo": 0.5132,
+        "pred_h4": "front_e",
+        "top1": "hor",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18B9C",
+        "kane_no": "284",
+        "freq_exp": 6,
+        "freq_gao": 1,
+        "class": "LIKELY_LOGOGRAM",
+        "p_logo": 0.8174,
+        "pred_h4": "front_öü",
+        "top1": "zu",
+        "verdict": "BLIND_VALIDATED_FEATURES_OR_GLOSS"
+      },
+      {
+        "codepoint": "U+18BA3",
+        "kane_no": "291",
+        "freq_exp": 7,
+        "freq_gao": 0,
+        "class": "LIKELY_LOGOGRAM",
+        "p_logo": 0.8169,
+        "pred_h4": "front_öü",
+        "top1": "ho",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18B47",
+        "kane_no": "055",
+        "freq_exp": 6,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.0675,
+        "pred_h4": "front_e",
+        "top1": "ke",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18B3C",
+        "kane_no": "045",
+        "freq_exp": 5,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.0515,
+        "pred_h4": "back_ou",
+        "top1": "lu",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18B52",
+        "kane_no": null,
+        "freq_exp": 4,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.2119,
+        "pred_h4": "back_ou",
+        "top1": "qo",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18B79",
+        "kane_no": "108",
+        "freq_exp": 4,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.0507,
+        "pred_h4": "front_e",
+        "top1": "zu",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18C00",
+        "kane_no": "194",
+        "freq_exp": 4,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.1327,
+        "pred_h4": "back_a",
+        "top1": "xa",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18C4B",
+        "kane_no": "265",
+        "freq_exp": 4,
+        "freq_gao": 0,
+        "class": "LIKELY_LOGOGRAM",
+        "p_logo": 0.9365,
+        "pred_h4": "back_ou",
+        "top1": "ku",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18C69",
+        "kane_no": "343",
+        "freq_exp": 4,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.0304,
+        "pred_h4": "back_a",
+        "top1": "tai",
+        "verdict": "EXPANDED_CORPUS_STRUCTURAL_PROFILE"
+      },
+      {
+        "codepoint": "U+18B5F",
+        "kane_no": "077",
+        "freq_exp": 3,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.0296,
+        "pred_h4": "back_ou",
+        "top1": "ong",
+        "verdict": "HYPOTHESIS_ONLY"
+      },
+      {
+        "codepoint": "U+18BC7",
+        "kane_no": null,
+        "freq_exp": 3,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.0907,
+        "pred_h4": "back_a",
+        "top1": "ang",
+        "verdict": "HYPOTHESIS_ONLY"
+      },
+      {
+        "codepoint": "U+18CC2",
+        "kane_no": null,
+        "freq_exp": 3,
+        "freq_gao": 0,
+        "class": "LIKELY_PHONOGRAM",
+        "p_logo": 0.1071,
+        "pred_h4": "back_ou",
+        "top1": "au",
+        "verdict": "HYPOTHESIS_ONLY"
+      },
+      {
+        "codepoint": "U+18B11",
+        "kane_no": "012",
+        "freq_exp": 0,
+        "freq_gao": 1,
+        "class": null,
+        "p_logo": null,
+        "pred_h4": null,
+        "top1": null,
+        "verdict": "INSUFFICIENT_DATA"
+      },
+      {
+        "codepoint": "U+18BEB",
+        "kane_no": null,
+        "freq_exp": 0,
+        "freq_gao": 1,
+        "class": null,
+        "p_logo": null,
+        "pred_h4": null,
+        "top1": null,
+        "verdict": "INSUFFICIENT_DATA"
+      },
+      {
+        "codepoint": "U+18CA8",
+        "kane_no": null,
+        "freq_exp": 0,
+        "freq_gao": 1,
+        "class": null,
+        "p_logo": null,
+        "pred_h4": null,
+        "top1": null,
+        "verdict": "INSUFFICIENT_DATA"
+      }
+    ]
+  }
+}
