@@ -20,6 +20,8 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
       - name: Byte-compile Python sources
         run: python -m compileall -q -f src experiments || python -m compileall -q -f .
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
       - name: Sanity-check community files
         run: |
           test -f README.md
