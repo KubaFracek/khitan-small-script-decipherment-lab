@@ -1,5 +1,7 @@
 # Khitan Small Script
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842347.svg)](https://doi.org/10.5281/zenodo.25842347)
+
 ![Khitan Small Script · Liao and Jin · Ancient Scripts lab 02](assets/collection.png)
 
 [All five labs](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) · [Illustrated guide](assets/khitan_how_to_read_step_by_step.png) · [Research report](REPORT_FINAL_CEILING_EXP22_26.md) · [Editions](#editions) · [Run locally](#run-locally)
